@@ -2,5 +2,5 @@ Tooll3
 
 this is a test.
 
-+ testLink
+[Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)
 

@@ -2,6 +2,18 @@
 
 Until the stand-alone version is available (which should be mid 2022), please follow the steps in [Readme](https://github.com/still-scene/t3/blob/master/README.md).
 
+## Setting the startup directory in Visual Studio:
+![image](https://user-images.githubusercontent.com/1732545/174494539-39e09a80-89df-4ffd-8c5d-67f93fc249a1.png)
+
+
+## Setting the startup directory in Rider:
+![image](https://user-images.githubusercontent.com/1732545/174494554-190fc962-c2ee-419d-b607-3702a77a6fc7.png)
+![image](https://user-images.githubusercontent.com/1732545/174494573-e8d10034-bbdc-4d17-af09-c9e901ede688.png)
+
+
+
+
+
 # Pitfalls
 
 ## Bass.DLL not found...

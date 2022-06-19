@@ -4,7 +4,7 @@ Until the stand-alone version is available (which should be mid 2022), please fo
 
 # Pitfalls
 
-## Bass not found...
+## Bass.DLL not found...
 ![image](https://user-images.githubusercontent.com/1732545/174491157-66b7b86b-6672-4bd8-b60e-764cd77dca8e.png)
 
 Solution: Make sure to run `Install/install.bat`.

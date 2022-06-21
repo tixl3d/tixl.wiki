@@ -47,11 +47,26 @@ We recommend following this guideline
 - `lib.*` - core operators that can and should be reused by other projects.
 - `examples.` - tested examples that show how to use operators. Tooll automatically uses the Symbol-name to link Operators to examples. Thus [Blob] will automatically show a link to [BlobExample] that you can study.
 
-![Animation](https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif)
+<img src="https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif" width="25%">
 
+### Descriptions
+We highly recommend to add short descriptions to all Operator-Symbols. If available this inline documentation will display where ever possible and also improve searching for Operators by synonyms.
 
 
 ## Secondary Output Window
+This window will allow you to output your results in full screen. It will show a pinned Texture2d output:
+
+1. Start Tooll
+2. In Graph window create or select an Image operator (e.g. [Blob])
+3. In your primary output window...
+  - pin the output. 
+  - change resolution from "Fill" to "1080p" (or the native resolution of your 2nd display)
+4. Windows -> 2nd Render view
+5. Switch to full screen
+
+<img src="https://user-images.githubusercontent.com/1732545/174814171-c08514b3-87be-4995-8ceb-3e1e3d2dff8b.gif" width="40%">
+
+You can switch the arrangement of windows on the screens in the Settings window with the "Swap Main and 2nd Windows when full screen" option.
 
 
 

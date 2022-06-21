@@ -1,5 +1,5 @@
 # A guide to Tooll3's User Interface
-Tooll's user interface is under constant development. Many of its core features are refined we constantly improve details or add new features.
+This documentation is Work-in-progress. Tooll's user interface is under development. Many of its core features are refined by now. But we constantly improve details or add new features.
 
 ## Main Window
 Tooll's _Main_ window shows all the relevant features for editing and animating content. These features are grouped into _Windows_ that can be arranged into different layouts. You can switch between these Layouts with the function keys F1-F10.
@@ -13,7 +13,6 @@ Tooll's _Main_ window shows all the relevant features for editing and animating 
 ### Output Window
 
 ### Variations Window
-
 
 
 ## Working with Operators
@@ -67,6 +66,16 @@ This window will allow you to output your results in full screen. It will show a
 <img src="https://user-images.githubusercontent.com/1732545/174814171-c08514b3-87be-4995-8ceb-3e1e3d2dff8b.gif" width="40%">
 
 You can switch the arrangement of windows on the screens in the Settings window with the "Swap Main and 2nd Windows when full screen" option.
+
+---
+## Variations
+_add content_
+
+## Working with Midi-Controllers
+_add content_
+
+## OSC
+_add content_
 
 
 ---

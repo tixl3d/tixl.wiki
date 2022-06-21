@@ -5,7 +5,7 @@ Introduction
 - [Contributing](https://github.com/still-scene/t3/wiki/contributing)
 
 User Guide:
-- [User Interface]
+- [User Interface](https://github.com/still-scene/t3/wiki/user-interface)
 - [Operators](https://github.com/still-scene/t3/wiki/operators)
 
 ---

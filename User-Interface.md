@@ -1,0 +1,85 @@
+# A guide to Tooll3's User Interface
+Tooll's user interface is under constant development. Many of its core features are refined we constantly improve details or add new features.
+
+## Main Window
+Tooll's _Main_ window shows all the relevant features for editing and animating content. These features are grouped into _Windows_ that can be arranged into different layouts. You can switch between these Layouts with the function keys F1-F10.
+
+### Header
+
+### Graph Window
+
+### Parameter Window
+
+### Output Window
+
+### Variations Window
+
+
+
+## Working with Operators
+Operators are the central building blocks of everything within Tooll. Sometimes we call them "Nodes" or "Op". They can be nested (I.e. they can container other Operators), they can create code and -- of course -- they can be reused.
+
+In theory we also distinguish between Operator _Symbols_ and _Instances_:
+
+The _Symbol_ defines when an operator. This includes...
+- all its children
+- connections between children
+- and parameters of these children are stored in the symbol
+- keyframe animations
+
+If you change any of those all its instances are immediately updated.
+- _Instances_ of Symbols (I.e. children within a symbol) are defined by other symbols. The parameters of _Instances_ define how Symbols are used. The [technical details] are more complex but not necessary to understand.
+
+Even if a Symbol does not contain obvious code, it needs to be a valid C# class. This will allow tooll to render things faster. For that reason Symbol-Names must not contain spaces or other special characters. `MyOperator` is valid, ~~`My Operator`~~ is not.
+
+You will find the definition of all Symbols in the folder `Types/Operators/`. Notice how each definition contains of 3 files:
+- `.cs` - includes the c# code
+- `.t3` - is definition of all children, connections and animations
+- `.t3ui` - contains information that makes a symbol human readable but is not required when [exporting a project as executable](export).
+
+### GUIDs
+- You might have notices that Tooll works a lot with numbers like these `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so called random unique identifiers. Tooll uses these identifies extensively for referencing between objects. This allows us to rename symbols or its parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+
+### Namespaces
+Each Symbol needs to have a namespace like `lib.math.float` or `user.pixtur.experiments`. The namespaces is used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser. In the long term we want to use these namespaces to better separate projects and dependencies. For now, it's just a string.
+
+We recommend following this guideline
+- `lib.*` - core operators that can and should be reused by other projects.
+- `examples.` - tested examples that show how to use operators. Tooll automatically uses the Symbol-name to link Operators to examples. Thus [Blob] will automatically show a link to [BlobExample] that you can study.
+
+![Animation](https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif)
+
+
+
+## Secondary Output Window
+
+
+
+
+
+
+
+## Relevant Files and Directories
+While Tooll is running it's doing a number of things on the file system that might be useful to know:
+
+- `Operators/Types/` - Contains all definitions for Symbols
+- `Resources/` - All Assets are organized into categories that should reflect the operator namespaces.
+
+You find user specific and temporary files in the folder `.t3`. You can you find:
+
+- `.t3/backups/` - Auto-Backup is enabled by default. (You can disable it in Settings-Window.) It will save an archive of the operators folder every 3 minutes.
+- `.t3/logs/` - on every run we saving the output of the console window into log files. These can be valuable for debugging and fixing issues.
+- `.t3/layouts/`
+- `Install/` - contains a number of defaults and dependencies that can be installed by running the `install.bat` script
+- `.t3/usersettings.json` - contains all personal settings. You can change most of the in the [Settings Window](still-scene/t3/wiki/user-interface#settings-window).
+
+
+## Settings Window
+
+
+## Background information
+
+### Dear ImGUI
+To keep the development open for a cross-platform future, Tooll is based on the ImGui library which perfectly matches the requirements for realtime rendering. Although ImGui has many advantages and is a huge improvement over the WPF/XAML we used for tooll.io, it comes with a couple of caveats: Some UI-components might not work just as UI-controls in native windows applications.
+
+Improving the handling of floating panels (windows) is on the top of our roadmap.

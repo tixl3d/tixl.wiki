@@ -69,10 +69,7 @@ This window will allow you to output your results in full screen. It will show a
 You can switch the arrangement of windows on the screens in the Settings window with the "Swap Main and 2nd Windows when full screen" option.
 
 
-
-
-
-
+---
 
 ## Relevant Files and Directories
 While Tooll is running it's doing a number of things on the file system that might be useful to know:
@@ -80,6 +77,12 @@ While Tooll is running it's doing a number of things on the file system that mig
 - `Operators/Types/` - Contains all definitions for Symbols
 - `Resources/` - All Assets are organized into categories that should reflect the operator namespaces.
 
+### Auto reloading Resource files
+Tooll automatically detects any changes to files within the `Resources`-folder. Whenever a file is being modified it will automatically be updated on the fly: Shaders and c#-classes are recompiled, textures and 3d-files reloaded. 
+
+This super handy for live coding and tweaking your assets: Press save in Blender, Photoshop or Visual Studio -> Instantly see the result in Tooll.
+
+### User files
 You find user specific and temporary files in the folder `.t3`. You can you find:
 
 - `.t3/backups/` - Auto-Backup is enabled by default. (You can disable it in Settings-Window.) It will save an archive of the operators folder every 3 minutes.

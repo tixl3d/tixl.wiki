@@ -1,4 +1,4 @@
-# Using RenderDoc
+# Use RenderDoc to debug Shaders and Effects
 
 If you're developing new effects, debugging with RenderDoc is insanely useful. It looks more intimidating than it is:
 

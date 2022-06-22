@@ -1,4 +1,3 @@
-# FAQ
 Please contribute and edit this page. ♥
 
 ## What is the difference to Touch Designer?

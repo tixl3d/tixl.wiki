@@ -6,7 +6,7 @@ Introduction
 
 User Guide:
 - [User Interface](https://github.com/still-scene/t3/wiki/user-interface)
-- [Operators](https://github.com/still-scene/t3/wiki/operators)
+- [Operators](https://github.com/still-scene/t3/wiki/how-it-works)
 
 ---
 

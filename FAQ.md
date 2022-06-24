@@ -7,7 +7,8 @@ As far as I know TD has a huge community and tons of features and is probably mu
 
 The two might look similar on the surface which might make the transition between the two easy. But I would be surprised if the similarities run very deep.
 
-## So, where is the Mac/Linux-Version
+## So, where are the Mac/Linux versions?
+
 We can totally understand this question. We work with Macs, too. And since the latest hardware push with the M1 silicon, Apple once again became an very promising platform.
 
 At the moment however we are focusing on a single use case and moving fast. For this DirectX11 is the ideal API because it fits the sweet spot between performance, features and established development Tools like [RenderDoc](/still-scene/t3/wiki/using-renderdoc).

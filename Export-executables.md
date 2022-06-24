@@ -1,0 +1,26 @@
+To export an executable you first makes sure that...
+
+1. You're running t3 in release mode.
+2. That you correctly rebuild the complete solution (including Player)
+
+Then...
+1. For this your operator needs an Texture2d output.
+2. Select the operator (you can try this with [Demo_There]
+3. Right click -> Export as Executable
+4. Tooll will create a new directory called "Export" (⚠if it already exists it will remove it first) and copy all required resources, the soundtrack, the libraries and the Player.exe there).
+
+Some caveats:
+
+## Missing resources
+
+Tooll will scan your project operators for string parameters with FilePath property. You this will not work if you...
+- dynamically create paths by combining strings
+- use [FilesInDirectories]
+- Add custom fonts.
+
+In these cases you have to add the files manually to the `Export/Resources/` folder.
+
+## Looking for problems
+
+Look into the `Log/` directory and scan the logfiles for problems...
+

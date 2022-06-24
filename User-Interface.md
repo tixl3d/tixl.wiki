@@ -14,6 +14,23 @@ Tooll's _Main_ window shows all the relevant features for editing and animating 
 
 ### Variations Window
 
+### Graph above output mode
+You can set the output of an Image operator as the background of the graph window:
+
+<img src="https://user-images.githubusercontent.com/1732545/175720735-b2cfb868-3351-4f06-b777-22dc4465c6b1.gif" width ="50%">
+
+- The keyboard short-cut for this Ctrl+P. 
+- You can use the [Clear BG] button in the tool bar to reset this.
+- You can then also switch in "window -> Graph over Content" mode  (press Ctrl+F11).
+
+
+
+
+
+
+
+
+
 
 ## Working with Operators
 Operators are the central building blocks of everything within Tooll. Sometimes we call them "Nodes" or "Op". They can be nested (I.e. they can container other Operators), they can create code and -- of course -- they can be reused.

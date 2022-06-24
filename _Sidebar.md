@@ -9,3 +9,4 @@ User Guide:
 - [User Interface](user-interface)
 - [How it works](how-it-works)
 - [Export Executables](export-executables)
+- [Add new fonts](add new fonts)

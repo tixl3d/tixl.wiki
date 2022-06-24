@@ -9,7 +9,11 @@ Then...
 3. Right click -> Export as Executable
 4. Tooll will create a new directory called "Export" (⚠if it already exists it will remove it first) and copy all required resources, the soundtrack, the libraries and the Player.exe there).
 
-Some caveats:
+![Animation](https://user-images.githubusercontent.com/1732545/175700494-348644a7-a68f-41d9-b6b8-f3cfd8d612a3.gif)
+
+
+
+# Some caveats
 
 ## Missing resources
 
@@ -22,5 +26,5 @@ In these cases you have to add the files manually to the `Export/Resources/` fol
 
 ## Looking for problems
 
-Look into the `Log/` directory and scan the logfiles for problems...
+Look into the `Log/` directory and scan the logfiles for problems.
 

@@ -12,6 +12,50 @@ Tooll's _Main_ window shows all the relevant features for editing and animating 
 
 ### Output Window
 
+Each output window can be assigned to the output of an Operator, be default this is the current selection. But you can use the 📌 pin icon in the top left corner to permanently assign an operator regardless of the current selection. You can click on the name of the assigned op to focus it in the graph window.
+
+Depending on the type of this op, the window behaves differently:
+
+For images and textures (the pink operators) it works like an image viewer. You can pan with right mouse button and zoom with the mouse wheel. Pressing the Fit button will change to zoom to contain the image. Pressing 1:1 will adjust the zoom to match pixels. Sadly it’s currently not possible to disable the bilinear texture filtering.
+
+For command operators you can change the camera position with the keyboard or (if you have one connected with a Space Mouse).
+The following keyboard shortcuts are working:
+
+- A - left
+- W - up
+- S - Down
+- D - Right
+- F - Reset view
+- E - Up
+- X - Down
+- C - Center current select 
+
+- Left mouse-button orbit
+- Right mouse button panning
+- Middle Mouse Button - look around
+
+You can toggle the show gizmo mode to display a grid plane and transform-gizmos: 
+
+![image](https://user-images.githubusercontent.com/1732545/175748831-a1393087-df82-469f-b7f9-5fa8ef74012d.png)
+
+You can use the Camera drop down menu to toggle between different camera modes:
+
+![image](https://user-images.githubusercontent.com/1732545/175748920-e768a336-1ee5-4fbc-86e5-5b2f64462165.png)
+
+- "Camera" uses the first detected camera in the graph for manipulation. if there is no [Camera] op, it will use the output window's viewer camera.
+- "Viewer" will always use the output window's viewer camera an bypass all camera in the graph.
+- "Viewer Following" - This mode can be useful in complex scenes. In playback the active camera will be used (and animated). But when paused it will use the output's viewer camera with manipulating (and potentially breaking) an animated camera.
+- If cameras are present in the current graph they will be listed as further options.
+
+![image](https://user-images.githubusercontent.com/1732545/175749102-10466115-b229-4b54-a0d4-16d41dfd3d7d.png)
+
+
+
+
+
+
+You can have multiple output windows and there are a number of predefined Layouts with such a setup.
+
 ### Variations Window
 
 ### Graph above output mode

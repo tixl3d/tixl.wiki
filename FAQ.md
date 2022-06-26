@@ -1,5 +1,7 @@
 Please contribute and edit this page. ♥
 
+# General
+
 ## What is the difference to Touch Designer?
 To be honest, I am not really familiar with TD. From what I have seen both applications use a Directed Acyclic Graph (just like Houdini, Maya, Grasshopper and countless other node based programs). Information flows from left to right and both rely heavily on visualizing texture outputs. What might set Tooll apart is its extensive use of key frame animations and time manipulation possibilities. It is also very very good for live coding with Shaders and C#. Also, since Tooll has its origins in the [Demoscene](https://en.wikipedia.org/wiki/Demoscene), it can export small size executables. 
 
@@ -15,6 +17,15 @@ At the moment however we are focusing on a single use case and moving fast. For 
 
 In the long run the picture looks different: Tooll3 is made with ImGui and .netcore. Both technologies are available for Linux and Mac. In theory porting the user interface layer should be possible in a weekend or so. A completely different story are all compute-, image- and rendering  effects. Vulcan is a vastly more complex and verbose API than DirectX. So porting these would be a very big undertaking. Questions like backward compatibility to older Tooll3 projects or support for multiple rendering APIs are two more question that we need to address once the time has come to make the transition.
 If you have a background in .net and Vulcan helping us on that front might be the perfect opportunity to contribute.
+
+
+## Is there a stand-alone version
+
+We're in the process of testing a preview version of a release that works without an IDE like Visual Studio. You can give it a try an let us know, if it works on your system:
+
+https://github.com/still-scene/t3/releases/tag/v3.2.0
+
+# How To
 
 ## Updating Tooll 
 

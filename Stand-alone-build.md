@@ -39,10 +39,13 @@ Make sure that `StartEditor.deps.json` is complete.
 4. Create Start-Bat
 
 Needs fix:
-
 - Building with player
 - Create shell command to do this
-- Sort out Resources
+- Sort out Resources automatically
+
+## first proof-of-concept:
+https://github.com/still-scene/t3/releases/tag/v3.2.0
+
 
 ## Pitfalls
 

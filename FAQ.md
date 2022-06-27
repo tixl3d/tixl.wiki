@@ -21,9 +21,16 @@ If you have a background in .net and Vulcan helping us on that front might be th
 
 ## Is there a stand-alone version
 
-We're in the process of testing a preview version of a release that works without an IDE like Visual Studio. You can give it a try an let us know, if it works on your system:
+We're in the process of testing a preview version of a release that works without an IDE like Visual Studio. 
+You can give it a try an let us know, if it works on your system:https://github.com/still-scene/t3/releases/tag/v3.2.0
 
-https://github.com/still-scene/t3/releases/tag/v3.2.0
+Ar the moment, you still require:
+
+* [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
+
+* [.net 4.7.1](http://go.microsoft.com/fwlink/?linkid=852092)
+
+* [.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
 
 # How To
 

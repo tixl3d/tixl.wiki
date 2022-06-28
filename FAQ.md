@@ -15,8 +15,8 @@ We can totally understand this question. We work with Macs, too. And since the l
 
 At the moment however we are focusing on a single use case and moving fast. For this DirectX11 is the ideal API because it fits the sweet spot between performance, features and established development Tools like [RenderDoc](/still-scene/t3/wiki/using-renderdoc).
 
-In the long run the picture looks different: Tooll3 is made with ImGui and .netcore. Both technologies are available for Linux and Mac. In theory porting the user interface layer should be possible in a weekend or so. A completely different story are all compute-, image- and rendering  effects. Vulcan is a vastly more complex and verbose API than DirectX. So porting these would be a very big undertaking. Questions like backward compatibility to older Tooll3 projects or support for multiple rendering APIs are two more question that we need to address once the time has come to make the transition.
-If you have a background in .net and Vulcan helping us on that front might be the perfect opportunity to contribute.
+In the long run the picture looks different: Tooll3 is made with ImGui and .netcore. Both technologies are available for Linux and Mac. In theory porting the user interface layer should be possible in a weekend or so. A completely different story are all compute-, image- and rendering  effects. Vulkan is a vastly more complex and verbose API than DirectX. So porting these would be a very big undertaking. Questions like backward compatibility to older Tooll3 projects or support for multiple rendering APIs are two more question that we need to address once the time has come to make the transition.
+If you have a background in .net and Vulkan helping us on that front might be the perfect opportunity to contribute.
 
 
 ## Is there a stand-alone version

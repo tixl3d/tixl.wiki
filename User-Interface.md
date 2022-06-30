@@ -112,7 +112,20 @@ You will find the definition of all Symbols in the folder `Types/Operators/`. No
 - You might have notices that Tooll works a lot with numbers like these `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so called random unique identifiers. Tooll uses these identifies extensively for referencing between objects. This allows us to rename symbols or its parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
 
 ### Namespaces
-Each Symbol needs to have a namespace like `lib.math.float` or `user.pixtur.experiments`. The namespaces is used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser. In the long term we want to use these namespaces to better separate projects and dependencies. For now, it's just a string.
+Each Symbol needs to have a namespace like `lib.math.float` or `user.pixtur.experiments`.
+
+<img src= "https://user-images.githubusercontent.com/56783893/176657103-56ba1b2b-d7ce-4663-ad6a-587e57159c46.png" width="50%">
+
+The namespaces is used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser.
+
+<img src= "https://user-images.githubusercontent.com/56783893/176657583-df678f2d-3ca7-419d-b3a4-8abb3812a7d8.png" width="30%">
+
+In the long term we want to use these namespaces to better separate projects and dependencies. For now, it's just a string.
+
+
+
+
+
 
 We recommend following this guideline
 - `lib.*` - core operators that can and should be reused by other projects.

@@ -114,6 +114,10 @@ You will find the definition of all Symbols in the folder `Types/Operators/`. No
 ### Namespaces
 Each Symbol needs to have a namespace like `lib.math.float` or `user.pixtur.experiments`.
 
+Keep in mind that your namespace will look something like this: `user.(your name).(create folder name)`.
+Tooll will automatically create the folders.
+The folder `user.` is required. It is recommended to use lowercase and no spaces.
+
 <img src= "https://user-images.githubusercontent.com/56783893/176657103-56ba1b2b-d7ce-4663-ad6a-587e57159c46.png" width="50%">
 
 The namespaces is used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser.

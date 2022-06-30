@@ -42,6 +42,15 @@ Its use-cases are still unknown.
 
 <img src="https://user-images.githubusercontent.com/56783893/176749783-a91f4dc9-e5d8-41f4-9e16-9587fc80dc14.png" width="20%">
 
+As the name sais, this operator takes in points and displays them.
+
+<img src="https://user-images.githubusercontent.com/56783893/176751627-0bbfdc69-c098-47d6-8ded-02428d1b38f7.png" width="70%">
+
+Setting the `scale` value to 0 will hide the local point coordinates.
+
+<img src="https://user-images.githubusercontent.com/56783893/176751950-9b618c2e-f33c-4b22-971f-19e9cc1ac3af.png" width="40%">
+
+
 
 
 

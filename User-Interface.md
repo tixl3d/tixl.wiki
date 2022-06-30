@@ -120,6 +120,8 @@ The folder `user.` is required. It is recommended to use lowercase and no spaces
 
 <img src= "https://user-images.githubusercontent.com/56783893/176657103-56ba1b2b-d7ce-4663-ad6a-587e57159c46.png" width="50%">
 
+The name and description of your Symbol can be whatever you want.
+
 The namespaces is used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser.
 
 <img src= "https://user-images.githubusercontent.com/56783893/176657583-df678f2d-3ca7-419d-b3a4-8abb3812a7d8.png" width="30%">
@@ -127,6 +129,7 @@ The namespaces is used for grouping Symbols within the "Add menu" or improving t
 In the long term we want to use these namespaces to better separate projects and dependencies. For now, it's just a string.
 
 
+If you want to [export as an executable](https://github.com/still-scene/t3/wiki/export-executables), then you first have to create a Symbol as well.
 
 
 

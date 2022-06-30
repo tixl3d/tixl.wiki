@@ -12,7 +12,7 @@ User Guide:
 - [Add fonts](add-fonts)
 
 ### Operator wiki
-- [What are operators?](what-are-nodes)
+- [What are operators?](what-are-operators)
 - [3d](3d)
 - [animation](anim)
 - [audio](audio)

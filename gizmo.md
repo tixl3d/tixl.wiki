@@ -11,7 +11,7 @@
 <img src="https://user-images.githubusercontent.com/56783893/176705847-f5ceae2f-5caf-42a4-89cc-0011300687dd.png" width="20%">
 
 It simply displays the grid, as if it would when "grid view" was enabled (Refer to [`User Interafce`](https://github.com/still-scene/t3/wiki/user-interface)
-) for grid view).
+for more info).
 
 ## Locator
 

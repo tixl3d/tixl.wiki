@@ -75,6 +75,9 @@ You can set the output of an Image operator as the background of the graph windo
 - You can use the [Clear BG] button in the tool bar to reset this.
 - You can then also switch in "window -> Graph over Content" mode  (press Ctrl+F11).
 
+<img src= "https://user-images.githubusercontent.com/56783893/176632134-6e3dd370-8232-403a-974a-0d17b54e54e1.png" width = "20%">
+
+
 
 
 

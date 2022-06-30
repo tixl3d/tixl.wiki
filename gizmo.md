@@ -18,6 +18,12 @@ It simply displays the grid, as if it would when "grid view" was enabled.
 <br>
 <img src="https://user-images.githubusercontent.com/56783893/176707032-b882d735-d463-4911-b16f-05849c87efad.png" width="20%">
 
+Here you can see one of the many use-cases of the locator.
+We used the locator to drive the center of the cube 5 to the X-axis.
+
+<img src="https://user-images.githubusercontent.com/56783893/176709049-3d104c40-2bc0-47ca-8383-5d546b3476f2.png" width="70%">
+
+
 
 
 

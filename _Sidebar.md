@@ -11,8 +11,8 @@ User Guide:
 - [Export Executables](export-executables)
 - [Add fonts](add-fonts)
 
-### Node wiki
-- [What are nodes?](what-are-nodes)
+### Operator wiki
+- [What are operators?](what-are-nodes)
 - [3d](3d)
 - [animation](anim)
 - [audio](audio)

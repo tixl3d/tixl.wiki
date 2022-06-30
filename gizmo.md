@@ -30,6 +30,12 @@ We used the locator to drive the center of the cube 5 to the X-axis.
 
 Unlike the BoundingSphere, the SphereGizmo does not render as a mesh.
 
+## VisibleGizmos
+
+<img src="https://user-images.githubusercontent.com/56783893/176719800-33e53bdd-f604-458a-8f77-7c88b4e5061c.png" width="20%">
+
+The VisibleGizmos does not render anything by itself.
+Its use-cases are still unknown.
 
 
 

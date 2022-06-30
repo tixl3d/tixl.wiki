@@ -24,6 +24,13 @@ We used the locator to drive the center of the cube 5 to the X-axis.
 
 <img src="https://user-images.githubusercontent.com/56783893/176709049-3d104c40-2bc0-47ca-8383-5d546b3476f2.png" width="70%">
 
+## SphereGizmo
+
+<img src="https://user-images.githubusercontent.com/56783893/176715962-f32cc648-ee4a-43c2-a16f-6e0ced00d0dc.png" width="20%">
+
+Unlike the BoundingSphere, the SphereGizmo does not render as a mesh.
+
+
 
 
 

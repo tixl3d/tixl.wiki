@@ -38,6 +38,10 @@ The VisibleGizmos does not render anything by itself.
 
 Its use-cases are still unknown.
 
+## VisualizePoints
+
+<img src="https://user-images.githubusercontent.com/56783893/176749783-a91f4dc9-e5d8-41f4-9e16-9587fc80dc14.png" width="20%">
+
 
 
 

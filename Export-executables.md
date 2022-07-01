@@ -1,3 +1,5 @@
+Video tutorial [here](https://youtu.be/oW-TuDdLExI?t=208).
+
 To export an executable you first make sure that...
 
 <br>

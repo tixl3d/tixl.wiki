@@ -6,7 +6,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!<br><br>
 <br>
 [Key Commands](https://github.com/still-scene/t3/wiki/Keyboard-Shortcuts#hotkeys)<br><br>
 [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)<br>
-[Operator Glossary](OperatorGlossary)<br>
+[Operator Glossary](OperatorGlossary)<br><br>
 [Export to Executable](https://github.com/still-scene/t3/wiki/export-executables)
 <br><br>
 [Video tutorials](VideoTutorials)

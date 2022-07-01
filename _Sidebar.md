@@ -13,6 +13,9 @@ User Guide:
 
 ### Operator Glossary
 - [What are operators?](what-are-operators)
+- [List of operators](lib)
+
+documentation w.i.p:
 - [3d](3d)
 - [animation](anim)
 - [audio](audio)

@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.Single|Optional|
-|__Period__|System.Single|Optional|
-|__Phase__|System.Single|Optional|
-|__Amplitude__|System.Single|Optional|
-|__Offset__|System.Single|Optional|
+|__Input__|System.Single||
+|__Period__|System.Single||
+|__Phase__|System.Single||
+|__Amplitude__|System.Single||
+|__Offset__|System.Single||
 
 ___
 

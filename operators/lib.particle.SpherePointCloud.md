@@ -8,13 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__PointCloudSrv__|SharpDX.Direct3D11.ShaderResourceView|
+|__EmitterId__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Count__|System.Int32|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Radius__|System.Single|Optional|
-|__Seed__|System.Int32|Optional|
+|__Count__|System.Int32||
+|__Color__|System.Numerics.Vector4||
+|__Radius__|System.Single||
+|__Seed__|System.Int32||
 
 ___
 

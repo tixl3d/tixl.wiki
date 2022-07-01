@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Filepath__|System.String|Optional|
-|__TriggerUpdate__|System.Boolean|Optional|
+|__Filepath__|System.String||
+|__TriggerUpdate__|System.Boolean||
 
 ___
 

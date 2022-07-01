@@ -8,6 +8,10 @@ Can be used to get a reference to a RenderTarget to implement feedback effects.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Texture__|SharpDX.Direct3D11.Texture2D|
+|__Reference__|T3.Core.DataTypes.RenderTargetReference|
 
 ___
 

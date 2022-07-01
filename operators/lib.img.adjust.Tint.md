@@ -11,15 +11,18 @@ Also see  [RemapColors] for a similar operator.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__MapBlackTo__|System.Numerics.Vector4|Optional|
-|__MapWhiteTo__|System.Numerics.Vector4|Optional|
-|__Amount__|System.Single|Optional|
-|__ChannelWeights__|System.Numerics.Vector4|Optional|
-|__Bias__|System.Single|Optional|
+|__MapBlackTo__|System.Numerics.Vector4||
+|__MapWhiteTo__|System.Numerics.Vector4||
+|__Amount__|System.Single||
+|__ChannelWeights__|System.Numerics.Vector4||
+|__Bias__|System.Single||
 
 ___
 

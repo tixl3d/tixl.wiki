@@ -11,21 +11,24 @@ Please note that the oriention is to aligned towards the camera.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Stretch__|System.Numerics.Vector2|Optional|
-|__Offset__|System.Numerics.Vector2|Optional|
-|__Size__|System.Single|Optional|
-|__UseWForSize__|System.Single|Optional|
-|__Rotate__|System.Single|Optional|
-|__RotateAxis__|System.Numerics.Vector3|Optional|
-|__TextureCells__|SharpDX.Size2|Optional|
-|__Texture___|SharpDX.Direct3D11.Texture2D|Optional|
-|__BlendMod__|System.Int32|Optional|
-|__EnableDepthWrite__|System.Boolean|Optional|
+|__Color__|System.Numerics.Vector4||
+|__Stretch__|System.Numerics.Vector2||
+|__Offset__|System.Numerics.Vector2||
+|__Size__|System.Single||
+|__UseWForSize__|System.Single||
+|__Rotate__|System.Single||
+|__RotateAxis__|System.Numerics.Vector3||
+|__TextureCells__|SharpDX.Size2||
+|__Texture___|SharpDX.Direct3D11.Texture2D||
+|__BlendMod__|System.Int32||
+|__EnableDepthWrite__|System.Boolean||
 
 ___
 

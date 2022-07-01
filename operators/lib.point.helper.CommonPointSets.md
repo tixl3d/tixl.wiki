@@ -8,6 +8,9 @@ Provides a set of useful point lists that can be used to draw shapes or lines.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.StructuredList|
 
 ___
 

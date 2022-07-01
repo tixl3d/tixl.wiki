@@ -8,14 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__PointList__|T3.Core.DataTypes.StructuredList|
+|__Result__|T3.Core.DataTypes.Point[]|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Start__|System.Numerics.Vector3|Optional|
-|__StartW__|System.Single|Optional|
-|__Offset__|System.Numerics.Vector3|Optional|
-|__OffsetW__|System.Single|Optional|
-|__Count__|System.Int32|Optional|
+|__Start__|System.Numerics.Vector3||
+|__StartW__|System.Single||
+|__Offset__|System.Numerics.Vector3||
+|__OffsetW__|System.Single||
+|__Count__|System.Int32||
 
 ___
 

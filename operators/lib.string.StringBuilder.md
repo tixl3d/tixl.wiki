@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Builder__|System.Text.StringBuilder|
 
 ___
 

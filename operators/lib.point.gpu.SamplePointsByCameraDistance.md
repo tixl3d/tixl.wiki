@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__NearRange__|System.Single|Optional|
-|__FarRange__|System.Single|Optional|
-|__WForDistance__|T3.Core.Animation.Curve|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__NearRange__|System.Single||
+|__FarRange__|System.Single||
+|__WForDistance__|T3.Core.Animation.Curve||
 
 ___
 

@@ -8,27 +8,30 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Brightness__|System.Int32|Optional|
-|__BrightnessFactor__|System.Single|Optional|
-|__BrightnessOffset__|System.Single|Optional|
-|__Red__|System.Int32|Optional|
-|__RedFactor__|System.Single|Optional|
-|__RedOffset__|System.Single|Optional|
-|__Green__|System.Int32|Optional|
-|__GreenFactor__|System.Single|Optional|
-|__GreenOffset__|System.Single|Optional|
-|__Blue__|System.Int32|Optional|
-|__BlueFactor__|System.Single|Optional|
-|__BlueOffset__|System.Single|Optional|
+|__Brightness__|System.Int32||
+|__BrightnessFactor__|System.Single||
+|__BrightnessOffset__|System.Single||
+|__Red__|System.Int32||
+|__RedFactor__|System.Single||
+|__RedOffset__|System.Single||
+|__Green__|System.Int32||
+|__GreenFactor__|System.Single||
+|__GreenOffset__|System.Single||
+|__Blue__|System.Int32||
+|__BlueFactor__|System.Single||
+|__BlueOffset__|System.Single||
 |__Texture__|SharpDX.Direct3D11.Texture2D|Required|
-|__Center__|System.Numerics.Vector3|Optional|
-|__TextureScale__|System.Numerics.Vector2|Optional|
-|__TextureRotate__|System.Numerics.Vector3|Optional|
-|__TextureMode__|SharpDX.Direct3D11.TextureAddressMode|Optional|
+|__Center__|System.Numerics.Vector3||
+|__TextureScale__|System.Numerics.Vector2||
+|__TextureRotate__|System.Numerics.Vector3||
+|__TextureMode__|SharpDX.Direct3D11.TextureAddressMode||
 
 ___
 

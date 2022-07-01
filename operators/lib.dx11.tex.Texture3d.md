@@ -8,16 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutputTexture__|T3.Core.DataTypes.Texture3dWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Size__|SharpDX.Int3|Optional|
-|__MipLevels__|System.Int32|Optional|
-|__Format__|SharpDX.DXGI.Format|Optional|
-|__ResourceUsage__|SharpDX.Direct3D11.ResourceUsage|Optional|
-|__BindFlags__|SharpDX.Direct3D11.BindFlags|Optional|
-|__CpuAccessFlags__|SharpDX.Direct3D11.CpuAccessFlags|Optional|
-|__ResourceOptionFlags__|SharpDX.Direct3D11.ResourceOptionFlags|Optional|
+|__Size__|SharpDX.Int3||
+|__MipLevels__|System.Int32||
+|__Format__|SharpDX.DXGI.Format||
+|__ResourceUsage__|SharpDX.Direct3D11.ResourceUsage||
+|__BindFlags__|SharpDX.Direct3D11.BindFlags||
+|__CpuAccessFlags__|SharpDX.Direct3D11.CpuAccessFlags||
+|__ResourceOptionFlags__|SharpDX.Direct3D11.ResourceOptionFlags||
 
 ___
 

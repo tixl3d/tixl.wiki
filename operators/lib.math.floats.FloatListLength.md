@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Length__|System.Int32|
 
 ___
 

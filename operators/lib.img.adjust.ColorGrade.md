@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__PreSaturate__|System.Single|Optional|
-|__Gain__|System.Numerics.Vector4|Optional|
-|__Gamma__|System.Numerics.Vector4|Optional|
-|__Lift__|System.Numerics.Vector4|Optional|
-|__VignetteColor__|System.Numerics.Vector4|Optional|
-|__VignetteRadius__|System.Single|Optional|
-|__VignetteFeather__|System.Single|Optional|
-|__VignetteCenter__|System.Numerics.Vector2|Optional|
+|__PreSaturate__|System.Single||
+|__Gain__|System.Numerics.Vector4||
+|__Gamma__|System.Numerics.Vector4||
+|__Lift__|System.Numerics.Vector4||
+|__VignetteColor__|System.Numerics.Vector4||
+|__VignetteRadius__|System.Single||
+|__VignetteFeather__|System.Single||
+|__VignetteCenter__|System.Numerics.Vector2||
 
 ___
 

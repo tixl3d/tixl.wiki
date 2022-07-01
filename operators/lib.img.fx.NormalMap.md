@@ -8,15 +8,18 @@ Converts a brightnes of an image into normal map that can be use with [SetMateri
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__LightMap__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Impact__|System.Single|Optional|
-|__SampleRadius__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__Twist__|System.Single|Optional|
-|__WriteAngleAndStrength__|System.Boolean|Optional|
+|__LightMap__|SharpDX.Direct3D11.Texture2D||
+|__Impact__|System.Single||
+|__SampleRadius__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__Twist__|System.Single||
+|__WriteAngleAndStrength__|System.Boolean||
 
 ___
 

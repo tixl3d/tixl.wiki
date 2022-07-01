@@ -8,11 +8,14 @@ Applies a shearing transformation to the transform matrix.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Command__|T3.Core.Command|Required|
-|__Translation__|System.Numerics.Vector3|Optional|
+|__Translation__|System.Numerics.Vector3||
 
 ___
 

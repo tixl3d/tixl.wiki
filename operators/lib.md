@@ -12,13 +12,6 @@
 - lib.3d [__TextGrid__](lib.3d.TextGrid) 
 - lib.3d [__TextOutlines__](lib.3d.TextOutlines) 
 - lib.3d [__Transform__](lib.3d.Transform) 
-## lib.3d._
-- lib.3d._ [___LenseFlareHoopPosition__](lib.3d._._LenseFlareHoopPosition) 
-- lib.3d._ [___LenseFlareSprites__](lib.3d._._LenseFlareSprites)  -- Generates a list of Sprite positions that can be joined and rendered as sprites.
-- lib.3d._ [__RenderImageQuad__](lib.3d._.RenderImageQuad)  -- This is attempt to render quads with textures
-- lib.3d._ [__ReuseCamera__](lib.3d._.ReuseCamera)  -- Set the projection matrix to the properties provided by another camera.
-- lib.3d._ [__ReuseCamera2__](lib.3d._.ReuseCamera2) 
-- lib.3d._ [__TypoGridBuffer__](lib.3d._.TypoGridBuffer)  -- once upon a time...
 ## lib.3d.gizmo
 - lib.3d.gizmo [__BoundingSphere__](lib.3d.gizmo.BoundingSphere)  -- A gizmo for debug visualization
 - lib.3d.gizmo [__GridPlaneGizmo__](lib.3d.gizmo.GridPlaneGizmo) 
@@ -27,7 +20,6 @@
 - lib.3d.gizmo [__VisibleGizmos__](lib.3d.gizmo.VisibleGizmos)  -- Only executes the subgraph if the set visibility matches the visibility of the evaluation context.
 - lib.3d.gizmo [__VisualizePoints__](lib.3d.gizmo.VisualizePoints) 
 ## lib.3d.helper
-- lib.3d.helper [___RenderFontBuffer__](lib.3d.helper._RenderFontBuffer) 
 - lib.3d.helper [__ApplyTransformMatrix__](lib.3d.helper.ApplyTransformMatrix) 
 - lib.3d.helper [__DrawLineGrid__](lib.3d.helper.DrawLineGrid)  -- Renders a grid of lines in the given scaling. 
 - lib.3d.helper [__SwitchBlendState__](lib.3d.helper.SwitchBlendState)  -- Switches between different blend state ops.
@@ -108,12 +100,6 @@
 - lib.data [__JoinLists__](lib.data.JoinLists) 
 - lib.data [__ListToBuffer__](lib.data.ListToBuffer) 
 - lib.data [__PointList__](lib.data.PointList) 
-## lib.dx11._
-- lib.dx11._ [___ImageFxShaderSetup__](lib.dx11._._ImageFxShaderSetup) 
-- lib.dx11._ [___ImageFxShaderSetup2__](lib.dx11._._ImageFxShaderSetup2)  -- 0 This is new version the uses a Fragment shaders instead of ComputeShader as in [_ImageFxShaderSetup]
-- lib.dx11._ [___ImageFxShaderSetupStatic__](lib.dx11._._ImageFxShaderSetupStatic)  -- A version that has not time dependency with improved caching performance.
-- lib.dx11._ [__GfxPipelineExample__](lib.dx11._.GfxPipelineExample) 
-- lib.dx11._ [__RenderImageFx__](lib.dx11._.RenderImageFx)  -- This is probably obsolete.
 ## lib.dx11.buffer
 - lib.dx11.buffer [__FloatsToBuffer__](lib.dx11.buffer.FloatsToBuffer) 
 - lib.dx11.buffer [__GetBufferComponents__](lib.dx11.buffer.GetBufferComponents) 
@@ -196,7 +182,6 @@
 - lib.img.analyze [__WaveForm__](lib.img.analyze.WaveForm)  --  Renders a wave form of the incoming image effect intensity
 - lib.img.analyze [__WaveForm2__](lib.img.analyze.WaveForm2)  -- Visualizes the color and intensity distribution within an image by overlaying a Waveform and a Vectroscope.
 ## lib.img.fx
-- lib.img.fx [___AdjustFeedbackImage__](lib.img.fx._AdjustFeedbackImage)  -- An internal image processing step that adjusts and stabilizes the values of a feedback buffer. 
 - lib.img.fx [__AfterGlow2__](lib.img.fx.AfterGlow2) 
 - lib.img.fx [__AsciiRender__](lib.img.fx.AsciiRender) 
 - lib.img.fx [__Blend__](lib.img.fx.Blend)  --  BlendMode
@@ -216,14 +201,6 @@
 - lib.img.fx [__Steps__](lib.img.fx.Steps) 
 - lib.img.fx [__TransformImage__](lib.img.fx.TransformImage)  -- Rotates, Offsets and scales the incoming image
 - lib.img.fx [__TriangleGridTransition__](lib.img.fx.TriangleGridTransition) 
-## lib.img.fx._
-- lib.img.fx._ [___multiImageFxSetup__](lib.img.fx._._multiImageFxSetup) 
-- lib.img.fx._ [___SpecularPrefilter__](lib.img.fx._._SpecularPrefilter)  -- GGX prefiltering for input cubemap. Different roughness prefilterings are store in mip levels.
-- lib.img.fx._ [__BlurWithMask__](lib.img.fx._.BlurWithMask)  -- Applying a masked blur can be a very powerful effect for simulating tilt shift cameras (with [LinearRamp] or depth of field (with [Blob]). 
-- lib.img.fx._ [__BuildAsciiFontSorting__](lib.img.fx._.BuildAsciiFontSorting) 
-- lib.img.fx._ [__ColorGradeConstBuffer__](lib.img.fx._.ColorGradeConstBuffer) 
-- lib.img.fx._ [__UseFallbackBuffer__](lib.img.fx._.UseFallbackBuffer)  -- Uses a fallback buffer if the primary input is not connected or not initialized. 
-- lib.img.fx._ [__UseFallbackTexture__](lib.img.fx._.UseFallbackTexture) 
 ## lib.img.fx.obsolete
 - lib.img.fx.obsolete [__AfterGlow__](lib.img.fx.obsolete.AfterGlow) 
 - lib.img.fx.obsolete [__EdgeRepeat__](lib.img.fx.obsolete.EdgeRepeat)  -- WARNING: This operators corrently broken
@@ -254,7 +231,6 @@
 - lib.io [__KeyboardInput__](lib.io.KeyboardInput) 
 - lib.io [__MouseInput__](lib.io.MouseInput) 
 ## lib.io.audio
-- lib.io.audio [___SetAudioAnalysis__](lib.io.audio._SetAudioAnalysis)  -- An internal operator that stores the result of the current FFT audio analysis in the context, so it can be used by [AudioReaction] Ops further down the graph.
 - lib.io.audio [__DetectBpm__](lib.io.audio.DetectBpm) 
 - lib.io.audio [__SoundInput__](lib.io.audio.SoundInput) 
 - lib.io.audio [__SoundTrackLevels__](lib.io.audio.SoundTrackLevels) 
@@ -398,24 +374,12 @@
 - lib.particle [__ShadowMapTransformsConstBuffer__](lib.particle.ShadowMapTransformsConstBuffer) 
 - lib.particle [__SizeToDispatchCount__](lib.particle.SizeToDispatchCount) 
 - lib.particle [__SpherePointCloud__](lib.particle.SpherePointCloud) 
-## lib.particle._research
-- lib.particle._research [__CopyStructureCount__](lib.particle._research.CopyStructureCount) 
-- lib.particle._research [__ParticleShadowmapExample__](lib.particle._research.ParticleShadowmapExample) 
 ## lib.particle.emit
-- lib.particle.emit [____ImageQuadEmitterOBSOLETE__](lib.particle.emit.__ImageQuadEmitterOBSOLETE) 
 - lib.particle.emit [__EmitPointClound__](lib.particle.emit.EmitPointClound) 
 - lib.particle.emit [__ParticleEmitter__](lib.particle.emit.ParticleEmitter) 
 - lib.particle.emit [__TestEmitter__](lib.particle.emit.TestEmitter) 
 ## lib.particle.updates
 - lib.particle.updates [__CurlNoise__](lib.particle.updates.CurlNoise) 
-## lib.point._internal
-- lib.point._internal [____OBSOLETEFollowMeshSurface__](lib.point._internal.__OBSOLETEFollowMeshSurface)  -- Move grid-points towards and along a mesh surface
-- lib.point._internal [___FloorPointsToGird__](lib.point._internal._FloorPointsToGird)  -- Floors the position of points onto a grid, e.i. snaps them to the position of a grid.
-- lib.point._internal [__AnalyzeBuffers__](lib.point._internal.AnalyzeBuffers)  -- An internal operator that generates counts that can be used to combine multiple GPU buffers into a new buffer.
-- lib.point._internal [__MixPoints__](lib.point._internal.MixPoints) 
-- lib.point._internal [__MultiUpdatePoints__](lib.point._internal.MultiUpdatePoints)  -- A helper to combine multiple point modifiers like [ApplyNoise] or [ApplyForce] to the same Point buffer.
-- lib.point._internal [__NoisePoints__](lib.point._internal.NoisePoints) 
-- lib.point._internal [__WrapPointPosition__](lib.point._internal.WrapPointPosition)  -- Can be used to wrap positions around a cubic volume, e.g. around the current camera position
 ## lib.point.cpu
 - lib.point.cpu [__APoint__](lib.point.cpu.APoint)  -- A single point. You can use [JoinLists] and [ListToBuffer] to convert to GPU points.
 - lib.point.cpu [__LinearPoints__](lib.point.cpu.LinearPoints) 

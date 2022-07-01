@@ -8,16 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Command__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__ShaderFilename__|System.String|Relevant|
 |__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|Required|
-|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__ColorScatter__|System.Numerics.Vector4|Optional|
-|__LifeTime__|System.Single|Optional|
-|__ScatterPosition__|System.Single|Optional|
+|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
+|__Color__|System.Numerics.Vector4||
+|__ColorScatter__|System.Numerics.Vector4||
+|__LifeTime__|System.Single||
+|__ScatterPosition__|System.Single||
 
 ___
 

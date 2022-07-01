@@ -9,14 +9,17 @@ Applies are directed force to points (acceleration stored in W). Use [SimulatePo
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Radius__|System.Single|Optional|
-|__Amount__|System.Single|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__Center__|System.Numerics.Vector3||
+|__Radius__|System.Single||
+|__Amount__|System.Single||
+|__IsEnabled__|System.Boolean||
 
 ___
 

@@ -8,17 +8,20 @@ Collects incoming points in a ring buffer and stores or updates their birth time
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__BufferSize__|System.Int32|Optional|
-|__CollectPoints__|System.Boolean|Optional|
-|__Mode__|System.Int32|Optional|
-|__GrowRate__|System.Single|Optional|
-|__MaxAge__|System.Single|Optional|
-|__Reset__|System.Boolean|Optional|
-|__Freeze__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__BufferSize__|System.Int32||
+|__CollectPoints__|System.Boolean||
+|__Mode__|System.Int32||
+|__GrowRate__|System.Single||
+|__MaxAge__|System.Single||
+|__Reset__|System.Boolean||
+|__Freeze__|System.Boolean||
 
 ___
 

@@ -8,6 +8,12 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Texture__|SharpDX.Direct3D11.Texture3D|
+|__ShaderResourceView__|SharpDX.Direct3D11.ShaderResourceView|
+|__UnorderedAccessView__|SharpDX.Direct3D11.UnorderedAccessView|
+|__RenderTargetView__|SharpDX.Direct3D11.RenderTargetView|
 
 ___
 

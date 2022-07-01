@@ -13,15 +13,18 @@ This is a hack that does not work when exported.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Optional|
-|__IsEnabled__|System.Boolean|Optional|
-|__GroupIndex__|System.Int32|Optional|
-|__PresetA__|System.Int32|Optional|
-|__PresetB__|System.Int32|Optional|
-|__BlendFactor__|System.Single|Optional|
+|__SubTree__|T3.Core.Command||
+|__IsEnabled__|System.Boolean||
+|__GroupIndex__|System.Int32||
+|__PresetA__|System.Int32||
+|__PresetB__|System.Int32||
+|__BlendFactor__|System.Single||
 
 ___
 

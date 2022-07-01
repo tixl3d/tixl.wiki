@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__CurveTexture__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Values__|System.Collections.Generic.List`1[System.Single]|Optional|
-|__RangeStart__|System.Int32|Optional|
-|__RangeEnd__|System.Int32|Optional|
-|__Gain__|System.Single|Optional|
-|__Pow__|System.Single|Optional|
+|__Values__|System.Collections.Generic.List`1[System.Single]||
+|__RangeStart__|System.Int32||
+|__RangeEnd__|System.Int32||
+|__Gain__|System.Single||
+|__Pow__|System.Single||
 
 ___
 

@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__PointsB__|T3.Core.DataTypes.BufferWithViews|Required|
-|__BlendFactor__|System.Single|Optional|
-|__PairingMethod__|System.Int32|Optional|
+|__BlendFactor__|System.Single||
+|__PairingMethod__|System.Int32||
 
 ___
 

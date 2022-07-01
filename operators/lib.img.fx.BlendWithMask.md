@@ -8,15 +8,18 @@ Blends two images by the brightness of a 3rd mask image.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorA__|System.Numerics.Vector4|Optional|
+|__ColorA__|System.Numerics.Vector4||
 |__ImageB__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorB__|System.Numerics.Vector4|Optional|
+|__ColorB__|System.Numerics.Vector4||
 |__Mask__|SharpDX.Direct3D11.Texture2D|Required|
-|__Resolution__|SharpDX.Size2|Optional|
+|__Resolution__|SharpDX.Size2||
 
 ___
 

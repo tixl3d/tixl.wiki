@@ -9,14 +9,17 @@ It show
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d2__|SharpDX.Direct3D11.Texture2D|Required|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Rotate__|System.Single|Optional|
-|__Center__|System.Numerics.Vector2|Optional|
-|__IntensityRange__|System.Single|Optional|
+|__Rotate__|System.Single||
+|__Center__|System.Numerics.Vector2||
+|__IntensityRange__|System.Single||
 
 ___
 

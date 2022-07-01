@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__HasIncreased__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Threshold__|System.Single|Optional|
+|__Value__|System.Single||
+|__Threshold__|System.Single||
 
 ___
 

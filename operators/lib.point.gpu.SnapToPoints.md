@@ -8,15 +8,18 @@ Generate a new point buffer with points snapped to other points if distance is b
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__BlendMode__|System.Int32|Optional|
-|__BlendValue__|System.Single|Optional|
-|__Distance__|System.Single|Optional|
-|__MaxAmount__|System.Single|Optional|
-|__PointsA___|T3.Core.DataTypes.BufferWithViews|Optional|
-|__PointsB___|T3.Core.DataTypes.BufferWithViews|Optional|
+|__BlendMode__|System.Int32||
+|__BlendValue__|System.Single||
+|__Distance__|System.Single||
+|__MaxAmount__|System.Single||
+|__PointsA___|T3.Core.DataTypes.BufferWithViews||
+|__PointsB___|T3.Core.DataTypes.BufferWithViews||
 
 ___
 

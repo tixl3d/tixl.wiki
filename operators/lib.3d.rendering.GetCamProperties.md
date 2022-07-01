@@ -8,6 +8,10 @@ Gets properties of a camera operator further down (further left) in the render g
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Buffer__|SharpDX.Direct3D11.Buffer|
+|__PreviousBuffer__|SharpDX.Direct3D11.Buffer|
 
 ___
 

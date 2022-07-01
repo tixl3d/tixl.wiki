@@ -8,13 +8,16 @@ Visualize the image brightness distribution of an an image.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Center__|System.Numerics.Vector2|Optional|
-|__Width__|System.Single|Optional|
-|__Rotation__|System.Single|Optional|
+|__Center__|System.Numerics.Vector2||
+|__Width__|System.Single||
+|__Rotation__|System.Single||
 
 ___
 

@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Command__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|Optional|
-|__Count__|System.Int32|Optional|
+|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem||
+|__Count__|System.Int32||
 |__Data__|SharpDX.Direct3D11.ShaderResourceView|Required|
-|__EmitterId__|System.Int32|Optional|
+|__EmitterId__|System.Int32||
 
 ___
 

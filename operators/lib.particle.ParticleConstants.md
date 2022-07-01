@@ -8,11 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Count__|System.Int32|
+|__DeadListInitDispatch__|SharpDX.Int3|
+|__EmitDispatch__|SharpDX.Int3|
+|__UpdateDispatch__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__MaxCount__|System.Int32|Optional|
-|__MaxEmitRatePerFrame__|System.Int32|Optional|
+|__MaxCount__|System.Int32||
+|__MaxEmitRatePerFrame__|System.Int32||
 
 ___
 

@@ -8,14 +8,17 @@ llSelects points from the given criteria
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Count__|System.Int32|Optional|
-|__StartIndex__|System.Int32|Optional|
-|__ScatterSelect__|System.Single|Optional|
-|__Seed__|System.Int32|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Count__|System.Int32||
+|__StartIndex__|System.Int32||
+|__ScatterSelect__|System.Single||
+|__Seed__|System.Int32||
 
 ___
 

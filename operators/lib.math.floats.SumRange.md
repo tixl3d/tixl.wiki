@@ -11,12 +11,15 @@ Also see [SoundInput], [DetectBpm], [DampPeakDecay]
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Selected__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__LowerLimit__|System.Int32|Optional|
-|__UpperLimit__|System.Int32|Optional|
-|__Input__|System.Collections.Generic.List`1[System.Single]|Optional|
+|__LowerLimit__|System.Int32||
+|__UpperLimit__|System.Int32||
+|__Input__|System.Collections.Generic.List`1[System.Single]||
 
 ___
 

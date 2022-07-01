@@ -10,11 +10,14 @@ For 2D Textures also see [SizeToDispatchCount].
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__DispatchCount__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ThreadGroupSize__|SharpDX.Int3|Optional|
-|__Count__|System.Int32|Optional|
+|__ThreadGroupSize__|SharpDX.Int3||
+|__Count__|System.Int32||
 
 ___
 

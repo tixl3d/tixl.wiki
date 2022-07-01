@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Rates__|System.String|Optional|
+|__Value__|System.Single||
+|__Rates__|System.String||
 
 ___
 

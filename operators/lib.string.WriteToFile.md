@@ -8,11 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.String|
+|__OutFilepath__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Content__|System.String|Optional|
-|__Filepath__|System.String|Optional|
+|__Content__|System.String||
+|__Filepath__|System.String||
 
 ___
 

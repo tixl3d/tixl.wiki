@@ -8,6 +8,10 @@ Returns index and progress of iteration
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Progress__|System.Single|
+|__Index__|System.Int32|
 
 ___
 

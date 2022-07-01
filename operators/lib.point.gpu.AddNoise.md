@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Amount__|System.Single|Optional|
-|__Frequency__|System.Single|Optional|
-|__Phase__|System.Single|Optional|
-|__Variation__|System.Single|Optional|
-|__AmountDistribution__|System.Numerics.Vector3|Optional|
-|__RotationLookupDistance__|System.Single|Optional|
-|__UseWAsWeight__|System.Single|Optional|
-|__NoiseOffset__|System.Numerics.Vector3|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Amount__|System.Single||
+|__Frequency__|System.Single||
+|__Phase__|System.Single||
+|__Variation__|System.Single||
+|__AmountDistribution__|System.Numerics.Vector3||
+|__RotationLookupDistance__|System.Single||
+|__UseWAsWeight__|System.Single||
+|__NoiseOffset__|System.Numerics.Vector3||
 
 ___
 

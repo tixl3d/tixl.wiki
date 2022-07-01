@@ -8,13 +8,16 @@ Loads an image sequence from a folder.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__FilePath__|System.String|Optional|
-|__FrameRate__|System.Single|Optional|
-|__TriggerUpdate__|System.Boolean|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
+|__FilePath__|System.String||
+|__FrameRate__|System.Single||
+|__TriggerUpdate__|System.Boolean||
+|__Color__|System.Numerics.Vector4||
 
 ___
 

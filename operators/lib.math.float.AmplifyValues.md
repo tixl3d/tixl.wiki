@@ -10,14 +10,17 @@ This can be used to extract beats in an audio spectrum.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|System.Collections.Generic.List`1[System.Single]|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Smoothing__|System.Single|Optional|
-|__MixAverage__|System.Single|Optional|
-|__MixCurrent__|System.Single|Optional|
-|__MixAboveAverage__|System.Single|Optional|
-|__Input__|System.Collections.Generic.List`1[System.Single]|Optional|
+|__Smoothing__|System.Single||
+|__MixAverage__|System.Single||
+|__MixCurrent__|System.Single||
+|__MixAboveAverage__|System.Single||
+|__Input__|System.Collections.Generic.List`1[System.Single]||
 
 ___
 

@@ -8,15 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Command__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Color__|System.Numerics.Vector4|Optional|
-|__ScatterColor__|System.Numerics.Vector4|Optional|
-|__RandomVelocity__|System.Numerics.Vector4|Optional|
-|__Lifetime__|System.Single|Optional|
-|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|Optional|
-|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView|Optional|
+|__Color__|System.Numerics.Vector4||
+|__ScatterColor__|System.Numerics.Vector4||
+|__RandomVelocity__|System.Numerics.Vector4||
+|__Lifetime__|System.Single||
+|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem||
+|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
 
 ___
 

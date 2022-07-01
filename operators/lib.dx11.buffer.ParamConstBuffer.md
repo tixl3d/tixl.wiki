@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Buffer__|SharpDX.Direct3D11.Buffer|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Param1__|System.Single|Optional|
-|__Param2__|System.Single|Optional|
-|__Param3__|System.Single|Optional|
-|__Param4__|System.Single|Optional|
+|__Param1__|System.Single||
+|__Param2__|System.Single||
+|__Param3__|System.Single||
+|__Param4__|System.Single||
 
 ___
 

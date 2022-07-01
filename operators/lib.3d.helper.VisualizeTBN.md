@@ -8,13 +8,16 @@ Draws normals, Tangents and Bitangents as lines. This can be useful to verify th
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Optional|
-|__Length__|System.Single|Optional|
-|__SelectionSize__|System.Single|Optional|
-|__Visibility__|T3.Core.Operator.GizmoVisibility|Optional|
+|__Mesh__|T3.Core.DataTypes.MeshBuffers||
+|__Length__|System.Single||
+|__SelectionSize__|System.Single||
+|__Visibility__|T3.Core.Operator.GizmoVisibility||
 
 ___
 

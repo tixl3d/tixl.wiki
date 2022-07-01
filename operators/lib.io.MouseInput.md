@@ -8,6 +8,10 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Position__|System.Numerics.Vector2|
+|__IsLeftButtonDown__|System.Boolean|
 
 ___
 

@@ -8,15 +8,18 @@ Move Points as agents along grid lines. This can be useful in combination with [
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Speed__|System.Single|Optional|
-|__SpeedVariation__|System.Single|Optional|
-|__GridSize__|System.Numerics.Vector3|Optional|
-|__GridOffset__|System.Numerics.Vector3|Optional|
-|__TriggerTurn__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__Speed__|System.Single||
+|__SpeedVariation__|System.Single||
+|__GridSize__|System.Numerics.Vector3||
+|__GridOffset__|System.Numerics.Vector3||
+|__TriggerTurn__|System.Boolean||
 
 ___
 

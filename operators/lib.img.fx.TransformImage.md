@@ -8,17 +8,20 @@ Rotates, Offsets and scales the incoming image
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Offset__|System.Numerics.Vector2|Optional|
-|__Stretch__|System.Numerics.Vector2|Optional|
-|__Scale__|System.Single|Optional|
-|__Rotation__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__Mirror__|System.Boolean|Optional|
-|__WrapMode__|SharpDX.Direct3D11.TextureAddressMode|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Offset__|System.Numerics.Vector2||
+|__Stretch__|System.Numerics.Vector2||
+|__Scale__|System.Single||
+|__Rotation__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__Mirror__|System.Boolean||
+|__WrapMode__|SharpDX.Direct3D11.TextureAddressMode||
 
 ___
 

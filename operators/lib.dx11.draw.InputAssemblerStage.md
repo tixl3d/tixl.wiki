@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__PrimitiveTopology__|SharpDX.Direct3D.PrimitiveTopology|Optional|
-|__InputLayout__|SharpDX.Direct3D11.InputLayout|Optional|
-|__VertexBuffers__|SharpDX.Direct3D11.Buffer|Optional|
-|__IndexBuffer__|SharpDX.Direct3D11.Buffer|Optional|
+|__PrimitiveTopology__|SharpDX.Direct3D.PrimitiveTopology||
+|__InputLayout__|SharpDX.Direct3D11.InputLayout||
+|__VertexBuffers__|SharpDX.Direct3D11.Buffer||
+|__IndexBuffer__|SharpDX.Direct3D11.Buffer||
 
 ___
 

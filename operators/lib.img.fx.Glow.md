@@ -8,15 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ImgOutput__|SharpDX.Direct3D11.Texture2D|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Optional|
-|__BlurRadius__|System.Single|Optional|
-|__Samples__|System.Single|Optional|
-|__GlowAmount__|System.Single|Optional|
-|__Offset__|System.Single|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
+|__Texture__|SharpDX.Direct3D11.Texture2D||
+|__BlurRadius__|System.Single||
+|__Samples__|System.Single||
+|__GlowAmount__|System.Single||
+|__Offset__|System.Single||
+|__Color__|System.Numerics.Vector4||
 
 ___
 

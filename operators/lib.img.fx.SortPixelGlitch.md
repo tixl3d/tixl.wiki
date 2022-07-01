@@ -8,24 +8,27 @@ veAn interesting image glitch effect
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Vertical__|System.Boolean|Optional|
-|__ScanHighlights__|System.Boolean|Optional|
-|__Threshold__|System.Single|Optional|
-|__Extend__|System.Single|Optional|
-|__BackgroundColor__|System.Numerics.Vector4|Optional|
-|__StreakColor__|System.Numerics.Vector4|Optional|
-|__GradientBias__|System.Single|Optional|
-|__ScatterThreshold__|System.Single|Optional|
-|__Offset__|System.Single|Optional|
-|__ScatterOffset__|System.Single|Optional|
-|__AddGrain__|System.Single|Optional|
-|__MaxSteps__|System.Single|Optional|
-|__FadeStreaks__|System.Single|Optional|
-|__LumaBias__|System.Single|Optional|
+|__Vertical__|System.Boolean||
+|__ScanHighlights__|System.Boolean||
+|__Threshold__|System.Single||
+|__Extend__|System.Single||
+|__BackgroundColor__|System.Numerics.Vector4||
+|__StreakColor__|System.Numerics.Vector4||
+|__GradientBias__|System.Single||
+|__ScatterThreshold__|System.Single||
+|__Offset__|System.Single||
+|__ScatterOffset__|System.Single||
+|__AddGrain__|System.Single||
+|__MaxSteps__|System.Single||
+|__FadeStreaks__|System.Single||
+|__LumaBias__|System.Single||
 
 ___
 

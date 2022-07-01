@@ -8,15 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__RangeInMin__|System.Single|Optional|
-|__RangeInMax__|System.Single|Optional|
-|__RangeOutMin__|System.Single|Optional|
-|__RangeOutMax__|System.Single|Optional|
-|__Mode__|System.Int32|Optional|
+|__Value__|System.Single||
+|__RangeInMin__|System.Single||
+|__RangeInMax__|System.Single||
+|__RangeOutMin__|System.Single||
+|__RangeOutMax__|System.Single||
+|__Mode__|System.Int32||
 
 ___
 

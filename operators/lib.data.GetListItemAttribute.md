@@ -8,13 +8,16 @@ Fetches a float from a list item attribute via Reflection. This is slow.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__DataList__|T3.Core.DataTypes.StructuredList|Required|
-|__ItemIndex__|System.Int32|Optional|
-|__FieldIndex__|System.Int32|Optional|
-|__OrFieldName__|System.String|Optional|
+|__ItemIndex__|System.Int32||
+|__FieldIndex__|System.Int32||
+|__OrFieldName__|System.String||
 
 ___
 

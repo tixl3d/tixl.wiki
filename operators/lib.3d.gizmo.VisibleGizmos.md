@@ -10,10 +10,13 @@ The user can toggle the gizmo visibility by the gizmo icon in the output window.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Visibility__|T3.Core.Operator.GizmoVisibility|Optional|
+|__Visibility__|T3.Core.Operator.GizmoVisibility||
 |__Commands__|T3.Core.Command|Required|
 
 ___

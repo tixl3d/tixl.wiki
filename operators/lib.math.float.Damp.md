@@ -20,12 +20,15 @@ Have look at the example.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Value__|System.Single|Required|
-|__Damping__|System.Single|Optional|
-|__Method__|System.Int32|Optional|
+|__Damping__|System.Single||
+|__Method__|System.Int32||
 
 ___
 

@@ -8,6 +8,9 @@ Returns true if any of its inputs are true
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Boolean|
 
 ___
 

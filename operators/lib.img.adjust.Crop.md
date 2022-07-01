@@ -8,13 +8,16 @@ Crops an image. Negative crop values add padding to the image with giving backgr
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__LeftRight__|SharpDX.Size2|Optional|
-|__TopBottom__|SharpDX.Size2|Optional|
-|__PaddingColor__|System.Numerics.Vector4|Optional|
+|__LeftRight__|SharpDX.Size2||
+|__TopBottom__|SharpDX.Size2||
+|__PaddingColor__|System.Numerics.Vector4||
 
 ___
 

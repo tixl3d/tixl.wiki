@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Radius__|System.Single|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__InnerRadius__|System.Single|Optional|
+|__Radius__|System.Single||
+|__Color__|System.Numerics.Vector4||
+|__InnerRadius__|System.Single||
 
 ___
 

@@ -8,17 +8,20 @@ An updated version of [FollowMeshSurface] that applies the movement on the origi
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Speed__|System.Single|Optional|
-|__RandomSpeed__|System.Single|Optional|
-|__Spin__|System.Single|Optional|
-|__RandomSpin__|System.Single|Optional|
-|__SurfaceDistance__|System.Single|Optional|
-|__ScatterSurfaceDistance__|System.Single|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__Speed__|System.Single||
+|__RandomSpeed__|System.Single||
+|__Spin__|System.Single||
+|__RandomSpin__|System.Single||
+|__SurfaceDistance__|System.Single||
+|__ScatterSurfaceDistance__|System.Single||
+|__IsEnabled__|System.Boolean||
 |__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
 
 ___

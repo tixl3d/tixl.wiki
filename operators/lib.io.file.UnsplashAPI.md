@@ -8,15 +8,20 @@ Fetch image urls from Unsplash API. Use [LoadImageFromUrl] to load the results.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__PhotoUrl__|System.String|
+|__PhotoAuthor__|System.String|
+|__ResultList__|System.Collections.Generic.List`1[System.String]|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GetPhotoIndex__|System.Int32|Optional|
-|__ApiToken__|System.String|Optional|
-|__TriggerRequest__|System.Boolean|Optional|
-|__Search__|System.String|Optional|
-|__CollectionId__|System.String|Optional|
-|__MaxResultCount__|System.Int32|Optional|
+|__GetPhotoIndex__|System.Int32||
+|__ApiToken__|System.String||
+|__TriggerRequest__|System.Boolean||
+|__Search__|System.String||
+|__CollectionId__|System.String||
+|__MaxResultCount__|System.Int32||
 
 ___
 

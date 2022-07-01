@@ -8,23 +8,26 @@ Simulates a selection of points by setting the W attribute.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result2__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Stretch__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Single|Optional|
-|__Rotate__|System.Numerics.Vector3|Optional|
-|__FallOff__|System.Single|Optional|
-|__VolumeShape__|System.Int32|Optional|
-|__Mode__|System.Int32|Optional|
-|__ClampResult__|System.Boolean|Optional|
-|__Strength__|System.Single|Optional|
-|__Phase__|System.Single|Optional|
-|__Threshold__|System.Single|Optional|
-|__DiscardNonSelected__|System.Boolean|Optional|
-|__Bias__|System.Single|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Center__|System.Numerics.Vector3||
+|__Stretch__|System.Numerics.Vector3||
+|__Scale__|System.Single||
+|__Rotate__|System.Numerics.Vector3||
+|__FallOff__|System.Single||
+|__VolumeShape__|System.Int32||
+|__Mode__|System.Int32||
+|__ClampResult__|System.Boolean||
+|__Strength__|System.Single||
+|__Phase__|System.Single||
+|__Threshold__|System.Single||
+|__DiscardNonSelected__|System.Boolean||
+|__Bias__|System.Single||
 
 ___
 

@@ -8,26 +8,29 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.String|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Position__|System.Numerics.Vector2|Optional|
-|__Size__|System.Single|Optional|
-|__LineHeight__|System.Single|Optional|
-|__VerticalAlign__|System.Int32|Optional|
-|__HorizontalAlign__|System.Int32|Optional|
-|__Spacing__|System.Single|Optional|
-|__FontPath__|System.String|Optional|
-|__Count__|System.Int32|Optional|
-|__Range__|System.Single|Optional|
-|__RangeOffset__|System.Single|Optional|
-|__StrokeRatio__|System.Single|Optional|
-|__Feather__|System.Single|Optional|
-|__HighlightIndex__|System.Int32|Optional|
-|__Highlight__|System.Numerics.Vector4|Optional|
-|__Shift__|System.Single|Optional|
+|__Input__|System.String||
+|__Color__|System.Numerics.Vector4||
+|__Position__|System.Numerics.Vector2||
+|__Size__|System.Single||
+|__LineHeight__|System.Single||
+|__VerticalAlign__|System.Int32||
+|__HorizontalAlign__|System.Int32||
+|__Spacing__|System.Single||
+|__FontPath__|System.String||
+|__Count__|System.Int32||
+|__Range__|System.Single||
+|__RangeOffset__|System.Single||
+|__StrokeRatio__|System.Single||
+|__Feather__|System.Single||
+|__HighlightIndex__|System.Int32||
+|__Highlight__|System.Numerics.Vector4||
+|__Shift__|System.Single||
 
 ___
 

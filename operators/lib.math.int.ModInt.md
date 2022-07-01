@@ -8,11 +8,14 @@ Modulo for integers
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Int32|Optional|
-|__Mod__|System.Int32|Optional|
+|__Value__|System.Int32||
+|__Mod__|System.Int32||
 
 ___
 

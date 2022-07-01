@@ -8,19 +8,22 @@ Intializes a buffer for the primary prb colors values
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Optional|
-|__BaseColor__|System.Numerics.Vector4|Optional|
-|__BaseColorMap__|SharpDX.Direct3D11.Texture2D|Optional|
-|__EmissiveColor__|System.Numerics.Vector4|Optional|
-|__Specular__|System.Single|Optional|
-|__Roughness__|System.Single|Optional|
-|__Metal__|System.Single|Optional|
-|__NormalMap__|SharpDX.Direct3D11.Texture2D|Optional|
-|__RoughnessSpecularMetallicOcclusionMap__|SharpDX.Direct3D11.Texture2D|Optional|
-|__EmissiveColorMap__|SharpDX.Direct3D11.Texture2D|Optional|
+|__SubTree__|T3.Core.Command||
+|__BaseColor__|System.Numerics.Vector4||
+|__BaseColorMap__|SharpDX.Direct3D11.Texture2D||
+|__EmissiveColor__|System.Numerics.Vector4||
+|__Specular__|System.Single||
+|__Roughness__|System.Single||
+|__Metal__|System.Single||
+|__NormalMap__|SharpDX.Direct3D11.Texture2D||
+|__RoughnessSpecularMetallicOcclusionMap__|SharpDX.Direct3D11.Texture2D||
+|__EmissiveColorMap__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

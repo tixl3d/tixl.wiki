@@ -8,10 +8,13 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__MeshBuffers__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__PrepareCommand__|T3.Core.Command|Optional|
+|__PrepareCommand__|T3.Core.Command||
 |__Vertices__|T3.Core.DataTypes.BufferWithViews|Required|
 |__Indices__|T3.Core.DataTypes.BufferWithViews|Required|
 

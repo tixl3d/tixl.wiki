@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__SamplerState__|SharpDX.Direct3D11.SamplerState|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Filter__|SharpDX.Direct3D11.Filter|Optional|
-|__AddressU__|SharpDX.Direct3D11.TextureAddressMode|Optional|
-|__AddressV__|SharpDX.Direct3D11.TextureAddressMode|Optional|
-|__AddressW__|SharpDX.Direct3D11.TextureAddressMode|Optional|
-|__MipLoadBias__|System.Single|Optional|
-|__MaximumAnisotropy__|System.Int32|Optional|
-|__ComparisonFunction__|SharpDX.Direct3D11.Comparison|Optional|
-|__MinimumLod__|System.Single|Optional|
-|__MaximumLod__|System.Single|Optional|
+|__Filter__|SharpDX.Direct3D11.Filter||
+|__AddressU__|SharpDX.Direct3D11.TextureAddressMode||
+|__AddressV__|SharpDX.Direct3D11.TextureAddressMode||
+|__AddressW__|SharpDX.Direct3D11.TextureAddressMode||
+|__MipLoadBias__|System.Single||
+|__MaximumAnisotropy__|System.Int32||
+|__ComparisonFunction__|SharpDX.Direct3D11.Comparison||
+|__MinimumLod__|System.Single||
+|__MaximumLod__|System.Single||
 
 ___
 

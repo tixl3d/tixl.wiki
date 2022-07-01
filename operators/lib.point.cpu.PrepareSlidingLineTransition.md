@@ -12,14 +12,18 @@ Spread:
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ResultList__|T3.Core.DataTypes.StructuredList|
+|__StrokeCount__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Spread__|System.Single|Optional|
-|__SpreadMode__|System.Int32|Optional|
-|__RandomizeStart__|System.Single|Optional|
-|__RandomizeDuration__|System.Single|Optional|
-|__SourcePoints__|T3.Core.DataTypes.StructuredList|Optional|
+|__Spread__|System.Single||
+|__SpreadMode__|System.Int32||
+|__RandomizeStart__|System.Single||
+|__RandomizeDuration__|System.Single||
+|__SourcePoints__|T3.Core.DataTypes.StructuredList||
 
 ___
 

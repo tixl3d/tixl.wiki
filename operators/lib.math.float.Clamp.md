@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Min__|System.Single|Optional|
-|__Max__|System.Single|Optional|
+|__Value__|System.Single||
+|__Min__|System.Single||
+|__Max__|System.Single||
 
 ___
 

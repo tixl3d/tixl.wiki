@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TimeInSeconds__|System.Single|
 
 ___
 

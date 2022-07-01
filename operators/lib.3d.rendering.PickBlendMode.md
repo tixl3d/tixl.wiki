@@ -10,6 +10,9 @@ Graphics card (output merger) blend modes are kind of hard to get right. Feel fr
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result2__|SharpDX.Direct3D11.BlendState|
 
 ___
 

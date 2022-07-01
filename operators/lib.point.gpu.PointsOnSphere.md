@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Count__|System.Int32|Optional|
-|__Radius__|System.Single|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__StartAngle__|System.Single|Optional|
+|__Count__|System.Int32||
+|__Radius__|System.Single||
+|__Center__|System.Numerics.Vector3||
+|__StartAngle__|System.Single||
 
 ___
 

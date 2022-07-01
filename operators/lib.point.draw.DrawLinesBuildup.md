@@ -12,19 +12,22 @@ the the extend of the strokes.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Size__|System.Single|Optional|
-|__ShrinkWithDistance__|System.Single|Optional|
-|__TransitionProgress__|System.Single|Optional|
-|__VisibleRange__|System.Single|Optional|
-|__Texture___|SharpDX.Direct3D11.Texture2D|Optional|
-|__EnableTest__|System.Boolean|Optional|
-|__EnableDepthWrite__|System.Boolean|Optional|
-|__BlendMod__|System.Int32|Optional|
+|__Color__|System.Numerics.Vector4||
+|__Size__|System.Single||
+|__ShrinkWithDistance__|System.Single||
+|__TransitionProgress__|System.Single||
+|__VisibleRange__|System.Single||
+|__Texture___|SharpDX.Direct3D11.Texture2D||
+|__EnableTest__|System.Boolean||
+|__EnableDepthWrite__|System.Boolean||
+|__BlendMod__|System.Int32||
 
 ___
 

@@ -8,14 +8,18 @@ Adds a depth of field effect
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
+|__TextureOut__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Amount__|System.Single|Optional|
-|__FocusDistance__|System.Single|Optional|
-|__BackgroundColor__|System.Numerics.Vector4|Optional|
-|__MaxSamples__|System.Int32|Optional|
+|__Command__|T3.Core.Command||
+|__Amount__|System.Single||
+|__FocusDistance__|System.Single||
+|__BackgroundColor__|System.Numerics.Vector4||
+|__MaxSamples__|System.Int32||
 
 ___
 

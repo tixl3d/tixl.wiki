@@ -8,25 +8,28 @@ Draw a lense flare shimmer effect at the given points.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Style__|System.Int32|Optional|
-|__Complexity__|System.Single|Optional|
-|__Gamma__|System.Single|Optional|
-|__ScatterDistribution__|System.Single|Optional|
-|__ScatterLength__|System.Single|Optional|
-|__ScatterBrightness__|System.Single|Optional|
-|__Colorize__|System.Single|Optional|
-|__CoreBrightness__|System.Single|Optional|
-|__CircularCompletion__|System.Single|Optional|
-|__CircularCompletionEdge__|System.Single|Optional|
-|__AnimationSpeed__|System.Single|Optional|
-|__AnimationOffset__|System.Single|Optional|
-|__MultiSampling4x__|System.Boolean|Optional|
-|__ShimmerGradient__|T3.Core.DataTypes.Gradient|Optional|
-|__SparkleGradient__|T3.Core.DataTypes.Gradient|Optional|
+|__Style__|System.Int32||
+|__Complexity__|System.Single||
+|__Gamma__|System.Single||
+|__ScatterDistribution__|System.Single||
+|__ScatterLength__|System.Single||
+|__ScatterBrightness__|System.Single||
+|__Colorize__|System.Single||
+|__CoreBrightness__|System.Single||
+|__CircularCompletion__|System.Single||
+|__CircularCompletionEdge__|System.Single||
+|__AnimationSpeed__|System.Single||
+|__AnimationOffset__|System.Single||
+|__MultiSampling4x__|System.Boolean||
+|__ShimmerGradient__|T3.Core.DataTypes.Gradient||
+|__SparkleGradient__|T3.Core.DataTypes.Gradient||
 
 ___
 

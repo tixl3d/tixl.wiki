@@ -11,23 +11,26 @@ Please note that this effects works best with flat shader meshes created by [Spl
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputMesh__|T3.Core.DataTypes.MeshBuffers|Optional|
-|__Direction__|System.Int32|Optional|
-|__Amount__|System.Single|Optional|
-|__Rotate__|System.Single|Optional|
-|__Push__|System.Single|Optional|
-|__Shrink__|System.Single|Optional|
-|__Scatter__|System.Single|Optional|
-|__Distort__|System.Single|Optional|
-|__NoiseAmount__|System.Single|Optional|
-|__NoiseFrequency__|System.Single|Optional|
-|__NoisePhase__|System.Single|Optional|
-|__NoiseVariation__|System.Single|Optional|
-|__UseVertexSelection__|System.Boolean|Optional|
-|__AmountDistribution__|System.Numerics.Vector3|Optional|
+|__InputMesh__|T3.Core.DataTypes.MeshBuffers||
+|__Direction__|System.Int32||
+|__Amount__|System.Single||
+|__Rotate__|System.Single||
+|__Push__|System.Single||
+|__Shrink__|System.Single||
+|__Scatter__|System.Single||
+|__Distort__|System.Single||
+|__NoiseAmount__|System.Single||
+|__NoiseFrequency__|System.Single||
+|__NoisePhase__|System.Single||
+|__NoiseVariation__|System.Single||
+|__UseVertexSelection__|System.Boolean||
+|__AmountDistribution__|System.Numerics.Vector3||
 
 ___
 

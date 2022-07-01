@@ -9,18 +9,21 @@ This can be used to drive animations.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__NewPosition__|System.Numerics.Vector2|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Position__|System.Numerics.Vector2|Optional|
-|__JumpDistance__|System.Single|Optional|
-|__MaxRange__|System.Single|Optional|
-|__Rate__|System.Single|Optional|
-|__Blending__|System.Single|Optional|
-|__SmoothBlending__|System.Boolean|Optional|
-|__Seed__|System.Int32|Optional|
-|__Reset__|System.Boolean|Optional|
-|__Jump__|System.Boolean|Optional|
+|__Position__|System.Numerics.Vector2||
+|__JumpDistance__|System.Single||
+|__MaxRange__|System.Single||
+|__Rate__|System.Single||
+|__Blending__|System.Single||
+|__SmoothBlending__|System.Boolean||
+|__Seed__|System.Int32||
+|__Reset__|System.Boolean||
+|__Jump__|System.Boolean||
 
 ___
 

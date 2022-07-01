@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.StructuredList|
 
 ___
 

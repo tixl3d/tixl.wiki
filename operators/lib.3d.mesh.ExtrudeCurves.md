@@ -8,10 +8,13 @@ Generates a mesh by extrudes a set of points along a set of other points.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output2__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__RailPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
+|__RailPoints__|T3.Core.DataTypes.BufferWithViews||
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
 
 ___

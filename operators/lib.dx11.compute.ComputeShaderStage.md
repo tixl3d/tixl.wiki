@@ -8,17 +8,20 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ComputeShader__|SharpDX.Direct3D11.ComputeShader|Optional|
-|__Dispatch__|SharpDX.Int3|Optional|
-|__ConstantBuffers__|SharpDX.Direct3D11.Buffer|Optional|
-|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView|Optional|
-|__SamplerStates__|SharpDX.Direct3D11.SamplerState|Optional|
-|__Uavs__|SharpDX.Direct3D11.UnorderedAccessView|Optional|
-|__UavBufferCount__|System.Int32|Optional|
-|__DispatchCallCount__|System.Int32|Optional|
+|__ComputeShader__|SharpDX.Direct3D11.ComputeShader||
+|__Dispatch__|SharpDX.Int3||
+|__ConstantBuffers__|SharpDX.Direct3D11.Buffer||
+|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
+|__SamplerStates__|SharpDX.Direct3D11.SamplerState||
+|__Uavs__|SharpDX.Direct3D11.UnorderedAccessView||
+|__UavBufferCount__|System.Int32||
+|__DispatchCallCount__|System.Int32||
 
 ___
 

@@ -10,25 +10,28 @@ You can also connect input texture to drive vaious aspects of the pattern.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Fill__|System.Numerics.Vector4|Optional|
-|__Background__|System.Numerics.Vector4|Optional|
-|__Size__|System.Numerics.Vector2|Optional|
-|__Offset__|System.Numerics.Vector2|Optional|
-|__Scale__|System.Single|Optional|
-|__Rotate__|System.Single|Optional|
-|__DotSize__|System.Single|Optional|
-|__LineWidth__|System.Single|Optional|
-|__LineRatio__|System.Single|Optional|
-|__RAffects_DotSize__|System.Single|Optional|
-|__GAffects_LineWidth__|System.Single|Optional|
-|__BAffects_LineRatio__|System.Single|Optional|
-|__MixOriginal__|System.Single|Optional|
-|__Feather__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Fill__|System.Numerics.Vector4||
+|__Background__|System.Numerics.Vector4||
+|__Size__|System.Numerics.Vector2||
+|__Offset__|System.Numerics.Vector2||
+|__Scale__|System.Single||
+|__Rotate__|System.Single||
+|__DotSize__|System.Single||
+|__LineWidth__|System.Single||
+|__LineRatio__|System.Single||
+|__RAffects_DotSize__|System.Single||
+|__GAffects_LineWidth__|System.Single||
+|__BAffects_LineRatio__|System.Single||
+|__MixOriginal__|System.Single||
+|__Feather__|System.Single||
+|__Resolution__|SharpDX.Size2||
 
 ___
 

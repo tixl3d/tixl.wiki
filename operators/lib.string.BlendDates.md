@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__TimeA__|System.String|Optional|
-|__TimeB__|System.String|Optional|
-|__Mix__|System.Single|Optional|
-|__Format__|System.String|Optional|
+|__TimeA__|System.String||
+|__TimeB__|System.String||
+|__Mix__|System.Single||
+|__Format__|System.String||
 
 ___
 

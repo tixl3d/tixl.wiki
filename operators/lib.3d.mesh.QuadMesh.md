@@ -10,15 +10,18 @@ Also known as: Plane, Quad
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Segments__|SharpDX.Size2|Optional|
-|__Stretch__|System.Numerics.Vector2|Optional|
-|__Scale__|System.Single|Optional|
-|__Pivot__|System.Numerics.Vector2|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
+|__Segments__|SharpDX.Size2||
+|__Stretch__|System.Numerics.Vector2||
+|__Scale__|System.Single||
+|__Pivot__|System.Numerics.Vector2||
+|__Center__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
 
 ___
 

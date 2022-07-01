@@ -8,11 +8,14 @@ Returns true if one of it's to imputs is true.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__A__|System.Boolean|Optional|
-|__B__|System.Boolean|Optional|
+|__A__|System.Boolean||
+|__B__|System.Boolean||
 
 ___
 

@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Color__|System.Numerics.Vector4|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Hue__|System.Single|Optional|
-|__Saturation__|System.Single|Optional|
-|__Brightness__|System.Single|Optional|
-|__Alpha__|System.Single|Optional|
+|__Hue__|System.Single||
+|__Saturation__|System.Single||
+|__Brightness__|System.Single||
+|__Alpha__|System.Single||
 
 ___
 

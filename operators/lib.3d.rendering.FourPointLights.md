@@ -8,11 +8,14 @@ A simple test setup
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Size__|System.Single|Optional|
+|__Command__|T3.Core.Command||
+|__Size__|System.Single||
 
 ___
 

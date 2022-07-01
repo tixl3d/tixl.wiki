@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__VertexCount__|System.Int32|Optional|
-|__VertexStartLocation__|System.Int32|Optional|
+|__VertexCount__|System.Int32||
+|__VertexStartLocation__|System.Int32||
 
 ___
 

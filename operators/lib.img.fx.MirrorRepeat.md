@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__RotateMirror__|System.Single|Optional|
-|__RotateImage__|System.Single|Optional|
-|__Width__|System.Single|Optional|
-|__Offset__|System.Single|Optional|
-|__Offsetimage__|System.Numerics.Vector2|Optional|
-|__ShadeAmount__|System.Single|Optional|
-|__ShadeColor__|System.Numerics.Vector4|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__RotateMirror__|System.Single||
+|__RotateImage__|System.Single||
+|__Width__|System.Single||
+|__Offset__|System.Single||
+|__Offsetimage__|System.Numerics.Vector2||
+|__ShadeAmount__|System.Single||
+|__ShadeColor__|System.Numerics.Vector4||
+|__Resolution__|SharpDX.Size2||
 
 ___
 

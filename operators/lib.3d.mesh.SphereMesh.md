@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Radius__|System.Single|Optional|
-|__Segments__|SharpDX.Size2|Optional|
-|__FlatShaded__|System.Boolean|Optional|
+|__Radius__|System.Single||
+|__Segments__|SharpDX.Size2||
+|__FlatShaded__|System.Boolean||
 
 ___
 

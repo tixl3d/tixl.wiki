@@ -8,21 +8,24 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Fill__|System.Numerics.Vector4|Optional|
-|__Background__|System.Numerics.Vector4|Optional|
-|__Offset__|System.Numerics.Vector2|Optional|
-|__FontCharSize__|SharpDX.Size2|Optional|
-|__ScaleFactor__|System.Single|Optional|
-|__Bias__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__FontFilePath__|System.String|Optional|
-|__FilterCharacters__|System.String|Optional|
-|__MixInColors__|System.Single|Optional|
-|__Randomize__|System.Single|Optional|
+|__ImageA__|SharpDX.Direct3D11.Texture2D||
+|__Fill__|System.Numerics.Vector4||
+|__Background__|System.Numerics.Vector4||
+|__Offset__|System.Numerics.Vector2||
+|__FontCharSize__|SharpDX.Size2||
+|__ScaleFactor__|System.Single||
+|__Bias__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__FontFilePath__|System.String||
+|__FilterCharacters__|System.String||
+|__MixInColors__|System.Single||
+|__Randomize__|System.Single||
 
 ___
 

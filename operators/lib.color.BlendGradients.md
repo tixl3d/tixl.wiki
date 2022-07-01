@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.Gradient|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GradientA__|T3.Core.DataTypes.Gradient|Optional|
-|__GradientB__|T3.Core.DataTypes.Gradient|Optional|
-|__BlendMode__|System.Int32|Optional|
-|__MixFactor__|System.Single|Optional|
+|__GradientA__|T3.Core.DataTypes.Gradient||
+|__GradientB__|T3.Core.DataTypes.Gradient||
+|__BlendMode__|System.Int32||
+|__MixFactor__|System.Single||
 
 ___
 

@@ -8,15 +8,18 @@ Applies a post processing motion blur to a RenderTaget texture and its DepthBuff
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Image__|SharpDX.Direct3D11.Texture2D|Required|
 |__DepthMap__|SharpDX.Direct3D11.Texture2D|Required|
 |__CameraReference__|System.Object|Required|
-|__SampleCount__|System.Int32|Optional|
-|__Strength__|System.Single|Optional|
-|__ClampEffect__|System.Single|Optional|
+|__SampleCount__|System.Int32||
+|__Strength__|System.Single||
+|__ClampEffect__|System.Single||
 
 ___
 

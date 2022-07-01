@@ -8,14 +8,17 @@ A single point. You can use [JoinLists] and [ListToBuffer] to convert to GPU poi
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ResultList__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Position__|System.Numerics.Vector3|Optional|
-|__RotationAxis__|System.Numerics.Vector3|Optional|
-|__RotationAngle__|System.Single|Optional|
-|__W__|System.Single|Optional|
-|__AddSeparator__|System.Boolean|Optional|
+|__Position__|System.Numerics.Vector3||
+|__RotationAxis__|System.Numerics.Vector3||
+|__RotationAngle__|System.Single||
+|__W__|System.Single||
+|__AddSeparator__|System.Boolean||
 
 ___
 

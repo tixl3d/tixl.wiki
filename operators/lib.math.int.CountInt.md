@@ -9,15 +9,18 @@ This
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Running__|System.Boolean|Optional|
-|__TriggerReset__|System.Boolean|Optional|
-|__OnlyCountChanges__|System.Boolean|Optional|
-|__Increment__|System.Int32|Optional|
-|__DefaultValue__|System.Int32|Optional|
-|__Modulo__|System.Int32|Optional|
+|__Running__|System.Boolean||
+|__TriggerReset__|System.Boolean||
+|__OnlyCountChanges__|System.Boolean||
+|__Increment__|System.Int32||
+|__DefaultValue__|System.Int32||
+|__Modulo__|System.Int32||
 
 ___
 

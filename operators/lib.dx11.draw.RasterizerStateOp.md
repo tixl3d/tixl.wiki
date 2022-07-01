@@ -8,19 +8,22 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__RasterizerState__|SharpDX.Direct3D11.RasterizerState|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__CullMode__|SharpDX.Direct3D11.CullMode|Optional|
-|__DepthBias__|System.Int32|Optional|
-|__DepthBiasClamp__|System.Single|Optional|
-|__FillMode__|SharpDX.Direct3D11.FillMode|Optional|
-|__AntialiasedLineEnabled__|System.Boolean|Optional|
-|__DepthClipEnabled__|System.Boolean|Optional|
-|__FrontCounterClockwise__|System.Boolean|Optional|
-|__MultiSampleEnabled__|System.Boolean|Optional|
-|__ScissorEnabled__|System.Boolean|Optional|
-|__SlopeScaledDepthBias__|System.Single|Optional|
+|__CullMode__|SharpDX.Direct3D11.CullMode||
+|__DepthBias__|System.Int32||
+|__DepthBiasClamp__|System.Single||
+|__FillMode__|SharpDX.Direct3D11.FillMode||
+|__AntialiasedLineEnabled__|System.Boolean||
+|__DepthClipEnabled__|System.Boolean||
+|__FrontCounterClockwise__|System.Boolean||
+|__MultiSampleEnabled__|System.Boolean||
+|__ScissorEnabled__|System.Boolean||
+|__SlopeScaledDepthBias__|System.Single||
 
 ___
 

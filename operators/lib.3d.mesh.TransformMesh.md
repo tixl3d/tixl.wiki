@@ -8,15 +8,18 @@ Generates a new set of transformed vertices for a mesh.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__Translation__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Numerics.Vector3|Optional|
-|__UniformScale__|System.Single|Optional|
-|__UseVertexSelection__|System.Boolean|Optional|
+|__Translation__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
+|__Scale__|System.Numerics.Vector3||
+|__UniformScale__|System.Single||
+|__UseVertexSelection__|System.Boolean||
 
 ___
 

@@ -8,6 +8,9 @@ A simple helper that generates a point list for 3 crossing lines that be be used
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
 

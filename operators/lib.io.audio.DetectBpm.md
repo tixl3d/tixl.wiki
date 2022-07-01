@@ -8,16 +8,20 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Measurements__|System.Collections.Generic.List`1[System.Single]|
+|__DetectedBpm__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__LowerLimit__|System.Int32|Optional|
-|__UpperLimit__|System.Int32|Optional|
-|__BufferDurationSec__|System.Single|Optional|
-|__LowestBpm__|System.Int32|Optional|
-|__HighestBpm__|System.Int32|Optional|
-|__LockItFactor__|System.Single|Optional|
-|__FftInput__|System.Collections.Generic.List`1[System.Single]|Optional|
+|__LowerLimit__|System.Int32||
+|__UpperLimit__|System.Int32||
+|__BufferDurationSec__|System.Single||
+|__LowestBpm__|System.Int32||
+|__HighestBpm__|System.Int32||
+|__LockItFactor__|System.Single||
+|__FftInput__|System.Collections.Generic.List`1[System.Single]||
 
 ___
 

@@ -9,18 +9,21 @@ Use [Displace2] instead.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__DisplaceMap__|SharpDX.Direct3D11.Texture2D|Optional|
-|__DisplaceAmount__|System.Single|Optional|
-|__SampleRadius__|System.Single|Optional|
-|__Angle__|System.Single|Optional|
-|__DisplaceOffset__|System.Single|Optional|
-|__SampleCount__|System.Single|Optional|
-|__ShiftX__|System.Single|Optional|
-|__ShiftY__|System.Single|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__DisplaceMap__|SharpDX.Direct3D11.Texture2D||
+|__DisplaceAmount__|System.Single||
+|__SampleRadius__|System.Single||
+|__Angle__|System.Single||
+|__DisplaceOffset__|System.Single||
+|__SampleCount__|System.Single||
+|__ShiftX__|System.Single||
+|__ShiftY__|System.Single||
 
 ___
 

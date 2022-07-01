@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureWithMips__|SharpDX.Direct3D11.Texture2D|
 
 ___
 

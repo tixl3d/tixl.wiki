@@ -8,15 +8,18 @@ Generates are Mesh that can be rendered with [DrawMesh].
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Segments__|SharpDX.Int3|Optional|
-|__Stretch__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Single|Optional|
-|__Pivot__|System.Numerics.Vector3|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
+|__Segments__|SharpDX.Int3||
+|__Stretch__|System.Numerics.Vector3||
+|__Scale__|System.Single||
+|__Pivot__|System.Numerics.Vector3||
+|__Center__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
 
 ___
 

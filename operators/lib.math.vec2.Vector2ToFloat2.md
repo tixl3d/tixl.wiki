@@ -8,6 +8,10 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__X__|System.Single|
+|__Y__|System.Single|
 
 ___
 

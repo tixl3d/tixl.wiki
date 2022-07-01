@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__IsTrue__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Mode__|System.Int32|Optional|
-|__TestValue__|System.Single|Optional|
-|__Precision__|System.Single|Optional|
+|__Value__|System.Single||
+|__Mode__|System.Int32||
+|__TestValue__|System.Single||
+|__Precision__|System.Single||
 
 ___
 

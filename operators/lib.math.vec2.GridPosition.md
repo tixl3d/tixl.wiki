@@ -12,12 +12,16 @@ Please check the example below:
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Position__|System.Numerics.Vector2|
+|__Size__|System.Numerics.Vector2|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__A__|System.Numerics.Vector2|Optional|
-|__RasterSize__|SharpDX.Size2|Optional|
-|__Index__|System.Int32|Optional|
+|__A__|System.Numerics.Vector2||
+|__RasterSize__|SharpDX.Size2||
+|__Index__|System.Int32||
 
 ___
 

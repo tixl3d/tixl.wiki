@@ -8,12 +8,15 @@ Wraps points within a boundary volume.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Position__|System.Numerics.Vector3|Optional|
-|__Size__|System.Numerics.Vector3|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Position__|System.Numerics.Vector3||
+|__Size__|System.Numerics.Vector3||
 
 ___
 

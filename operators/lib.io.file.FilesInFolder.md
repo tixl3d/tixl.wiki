@@ -8,12 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Files__|System.Collections.Generic.List`1[System.String]|
+|__NumberOfFiles__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Folder__|System.String|Optional|
-|__Filter__|System.String|Optional|
-|__TriggerUpdate__|System.Boolean|Optional|
+|__Folder__|System.String||
+|__Filter__|System.String||
+|__TriggerUpdate__|System.Boolean||
 
 ___
 

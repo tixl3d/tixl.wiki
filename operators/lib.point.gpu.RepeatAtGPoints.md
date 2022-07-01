@@ -10,15 +10,18 @@ If the .ApplyTargetScaleW parameter is activated, the .W attribute of the target
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__GTargets__|T3.Core.DataTypes.BufferWithViews|Required|
-|__ApplyTargetOrientation__|System.Boolean|Optional|
-|__ApplyTargetScaleW__|System.Boolean|Optional|
-|__MultiplyTargetW__|System.Boolean|Optional|
-|__ConnectLines__|System.Int32|Optional|
+|__ApplyTargetOrientation__|System.Boolean||
+|__ApplyTargetScaleW__|System.Boolean||
+|__MultiplyTargetW__|System.Boolean||
+|__ConnectLines__|System.Int32||
 
 ___
 

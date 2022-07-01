@@ -8,17 +8,20 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Texture__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Size__|SharpDX.Size2|Required|
-|__MipLevels__|System.Int32|Optional|
-|__ArraySize__|System.Int32|Optional|
-|__Format__|SharpDX.DXGI.Format|Optional|
-|__ResourceUsage__|SharpDX.Direct3D11.ResourceUsage|Optional|
-|__BindFlags__|SharpDX.Direct3D11.BindFlags|Optional|
-|__CpuAccessFlags__|SharpDX.Direct3D11.CpuAccessFlags|Optional|
-|__ResourceOptionFlags__|SharpDX.Direct3D11.ResourceOptionFlags|Optional|
+|__MipLevels__|System.Int32||
+|__ArraySize__|System.Int32||
+|__Format__|SharpDX.DXGI.Format||
+|__ResourceUsage__|SharpDX.Direct3D11.ResourceUsage||
+|__BindFlags__|SharpDX.Direct3D11.BindFlags||
+|__CpuAccessFlags__|SharpDX.Direct3D11.CpuAccessFlags||
+|__ResourceOptionFlags__|SharpDX.Direct3D11.ResourceOptionFlags||
 
 ___
 

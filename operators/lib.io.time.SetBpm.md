@@ -10,12 +10,15 @@ Only use this operator, if you know what you're doing (e.g. in VJ-set context wh
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Commands__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubGraph__|T3.Core.Command|Optional|
-|__BpmRate__|System.Single|Optional|
-|__TriggerUpdate__|System.Boolean|Optional|
+|__SubGraph__|T3.Core.Command||
+|__BpmRate__|System.Single||
+|__TriggerUpdate__|System.Boolean||
 
 ___
 

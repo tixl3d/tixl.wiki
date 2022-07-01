@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Shape__|System.Int32|Optional|
-|__Rate__|System.Single|Optional|
-|__Ratio__|System.Single|Optional|
-|__Phase__|System.Single|Optional|
-|__Amplitude__|System.Single|Optional|
-|__Offset__|System.Single|Optional|
-|__Bias__|System.Single|Optional|
-|__OverrideTime__|System.Single|Optional|
-|__AllowSpeedFactor__|System.Int32|Optional|
+|__Shape__|System.Int32||
+|__Rate__|System.Single||
+|__Ratio__|System.Single||
+|__Phase__|System.Single||
+|__Amplitude__|System.Single||
+|__Offset__|System.Single||
+|__Bias__|System.Single||
+|__OverrideTime__|System.Single||
+|__AllowSpeedFactor__|System.Int32||
 
 ___
 

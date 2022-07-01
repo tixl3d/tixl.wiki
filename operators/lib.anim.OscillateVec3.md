@@ -8,16 +8,19 @@ A helper that combines 3 sin waves into a vector
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Numerics.Vector3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SpeedFactor__|System.Single|Optional|
-|__OverrideTime__|System.Single|Optional|
-|__Amplitude__|System.Numerics.Vector3|Optional|
-|__AmplitudeScale__|System.Single|Optional|
-|__Period__|System.Numerics.Vector3|Optional|
-|__Phase__|System.Numerics.Vector3|Optional|
-|__Offset__|System.Numerics.Vector3|Optional|
+|__SpeedFactor__|System.Single||
+|__OverrideTime__|System.Single||
+|__Amplitude__|System.Numerics.Vector3||
+|__AmplitudeScale__|System.Single||
+|__Period__|System.Numerics.Vector3||
+|__Phase__|System.Numerics.Vector3||
+|__Offset__|System.Numerics.Vector3||
 
 ___
 

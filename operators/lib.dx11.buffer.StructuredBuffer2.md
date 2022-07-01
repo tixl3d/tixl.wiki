@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__BufferWithViews__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Stride__|System.Int32|Optional|
-|__Count__|System.Int32|Optional|
-|__CreateSrv__|System.Boolean|Optional|
-|__CreateUav__|System.Boolean|Optional|
-|__BufferFlags__|SharpDX.Direct3D11.UnorderedAccessViewBufferFlags|Optional|
+|__Stride__|System.Int32||
+|__Count__|System.Int32||
+|__CreateSrv__|System.Boolean||
+|__CreateUav__|System.Boolean||
+|__BufferFlags__|SharpDX.Direct3D11.UnorderedAccessViewBufferFlags||
 
 ___
 

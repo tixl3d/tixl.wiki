@@ -10,12 +10,15 @@ This can be useful for tapping bpm rate with midi-controller.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Optional|
-|__TriggerBeatTap__|System.Boolean|Optional|
-|__TriggerResync__|System.Boolean|Optional|
+|__SubTree__|T3.Core.Command||
+|__TriggerBeatTap__|System.Boolean||
+|__TriggerResync__|System.Boolean||
 
 ___
 

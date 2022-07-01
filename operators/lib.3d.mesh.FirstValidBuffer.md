@@ -8,6 +8,9 @@ Checks all connected <BufferWithView> buffers and picks the first one with a val
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 
 ___
 

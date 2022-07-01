@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__MaxCount__|System.Int32|Optional|
-|__MaxEmitRatePerFrame__|System.Int32|Optional|
+|__MaxCount__|System.Int32||
+|__MaxEmitRatePerFrame__|System.Int32||
 
 ___
 

@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|Relevant|
-|__Color__|System.Numerics.Vector4|Optional|
-|__BlendMode__|System.Int32|Optional|
-|__Position__|System.Numerics.Vector2|Optional|
-|__Stretch__|System.Numerics.Vector2|Optional|
-|__Rotate__|System.Single|Optional|
-|__Size__|System.Single|Optional|
-|__EnableDepthTest__|System.Boolean|Optional|
-|__EnableDepthWrite__|System.Boolean|Optional|
+|__Color__|System.Numerics.Vector4||
+|__BlendMode__|System.Int32||
+|__Position__|System.Numerics.Vector2||
+|__Stretch__|System.Numerics.Vector2||
+|__Rotate__|System.Single||
+|__Size__|System.Single||
+|__EnableDepthTest__|System.Boolean||
+|__EnableDepthWrite__|System.Boolean||
 
 ___
 

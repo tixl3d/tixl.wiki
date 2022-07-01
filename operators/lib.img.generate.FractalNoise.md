@@ -10,21 +10,24 @@ NOTE: This is very expensive for higher resolution. and might not run in realtim
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__PixelShaderPath__|System.String|Optional|
-|__ColorA__|System.Numerics.Vector4|Optional|
-|__ColorB__|System.Numerics.Vector4|Optional|
-|__Offset__|System.Numerics.Vector2|Optional|
-|__Stretch__|System.Numerics.Vector2|Optional|
-|__Scale__|System.Single|Optional|
-|__Evolution__|System.Single|Optional|
-|__Bias__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__WarpOffset__|System.Numerics.Vector3|Optional|
-|__Iterations__|System.Int32|Optional|
-|__TestParam__|System.Single|Optional|
+|__PixelShaderPath__|System.String||
+|__ColorA__|System.Numerics.Vector4||
+|__ColorB__|System.Numerics.Vector4||
+|__Offset__|System.Numerics.Vector2||
+|__Stretch__|System.Numerics.Vector2||
+|__Scale__|System.Single||
+|__Evolution__|System.Single||
+|__Bias__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__WarpOffset__|System.Numerics.Vector3||
+|__Iterations__|System.Int32||
+|__TestParam__|System.Single||
 
 ___
 

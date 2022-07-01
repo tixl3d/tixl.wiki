@@ -9,12 +9,15 @@ Use [ContextFloat] to read this value further down the graph.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubGraph__|T3.Core.Command|Optional|
-|__VariableName__|System.String|Optional|
-|__Value__|System.Single|Optional|
+|__SubGraph__|T3.Core.Command||
+|__VariableName__|System.String||
+|__Value__|System.Single||
 
 ___
 

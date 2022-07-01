@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__DispatchCount__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|Optional|
-|__ThreadGroupSize__|SharpDX.Int3|Optional|
+|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem||
+|__ThreadGroupSize__|SharpDX.Int3||
 
 ___
 

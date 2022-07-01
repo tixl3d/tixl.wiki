@@ -8,6 +8,10 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.StructuredList|
+|__Length__|System.Int32|
 
 ___
 

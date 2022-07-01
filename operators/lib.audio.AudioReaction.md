@@ -8,14 +8,19 @@ Can be used to drive float parameters through audio reaction. This requires [Set
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Level__|System.Single|
+|__PeakCount__|System.Int32|
+|__PeakDetected__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Band__|System.Int32|Optional|
-|__Mode__|System.Int32|Optional|
-|__Amplitude__|System.Single|Optional|
-|__Decay__|System.Single|Optional|
-|__UseModulo__|System.Int32|Optional|
+|__Band__|System.Int32||
+|__Mode__|System.Int32||
+|__Amplitude__|System.Single||
+|__Decay__|System.Single||
+|__UseModulo__|System.Int32||
 
 ___
 

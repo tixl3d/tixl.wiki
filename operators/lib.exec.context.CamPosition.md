@@ -8,6 +8,11 @@ Returns the currentCamera properties
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Position__|System.Numerics.Vector3|
+|__Direction__|System.Numerics.Vector3|
+|__AspectRatio__|System.Single|
 
 ___
 

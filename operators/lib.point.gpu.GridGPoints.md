@@ -13,20 +13,23 @@ Switch the SizeMode to set if the scaling refers to the the padding between the 
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__CountX__|System.Int32|Optional|
-|__CountY__|System.Int32|Optional|
-|__CountZ__|System.Int32|Optional|
-|__Size__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Single|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__W__|System.Single|Optional|
-|__OrientationAxis__|System.Numerics.Vector3|Optional|
-|__OrientationAngle__|System.Single|Optional|
-|__Pivot__|System.Numerics.Vector3|Optional|
-|__SizeMode__|System.Int32|Optional|
+|__CountX__|System.Int32||
+|__CountY__|System.Int32||
+|__CountZ__|System.Int32||
+|__Size__|System.Numerics.Vector3||
+|__Scale__|System.Single||
+|__Center__|System.Numerics.Vector3||
+|__W__|System.Single||
+|__OrientationAxis__|System.Numerics.Vector3||
+|__OrientationAngle__|System.Single||
+|__Pivot__|System.Numerics.Vector3||
+|__SizeMode__|System.Int32||
 
 ___
 

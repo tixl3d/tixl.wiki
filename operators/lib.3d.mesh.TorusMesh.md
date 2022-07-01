@@ -8,15 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Radius__|System.Single|Optional|
-|__Thickness__|System.Single|Optional|
-|__Segments__|SharpDX.Size2|Optional|
-|__Spin__|System.Numerics.Vector2|Optional|
-|__Fill__|System.Numerics.Vector2|Optional|
-|__SmoothAngle__|System.Single|Optional|
+|__Radius__|System.Single||
+|__Thickness__|System.Single||
+|__Segments__|SharpDX.Size2||
+|__Spin__|System.Numerics.Vector2||
+|__Fill__|System.Numerics.Vector2||
+|__SmoothAngle__|System.Single||
 
 ___
 

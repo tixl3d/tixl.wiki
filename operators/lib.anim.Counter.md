@@ -10,19 +10,23 @@ Note that you can adjust many properties directly within the graph while holding
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
+|__WasStep__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__TriggerIncrement__|System.Boolean|Optional|
-|__TriggerReset__|System.Boolean|Optional|
-|__StartValue__|System.Single|Optional|
-|__Increment__|System.Single|Optional|
-|__Modulo__|System.Single|Optional|
-|__Rate__|System.Single|Optional|
-|__Phase__|System.Single|Optional|
-|__Blending__|System.Single|Optional|
-|__SmoothBlending__|System.Boolean|Optional|
-|__AllowSpeedFactor__|System.Int32|Optional|
+|__TriggerIncrement__|System.Boolean||
+|__TriggerReset__|System.Boolean||
+|__StartValue__|System.Single||
+|__Increment__|System.Single||
+|__Modulo__|System.Single||
+|__Rate__|System.Single||
+|__Phase__|System.Single||
+|__Blending__|System.Single||
+|__SmoothBlending__|System.Boolean||
+|__AllowSpeedFactor__|System.Int32||
 
 ___
 

@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ResultList__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__From__|System.Numerics.Vector3|Optional|
-|__To__|System.Numerics.Vector3|Optional|
-|__W__|System.Single|Optional|
-|__WOffset__|System.Single|Optional|
-|__AddSeparator__|System.Boolean|Optional|
+|__From__|System.Numerics.Vector3||
+|__To__|System.Numerics.Vector3||
+|__W__|System.Single||
+|__WOffset__|System.Single||
+|__AddSeparator__|System.Boolean||
 
 ___
 

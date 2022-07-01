@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ClearColor__|System.Numerics.Vector4|Optional|
-|__RenderTarget__|SharpDX.Direct3D11.RenderTargetView|Optional|
+|__ClearColor__|System.Numerics.Vector4||
+|__RenderTarget__|SharpDX.Direct3D11.RenderTargetView||
 
 ___
 

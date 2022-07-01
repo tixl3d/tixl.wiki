@@ -8,14 +8,17 @@ A quick hack to allow sketching with mouse.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__PointList__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__IsActve__|System.Boolean|Optional|
-|__MousePos__|System.Numerics.Vector2|Optional|
-|__IsMouseButtonDown__|System.Boolean|Optional|
-|__MaxPointCount__|System.Int32|Optional|
-|__TriggerReset__|System.Boolean|Optional|
+|__IsActve__|System.Boolean||
+|__MousePos__|System.Numerics.Vector2||
+|__IsMouseButtonDown__|System.Boolean||
+|__MaxPointCount__|System.Int32||
+|__TriggerReset__|System.Boolean||
 
 ___
 

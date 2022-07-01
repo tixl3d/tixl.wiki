@@ -8,6 +8,11 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Position__|System.Numerics.Vector3|
+|__MatrixRows__|SharpDX.Vector4[]|
+|__Count__|System.Int32|
 
 ___
 

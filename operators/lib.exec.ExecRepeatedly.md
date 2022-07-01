@@ -9,12 +9,15 @@ This can be useful for increasing or slowing down simulation speeds.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__RepeatCount__|System.Int32|Optional|
-|__SkipFrameCount__|System.Int32|Optional|
+|__Command__|T3.Core.Command||
+|__RepeatCount__|System.Int32||
+|__SkipFrameCount__|System.Int32||
 
 ___
 

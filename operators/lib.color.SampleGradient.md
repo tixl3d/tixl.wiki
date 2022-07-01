@@ -8,12 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Color__|System.Numerics.Vector4|
+|__OutGradient__|T3.Core.DataTypes.Gradient|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Gradient__|T3.Core.DataTypes.Gradient|Optional|
+|__Gradient__|T3.Core.DataTypes.Gradient||
 |__SamplePos__|System.Single|Relevant|
-|__Interpolation__|System.Int32|Optional|
+|__Interpolation__|System.Int32||
 
 ___
 

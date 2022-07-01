@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__TrailLength__|System.Int32|Optional|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__IsEnabled__|System.Boolean|Optional|
-|__Reset__|System.Boolean|Optional|
-|__AddSeperatorThreshold__|System.Single|Optional|
+|__TrailLength__|System.Int32||
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__IsEnabled__|System.Boolean||
+|__Reset__|System.Boolean||
+|__AddSeperatorThreshold__|System.Single||
 
 ___
 

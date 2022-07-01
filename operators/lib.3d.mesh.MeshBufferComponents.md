@@ -8,6 +8,10 @@ Gives access to Vertex and Index-Buffers of a mesh.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Vertices__|T3.Core.DataTypes.BufferWithViews|
+|__Indices__|T3.Core.DataTypes.BufferWithViews|
 
 ___
 

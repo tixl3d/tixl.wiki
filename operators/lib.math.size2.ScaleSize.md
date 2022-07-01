@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|SharpDX.Size2|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputSize__|SharpDX.Size2|Optional|
-|__Factor__|System.Single|Optional|
+|__InputSize__|SharpDX.Size2||
+|__Factor__|System.Single||
 
 ___
 

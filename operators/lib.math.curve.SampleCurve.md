@@ -8,10 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
+|__CurveOutput__|T3.Core.Animation.Curve|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Curve__|T3.Core.Animation.Curve|Optional|
+|__Curve__|T3.Core.Animation.Curve||
 |__U__|System.Single|Relevant|
 
 ___

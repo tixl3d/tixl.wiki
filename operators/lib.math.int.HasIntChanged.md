@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__HasChanged__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Int32|Optional|
-|__ReturnTrueIf__|System.Int32|Optional|
+|__Value__|System.Int32||
+|__ReturnTrueIf__|System.Int32||
 
 ___
 

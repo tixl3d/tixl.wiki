@@ -8,6 +8,10 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ShaderResourceView__|SharpDX.Direct3D11.ShaderResourceView|
+|__ElementCount__|System.Int32|
 
 ___
 

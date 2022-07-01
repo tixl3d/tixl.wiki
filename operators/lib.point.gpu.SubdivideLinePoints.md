@@ -8,11 +8,14 @@ Inserts additional points between line points
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Count__|System.Int32|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Count__|System.Int32||
 
 ___
 

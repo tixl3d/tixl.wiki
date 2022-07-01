@@ -8,6 +8,10 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Texture__|SharpDX.Direct3D11.Texture2D|
+|__ShaderResourceView__|SharpDX.Direct3D11.ShaderResourceView|
 
 ___
 

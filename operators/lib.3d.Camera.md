@@ -8,19 +8,23 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
+|__Reference__|System.Object|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Command__|T3.Core.Command|Required|
-|__Position__|System.Numerics.Vector3|Optional|
-|__Target__|System.Numerics.Vector3|Optional|
-|__Up__|System.Numerics.Vector3|Optional|
-|__AspectRatio__|System.Single|Optional|
-|__NearFarClip__|System.Numerics.Vector2|Optional|
-|__Fov__|System.Single|Optional|
-|__Roll__|System.Single|Optional|
-|__PositionOffset__|System.Numerics.Vector3|Optional|
-|__RotationOffset__|System.Numerics.Vector3|Optional|
+|__Position__|System.Numerics.Vector3||
+|__Target__|System.Numerics.Vector3||
+|__Up__|System.Numerics.Vector3||
+|__AspectRatio__|System.Single||
+|__NearFarClip__|System.Numerics.Vector2||
+|__Fov__|System.Single||
+|__Roll__|System.Single||
+|__PositionOffset__|System.Numerics.Vector3||
+|__RotationOffset__|System.Numerics.Vector3||
 
 ___
 

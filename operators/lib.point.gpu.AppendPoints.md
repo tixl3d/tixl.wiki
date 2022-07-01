@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__GTargets__|T3.Core.DataTypes.BufferWithViews|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__GTargets__|T3.Core.DataTypes.BufferWithViews||
 
 ___
 

@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Buffer__|SharpDX.Direct3D11.Buffer|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Position__|System.Numerics.Vector3|Optional|
-|__Target__|System.Numerics.Vector3|Optional|
-|__NearFarClip__|System.Numerics.Vector2|Optional|
-|__Size__|System.Numerics.Vector2|Optional|
+|__Position__|System.Numerics.Vector3||
+|__Target__|System.Numerics.Vector3||
+|__NearFarClip__|System.Numerics.Vector2||
+|__Size__|System.Numerics.Vector2||
 
 ___
 

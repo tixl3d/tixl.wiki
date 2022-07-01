@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.DateTime|Optional|
-|__Format__|System.String|Optional|
+|__Value__|System.DateTime||
+|__Format__|System.String||
 
 ___
 

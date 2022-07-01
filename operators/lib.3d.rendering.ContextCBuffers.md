@@ -8,6 +8,10 @@ Get constant buffers (e.g. for rendering parameters) from  evaluation context.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__FogParameters__|SharpDX.Direct3D11.Buffer|
+|__PointLights__|SharpDX.Direct3D11.Buffer|
 
 ___
 

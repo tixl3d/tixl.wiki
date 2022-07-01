@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Size__|System.Single|Optional|
+|__ParticleSystem__|T3.Core.DataTypes.ParticleSystem||
+|__Color__|System.Numerics.Vector4||
+|__Size__|System.Single||
 
 ___
 

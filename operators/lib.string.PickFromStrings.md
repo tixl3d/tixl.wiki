@@ -8,10 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Selected__|System.String|
+|__Count__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.Collections.Generic.List`1[System.String]|Optional|
+|__Input__|System.Collections.Generic.List`1[System.String]||
 |__Index__|System.Int32|Relevant|
 
 ___

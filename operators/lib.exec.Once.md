@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutputTrigger__|System.Boolean|
 
 ___
 

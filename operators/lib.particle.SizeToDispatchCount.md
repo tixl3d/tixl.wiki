@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__DispatchCount__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

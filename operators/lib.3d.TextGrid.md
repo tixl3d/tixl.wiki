@@ -8,21 +8,24 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Text__|System.String|Optional|
-|__DisplaceTexture__|SharpDX.Direct3D11.Texture2D|Optional|
-|__GridSize__|SharpDX.Size2|Optional|
-|__CellSize__|System.Numerics.Vector2|Optional|
-|__CellPadding__|System.Numerics.Vector2|Optional|
-|__TextOffset__|System.Numerics.Vector2|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__DisplaceAmount__|System.Numerics.Vector3|Optional|
-|__WrapText__|System.Boolean|Optional|
-|__OverrideScale__|System.Single|Optional|
-|__HighlightColor__|System.Numerics.Vector4|Optional|
-|__HighlightChars__|System.String|Optional|
+|__Text__|System.String||
+|__DisplaceTexture__|SharpDX.Direct3D11.Texture2D||
+|__GridSize__|SharpDX.Size2||
+|__CellSize__|System.Numerics.Vector2||
+|__CellPadding__|System.Numerics.Vector2||
+|__TextOffset__|System.Numerics.Vector2||
+|__Color__|System.Numerics.Vector4||
+|__DisplaceAmount__|System.Numerics.Vector3||
+|__WrapText__|System.Boolean||
+|__OverrideScale__|System.Single||
+|__HighlightColor__|System.Numerics.Vector4||
+|__HighlightChars__|System.String||
 
 ___
 

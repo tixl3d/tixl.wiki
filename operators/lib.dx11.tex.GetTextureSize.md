@@ -8,11 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Size__|SharpDX.Size2|
+|__SizeFloat__|System.Numerics.Vector2|
+|__TotalSize__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|Required|
-|__OverrideSize__|SharpDX.Size2|Optional|
+|__OverrideSize__|SharpDX.Size2||
 
 ___
 

@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output2__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__UpdateCommand__|T3.Core.Command|Required|
-|__BufferWithViews__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__BufferWithViews__|T3.Core.DataTypes.BufferWithViews||
+|__IsEnabled__|System.Boolean||
 
 ___
 

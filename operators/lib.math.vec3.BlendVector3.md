@@ -8,11 +8,14 @@ Blends (lerps) two vectors
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Numerics.Vector3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Vectors__|System.Numerics.Vector3|Optional|
-|__F__|System.Single|Optional|
+|__Vectors__|System.Numerics.Vector3||
+|__F__|System.Single||
 
 ___
 

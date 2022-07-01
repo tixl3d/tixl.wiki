@@ -8,6 +8,10 @@ Converts 3 euler angels headling, pitch, yaw into an axis and angle representati
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Axis__|System.Numerics.Vector3|
+|__Angle__|System.Single|
 
 ___
 

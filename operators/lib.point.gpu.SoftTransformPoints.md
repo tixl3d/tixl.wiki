@@ -13,22 +13,25 @@ This Operator is almost identical to combining [SelectPoints] -> [TransformPoint
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Translate__|System.Numerics.Vector3|Optional|
-|__Stretch__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Single|Optional|
-|__Rotate__|System.Numerics.Vector3|Optional|
-|__VolumeType__|System.Int32|Optional|
-|__VolumeCenter__|System.Numerics.Vector3|Optional|
-|__VolumeStretch__|System.Numerics.Vector3|Optional|
-|__VolumeSize__|System.Single|Optional|
-|__FallOff__|System.Single|Optional|
-|__Bias__|System.Single|Optional|
-|__Dither__|System.Single|Optional|
-|__UseWAsWeight__|System.Boolean|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Translate__|System.Numerics.Vector3||
+|__Stretch__|System.Numerics.Vector3||
+|__Scale__|System.Single||
+|__Rotate__|System.Numerics.Vector3||
+|__VolumeType__|System.Int32||
+|__VolumeCenter__|System.Numerics.Vector3||
+|__VolumeStretch__|System.Numerics.Vector3||
+|__VolumeSize__|System.Single||
+|__FallOff__|System.Single||
+|__Bias__|System.Single||
+|__Dither__|System.Single||
+|__UseWAsWeight__|System.Boolean||
 
 ___
 

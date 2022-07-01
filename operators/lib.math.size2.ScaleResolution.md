@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Size__|SharpDX.Size2|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Resolution__|SharpDX.Size2|Optional|
-|__Factor__|System.Numerics.Vector2|Optional|
-|__ClampToValidTextureSize__|System.Boolean|Optional|
+|__Resolution__|SharpDX.Size2||
+|__Factor__|System.Numerics.Vector2||
+|__ClampToValidTextureSize__|System.Boolean||
 
 ___
 

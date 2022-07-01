@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__UnorderedAccessView__|SharpDX.Direct3D11.UnorderedAccessView|
 
 ___
 

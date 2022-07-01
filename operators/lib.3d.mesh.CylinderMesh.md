@@ -8,20 +8,23 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Radius__|System.Single|Optional|
-|__RadiusOffset__|System.Single|Optional|
-|__Height__|System.Single|Optional|
-|__Rows__|System.Int32|Optional|
-|__Columns__|System.Int32|Optional|
-|__Spin__|System.Single|Optional|
-|__Twist__|System.Single|Optional|
-|__Fill__|System.Single|Optional|
-|__BasePivot__|System.Single|Optional|
-|__CapSegments__|System.Int32|Optional|
+|__Center__|System.Numerics.Vector3||
+|__Radius__|System.Single||
+|__RadiusOffset__|System.Single||
+|__Height__|System.Single||
+|__Rows__|System.Int32||
+|__Columns__|System.Int32||
+|__Spin__|System.Single||
+|__Twist__|System.Single||
+|__Fill__|System.Single||
+|__BasePivot__|System.Single||
+|__CapSegments__|System.Int32||
 
 ___
 

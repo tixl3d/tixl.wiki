@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__RasterizerState__|SharpDX.Direct3D11.RasterizerState|Optional|
-|__Viewports__|SharpDX.Mathematics.Interop.RawViewportF|Optional|
-|__ScissorRectangles__|SharpDX.Mathematics.Interop.RawRectangle|Optional|
+|__RasterizerState__|SharpDX.Direct3D11.RasterizerState||
+|__Viewports__|SharpDX.Mathematics.Interop.RawViewportF||
+|__ScissorRectangles__|SharpDX.Mathematics.Interop.RawRectangle||
 
 ___
 

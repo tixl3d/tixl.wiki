@@ -11,13 +11,16 @@ Note that you can use the gradient's alpha channel to control the intensity of t
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__Bias__|System.Single|Optional|
-|__Gradient__|T3.Core.DataTypes.Gradient|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Resolution__|SharpDX.Size2||
+|__Bias__|System.Single||
+|__Gradient__|T3.Core.DataTypes.Gradient||
 
 ___
 

@@ -8,27 +8,31 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
+|__Reference__|System.Object|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Command__|T3.Core.Command|Required|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Radius__|System.Single|Optional|
-|__SpinRate__|System.Single|Optional|
-|__SpinOffset__|System.Single|Optional|
-|__OrbitAngleAndWobble__|System.Numerics.Vector2|Optional|
-|__SpinAngleAndWobble__|System.Numerics.Vector2|Optional|
-|__AimPitchAngleAndWobble__|System.Numerics.Vector2|Optional|
-|__AimYawAngleAndWobble__|System.Numerics.Vector2|Optional|
-|__AimRollAngleAndWobble__|System.Numerics.Vector2|Optional|
-|__RotationOffset__|System.Numerics.Vector3|Optional|
-|__WobbleSpeed__|System.Single|Optional|
-|__WobbleComplexity__|System.Int32|Optional|
-|__Seed__|System.Int32|Optional|
-|__Up__|System.Numerics.Vector3|Optional|
-|__AspectRatio__|System.Single|Optional|
-|__NearFarClip__|System.Numerics.Vector2|Optional|
-|__Fov__|System.Single|Optional|
+|__Center__|System.Numerics.Vector3||
+|__Radius__|System.Single||
+|__SpinRate__|System.Single||
+|__SpinOffset__|System.Single||
+|__OrbitAngleAndWobble__|System.Numerics.Vector2||
+|__SpinAngleAndWobble__|System.Numerics.Vector2||
+|__AimPitchAngleAndWobble__|System.Numerics.Vector2||
+|__AimYawAngleAndWobble__|System.Numerics.Vector2||
+|__AimRollAngleAndWobble__|System.Numerics.Vector2||
+|__RotationOffset__|System.Numerics.Vector3||
+|__WobbleSpeed__|System.Single||
+|__WobbleComplexity__|System.Int32||
+|__Seed__|System.Int32||
+|__Up__|System.Numerics.Vector3||
+|__AspectRatio__|System.Single||
+|__NearFarClip__|System.Numerics.Vector2||
+|__Fov__|System.Single||
 
 ___
 

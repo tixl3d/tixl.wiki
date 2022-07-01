@@ -20,16 +20,19 @@ For a more natural color correction try [Adjust Color]
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__MultiplyR__|System.Numerics.Vector4|Optional|
-|__MultiplyG__|System.Numerics.Vector4|Optional|
-|__MultiplyB__|System.Numerics.Vector4|Optional|
-|__MultiplyA__|System.Numerics.Vector4|Optional|
-|__Add__|System.Numerics.Vector4|Optional|
-|__GenerateMipmaps__|System.Boolean|Optional|
+|__MultiplyR__|System.Numerics.Vector4||
+|__MultiplyG__|System.Numerics.Vector4||
+|__MultiplyB__|System.Numerics.Vector4||
+|__MultiplyA__|System.Numerics.Vector4||
+|__Add__|System.Numerics.Vector4||
+|__GenerateMipmaps__|System.Boolean||
 
 ___
 

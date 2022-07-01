@@ -8,6 +8,10 @@ Returns the properties of a ShaderResourceView
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ElementCount__|System.Int32|
+|__Buffer__|SharpDX.Direct3D11.Buffer|
 
 ___
 

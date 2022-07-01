@@ -8,15 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Color__|System.Numerics.Vector4|Optional|
+|__Color__|System.Numerics.Vector4||
 |__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__BlendMode__|System.Int32|Optional|
-|__Culling__|SharpDX.Direct3D11.CullMode|Optional|
-|__EnableZTest__|System.Boolean|Optional|
-|__EnableZWrite__|System.Boolean|Optional|
+|__BlendMode__|System.Int32||
+|__Culling__|SharpDX.Direct3D11.CullMode||
+|__EnableZTest__|System.Boolean||
+|__EnableZWrite__|System.Boolean||
 
 ___
 

@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Selected__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.String|Optional|
-|__Index__|System.Int32|Optional|
+|__Input__|System.String||
+|__Index__|System.Int32||
 
 ___
 

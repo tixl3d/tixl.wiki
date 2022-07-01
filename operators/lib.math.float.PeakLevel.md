@@ -8,12 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__AttackLevel__|System.Single|
+|__FoundPeak__|System.Boolean|
+|__TimeSincePeak__|System.Single|
+|__MovingSum__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Threshold__|System.Single|Optional|
-|__MinTimeBetweenPeaks__|System.Single|Optional|
+|__Value__|System.Single||
+|__Threshold__|System.Single||
+|__MinTimeBetweenPeaks__|System.Single||
 
 ___
 

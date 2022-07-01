@@ -8,6 +8,9 @@ Gets the maximum integer of the connected inputs.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Int32|
 
 ___
 

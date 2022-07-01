@@ -8,16 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Command__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ShaderFilename__|System.String|Optional|
+|__ShaderFilename__|System.String||
 |__ParticleSystem__|T3.Core.DataTypes.ParticleSystem|Required|
-|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView|Optional|
-|__Frequency__|System.Single|Optional|
-|__Amount__|System.Single|Optional|
-|__Phase__|System.Single|Optional|
-|__ParticleFriction__|System.Single|Optional|
+|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
+|__Frequency__|System.Single||
+|__Amount__|System.Single||
+|__Phase__|System.Single||
+|__ParticleFriction__|System.Single||
 
 ___
 

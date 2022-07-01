@@ -8,11 +8,14 @@ Switches between different blend state ops.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.BlendState|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__BlendStates__|SharpDX.Direct3D11.BlendState|Required|
-|__Index__|System.Int32|Optional|
+|__Index__|System.Int32||
 
 ___
 

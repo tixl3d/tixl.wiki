@@ -8,11 +8,14 @@ Switches between different point buffers.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Selected__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Index__|System.Int32|Optional|
+|__Input__|T3.Core.DataTypes.BufferWithViews||
+|__Index__|System.Int32||
 
 ___
 

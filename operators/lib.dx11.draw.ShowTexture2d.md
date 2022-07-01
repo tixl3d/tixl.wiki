@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Optional|
+|__Command__|T3.Core.Command||
+|__Texture__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

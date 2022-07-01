@@ -8,11 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Fragments__|System.Collections.Generic.List`1[System.String]|
+|__Count__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__String__|System.String|Optional|
-|__Split__|System.String|Optional|
+|__String__|System.String||
+|__Split__|System.String||
 
 ___
 

@@ -8,11 +8,14 @@ Prints a formatted string counting down a duration or time to/since a fixed date
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__LaunchTime__|System.String|Optional|
-|__Format__|System.String|Optional|
+|__LaunchTime__|System.String||
+|__Format__|System.String||
 
 ___
 

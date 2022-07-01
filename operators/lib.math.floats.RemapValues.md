@@ -8,10 +8,13 @@ Takes in a list of Vector2 and picks the y component of the pair where X is clos
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputValue__|System.Single|Optional|
+|__InputValue__|System.Single||
 |__InputAndOutputPairs__|System.Numerics.Vector2|Required|
 
 ___

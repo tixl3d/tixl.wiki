@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ResultList__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SourcePoints__|T3.Core.DataTypes.StructuredList|Optional|
-|__DestinationsPoints__|T3.Core.DataTypes.StructuredList|Optional|
+|__SourcePoints__|T3.Core.DataTypes.StructuredList||
+|__DestinationsPoints__|T3.Core.DataTypes.StructuredList||
 
 ___
 

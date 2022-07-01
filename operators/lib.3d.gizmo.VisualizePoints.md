@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Size__|System.Single|Optional|
-|__Visibility__|T3.Core.Operator.GizmoVisibility|Optional|
-|__PointSize__|System.Single|Optional|
-|__LineThickness__|System.Single|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Size__|System.Single||
+|__Visibility__|T3.Core.Operator.GizmoVisibility||
+|__PointSize__|System.Single||
+|__LineThickness__|System.Single||
 
 ___
 

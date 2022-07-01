@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__BlendMode__|System.Int32|Optional|
-|__BlendValue__|System.Single|Optional|
-|__PointsA___|T3.Core.DataTypes.BufferWithViews|Optional|
-|__PointsB___|T3.Core.DataTypes.BufferWithViews|Optional|
+|__BlendMode__|System.Int32||
+|__BlendValue__|System.Single||
+|__PointsA___|T3.Core.DataTypes.BufferWithViews||
+|__PointsB___|T3.Core.DataTypes.BufferWithViews||
 
 ___
 

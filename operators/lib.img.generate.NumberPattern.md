@@ -8,21 +8,24 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Optional|
-|__TextColor__|System.Numerics.Vector4|Optional|
-|__LineColor__|System.Numerics.Vector4|Optional|
-|__Highlight__|System.Numerics.Vector4|Optional|
-|__OriginalImage__|System.Numerics.Vector4|Optional|
-|__CellSize__|System.Numerics.Vector2|Optional|
-|__CellRange__|System.Numerics.Vector2|Optional|
-|__Position__|System.Numerics.Vector2|Optional|
-|__Offset__|System.Single|Optional|
-|__ScrollOffset__|System.Single|Optional|
-|__ScrollSpeed__|System.Single|Optional|
-|__HighlightThreshold__|System.Single|Optional|
+|__Texture__|SharpDX.Direct3D11.Texture2D||
+|__TextColor__|System.Numerics.Vector4||
+|__LineColor__|System.Numerics.Vector4||
+|__Highlight__|System.Numerics.Vector4||
+|__OriginalImage__|System.Numerics.Vector4||
+|__CellSize__|System.Numerics.Vector2||
+|__CellRange__|System.Numerics.Vector2||
+|__Position__|System.Numerics.Vector2||
+|__Offset__|System.Single||
+|__ScrollOffset__|System.Single||
+|__ScrollSpeed__|System.Single||
+|__HighlightThreshold__|System.Single||
 
 ___
 

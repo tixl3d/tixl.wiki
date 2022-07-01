@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Command__|T3.Core.Command|Required|
-|__Translation__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Numerics.Vector3|Optional|
-|__UniformScale__|System.Single|Optional|
+|__Translation__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
+|__Scale__|System.Numerics.Vector3||
+|__UniformScale__|System.Single||
 
 ___
 

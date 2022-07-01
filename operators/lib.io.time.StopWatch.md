@@ -8,11 +8,15 @@ A stopwatch that can stop, measure and keep time and thus measure durations.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Delta__|System.Single|
+|__LastDuration__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ResetTrigger__|System.Boolean|Optional|
-|__DurationIn__|System.Int32|Optional|
+|__ResetTrigger__|System.Boolean||
+|__DurationIn__|System.Int32||
 
 ___
 

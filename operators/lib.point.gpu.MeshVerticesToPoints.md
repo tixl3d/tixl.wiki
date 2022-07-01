@@ -8,12 +8,15 @@ A helper method to analyze meshes.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__W__|System.Single|Optional|
+|__W__|System.Single||
 |__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__OffsetByTBN__|System.Numerics.Vector3|Optional|
+|__OffsetByTBN__|System.Numerics.Vector3||
 
 ___
 

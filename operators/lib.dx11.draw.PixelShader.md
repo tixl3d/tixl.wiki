@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Shader__|SharpDX.Direct3D11.PixelShader|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Source__|System.String|Optional|
-|__EntryPoint__|System.String|Optional|
-|__DebugName__|System.String|Optional|
+|__Source__|System.String||
+|__EntryPoint__|System.String||
+|__DebugName__|System.String||
 
 ___
 

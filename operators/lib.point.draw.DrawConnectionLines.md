@@ -8,23 +8,26 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__PointsA___|T3.Core.DataTypes.BufferWithViews|Optional|
-|__CellSize__|System.Single|Optional|
-|__TestIndex__|System.Int32|Optional|
-|__IsEnabled__|System.Boolean|Optional|
-|__StepCount__|System.Int32|Optional|
-|__LinesPerStep__|System.Int32|Optional|
-|__ColorOverLifetime__|T3.Core.DataTypes.Gradient|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__LineWidth__|System.Single|Optional|
-|__ScatterLookUp__|System.Single|Optional|
-|__LineGradient__|T3.Core.DataTypes.Gradient|Optional|
-|__BlendMode__|System.Int32|Optional|
-|__EnableZWrite__|System.Boolean|Optional|
-|__Reset__|System.Boolean|Optional|
+|__PointsA___|T3.Core.DataTypes.BufferWithViews||
+|__CellSize__|System.Single||
+|__TestIndex__|System.Int32||
+|__IsEnabled__|System.Boolean||
+|__StepCount__|System.Int32||
+|__LinesPerStep__|System.Int32||
+|__ColorOverLifetime__|T3.Core.DataTypes.Gradient||
+|__Color__|System.Numerics.Vector4||
+|__LineWidth__|System.Single||
+|__ScatterLookUp__|System.Single||
+|__LineGradient__|T3.Core.DataTypes.Gradient||
+|__BlendMode__|System.Int32||
+|__EnableZWrite__|System.Boolean||
+|__Reset__|System.Boolean||
 
 ___
 

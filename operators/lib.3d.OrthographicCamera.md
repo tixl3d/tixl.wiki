@@ -8,16 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Command__|T3.Core.Command|Required|
-|__Position__|System.Numerics.Vector3|Optional|
-|__Target__|System.Numerics.Vector3|Optional|
-|__Up__|System.Numerics.Vector3|Optional|
-|__Roll__|System.Single|Optional|
-|__NearFarClip__|System.Numerics.Vector2|Optional|
-|__Size__|System.Numerics.Vector2|Optional|
+|__Position__|System.Numerics.Vector3||
+|__Target__|System.Numerics.Vector3||
+|__Up__|System.Numerics.Vector3||
+|__Roll__|System.Single||
+|__NearFarClip__|System.Numerics.Vector2||
+|__Size__|System.Numerics.Vector2||
 
 ___
 

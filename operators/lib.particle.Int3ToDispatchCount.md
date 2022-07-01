@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__DispatchCount__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Size__|SharpDX.Int3|Optional|
-|__ThreadGroups__|SharpDX.Int3|Optional|
+|__Size__|SharpDX.Int3||
+|__ThreadGroups__|SharpDX.Int3||
 
 ___
 

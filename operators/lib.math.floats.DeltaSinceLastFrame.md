@@ -8,11 +8,14 @@ Returns the change of the value during the last frame (or a giving smoothing ave
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Change__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Threshold__|System.Single|Optional|
+|__Value__|System.Single||
+|__Threshold__|System.Single||
 
 ___
 

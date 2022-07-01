@@ -8,11 +8,15 @@ Executes the subgraph only once. This can be useful for initializing buffers or 
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
+|__OutputTrigger__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Trigger__|System.Boolean|Optional|
+|__Command__|T3.Core.Command||
+|__Trigger__|System.Boolean||
 
 ___
 

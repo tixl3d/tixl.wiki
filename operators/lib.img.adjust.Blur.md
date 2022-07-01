@@ -8,16 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Size__|System.Single|Optional|
-|__Samples__|System.Single|Optional|
-|__Offset__|System.Single|Optional|
-|__Glow__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__Wrap__|SharpDX.Direct3D11.TextureAddressMode|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Size__|System.Single||
+|__Samples__|System.Single||
+|__Offset__|System.Single||
+|__Glow__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__Wrap__|SharpDX.Direct3D11.TextureAddressMode||
 
 ___
 

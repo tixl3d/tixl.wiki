@@ -8,11 +8,14 @@ This can be relevant to "scatter" smooth shaded geometry or change shading to fl
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__InputMesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__ShadeFlat__|System.Single|Optional|
+|__ShadeFlat__|System.Single||
 
 ___
 

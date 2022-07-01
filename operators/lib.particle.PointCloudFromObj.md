@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__PointCloudSrv__|SharpDX.Direct3D11.ShaderResourceView|
 
 ___
 

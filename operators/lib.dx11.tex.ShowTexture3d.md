@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|T3.Core.DataTypes.Texture3dWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Texture__|T3.Core.DataTypes.Texture3dWithViews|Optional|
+|__Command__|T3.Core.Command||
+|__Texture__|T3.Core.DataTypes.Texture3dWithViews||
 
 ___
 

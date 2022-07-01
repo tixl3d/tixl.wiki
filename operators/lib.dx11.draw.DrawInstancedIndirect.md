@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Buffer__|SharpDX.Direct3D11.Buffer|Optional|
-|__AlignedByteOffsetForArgs__|System.Int32|Optional|
+|__Buffer__|SharpDX.Direct3D11.Buffer||
+|__AlignedByteOffsetForArgs__|System.Int32||
 
 ___
 

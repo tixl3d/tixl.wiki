@@ -8,19 +8,22 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Radius__|System.Single|Optional|
-|__RadiusFallOff__|System.Single|Optional|
-|__RadialForce__|System.Single|Optional|
-|__UseWForMass__|System.Single|Optional|
-|__Variation__|System.Single|Optional|
-|__Gravity__|System.Numerics.Vector3|Optional|
-|__ForceDecayRate__|System.Single|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__Center__|System.Numerics.Vector3||
+|__Radius__|System.Single||
+|__RadiusFallOff__|System.Single||
+|__RadialForce__|System.Single||
+|__UseWForMass__|System.Single||
+|__Variation__|System.Single||
+|__Gravity__|System.Numerics.Vector3||
+|__ForceDecayRate__|System.Single||
+|__IsEnabled__|System.Boolean||
 
 ___
 

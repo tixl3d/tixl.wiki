@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__X__|System.Int32|Optional|
-|__Y__|System.Int32|Optional|
-|__Z__|System.Int32|Optional|
+|__X__|System.Int32||
+|__Y__|System.Int32||
+|__Z__|System.Int32||
 
 ___
 

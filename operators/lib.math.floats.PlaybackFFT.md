@@ -9,6 +9,9 @@ Returns the bass audio FFT buffer during soundtrack playback.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Collections.Generic.List`1[System.Single]|
 
 ___
 

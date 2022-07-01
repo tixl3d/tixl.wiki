@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Commands__|T3.Core.Command|Required|
-|__Index__|System.Int32|Optional|
-|__OptimizeInvalidation__|System.Boolean|Optional|
+|__Index__|System.Int32||
+|__OptimizeInvalidation__|System.Boolean||
 
 ___
 

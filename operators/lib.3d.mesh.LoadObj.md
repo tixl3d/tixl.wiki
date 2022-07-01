@@ -8,13 +8,16 @@ Generates Vertex and Index buffers from obj file
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Path__|System.String|Optional|
-|__UseGPUCaching__|System.Boolean|Optional|
-|__SortVertices__|System.Int32|Optional|
-|__ClearGPUCache__|System.Boolean|Optional|
+|__Path__|System.String||
+|__UseGPUCaching__|System.Boolean||
+|__SortVertices__|System.Int32||
+|__ClearGPUCache__|System.Boolean||
 
 ___
 

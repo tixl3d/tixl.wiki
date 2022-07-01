@@ -8,20 +8,23 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Colorize__|System.Numerics.Vector4|Optional|
-|__Exposure__|System.Single|Optional|
-|__Contrast__|System.Single|Optional|
-|__Saturation__|System.Single|Optional|
-|__OrangeTeal__|System.Single|Optional|
-|__PreventClamping__|System.Numerics.Vector2|Optional|
-|__Brightness__|System.Single|Optional|
-|__Hue__|System.Single|Optional|
-|__Vignette__|System.Single|Optional|
-|__Background__|System.Numerics.Vector4|Optional|
+|__Colorize__|System.Numerics.Vector4||
+|__Exposure__|System.Single||
+|__Contrast__|System.Single||
+|__Saturation__|System.Single||
+|__OrangeTeal__|System.Single||
+|__PreventClamping__|System.Numerics.Vector2||
+|__Brightness__|System.Single||
+|__Hue__|System.Single||
+|__Vignette__|System.Single||
+|__Background__|System.Numerics.Vector4||
 
 ___
 

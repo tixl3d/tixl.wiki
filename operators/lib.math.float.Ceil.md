@@ -8,6 +8,9 @@ Rounds to the next highest integer value.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 
 ___
 

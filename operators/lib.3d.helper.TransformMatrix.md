@@ -8,14 +8,17 @@ Composes a transformation matrix from translate, scale and rotation that can be 
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|SharpDX.Vector4[]|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Translation__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Numerics.Vector3|Optional|
-|__UniformScale__|System.Single|Optional|
-|__Invert__|System.Boolean|Optional|
+|__Translation__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
+|__Scale__|System.Numerics.Vector3||
+|__UniformScale__|System.Single||
+|__Invert__|System.Boolean||
 
 ___
 

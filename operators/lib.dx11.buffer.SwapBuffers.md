@@ -9,12 +9,16 @@ A helper that swaps two Structured buffers if set.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__BufferA__|T3.Core.DataTypes.BufferWithViews|
+|__BufferB__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__BufferAInput__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__BufferBInput__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__EnableSwap__|System.Boolean|Optional|
+|__BufferAInput__|T3.Core.DataTypes.BufferWithViews||
+|__BufferBInput__|T3.Core.DataTypes.BufferWithViews||
+|__EnableSwap__|System.Boolean||
 
 ___
 

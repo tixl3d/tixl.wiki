@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Direction__|System.Numerics.Vector3|Optional|
-|__Amount__|System.Single|Optional|
-|__RandomAmount__|System.Single|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__Direction__|System.Numerics.Vector3||
+|__Amount__|System.Single||
+|__RandomAmount__|System.Single||
+|__IsEnabled__|System.Boolean||
 
 ___
 

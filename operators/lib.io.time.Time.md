@@ -8,11 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TimeInBars__|System.Single|
+|__TimeInSecs__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Mode__|System.Int32|Optional|
-|__SpeedFactor__|System.Single|Optional|
+|__Mode__|System.Int32||
+|__SpeedFactor__|System.Single||
 
 ___
 

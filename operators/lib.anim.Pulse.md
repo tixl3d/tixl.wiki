@@ -9,12 +9,15 @@ Also consider using [LFO].
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Trigger__|System.Boolean|Optional|
-|__Amplitude__|System.Single|Optional|
-|__Decay__|System.Single|Optional|
+|__Trigger__|System.Boolean||
+|__Amplitude__|System.Single||
+|__Decay__|System.Single||
 
 ___
 

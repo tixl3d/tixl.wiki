@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Key__|System.Int32|Optional|
-|__Mode__|System.Int32|Optional|
+|__Key__|System.Int32||
+|__Mode__|System.Int32||
 
 ___
 

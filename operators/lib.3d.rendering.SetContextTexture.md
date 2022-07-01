@@ -9,12 +9,15 @@ for the environment to the context.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Optional|
-|__Id__|System.String|Optional|
-|__PrefilteredSpecularMap__|SharpDX.Direct3D11.Texture2D|Optional|
+|__SubTree__|T3.Core.Command||
+|__Id__|System.String||
+|__PrefilteredSpecularMap__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

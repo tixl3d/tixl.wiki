@@ -10,15 +10,18 @@ Additionally to a Point-buffer Sprites also contain attributes like UV and color
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__SpriteBuffer__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Size__|System.Single|Optional|
-|__Texture___|SharpDX.Direct3D11.Texture2D|Optional|
-|__BlendMod__|System.Int32|Optional|
-|__EnableDepthWrite__|System.Boolean|Optional|
+|__Color__|System.Numerics.Vector4||
+|__Size__|System.Single||
+|__Texture___|SharpDX.Direct3D11.Texture2D||
+|__BlendMod__|System.Int32||
+|__EnableDepthWrite__|System.Boolean||
 
 ___
 

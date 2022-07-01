@@ -8,16 +8,19 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Seed__|System.Int32|Optional|
-|__Frequency__|System.Single|Optional|
-|__Octaves__|System.Int32|Optional|
-|__RangeMin__|System.Single|Optional|
-|__RangeMax__|System.Single|Optional|
+|__Seed__|System.Int32||
+|__Frequency__|System.Single||
+|__Octaves__|System.Int32||
+|__RangeMin__|System.Single||
+|__RangeMax__|System.Single||
 |__OverrideTime__|System.Single|Required|
-|__Scale__|System.Single|Optional|
+|__Scale__|System.Single||
 
 ___
 

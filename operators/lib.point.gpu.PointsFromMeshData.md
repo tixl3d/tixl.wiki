@@ -8,12 +8,15 @@ You can use [PointCloudFromObj] to load an object and then get points on its sur
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Points__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Data__|SharpDX.Direct3D11.ShaderResourceView|Optional|
-|__Count__|System.Int32|Optional|
-|__Seed__|System.Single|Optional|
+|__Data__|SharpDX.Direct3D11.ShaderResourceView||
+|__Count__|System.Int32||
+|__Seed__|System.Single||
 
 ___
 

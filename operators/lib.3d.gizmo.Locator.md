@@ -9,16 +9,20 @@ Provides a 3d position in world space that can but used to drive other component
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
+|__Pos__|System.Numerics.Vector3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Position__|System.Numerics.Vector3|Optional|
-|__Size__|System.Single|Optional|
-|__Thickness__|System.Single|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__EnableDepthTest__|System.Boolean|Optional|
-|__Visibility__|T3.Core.Operator.GizmoVisibility|Optional|
-|__Label__|System.String|Optional|
+|__Position__|System.Numerics.Vector3||
+|__Size__|System.Single||
+|__Thickness__|System.Single||
+|__Color__|System.Numerics.Vector4||
+|__EnableDepthTest__|System.Boolean||
+|__Visibility__|T3.Core.Operator.GizmoVisibility||
+|__Label__|System.String||
 
 ___
 

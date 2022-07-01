@@ -8,18 +8,21 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Size__|System.Single|Optional|
-|__Texture___|SharpDX.Direct3D11.Texture2D|Optional|
-|__EnableZWrite__|System.Boolean|Optional|
-|__EnableZTest__|System.Boolean|Optional|
-|__BlendMode__|System.Int32|Optional|
-|__FadeNearest__|System.Single|Optional|
-|__UseWForSize__|System.Boolean|Optional|
+|__Color__|System.Numerics.Vector4||
+|__Size__|System.Single||
+|__Texture___|SharpDX.Direct3D11.Texture2D||
+|__EnableZWrite__|System.Boolean||
+|__EnableZTest__|System.Boolean||
+|__BlendMode__|System.Int32||
+|__FadeNearest__|System.Single||
+|__UseWForSize__|System.Boolean||
 
 ___
 

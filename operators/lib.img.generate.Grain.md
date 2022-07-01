@@ -8,18 +8,21 @@ Adds animated grain or (I.e. pixel noise) to an image.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Amount__|System.Single|Optional|
-|__Color__|System.Single|Optional|
-|__Exponent__|System.Single|Optional|
-|__Brightness__|System.Single|Optional|
-|__Speed__|System.Single|Optional|
-|__Scale__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__GenerateMipmaps__|System.Boolean|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Amount__|System.Single||
+|__Color__|System.Single||
+|__Exponent__|System.Single||
+|__Brightness__|System.Single||
+|__Speed__|System.Single||
+|__Scale__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__GenerateMipmaps__|System.Boolean||
 
 ___
 

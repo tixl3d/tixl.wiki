@@ -8,28 +8,31 @@ A pattern generator inspired by the work of Ryoji Ikeda. It subdivides the image
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Background__|System.Numerics.Vector4|Optional|
-|__Foreground__|System.Numerics.Vector4|Optional|
-|__Highlight__|System.Numerics.Vector4|Optional|
-|__Splits__|System.Numerics.Vector2|Optional|
-|__SplitB__|System.Numerics.Vector2|Optional|
-|__SplitC__|System.Numerics.Vector2|Optional|
-|__SplitProbability__|System.Numerics.Vector2|Optional|
-|__ScrollSpeed__|System.Numerics.Vector2|Optional|
-|__ScrollProbability__|System.Numerics.Vector2|Optional|
-|__Padding__|System.Numerics.Vector2|Optional|
-|__Contrast__|System.Single|Optional|
-|__Seed__|System.Single|Optional|
-|__ForgroundRatio__|System.Single|Optional|
-|__HighlightProbability__|System.Single|Optional|
-|__MixOriginal__|System.Single|Optional|
-|__ScrollOffset__|System.Single|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
-|__HighlightSeed__|System.Int32|Optional|
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Background__|System.Numerics.Vector4||
+|__Foreground__|System.Numerics.Vector4||
+|__Highlight__|System.Numerics.Vector4||
+|__Splits__|System.Numerics.Vector2||
+|__SplitB__|System.Numerics.Vector2||
+|__SplitC__|System.Numerics.Vector2||
+|__SplitProbability__|System.Numerics.Vector2||
+|__ScrollSpeed__|System.Numerics.Vector2||
+|__ScrollProbability__|System.Numerics.Vector2||
+|__Padding__|System.Numerics.Vector2||
+|__Contrast__|System.Single||
+|__Seed__|System.Single||
+|__ForgroundRatio__|System.Single||
+|__HighlightProbability__|System.Single||
+|__MixOriginal__|System.Single||
+|__ScrollOffset__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__HighlightSeed__|System.Int32||
 
 ___
 

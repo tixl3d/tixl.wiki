@@ -8,15 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__SampleRadius__|System.Single|Optional|
-|__Strength__|System.Single|Optional|
-|__Contrast__|System.Single|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__MixOriginal__|System.Single|Optional|
+|__SampleRadius__|System.Single||
+|__Strength__|System.Single||
+|__Contrast__|System.Single||
+|__Color__|System.Numerics.Vector4||
+|__MixOriginal__|System.Single||
 
 ___
 

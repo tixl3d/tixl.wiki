@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Scale__|System.Single|Optional|
+|__Texture__|SharpDX.Direct3D11.Texture2D||
+|__Color__|System.Numerics.Vector4||
+|__Scale__|System.Single||
 
 ___
 

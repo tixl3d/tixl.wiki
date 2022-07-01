@@ -8,11 +8,14 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Numerics.Vector3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__A__|System.Numerics.Vector3|Optional|
-|__B__|System.Single|Optional|
+|__A__|System.Numerics.Vector3||
+|__B__|System.Single||
 
 ___
 

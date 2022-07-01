@@ -15,19 +15,22 @@ Tips:
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Translation__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Numerics.Vector3|Optional|
-|__UniformScale__|System.Single|Optional|
-|__UpdateRotation__|System.Boolean|Optional|
-|__ScaleW__|System.Single|Optional|
-|__OffsetW__|System.Single|Optional|
-|__Space__|System.Int32|Optional|
-|__WIsWeight__|System.Boolean|Optional|
+|__Translation__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
+|__Scale__|System.Numerics.Vector3||
+|__UniformScale__|System.Single||
+|__UpdateRotation__|System.Boolean||
+|__ScaleW__|System.Single||
+|__OffsetW__|System.Single||
+|__Space__|System.Int32||
+|__WIsWeight__|System.Boolean||
 
 ___
 

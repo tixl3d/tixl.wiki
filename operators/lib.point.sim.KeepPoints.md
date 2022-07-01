@@ -8,14 +8,17 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__MixOriginal__|System.Single|Optional|
-|__Reset__|System.Boolean|Optional|
-|__Update__|System.Boolean|Optional|
-|__MinCapacity__|System.Int32|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__MixOriginal__|System.Single||
+|__Reset__|System.Boolean||
+|__Update__|System.Boolean||
+|__MinCapacity__|System.Int32||
 
 ___
 

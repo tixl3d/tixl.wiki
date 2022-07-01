@@ -8,13 +8,16 @@ Moves point similar to particles into the direction of their Orientation and wit
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Drag__|System.Single|Optional|
-|__Speed__|System.Single|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__Drag__|System.Single||
+|__Speed__|System.Single||
+|__IsEnabled__|System.Boolean||
 
 ___
 

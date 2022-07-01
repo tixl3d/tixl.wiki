@@ -13,18 +13,21 @@ be useful for VJ-projects.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ResultList__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Count__|System.Int32|Optional|
-|__StartPosition__|System.Numerics.Vector3|Optional|
-|__Translate__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Single|Optional|
-|__Rotate__|System.Numerics.Vector3|Optional|
-|__Offset__|System.Single|Optional|
-|__Pivot__|System.Numerics.Vector3|Optional|
-|__StartW__|System.Single|Optional|
-|__AddSeparator__|System.Boolean|Optional|
+|__Count__|System.Int32||
+|__StartPosition__|System.Numerics.Vector3||
+|__Translate__|System.Numerics.Vector3||
+|__Scale__|System.Single||
+|__Rotate__|System.Numerics.Vector3||
+|__Offset__|System.Single||
+|__Pivot__|System.Numerics.Vector3||
+|__StartW__|System.Single||
+|__AddSeparator__|System.Boolean||
 
 ___
 

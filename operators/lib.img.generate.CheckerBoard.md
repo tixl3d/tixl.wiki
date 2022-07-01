@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__TextureOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ColorA__|System.Numerics.Vector4|Optional|
-|__ColorB__|System.Numerics.Vector4|Optional|
-|__Size__|System.Numerics.Vector2|Optional|
-|__Resolution__|SharpDX.Size2|Optional|
+|__ColorA__|System.Numerics.Vector4||
+|__ColorB__|System.Numerics.Vector4||
+|__Size__|System.Numerics.Vector2||
+|__Resolution__|SharpDX.Size2||
 
 ___
 

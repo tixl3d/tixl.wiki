@@ -8,17 +8,20 @@ Special effects operator that works nicely with [CollectSpawnPoints].
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__StartPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__TargetPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__GridSize__|System.Numerics.Vector3|Optional|
-|__GridOffset__|System.Numerics.Vector3|Optional|
-|__RandomizeGrid__|System.Numerics.Vector3|Optional|
-|__StrokeLength__|System.Single|Optional|
-|__Speed__|System.Single|Optional|
-|__PhaseOffset__|System.Single|Optional|
+|__StartPoints__|T3.Core.DataTypes.BufferWithViews||
+|__TargetPoints__|T3.Core.DataTypes.BufferWithViews||
+|__GridSize__|System.Numerics.Vector3||
+|__GridOffset__|System.Numerics.Vector3||
+|__RandomizeGrid__|System.Numerics.Vector3||
+|__StrokeLength__|System.Single||
+|__Speed__|System.Single||
+|__PhaseOffset__|System.Single||
 
 ___
 

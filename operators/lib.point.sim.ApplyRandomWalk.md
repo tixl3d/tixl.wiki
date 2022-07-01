@@ -8,21 +8,24 @@ Applies random steps to the position and rotation of points.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__TriggerStep__|System.Boolean|Optional|
-|__StepWidth__|System.Single|Optional|
-|__TurnAngle__|System.Single|Optional|
-|__StepRatio__|System.Single|Optional|
-|__TurnRatio__|System.Single|Optional|
-|__RandomStepWidth__|System.Single|Optional|
-|__RandomRotateAngle__|System.Single|Optional|
-|__AreaEdgeRange__|System.Numerics.Vector2|Optional|
-|__AreaCenter__|System.Numerics.Vector2|Optional|
-|__Seed__|System.Int32|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__TriggerStep__|System.Boolean||
+|__StepWidth__|System.Single||
+|__TurnAngle__|System.Single||
+|__StepRatio__|System.Single||
+|__TurnRatio__|System.Single||
+|__RandomStepWidth__|System.Single||
+|__RandomRotateAngle__|System.Single||
+|__AreaEdgeRange__|System.Numerics.Vector2||
+|__AreaCenter__|System.Numerics.Vector2||
+|__Seed__|System.Int32||
+|__IsEnabled__|System.Boolean||
 
 ___
 

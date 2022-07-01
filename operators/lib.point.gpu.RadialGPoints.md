@@ -8,22 +8,25 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Count__|System.Int32|Optional|
-|__Radius__|System.Single|Optional|
-|__RadiusOffset__|System.Single|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Offset__|System.Numerics.Vector3|Optional|
-|__StartAngle__|System.Single|Optional|
-|__Cycles__|System.Single|Optional|
-|__CloseCircle__|System.Boolean|Optional|
-|__Axis__|System.Numerics.Vector3|Optional|
-|__W__|System.Single|Optional|
-|__WOffset__|System.Single|Optional|
-|__OrientationAxis__|System.Numerics.Vector3|Optional|
-|__OrientationAngle__|System.Single|Optional|
+|__Count__|System.Int32||
+|__Radius__|System.Single||
+|__RadiusOffset__|System.Single||
+|__Center__|System.Numerics.Vector3||
+|__Offset__|System.Numerics.Vector3||
+|__StartAngle__|System.Single||
+|__Cycles__|System.Single||
+|__CloseCircle__|System.Boolean||
+|__Axis__|System.Numerics.Vector3||
+|__W__|System.Single||
+|__WOffset__|System.Single||
+|__OrientationAxis__|System.Numerics.Vector3||
+|__OrientationAngle__|System.Single||
 
 ___
 

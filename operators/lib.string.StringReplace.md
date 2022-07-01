@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.String|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__OriginalString__|System.String|Optional|
-|__SearchPattern__|System.String|Optional|
-|__Replace__|System.String|Optional|
+|__OriginalString__|System.String||
+|__SearchPattern__|System.String||
+|__Replace__|System.String||
 
 ___
 

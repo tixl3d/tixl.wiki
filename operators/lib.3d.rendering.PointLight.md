@@ -8,18 +8,21 @@ A point light with gizmo
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Position__|System.Numerics.Vector3|Optional|
-|__Intensity__|System.Single|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Range__|System.Single|Optional|
-|__IsEnabled__|System.Boolean|Optional|
-|__ShowGizmo__|T3.Core.Operator.GizmoVisibility|Optional|
-|__GizmoSize__|System.Single|Optional|
-|__Decay__|System.Single|Optional|
+|__Command__|T3.Core.Command||
+|__Position__|System.Numerics.Vector3||
+|__Intensity__|System.Single||
+|__Color__|System.Numerics.Vector4||
+|__Range__|System.Single||
+|__IsEnabled__|System.Boolean||
+|__ShowGizmo__|T3.Core.Operator.GizmoVisibility||
+|__GizmoSize__|System.Single||
+|__Decay__|System.Single||
 
 ___
 

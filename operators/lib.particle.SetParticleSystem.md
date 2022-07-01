@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

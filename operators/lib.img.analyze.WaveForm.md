@@ -8,16 +8,19 @@ ___
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__UpperLimit__|System.Single|Optional|
-|__SampleCount__|System.Int32|Optional|
-|__Original__|System.Single|Optional|
-|__RGB__|System.Single|Optional|
-|__Grayscale__|System.Single|Optional|
-|__Lines__|System.Single|Optional|
+|__UpperLimit__|System.Single||
+|__SampleCount__|System.Int32||
+|__Original__|System.Single||
+|__RGB__|System.Single||
+|__Grayscale__|System.Single||
+|__Lines__|System.Single||
 
 ___
 

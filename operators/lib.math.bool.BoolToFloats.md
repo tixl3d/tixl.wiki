@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__BoolValue__|System.Boolean|Optional|
-|__ForFalse__|System.Single|Optional|
-|__ForTrue__|System.Single|Optional|
+|__BoolValue__|System.Boolean||
+|__ForFalse__|System.Single||
+|__ForTrue__|System.Single||
 
 ___
 

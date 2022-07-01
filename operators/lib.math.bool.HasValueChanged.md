@@ -8,12 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__HasIncreased__|System.Boolean|
+|__Delta__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Threshold__|System.Single|Optional|
-|__Mode__|System.Int32|Optional|
+|__Value__|System.Single||
+|__Threshold__|System.Single||
+|__Mode__|System.Int32||
 
 ___
 

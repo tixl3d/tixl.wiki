@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Color__|System.Numerics.Vector4|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ColorA__|System.Numerics.Vector4|Optional|
-|__ColorB__|System.Numerics.Vector4|Optional|
-|__Factor__|System.Single|Optional|
-|__Mode__|System.Int32|Optional|
+|__ColorA__|System.Numerics.Vector4||
+|__ColorB__|System.Numerics.Vector4||
+|__Factor__|System.Single||
+|__Mode__|System.Int32||
 
 ___
 

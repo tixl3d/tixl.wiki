@@ -11,12 +11,15 @@ Setting the PlaybackTime frequently can interfere with user interactions like ed
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Commands__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__SubGraph__|T3.Core.Command|Required|
-|__TimeInBars__|System.Single|Optional|
-|__SetTrigger__|System.Boolean|Optional|
+|__TimeInBars__|System.Single||
+|__SetTrigger__|System.Boolean||
 
 ___
 

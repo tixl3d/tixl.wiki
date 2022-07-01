@@ -10,16 +10,19 @@ These overlays can be incredibly valuable. YouTube provides countless Tutorials 
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ImgOutput__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__EffectTexture__|SharpDX.Direct3D11.Texture2D|Optional|
-|__Height__|System.Single|Optional|
-|__Opacity__|System.Single|Optional|
-|__DimBackground__|System.Single|Optional|
-|__ColorIntensity__|System.Single|Optional|
-|__OverrideSize__|SharpDX.Size2|Optional|
-|__EnlargeVectorScopeCenter__|System.Single|Optional|
+|__EffectTexture__|SharpDX.Direct3D11.Texture2D||
+|__Height__|System.Single||
+|__Opacity__|System.Single||
+|__DimBackground__|System.Single||
+|__ColorIntensity__|System.Single||
+|__OverrideSize__|SharpDX.Size2||
+|__EnlargeVectorScopeCenter__|System.Single||
 
 ___
 

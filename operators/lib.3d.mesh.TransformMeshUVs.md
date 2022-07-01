@@ -8,15 +8,18 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputMesh__|T3.Core.DataTypes.MeshBuffers|Optional|
-|__Translate__|System.Numerics.Vector3|Optional|
-|__Stretch__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Single|Optional|
-|__Rotate__|System.Numerics.Vector3|Optional|
-|__UseVertexSelection__|System.Boolean|Optional|
+|__InputMesh__|T3.Core.DataTypes.MeshBuffers||
+|__Translate__|System.Numerics.Vector3||
+|__Stretch__|System.Numerics.Vector3||
+|__Scale__|System.Single||
+|__Rotate__|System.Numerics.Vector3||
+|__UseVertexSelection__|System.Boolean||
 
 ___
 

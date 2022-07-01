@@ -8,12 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ComputerShader__|SharpDX.Direct3D11.ComputeShader|
+|__ThreadCount__|SharpDX.Int3|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Source__|System.String|Required|
-|__EntryPoint__|System.String|Optional|
-|__DebugName__|System.String|Optional|
+|__EntryPoint__|System.String||
+|__DebugName__|System.String||
 
 ___
 

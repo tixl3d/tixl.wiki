@@ -8,13 +8,16 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Numerics.Vector4|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__X__|System.Single|Optional|
-|__Y__|System.Single|Optional|
-|__Z__|System.Single|Optional|
-|__W__|System.Single|Optional|
+|__X__|System.Single||
+|__Y__|System.Single||
+|__Z__|System.Single||
+|__W__|System.Single||
 
 ___
 

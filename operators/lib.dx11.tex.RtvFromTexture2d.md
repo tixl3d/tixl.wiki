@@ -8,6 +8,9 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__RenderTargetView__|SharpDX.Direct3D11.RenderTargetView|
 
 ___
 

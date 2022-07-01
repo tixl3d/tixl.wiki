@@ -8,11 +8,14 @@ Switch between different mesh buffers
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.MeshBuffers|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Index__|System.Int32|Optional|
-|__Input__|T3.Core.DataTypes.MeshBuffers|Optional|
+|__Index__|System.Int32||
+|__Input__|T3.Core.DataTypes.MeshBuffers||
 
 ___
 

@@ -10,12 +10,15 @@ You can use selected operators like [DrawBillboards] that can use the point rota
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Points__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Path__|System.String|Optional|
-|__Mode__|System.Int32|Optional|
-|__Sorting__|System.Int32|Optional|
+|__Path__|System.String||
+|__Mode__|System.Int32||
+|__Sorting__|System.Int32||
 
 ___
 

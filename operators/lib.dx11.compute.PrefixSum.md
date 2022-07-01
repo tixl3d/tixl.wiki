@@ -8,6 +8,10 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
+|__ResultBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
 

@@ -8,20 +8,23 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__ResultList__|T3.Core.DataTypes.StructuredList|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Count__|System.Int32|Optional|
-|__Radius__|System.Single|Optional|
-|__RadiusOffset__|System.Single|Optional|
-|__Center__|System.Numerics.Vector3|Optional|
-|__Offset__|System.Numerics.Vector3|Optional|
-|__StartAngel__|System.Single|Optional|
-|__Cycles__|System.Single|Optional|
-|__Axis__|System.Numerics.Vector3|Optional|
-|__W__|System.Single|Optional|
-|__WOffset__|System.Single|Optional|
-|__CloseCircle__|System.Boolean|Optional|
+|__Count__|System.Int32||
+|__Radius__|System.Single||
+|__RadiusOffset__|System.Single||
+|__Center__|System.Numerics.Vector3||
+|__Offset__|System.Numerics.Vector3||
+|__StartAngel__|System.Single||
+|__Cycles__|System.Single||
+|__Axis__|System.Numerics.Vector3||
+|__W__|System.Single||
+|__WOffset__|System.Single||
+|__CloseCircle__|System.Boolean||
 
 ___
 

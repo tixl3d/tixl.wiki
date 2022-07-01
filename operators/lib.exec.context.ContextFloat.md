@@ -9,6 +9,9 @@ Use [SetContextVariable] to set variable further up the graph.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 
 ___
 

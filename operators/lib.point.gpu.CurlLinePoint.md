@@ -8,20 +8,23 @@ An experimental point effect
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Translation__|System.Numerics.Vector3|Optional|
-|__Rotation__|System.Numerics.Vector3|Optional|
-|__Scale__|System.Numerics.Vector3|Optional|
-|__PhaseA__|System.Single|Optional|
-|__B__|System.Single|Optional|
-|__C__|System.Single|Optional|
-|__MagnitudeA__|System.Single|Optional|
-|__FreqA__|System.Single|Optional|
-|__LineLength__|System.Int32|Optional|
-|__FxCurveTexture__|SharpDX.Direct3D11.Texture2D|Optional|
+|__Translation__|System.Numerics.Vector3||
+|__Rotation__|System.Numerics.Vector3||
+|__Scale__|System.Numerics.Vector3||
+|__PhaseA__|System.Single||
+|__B__|System.Single||
+|__C__|System.Single||
+|__MagnitudeA__|System.Single||
+|__FreqA__|System.Single||
+|__LineLength__|System.Int32||
+|__FxCurveTexture__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

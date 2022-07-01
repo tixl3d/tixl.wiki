@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__Direction__|System.Numerics.Vector3|Optional|
-|__Distance__|System.Single|Optional|
+|__Points__|T3.Core.DataTypes.BufferWithViews||
+|__Direction__|System.Numerics.Vector3||
+|__Distance__|System.Single||
 
 ___
 

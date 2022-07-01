@@ -8,11 +8,15 @@ Pick on of the connected GPU buffers. This can be useful for switching between d
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
+|__Count__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Index__|System.Int32|Optional|
-|__Input__|T3.Core.DataTypes.BufferWithViews|Optional|
+|__Index__|System.Int32||
+|__Input__|T3.Core.DataTypes.BufferWithViews||
 
 ___
 

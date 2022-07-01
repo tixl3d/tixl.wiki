@@ -12,18 +12,22 @@ If you want to react to a range for controls (I.e. to the range of keys on a key
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
+|__Range__|System.Collections.Generic.List`1[System.Single]|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__OutputRange__|System.Numerics.Vector2|Optional|
-|__DefaultOutputValue__|System.Single|Optional|
-|__Damping__|System.Single|Optional|
-|__TeachTrigger__|System.Boolean|Optional|
-|__Device__|System.String|Optional|
-|__Channel__|System.Int32|Optional|
-|__Control__|System.Int32|Optional|
-|__ControlRange__|SharpDX.Size2|Optional|
-|__PrintLogMessages__|System.Boolean|Optional|
+|__OutputRange__|System.Numerics.Vector2||
+|__DefaultOutputValue__|System.Single||
+|__Damping__|System.Single||
+|__TeachTrigger__|System.Boolean||
+|__Device__|System.String||
+|__Channel__|System.Int32||
+|__Control__|System.Int32||
+|__ControlRange__|SharpDX.Size2||
+|__PrintLogMessages__|System.Boolean||
 
 ___
 

@@ -8,17 +8,20 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Builder__|System.Text.StringBuilder|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputBuffer__|System.Text.StringBuilder|Optional|
-|__MinLength__|System.Int32|Optional|
-|__MaxLength__|System.Int32|Optional|
-|__TriggerChop__|System.Boolean|Optional|
-|__TriggerFill__|System.Boolean|Optional|
-|__TriggerFillJump__|System.Boolean|Optional|
-|__FillString__|System.String|Optional|
-|__FillDirection__|System.Int32|Optional|
+|__InputBuffer__|System.Text.StringBuilder||
+|__MinLength__|System.Int32||
+|__MaxLength__|System.Int32||
+|__TriggerChop__|System.Boolean||
+|__TriggerFill__|System.Boolean||
+|__TriggerFillJump__|System.Boolean||
+|__FillString__|System.String||
+|__FillDirection__|System.Int32||
 
 ___
 

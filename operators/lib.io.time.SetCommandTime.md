@@ -8,10 +8,13 @@ Overrides the animation time of a sub command graph.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Optional|
+|__SubTree__|T3.Core.Command||
 |__NewTime__|System.Single|Relevant|
 
 ___

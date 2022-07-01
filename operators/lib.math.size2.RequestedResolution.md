@@ -9,6 +9,11 @@ This is stored in the render context.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Size__|SharpDX.Size2|
+|__Width__|System.Int32|
+|__Height__|System.Int32|
 
 ___
 

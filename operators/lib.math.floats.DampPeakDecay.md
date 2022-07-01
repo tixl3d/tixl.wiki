@@ -9,11 +9,14 @@ If the input value is small it is decaying slowly, similar to the peak indicator
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__Decay__|System.Single|Optional|
+|__Value__|System.Single||
+|__Decay__|System.Single||
 
 ___
 

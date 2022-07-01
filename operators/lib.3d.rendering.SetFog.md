@@ -8,13 +8,16 @@ Set fog rendering properties for the sub tree.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Optional|
-|__Distance__|System.Single|Optional|
-|__Bias__|System.Single|Optional|
-|__Color__|System.Numerics.Vector4|Optional|
+|__Command__|T3.Core.Command||
+|__Distance__|System.Single||
+|__Bias__|System.Single||
+|__Color__|System.Numerics.Vector4||
 
 ___
 

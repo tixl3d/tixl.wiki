@@ -9,17 +9,20 @@ This can be useful for animating gradients.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutGradient__|T3.Core.DataTypes.Gradient|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Color1Pos__|System.Single|Optional|
-|__Color1__|System.Numerics.Vector4|Optional|
-|__Color2Pos__|System.Single|Optional|
-|__Color2__|System.Numerics.Vector4|Optional|
-|__Color3Pos__|System.Single|Optional|
-|__Color3__|System.Numerics.Vector4|Optional|
-|__Color4Pos__|System.Single|Optional|
-|__Color4__|System.Numerics.Vector4|Optional|
+|__Color1Pos__|System.Single||
+|__Color1__|System.Numerics.Vector4||
+|__Color2Pos__|System.Single||
+|__Color2__|System.Numerics.Vector4||
+|__Color3Pos__|System.Single||
+|__Color3__|System.Numerics.Vector4||
+|__Color4Pos__|System.Single||
+|__Color4__|System.Numerics.Vector4||
 
 ___
 

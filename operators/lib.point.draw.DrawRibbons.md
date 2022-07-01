@@ -8,19 +8,22 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4|Optional|
-|__Width__|System.Single|Optional|
-|__Spin__|System.Single|Optional|
-|__Twist__|System.Single|Optional|
-|__TextureMode__|System.Int32|Optional|
-|__TextureRange__|System.Numerics.Vector2|Optional|
-|__EnableDepthWrite__|System.Boolean|Optional|
-|__BlendMod__|System.Int32|Optional|
-|__Culling__|SharpDX.Direct3D11.CullMode|Optional|
+|__Color__|System.Numerics.Vector4||
+|__Width__|System.Single||
+|__Spin__|System.Single||
+|__Twist__|System.Single||
+|__TextureMode__|System.Int32||
+|__TextureRange__|System.Numerics.Vector2||
+|__EnableDepthWrite__|System.Boolean||
+|__BlendMod__|System.Int32||
+|__Culling__|SharpDX.Direct3D11.CullMode||
 
 ___
 

@@ -8,12 +8,15 @@ Adanced version of rounding. See https://www.desmos.com/calculator/rojg8taxot fo
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Value__|System.Single|Optional|
-|__StepsPerUnit__|System.Single|Optional|
-|__RoundRatio__|System.Single|Optional|
+|__Value__|System.Single||
+|__StepsPerUnit__|System.Single||
+|__RoundRatio__|System.Single||
 
 ___
 

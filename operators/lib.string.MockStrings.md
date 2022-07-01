@@ -8,6 +8,9 @@ A small selection of strings of different categories.
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Result__|System.String|
 
 ___
 

@@ -8,11 +8,14 @@ Combines multiple buffers of the same type (like points).
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|T3.Core.DataTypes.BufferWithViews|Optional|
-|__IsEnabled__|System.Boolean|Optional|
+|__Input__|T3.Core.DataTypes.BufferWithViews||
+|__IsEnabled__|System.Boolean||
 
 ___
 

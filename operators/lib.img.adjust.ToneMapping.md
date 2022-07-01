@@ -8,12 +8,15 @@ description missing
 ___
 
 ## Outputs
+|Name|Type|
+|----|---|
+|__Output__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Mode__|System.Int32|Optional|
-|__CorrectGamma__|System.Boolean|Optional|
+|__Mode__|System.Int32||
+|__CorrectGamma__|System.Boolean||
 
 ___
 

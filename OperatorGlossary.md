@@ -1,4 +1,7 @@
 # Operator Glossary
+
+A comprehensive list of the operators available in Tooll3, explanation of their purpose and some usecase examples.
+
 - [3d](3d)
 - [animation](anim)
 - [audio](audio)

@@ -1,7 +1,7 @@
 To export an executable you first makes sure that...
 
 See this tutorial Video for more explanation 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/oW-TuDdLExI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oW-TuDdLExI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. You're running t3 in release mode.
 2. That you correctly rebuild the complete solution (including Player)

@@ -8,7 +8,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!
 - [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)
 
 ## Operator Wiki
-
+- [3d](3d)
 
 Also see:
 - [Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)

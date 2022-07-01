@@ -9,8 +9,8 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!
 
 ###  [Operator Glossary](OperatorGlossary)
 
-### [Video tutorials](VideoTutorials)
-<br>
+[Video tutorials](VideoTutorials)
+
 Also see:
 
 - [Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)

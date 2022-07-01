@@ -2,9 +2,9 @@
 
 Welcome to the Tooll3 wiki! Feel free to edit and contribute!<br><br>
 [Setup and Installation](https://github.com/still-scene/t3/wiki/installation) <br>
-[User guide](UserGuide) <br>
+[User guide](https://github.com/still-scene/t3/wiki/user-interface)
 <br>
-[Key Commands](https://github.com/still-scene/t3/wiki/Keyboard-Shortcuts#hotkeys)<br>
+[Key Commands](https://github.com/still-scene/t3/wiki/Keyboard-Shortcuts#hotkeys)<br><br>
 [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)<br>
 [Operator Glossary](OperatorGlossary)
 <br>

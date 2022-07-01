@@ -69,7 +69,16 @@ Some description
 
 Avoid images.
 
+______________
 
+# Operators that need documentation:
+
+Add some flags:
+- 🤔 Pixtur should explain what it does
+- 👻 seems to have incorrect namespace
+
+- lib.exec.Execute 🤔
+- user.pixtur.research AnalyzeAudio  🤔👻
 
 
 

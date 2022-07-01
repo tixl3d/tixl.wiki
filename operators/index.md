@@ -1,5 +1,5 @@
 ## lib.3d
-- lib.3d [__Camera__](lib/3d/Camera) 
+- lib.3d [__Camera__](lib-3d-Camera) 
 - lib.3d [__DrawScreenQuad__](lib/3d/DrawScreenQuad) 
 - lib.3d [__GridPlane__](lib/3d/GridPlane) 
 - lib.3d [__Layer2d__](lib/3d/Layer2d) 

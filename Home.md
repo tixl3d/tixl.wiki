@@ -9,7 +9,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!<br><br>
 [Operator Glossary](OperatorGlossary)<br><br>
 [Export to Executable](https://github.com/still-scene/t3/wiki/export-executables)
 <br><br>
-[Video tutorials](VideoTutorials)
+[Video tutorials](https://github.com/still-scene/t3/wiki/Video-Tutorials)
 <br><br>
 [Contributing](https://github.com/still-scene/t3/wiki/contributing)<br>
 [FAQ](https://github.com/still-scene/t3/wiki/faq)

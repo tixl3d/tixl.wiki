@@ -16,7 +16,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!<br><br>
 
 Also see:
 
-- [Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)
+<br>[Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)
 
 [FAQ](https://github.com/still-scene/t3/wiki/faq) <br>
 

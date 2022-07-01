@@ -9,6 +9,18 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!
 
 ## Operator Wiki
 - [3d](3d)
+- [animation](anim)
+- [audio](audio)
+- [color](color)
+- [data](data)
+- [dx11](dx11)
+- [executable](exec)
+- [image](img)
+- [io](io)
+- [math](math)
+- [particle](particle)
+- [point](point)
+- [string](string)
 
 Also see:
 - [Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)

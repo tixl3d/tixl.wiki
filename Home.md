@@ -7,7 +7,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute!
 - [FAQ](https://github.com/still-scene/t3/wiki/faq)
 - [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)
 
-## [Operator Glossary](OperatorGlossary)
+## [Operator Glossary](OperatorWiki)
 
 Also see:
 - [Working with git](https://github.com/still-scene/t3/wiki/Working-with-git)

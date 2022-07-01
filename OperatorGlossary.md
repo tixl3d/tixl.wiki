@@ -1,5 +1,4 @@
 # Operator Glossary
-
 - [3d](3d)
 - [animation](anim)
 - [audio](audio)

@@ -1,4 +1,4 @@
-# A list including all operators
+# Operator Glossary
 
 - [3d](3d)
 - [animation](anim)

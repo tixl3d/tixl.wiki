@@ -1,0 +1,21 @@
+#  __DeltaSinceLastFrame__
+in lib.math.floats
+
+___
+
+Returns the change of the value during the last frame (or a giving smoothing average).
+
+___
+
+## Outputs
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Value__|System.Single|Optional|
+|__Threshold__|System.Single|Optional|
+
+___
+
+Please help use to improve this documentation. Feel free to improve the description.
+
+⚠ Everything else is automatically generated and will be overwritten regularly.

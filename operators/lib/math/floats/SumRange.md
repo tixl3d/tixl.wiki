@@ -1,0 +1,25 @@
+#  __SumRange__
+in lib.math.floats
+
+___
+
+Takes a <FloatList> and sums up the values of the given index range'  limits.
+This can be useful for Beat detection on an FFT-Analysys.
+
+Also see [SoundInput], [DetectBpm], [DampPeakDecay]
+
+___
+
+## Outputs
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__LowerLimit__|System.Int32|Optional|
+|__UpperLimit__|System.Int32|Optional|
+|__Input__|System.Collections.Generic.List`1[System.Single]|Optional|
+
+___
+
+Please help use to improve this documentation. Feel free to improve the description.
+
+⚠ Everything else is automatically generated and will be overwritten regularly.

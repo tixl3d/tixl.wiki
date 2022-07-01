@@ -1,0 +1,23 @@
+#  __VisibleGizmos__
+in lib.3d.gizmo
+
+___
+
+Only executes the subgraph if the set visibility matches the visibility of the evaluation context.
+
+The user can toggle the gizmo visibility by the gizmo icon in the output window.
+
+___
+
+## Outputs
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Visibility__|T3.Core.Operator.GizmoVisibility|Optional|
+|__Commands__|T3.Core.Command|Required|
+
+___
+
+Please help use to improve this documentation. Feel free to improve the description.
+
+⚠ Everything else is automatically generated and will be overwritten regularly.

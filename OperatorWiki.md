@@ -1,4 +1,4 @@
-# A list inclusing all operators
+# A list including all operators
 
 - [3d](3d)
 - [animation](anim)

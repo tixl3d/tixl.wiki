@@ -1,7 +1,7 @@
 # Tooll3 
 
 Welcome to the Tooll3 wiki! Feel free to edit and contribute!<br><br>
-[Setup and Installation](https://github.com/still-scene/t3/wiki/installation) <br><br><br>
+[Setup and Installation](https://github.com/still-scene/t3/wiki/installation) <br><br>
 [User guide](https://github.com/still-scene/t3/wiki/user-interface) <br>
 <br>
 

@@ -73,13 +73,15 @@ ______________
 
 # Operators that need documentation:
 
-Add some flags:
 - 🤔 Pixtur should explain what it does
 - 👻 seems to have incorrect namespace
+
+Todo-List sorted by priority:
 
 - lib.exec.Execute 🤔
 - user.pixtur.research AnalyzeAudio  🤔👻
 
+- please add more...
 
 
 

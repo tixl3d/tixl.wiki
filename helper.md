@@ -17,4 +17,18 @@ As the name says, this operator draws a grid in the viewport. Not to confuse wit
 
 ## SwitchBlendState
 
-<img src="https://user-images.githubusercontent.com/56783893/176838332-caa45643-e6b1-482b-9f06-062271b16e39.png" width="20%">
+<img src="https://user-images.githubusercontent.com/56783893/176838628-3092dbe5-3341-4836-9a87-48561b9333b0.png" width="20%">
+
+## TransformMatrix
+
+<img src="https://user-images.githubusercontent.com/56783893/176839045-3c742847-47b2-4aff-9f32-e137cbc22c29.png" width="20%">
+
+## VisualizeTBN
+
+<img src="https://user-images.githubusercontent.com/56783893/176839317-1c2acf85-a4ee-481e-b4f9-9aa2b2ae0f2f.png" width="20%">
+
+Draws normals, Tangents and Bitangents as lines. This can be
+useful to verify that TBN space is spatially consitent.
+Not to confuse with `MeshVerticesToPoints` and similar.
+
+<img src="https://user-images.githubusercontent.com/56783893/176840080-28317d1e-6702-45c4-ad6f-7a869ff224d4.png" width="70%">

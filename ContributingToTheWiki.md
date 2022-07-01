@@ -36,13 +36,12 @@ Take this example from [SetContextVariable]:
 
 ❌ Avoid intro statements like...
 
-> ~~This Operator does ~~
+> ~~This Operator does divide two ints ~~  -> Divides to integer values.
+> ~~This is the Operator that does ~~ 
 > ~~A nice ...~~
 
 ✔ Give context if an operator is internal
-> ~~ An internal helper to .... 
-
-
+> An internal helper to .... 
 
 
 

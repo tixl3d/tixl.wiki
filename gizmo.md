@@ -36,7 +36,10 @@ Unlike the BoundingSphere, the SphereGizmo does not render as a mesh.
 
 The VisibleGizmos does not render anything by itself.
 
-Its use-cases are still unknown.
+But if you have a mesh and a gizmos connected, this operator will render both.
+Here is the basic setup that we have discovered.
+
+<img src="https://user-images.githubusercontent.com/56783893/176837215-c7314f52-2c20-4886-bc5d-7347c5873861.png" width="70%">
 
 ## VisualizePoints
 

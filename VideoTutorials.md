@@ -4,6 +4,6 @@ This is a collection of video tutorials to get you started with Tooll3
 
 [Tooll3 Trailer](https://www.youtube.com/watch?v=PrxhwOC9hLw)
 
-[Tip Of The Day](https://www.youtube.com/watch?v=Jpvyg-LR3f0&list=PLj-rnPROvbn2cfnUwuyb5gRj-juOYUC7T)
+[Thomas Tip Of The Day](https://www.youtube.com/watch?v=Jpvyg-LR3f0&list=PLj-rnPROvbn2cfnUwuyb5gRj-juOYUC7T)
 
 

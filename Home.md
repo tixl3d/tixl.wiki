@@ -3,14 +3,11 @@
 Welcome to the Tooll3 wiki! Feel free to edit and contribute!
 - [Setup and Installation](https://github.com/still-scene/t3/wiki/installation)
 - [User guide](https://github.com/still-scene/t3/wiki/user-interface)
+- [Video tutorials](VideoTutorials)
+- [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)
+- [Operator Glossary](OperatorGlossary)
 - [Contributing](https://github.com/still-scene/t3/wiki/contributing)
 - [FAQ](https://github.com/still-scene/t3/wiki/faq)
-- [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)
-- [Video tutorials](VideoTutorials)
-
-###  [Operator Glossary](OperatorGlossary)
-
-
 
 Also see:
 

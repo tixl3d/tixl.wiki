@@ -1,7 +1,7 @@
 To export an executable you first make sure that...
 
 <br>
-1. You're running t3 in release mode.
+1. You're running t3 in release mode.<br>
 2. That you correctly rebuild the complete solution (including Player)
 
 Then...

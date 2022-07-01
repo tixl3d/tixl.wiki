@@ -31,4 +31,4 @@ Draws normals, Tangents and Bitangents as lines. This can be
 useful to verify that TBN space is spatially consitent.
 Not to confuse with `MeshVerticesToPoints` and similar.
 
-<img src="https://user-images.githubusercontent.com/56783893/176840080-28317d1e-6702-45c4-ad6f-7a869ff224d4.png" width="70%">
+<img src="https://user-images.githubusercontent.com/56783893/176843455-d016e650-d2d8-4299-9dc6-bd76e3874f49.png" width="70%">

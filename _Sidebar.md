@@ -11,7 +11,7 @@ User Guide:
 - [Export Executables](export-executables)
 - [Add fonts](add-fonts)
 
-### Operator wiki
+### Operator Glossary
 - [What are operators?](what-are-operators)
 - [3d](3d)
 - [animation](anim)

@@ -1,8 +1,8 @@
 # Tooll3 
 
 Welcome to the Tooll3 wiki! Feel free to edit and contribute!
-- [Setup and Installation](https://github.com/still-scene/t3/wiki/installation)
-- [User guide](https://github.com/still-scene/t3/wiki/user-interface)
+[Setup and Installation](https://github.com/still-scene/t3/wiki/installation) <br>
+[User guide](https://github.com/still-scene/t3/wiki/user-interface) <br>
 <br>
 
 - [What are Operators?](https://github.com/still-scene/t3/wiki/what-are-operators)

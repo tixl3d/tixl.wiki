@@ -1,0 +1,27 @@
+#  __PairPointsForGridWalkLines__
+in [lib.point.gpu](lib)
+
+___
+
+Special effects operator that works nicely with [CollectSpawnPoints].
+
+___
+
+## Outputs
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__StartPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
+|__TargetPoints__|T3.Core.DataTypes.BufferWithViews|Optional|
+|__GridSize__|System.Numerics.Vector3|Optional|
+|__GridOffset__|System.Numerics.Vector3|Optional|
+|__RandomizeGrid__|System.Numerics.Vector3|Optional|
+|__StrokeLength__|System.Single|Optional|
+|__Speed__|System.Single|Optional|
+|__PhaseOffset__|System.Single|Optional|
+
+___
+
+Please help use to improve this documentation. Feel free to improve the description.
+
+⚠ Everything else is automatically generated and will be overwritten regularly.

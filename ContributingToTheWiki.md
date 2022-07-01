@@ -9,7 +9,9 @@ Working on the github website is okay for quick fixes, but for better ease of us
 To do so:
 
 1. In wiki click icon under "Clone this wiki locally" 
+
 ![image](https://user-images.githubusercontent.com/1732545/176954809-434ba1a2-4952-4a10-a66e-665bac249b18.png)
+
 2. Open a git-interface like Fork
 3. Clone the repository (In Fork Ctrl+N)
 4. Select a target folder
@@ -19,6 +21,7 @@ To do so:
 7. File -> Open Folder
 8. Open a file
 9. Toggle the preview icon to see a preview: 
+
 ![image](https://user-images.githubusercontent.com/1732545/176955189-c77c2c55-40d0-4ada-aa6d-21dc9e858427.png)
 
 

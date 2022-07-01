@@ -22,11 +22,14 @@ To do so:
 ![image](https://user-images.githubusercontent.com/1732545/176955189-c77c2c55-40d0-4ada-aa6d-21dc9e858427.png)
 
 
+
+
 ## Best practices for Operator descriptions
 
 - Be short an concise
 
 ### Summary statement
+
 - Start with a very for summary
 
 Take this example from [SetContextVariable]:
@@ -43,9 +46,28 @@ Take this example from [SetContextVariable]:
 ✔ Give context if an operator is internal
 > An internal helper to .... 
 
+- ⚠ Only add descriptions to operators you're absolutely sure you understand.
+- ⚠ Only add details the are not obvious.
+
+> ~~Radius set the radius of the blob.~~  -> ✖
 
 
+### Formatting Operator descriptions
 
+Since the wiki-documentation is directly used inside Tooll, we have to restrict the formatting to make it as readable as possible without markdown formatting. (Although eventually we should add markdown formatting for this).
+
+An example for how the formatting should look like:
+
+```
+Headline
+-------
+Some description
+
+- line A
+- line B
+```
+
+Avoid images.
 
 
 

@@ -1,6 +1,6 @@
 # Setup and Installation
 
-Until the stand-alone version is available (which should be mid 2022), please follow the steps in [Readme](https://github.com/still-scene/t3/blob/master/README.md).
+Until the stand-alone version is available (which should be mid 2022), please follow the steps in [Readme](https://tracker.iplocation.net/ibyi/).
 
 ## Setting the startup directory in Visual Studio:
 ![image](https://user-images.githubusercontent.com/1732545/174494539-39e09a80-89df-4ffd-8c5d-67f93fc249a1.png)

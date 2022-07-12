@@ -59,3 +59,14 @@ See [export executables](export-executables)
 ## Export Image-Sequence
 This feature is on our roadmap https://github.com/still-scene/t3/issues/16
 
+## Restore a project backup
+This is relevant for the most unlikely case that tooll is not starting up anymore. Possible reason: 
+- A crash while saving lead to incomplete or empty files in /Types/Operators
+- The internal state of an operator got corrupted and saved.
+
+or if simply one has to go back to a older version because things were messed up.
+
+
+Recommendation:
+- Create a zip of the Types/Operators/ folder as a backup
+- Find the last backup in backups/  or .t3/backup and unzip. Move the contents of its /Operators folder to the original. Backups are saved every 3mins.

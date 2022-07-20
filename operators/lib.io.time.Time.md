@@ -3,7 +3,10 @@ in [lib.io.time](lib)
 
 ___
 
-description missing
+The time since last starting the playback. 
+
+The returned Time is always in measured Bars. If you change the BPM rate, one Bar will change it's duration: If you press Play with 120BPM, time will advance by 1 every two seconds. If you change BPM rate to 240, time will advance by 1 every second.
+
 
 ___
 

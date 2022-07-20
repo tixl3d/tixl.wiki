@@ -10,6 +10,7 @@ User Guide:
 - [How it works](how-it-works)
 - [Export Executables](export-executables)
 - [Add fonts](add-fonts)
+- [Keyboard Shortcuts](Keyboard-Shortcuts#hotkeys)
 
 ### Operator Glossary
 - [What are operators?](what-are-operators)

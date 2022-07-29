@@ -43,7 +43,7 @@ We invested a lot of care and to design a software architecture and data format 
 - Use a consistent namespace for all your Operators like `user.yourname.project` .
 - Carefully separate your personal resource files. We suggest to create folders like `Resourced/user/yourname/projectTitle/` for this.
 
-If you are using git pulling the latest version from master should work without a hitch.
+If you are using git pulling the latest version from master should work without a hitch. There is a [video tutorial](https://www.youtube.com/watch?v=nzfrzOHZr7g) demonstrating how it works.
 
 If you are using a stand alone version, you would need to move...
 - all files in .t3/ 

@@ -3,10 +3,7 @@ in [lib.3d.mesh](lib)
 
 ___
 
-VVVsdf
-
-OMsdf
-
+Draws a clone of the mesh at each GPoint, without instancing the mesh. See also [RepeatMeshAtPoints].
 
 ___
 

@@ -3,7 +3,9 @@ in [lib.audio](lib)
 
 ___
 
-Can be used to drive float parameters through audio reaction. This requires [SetAudioReaction] to be added first.
+Drive float parameters through audio reaction. 
+
+See https://www.youtube.com/watch?v=M67r-D4R5WM. 
 
 ___
 

@@ -59,14 +59,23 @@ See [export executables](export-executables)
 ## Export Image-Sequence
 This feature is on our roadmap https://github.com/still-scene/t3/issues/16
 
-## Restore a project backup
-This is relevant for the most unlikely case that tooll is not starting up anymore. Possible reason: 
-- A crash while saving lead to incomplete or empty files in /Types/Operators
+## Tooll won't doesn't start
+We're sad to hear there. But not all is lost: By default Tooll saves backups every 3 minutes. 
+(You can change the interval in the Settings window). 
+
+### How to restore a backup
+
+All backups are saved in the folder `.t3/backup`. Each of these Backups is a complete copy of all your Operators and Settings packed as a Zip archive. To restore it...
+
+1. Close Tooll
+2. Find the a latest backup file
+3. Extract the folder
+4. Copy the contents of the folder `Operator/Types/` to your copy of Tooll (e.g. `<LocalToolDirector>/Operator/Types/`)
+5. Restart Tooll.
+
+### Fixing startup problems
+
+Possible reason for startup problems can be...
+ 
+- A crash while saving lead to incomplete or empty files in `/Types/Operators`.
 - The internal state of an operator got corrupted and saved.
-
-or if simply one has to go back to a older version because things were messed up.
-
-
-Recommendation:
-- Create a zip of the Types/Operators/ folder as a backup
-- Find the last backup in backups/  or .t3/backup and unzip. Move the contents of its /Operators folder to the original. Backups are saved every 3mins.

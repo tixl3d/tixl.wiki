@@ -13,7 +13,6 @@ User Guide:
 - [Keyboard Shortcuts](Keyboard-Shortcuts#hotkeys)
 
 ### Operator Glossary
-- [What are operators?](what-are-operators)
 - [List of operators](lib)
 
 documentation w.i.p:

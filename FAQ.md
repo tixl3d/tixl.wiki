@@ -60,18 +60,9 @@ See [export executables](export-executables)
 This feature is on our roadmap https://github.com/still-scene/t3/issues/16
 
 ## Tooll won't doesn't start
-We're sad to hear there. But not all is lost: By default Tooll saves backups every 3 minutes. 
-(You can change the interval in the Settings window). 
+We're sad to hear that. But not all is lost. Tooll automatically saves backups every 3 minutes.
+[Read more about backups]()
 
-### How to restore a backup
-
-All backups are saved in the folder `.t3/backup`. Each of these Backups is a complete copy of all your Operators and Settings packed as a Zip archive. To restore it...
-
-1. Close Tooll
-2. Find the a latest backup file
-3. Extract the folder
-4. Copy the contents of the folder `Operator/Types/` to your copy of Tooll (e.g. `<LocalToolDirector>/Operator/Types/`)
-5. Restart Tooll.
 
 ### Fixing startup problems
 

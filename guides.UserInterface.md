@@ -1,4 +1,4 @@
-# A guide to Tooll3's User Interface
+# Tooll3's User Interface
 This documentation is Work-in-progress. Tooll's user interface is under development. Many of its core features are refined by now. But we constantly improve details or add new features.
 
 ## Main Window
@@ -15,10 +15,6 @@ Tooll's _Main_ window shows all the relevant features for editing and animating 
 Each output window can be assigned to the output of an Operator, be default this is the current selection. But you can use the 📌 pin icon in the top left corner to permanently assign an operator regardless of the current selection. You can click on the name of the assigned op to focus it in the graph window.
 
 <img src="https://user-images.githubusercontent.com/56783893/176630399-15699bb3-0cf3-43cd-b96e-1a3c83e6d834.gif" width ="50%">
-
-
-
-
 
 
 

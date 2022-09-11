@@ -9,7 +9,7 @@
 - [How Tool Works](HowToollWorks)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 - [Video tutorials](VideoTutorials)
-- 
+
 - [Exporting to Executable](ExportingExecutables)
 
 - [List of Operators](lib) (WIP)

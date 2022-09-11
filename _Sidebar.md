@@ -13,7 +13,7 @@
 - [Adding new fonts](AddingFonts)
 
 ### Updates
-- [Namespace folders](updates.NamespaceFolders)
+- [Namespace folders](update.NamespaceFolders)
 
 ### Development
 - [Contributing](Contributing)

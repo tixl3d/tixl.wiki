@@ -3,7 +3,7 @@
 Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](../ContributingToTheWiki.md)).
 
 ### User Guide
-- [FAQ](../FAQ)
+- [FAQ](FAQ)
   
 - [Installation](../Installation)
 - [User Inteface](../T3UserInterface)

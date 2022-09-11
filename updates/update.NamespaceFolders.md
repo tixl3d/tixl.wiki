@@ -40,9 +40,10 @@ Operator/
 ## Why did we do this?
 
 1. It will allow users to find and separate their content.
-2. It will open the path for automatic upgrading between versions.
+2. We can have operators with the same Title in different namespaces (e.g. `lib.math.int.Add` and `lib.math.float.Add`).
 3. Advanced users can use git-submodules to separate their content from the main repository without forking.
-4. It smooths the path towards packages.
+4. It will open the path for automatic upgrading between versions.
+5. It smooths the path towards packages.
 
 ## What does it mean for you?
 

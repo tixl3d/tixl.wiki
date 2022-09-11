@@ -1,17 +1,14 @@
 ## [Tooll3](Home)
 
 ### User Guide
-- [FAQ](FAQ)
-  
+- [FAQ](FAQ)  
 - [Installation](Installation)
 - [User Inteface](T3UserInterface)
 - [Basic Concepts](T3Concepts)
 - [How Tool Works](HowToollWorks)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 - [Video tutorials](VideoTutorials)
-
 - [Exporting to Executable](ExportingExecutables)
-
 - [List of Operators](lib) (WIP)
 - [Adding new fonts](AddingFonts)
 
@@ -24,5 +21,3 @@
 - [StandAloneBuilds](StandAloneBuilds)
 - [UsingRenderDocs](UsingRenderDoc)
 - [WorkingWithGit](WorkingWithGit)
-
-

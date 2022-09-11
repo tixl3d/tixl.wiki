@@ -16,8 +16,6 @@ Each output window can be assigned to the output of an Operator, be default this
 
 <img src="https://user-images.githubusercontent.com/56783893/176630399-15699bb3-0cf3-43cd-b96e-1a3c83e6d834.gif" width ="50%">
 
-
-
 Depending on the type of this op, the window behaves differently:
 
 For images and textures (the pink operators) it works like an image viewer. You can pan with right mouse button and zoom with the mouse wheel. Pressing the Fit button will change to zoom to contain the image. Pressing 1:1 will adjust the zoom to match pixels. Sadly it’s currently not possible to disable the bilinear texture filtering.
@@ -55,14 +53,11 @@ You can use the Camera drop down menu to toggle between different camera modes:
 
 
 
-
-
-
 You can have multiple output windows and there are a number of predefined Layouts with such a setup.
 
 ### Variations Window
 
-### Graph above output mode
+### "Graph above output" mode
 You can set the output of an Image operator as the background of the graph window:
 
 <img src="https://user-images.githubusercontent.com/1732545/175720735-b2cfb868-3351-4f06-b777-22dc4465c6b1.gif" width ="50%">
@@ -74,70 +69,6 @@ You can set the output of an Image operator as the background of the graph windo
 <img src= "https://user-images.githubusercontent.com/56783893/176632134-6e3dd370-8232-403a-974a-0d17b54e54e1.png" width = "20%">
 
 
-
-
-
-
-
-
-
-
-
-## Working with Operators
-Operators are the central building blocks of everything within Tooll. Sometimes we call them "Nodes" or "Op". They can be nested (I.e. they can container other Operators), they can create code and -- of course -- they can be reused.
-
-In theory we also distinguish between Operator _Symbols_ and _Instances_:
-
-The _Symbol_ defines when an operator. This includes...
-- all its children
-- connections between children
-- and parameters of these children are stored in the symbol
-- keyframe animations
-
-If you change any of those all its instances are immediately updated.
-- _Instances_ of Symbols (I.e. children within a symbol) are defined by other symbols. The parameters of _Instances_ define how Symbols are used. The [technical details] are more complex but not necessary to understand.
-
-Even if a Symbol does not contain obvious code, it needs to be a valid C# class. This will allow tooll to render things faster. For that reason Symbol-Names must not contain spaces or other special characters. `MyOperator` is valid, ~~`My Operator`~~ is not.
-
-You will find the definition of all Symbols in the folder `Types/Operators/`. Notice how each definition contains of 3 files:
-- `.cs` - includes the c# code
-- `.t3` - is definition of all children, connections and animations
-- `.t3ui` - contains information that makes a symbol human readable but is not required when [exporting a project as executable](export).
-
-### GUIDs
-- You might have notices that Tooll works a lot with numbers like these `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so called random unique identifiers. Tooll uses these identifies extensively for referencing between objects. This allows us to rename symbols or its parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
-
-### Namespaces
-Each Symbol needs to have a namespace like `lib.math.float` or `user.pixtur.experiments`.
-
-Keep in mind that your namespace will look something like this: `user.(your name).(create folder name)`.
-Tooll will automatically create the folders.
-The folder `user.` is required. It is recommended to use lowercase and no spaces.
-
-<img src= "https://user-images.githubusercontent.com/56783893/176657103-56ba1b2b-d7ce-4663-ad6a-587e57159c46.png" width="50%">
-
-The name and description of your Symbol can be whatever you want.
-
-The namespaces is used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser.
-
-<img src= "https://user-images.githubusercontent.com/56783893/176657583-df678f2d-3ca7-419d-b3a4-8abb3812a7d8.png" width="30%">
-
-In the long term we want to use these namespaces to better separate projects and dependencies. For now, it's just a string.
-
-
-If you want to [export as an executable](https://github.com/still-scene/t3/wiki/export-executables), then you first have to create a Symbol as well.
-
-
-
-
-We recommend following this guideline
-- `lib.*` - core operators that can and should be reused by other projects.
-- `examples.` - tested examples that show how to use operators. Tooll automatically uses the Symbol-name to link Operators to examples. Thus [Blob] will automatically show a link to [BlobExample] that you can study.
-
-<img src="https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif" width="25%">
-
-### Descriptions
-We highly recommend to add short descriptions to all Operator-Symbols. If available this inline documentation will display where ever possible and also improve searching for Operators by synonyms.
 
 
 ## Secondary Output Window

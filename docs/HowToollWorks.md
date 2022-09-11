@@ -27,7 +27,7 @@ With this concept we have some awesome possibilities:
 If you ever need to define an output that gets automatically invalidated (maybe because it’s getting its input from a sensor) you can override its update settings by right clicking on the output.
 
 
-## Understanding how Resolution are working
+## Understanding how Resolution is working
 In the last chapter we discussed how Tooll updates animated inputs or inputs driven by time.
 
 Let’s quickly describe how Tooll deals with resolution. We are looking for a flexible solution that can seamlessly switch between different resolutions like 1080p and 4K, but also supports different aspect ratios like 16:9 or 4:3 without stretching pixels or fonts, and finally can apply image effects to loaded images of arbitrary size and aspect ratio.

@@ -1,8 +1,16 @@
 This sections is WIP. 
 
 
-# Operators
-Everything you build in Tooll is stored in _Operators_. These are containers that contain...
+# Working with Operators
+_Operators_ are the central building blocks of everything within Tooll. 
+
+Depending on the context we sometimes call _Operators_...
+- "Symbols" - if we're referring to the thing they're describing
+- "Instances" - if we're talking about the children within an Operator.
+
+Withing the visual programming community terms like "ops", "nodes" or "patches" are also used, which would be synonyms for "Operator". 
+
+The _Symbol_ defines an operator. This includes...
 
 - instances of other Operators and their changed parameters
 - connections between these Operator instances
@@ -11,11 +19,11 @@ Everything you build in Tooll is stored in _Operators_. These are containers tha
 - animations
 - and many other things.
 
-Depending on the context we sometimes call Operators...
-- "Symbols" - if we're referring to the thing they're describing
-- "Instances" - if we're talking about the children within an Operator.
+_Operators_ can be nested (I.e. they can container other Operators), they can create code and -- of course -- they can be reused.
 
-Withing the visual programming community terms like "ops", "nodes" or "patches" are also used, which would be synonyms for "Operator". 
+If you change any of those all its instances are immediately updated.
+- _Instances_ of Symbols (I.e. children within a symbol) are defined by other symbols. The parameters of _Instances_ define how Symbols are used. The [technical details] are more complex but not necessary to understand.
+
 
 ## Operator Names
 
@@ -27,6 +35,14 @@ The names of Operators are special, because internally they're full featured C# 
 - `My/Demo`, `My Demö` -  🚫 special characters are not allowed
 - `1stProject` -  🚫 must not start with a number
 
+
+
+You will find the definition of all Symbols in the folder `Types/Operators/`. Notice how each definition contains of 3 files:
+- `.cs` - includes the c# code
+- `.t3` - is definition of all children, connections and animations
+- `.t3ui` - contains information that makes a symbol human readable but is not required when [exporting a project as executable](export).
+
+
 ## Namespaces
 
 Each operator has a _Namespace_. This attribute is important because it defines where the Operator will be stored withing the Tooll3 database. Please follow the following guidelines:
@@ -36,6 +52,33 @@ Each operator has a _Namespace_. This attribute is important because it defines 
 - levels must not contain spaces or special characters
 
 We recommend the following naming convention for your projects: `user.johnDoe.project1`. This will make it easy to find your projects and migrate them between Tooll-installations.
+
+<img src= "https://user-images.githubusercontent.com/56783893/176657103-56ba1b2b-d7ce-4663-ad6a-587e57159c46.png" width="50%">
+
+
+The namespaces is also used for grouping Symbols within the "Add menu" or improving the sorting of the Symbol browser.
+
+<img src= "https://user-images.githubusercontent.com/56783893/176657583-df678f2d-3ca7-419d-b3a4-8abb3812a7d8.png" width="30%">
+
+
+We recommend following this guideline
+- `lib.*` - core operators that can and should be reused by other projects.
+- `examples.` - tested examples that show how to use operators. Tooll automatically uses the Symbol-name to link Operators to examples. Thus [Blob] will automatically show a link to [BlobExample] that you can study.
+
+<img src="https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif" width="25%">
+
+### Descriptions
+We highly recommend to add short descriptions to all Operator-Symbols. If available this inline documentation will display where ever possible and also improve searching for Operators by synonyms.
+
+
+
+## GUIDs
+You might have notices that Tooll works a lot with numbers like these `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so called random unique identifiers. Tooll uses these identifies extensively for referencing between objects. This allows us to rename symbols or its parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+
+
+
+
+
 
 
 

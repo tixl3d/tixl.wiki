@@ -1,32 +1,28 @@
 ## [Tooll3](Home)
-Introduction
-- [Setup and Installation](installation)
-- [FAQ](faq)
-- [Contributing](contributing)
 
+### User Guide
+- [FAQ](FAQ)
+  
+- [Installation](Installation)
+- [User Inteface](T3UserInterface)
+- [Basic Concepts](T3Concepts)
+- [How Tool Works](HowToollWorks)
+- [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Video tutorials](VideoTutorials)
+- 
+- [Exporting to Executable](ExportingExecutables)
 
-User Guide:
-- [User Interface](user-interface)
-- [How it works](how-it-works)
-- [Export Executables](export-executables)
-- [Add fonts](add-fonts)
-- [Keyboard Shortcuts](Keyboard-Shortcuts#hotkeys)
+- [List of Operators](lib) (WIP)
+- [Adding new fonts](AddingFonts)
 
-### Operator Glossary
-- [List of operators](lib)
+### Updates
+- [Namespace folders](updates.NamespaceFolders)
 
-documentation w.i.p:
-- [3d](3d)
-- [animation](anim)
-- [audio](audio)
-- [color](color)
-- [data](data)
-- [dx11](dx11)
-- [executable](exec)
-- [image](img)
-- [io](io)
-- [math](math)
-- [particle](particle)
-- [point](point)
-- [string](string)
+### Development
+- [Contributing](Contributing)
+- [ContributingToTheWiki](ContributingToTheWiki)
+- [StandAloneBuilds](StandAloneBuilds)
+- [UsingRenderDocs](UsingRenderDoc)
+- [WorkingWithGit](WorkingWithGit)
+
 

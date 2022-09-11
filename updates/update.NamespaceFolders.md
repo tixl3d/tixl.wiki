@@ -1,4 +1,4 @@
-This is the breaking change. If you already created content with Tooll (no matter if with the Stand Alone Version v3.3 or with and IDE on the development branch), this is important.
+This is the breaking change. If you already created content with Tooll (no matter if with the Stand Alone Version v3.3 or with and IDE on the dev branch), this is important.
 
 ## What changed?
 
@@ -47,19 +47,33 @@ Operator/
 ## What does it mean for you?
 
 - If you're new to T3 and didn't create new Operators so far you can ignore this change.
-- If you already created new Operators you should...
-  - committed them to the dev-branch with a pull request
-  - make sure the new operators have [valid namespaces]
+- If you already created new Operators you should do one of the following...
+  - commit them to the dev-branch with a pull request
+  - or make sure the new operators have [valid namespaces]
+
+## Background
+
+This feature is massive refactoring touching many aspects of Tooll's core. When you're starting Tooll with this new feature and click on **File -> Save All** all Operators will automatically be moved according to their namespaces. This will fail if...
+
+- the source filename does not match the Symbol class name (e.g. `Int3FromInt.cs` vs `Int3FromInts`)
+- the namespace is empty or contain invalid characters.
+
+### What we tested so far...
+
+- Combining selections into new operators.
+- Renaming operators.
+- Live coding and hot reloading (modifying operators with an IDE while tooll is running).
+- Exporting executables.
 
 
+### Next steps
+
+- Currently this feature is only available in the `feat/namespace-folders` branch. Pixtur is using this branch for active development
+- After further testing he will push this feature onto the `dev` branch and it will have an immidiate impact on the next start.
 
 
+## Known issues
+- After creating a new Operator (e.g. by combining) you have to manually rebuild the solution in your IDE. Otherwise you might get the exception...
 
+> "Definition '{instanceTypeName}' is missing in Operator.dll".
 
-
-
-```
-
-
-
-Why 

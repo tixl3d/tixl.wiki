@@ -15,7 +15,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Adding new fonts](AddingFonts)
 
 ### Updates
-- [Namespace folders](updates.NamespaceFolders)
+- [Namespace folders](update.NamespaceFolders)
 
 ### Development
 - [Contributing](Contributing)

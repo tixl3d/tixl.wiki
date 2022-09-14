@@ -18,7 +18,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Namespace folders](update.NamespaceFolders)
 
 ### Discussions
-- [UserTests.DeadMou5]
+- [UserTests.DeadMou5](UserTests.DeadMous5)]
 
 ### Development
 - [Contributing](Contributing)

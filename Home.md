@@ -26,7 +26,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 
 
 ### Discussions
-- [UserTests.DeadMou5](UserTests.DeadMou5)
+- [UserTests.DeadMau5](UserTests.DeadMau5)
 
 ___ 
 

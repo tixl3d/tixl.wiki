@@ -6,7 +6,7 @@
 - [User Inteface](T3UserInterface)
 - [Basic Concepts](T3Concepts)
 - [How Tool Works](HowToollWorks)
-- [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Keyboard shortcuts](T3KeyboardShortcuts)
 - [Video tutorials](VideoTutorials)
 - [Exporting to Executable](ExportingExecutables)
 - [List of Operators](lib) (WIP)

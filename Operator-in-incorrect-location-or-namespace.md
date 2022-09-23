@@ -5,6 +5,7 @@ A list of operators which potentially need to be moved to some other location an
 * Cos -> math.float
 * Switch -> lib.exec (?)
 * PerlinNoise2 -> lib.math.vec2
-
+* lib/particle -> obsolete (?)
+* SvgToPoints -> ?
 
 

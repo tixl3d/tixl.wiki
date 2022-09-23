@@ -7,5 +7,6 @@ A list of operators which potentially need to be moved to some other location an
 * PerlinNoise2 -> lib.math.vec2
 * lib/particle -> obsolete (?)
 * SvgToPoints -> ?
+* Sum -> lib.math.float
 
 

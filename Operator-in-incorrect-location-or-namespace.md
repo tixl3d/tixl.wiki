@@ -8,5 +8,7 @@ A list of operators which potentially need to be moved to some other location an
 * lib/particle -> obsolete (?)
 * SvgToPoints -> ?
 * Sum -> lib.math.float
+* AddVec2 -> lib.math.vec2
+
 
 

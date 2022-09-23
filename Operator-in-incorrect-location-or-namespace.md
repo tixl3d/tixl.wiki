@@ -10,6 +10,10 @@ A list of operators which potentially need to be moved to some other location an
 * Sum -> lib.math.float
 * AddVec2 -> lib.math.vec2
 * Int2ToVector2 -> lib.math.vec2
-* 
+* SimulateBoidsExample -> ? (? because SimulateBoidsExample is public but _BoidDefinition is private)
+* DidTimeChange -> bool (btw, inconsistent wording, better would be HasTimeChanged like HasIntChanged)
+* HasIntChanged -> bool 
+* IsIntEven -> bool
+* Values2Texture -> lib.img ?
 
 

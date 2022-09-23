@@ -2,7 +2,8 @@ A list of operators which potentially need to be moved to some other location an
 
 * AdvancedFeeback -> ?
 * FluidFeeback -> ?
-* Cos -> math.float
+* Cos -> math.float, also the output type should be corrected imo
+* BoolToFloats -> lib.math.float, rename to Bool2FLoat for consistency?
 * Switch -> lib.exec (?)
 * Group -> ?
 * PerlinNoise2 -> lib.math.vec2

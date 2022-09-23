@@ -16,5 +16,8 @@ A list of operators which potentially need to be moved to some other location an
 * HasIntChanged -> bool 
 * IsIntEven -> bool
 * Values2Texture -> lib.img ?
+* All Cameras -> lib.3d.rendering
+* SetMaterial -> lib.3d.rendering
+* SetEnvironment -> lib.3d.rendering
 * EdgeRepeat -> ? (why in lib.img.fx.obsolete, it is used in playground [ImageEffects])
 

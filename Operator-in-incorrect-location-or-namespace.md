@@ -4,6 +4,7 @@ A list of operators which potentially need to be moved to some other location an
 * FluidFeeback -> ?
 * Cos -> math.float
 * Switch -> lib.exec (?)
+* PerlinNoise2 -> lib.math.vec2
 
 
 

@@ -4,6 +4,7 @@ A list of operators which potentially need to be moved to some other location an
 * FluidFeeback -> ?
 * Cos -> math.float
 * Switch -> lib.exec (?)
+* Group -> ?
 * PerlinNoise2 -> lib.math.vec2
 * lib/particle -> obsolete (?)
 * SvgToPoints -> ?
@@ -15,5 +16,5 @@ A list of operators which potentially need to be moved to some other location an
 * HasIntChanged -> bool 
 * IsIntEven -> bool
 * Values2Texture -> lib.img ?
-
+* EdgeRepeat -> ? (why in lib.img.fx.obsolete, it is used in playground [ImageEffects])
 

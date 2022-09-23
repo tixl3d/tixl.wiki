@@ -6,6 +6,7 @@ A list of operators which potentially need to be moved to some other location an
 * BoolToFloats -> lib.math.float, rename to Bool2FLoat for consistency?
 * Switch -> lib.exec (?)
 * Group -> ?
+* Loop -> lib.exec (?)
 * PerlinNoise2 -> lib.math.vec2
 * lib/particle -> obsolete (?)
 * SvgToPoints -> ?

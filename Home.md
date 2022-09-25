@@ -23,7 +23,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [StandAloneBuilds](StandAloneBuilds)
 - [UsingRenderDocs](UsingRenderDoc)
 - [WorkingWithGit](WorkingWithGit)
-
+- [CodingConventions](CodingConventions)
 
 ### Discussions
 - [UserTests.DeadMau5](UserTests.DeadMau5)

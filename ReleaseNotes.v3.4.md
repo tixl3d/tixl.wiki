@@ -17,10 +17,78 @@ We added "HowTo..." playgrounds for animation, operator types, points image effe
 ## User Interface improvements
 
 ### The user-interface can be scaled dynamically
-[v3.4-scale-ui.webm](https://user-images.githubusercontent.com/1732545/192638828-92440d9a-737f-4c84-b254-7b3b613d7e6e.webm)
+![r3 4-scale-ui](https://user-images.githubusercontent.com/1732545/192639068-9a49f794-5a99-40e0-82f3-6fd8af6a5ec7.gif)
+
+### Your personal workspace
+Tooll asks for your username and automatically sorts in new operator types there
+
+### Welcome
+The new HomeCanvas operator now welcomes users with short introduction and a list of interactive starter "HowTo's".
+
+### Improved color picker 
+The Color picker has a cleaner layout and now supports hex values
+
+### Improved value ladder
+
+### Better Gradients
+Gradient interpolation can now be set with a context menu and gradient presets can be stored in user settings.
+
+### Fast Screenshots
+You can now quickly take screenshots from the output window toolbar.
+
+### Minimap for graphs
+Enable the mini-map feature to keep the overview in large graphs
+
+### Scroll Canvas with keyboard
+You can scroll the graph canvas with keyboard shortcuts WASD
+
+### Give me examples!
+Operator descriptions in the parameter window are now searched by the quick create widget. This allows you to search for synomns like "LFO" for [AnimValue] or "filter" for [Damp]. It also lists related operator below the description so you can drag them right into your graph.
+
+### Even more...
+- Dragging the transform gizmo is more stable now.
+- Working with nested time clips has been improved significantly.
+- Nested annotations are now moved with their parents
 
 
-https://user-images.githubusercontent.com/1732545/192638952-d7c0a2c2-7be1-47eb-8c58-65cd5488fc3d.mp4
+## Performance
+- Many compute shader buffers are now only rebuilt when required.
+
+## Stability
+- As always we're committed to making Tooll more stable and user friendly. We fixed countless crashes, bugs, inconsistencies and documentation.
+
+
+## New Operators
+
+- lib.3d.mesh.**LoadGltf** - is a first basic implementation the we're going to expand in the next versions
+- lib.3d.mesh.**Ngon** - generate circular meshes.
+- lib.math.**Abs** - 
+- lib.points.generate.**PointsOnMesh** - a very powerful feature that uses CDF to evenly distribute points on arbitrary meshes. It also supports mesh selections.
+- lib.anim.**SequenceAnim** - is a very nice operator for procedural animations
+- lib.point.draw.**MeshAsSpheres** - draws points as PBR shaded spheres
+
+- lib.img.fx.**BubbleZoom** - 
+- lib.img.fx.**ColorGradeDepth** - is a new color grading tool that uses to depth buffer for advanced adjustment effects.
+- lib.point.gpu.**SetPointW** - allows to control point weights from an input curve.
+- lib.point.gpu.**OrientPoints** - can be used to make points rotate towards a point
+- lib.point.**SnapPointsToGrid** - moves points onto a virtual grid. The produces very interesting effect, esp. when partially applied and combined with [SelectPoints].
+- lib.exec.**Group** - combines the multiinput of [Execute] and with the transform parameters of [Transform]
+- lib.io.**VideoClip** - is plays video clips and allows basic non-linear editing
+- lib.io.**MidiClip** - is a first proof-of-concept for importing and using value channel clips to drive animations.
+- lib.img.fx.**Combine3Images** - is a flexible swiss army knife for image combination.
+- lib.mesh.**LoadObj** - now supports quad-meshes without texture coordinates and a scale factor.
+- lib.math.bool.**Trigger** - shows up as nice little button on your graph canvas. Nice for testing.
+- lib.math.float.**DetectPulse** - can be helpful to detect sudden movements in sensor values like Osc or Audio levels. That's perfect for detect beats or hits.
+- examples.howto.**HowToAnimate**
+- examples.howto.**HowToUseTooll**
+- examples.howto.**HowToUseOperators**
+- examples.howto.**HowToUseImageEffects**
+- examples.howto.**HowToDrawThings**
+- examples.howto.**HowToDrawPoint**
+
+## Contributions
+As the main contributor this release was everything I have hoped for! New now have 
+
 
 
 

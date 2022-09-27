@@ -17,6 +17,12 @@ We added "HowTo..." playgrounds for animation, operator types, points image effe
 ## User Interface improvements
 
 ### The user-interface can be scaled dynamically
+[v3.4-scale-ui.webm](https://user-images.githubusercontent.com/1732545/192638828-92440d9a-737f-4c84-b254-7b3b613d7e6e.webm)
+
+
+https://user-images.githubusercontent.com/1732545/192638952-d7c0a2c2-7be1-47eb-8c58-65cd5488fc3d.mp4
+
+
 
 
 

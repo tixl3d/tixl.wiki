@@ -57,6 +57,8 @@ Operator descriptions in the parameter window are now searched by the quick crea
 ## Stability
 - As always we're committed to making Tooll more stable and user friendly. We fixed countless crashes, bugs, inconsistencies and documentation.
 
+## Project documentation
+As more and more people are joining the project we're refining our documentation on the [wiki pages](https://github.com/still-scene/t3/wiki). Yes, there is a long way to go (we could definitely need some help on that front) but we're making progress. We're also working hard on sorting and prioritizing bugs and feature-requests into the [Roadmap](https://github.com/orgs/still-scene/projects/1/views/2). Check it out, if you are curious what we have planned for the next release. And don't hesitate to submit feature requests or join the discussion on [Discord](https://discord.gg/YmSyQdeH3S).
 
 ## New Operators
 

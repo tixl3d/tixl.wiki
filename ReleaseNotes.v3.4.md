@@ -66,7 +66,6 @@ Operator descriptions in the parameter window are now searched by the quick crea
 - lib.points.generate.**PointsOnMesh** - a very powerful feature that uses CDF to evenly distribute points on arbitrary meshes. It also supports mesh selections.
 - lib.anim.**SequenceAnim** - is a very nice operator for procedural animations
 - lib.point.draw.**MeshAsSpheres** - draws points as PBR shaded spheres
-
 - lib.img.fx.**BubbleZoom** - 
 - lib.img.fx.**ColorGradeDepth** - is a new color grading tool that uses to depth buffer for advanced adjustment effects.
 - lib.point.gpu.**SetPointW** - allows to control point weights from an input curve.
@@ -87,10 +86,9 @@ Operator descriptions in the parameter window are now searched by the quick crea
 - examples.howto.**HowToDrawPoint**
 
 ## Contributions
-As the main contributor this release was everything I have hoped for! New now have 
 
+As the main contributor this release was everything I have hoped for! We now had 35 pull requests from 10 contributors with more and more sophisticated features like Video Playback, Video rendering, Midi file import, mesh generation, OSC performance, documentations and of course many many bug fixes.
 
-
-
+Here are just and few: dddd, mrvux, psi, sphynxcolt, 1x, nodeus, hollyhook, r8bhavneet, Thomas Henzle, Sense, Alkama, Gaspode, and... wait for it... deadmau5.
 
 

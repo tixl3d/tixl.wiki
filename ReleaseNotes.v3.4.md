@@ -62,21 +62,21 @@ As more and more people are joining the project we're refining our documentation
 
 ## New Operators
 
+Here are some noteworthy new building blocks:
 - lib.3d.mesh.**LoadGltf** - is a first basic implementation the we're going to expand in the next versions
 - lib.3d.mesh.**Ngon** - generate circular meshes.
-- lib.math.**Abs** - 
-- lib.points.generate.**PointsOnMesh** - a very powerful feature that uses CDF to evenly distribute points on arbitrary meshes. It also supports mesh selections.
+- lib.points.**PointsOnMesh** - a very powerful feature that uses CDF to evenly distribute points on arbitrary meshes. It also supports mesh selections.
+- lib.point.**SetPointW** - allows to control point weights from an input curve.
+- lib.point.**OrientPoints** - can be used to make points rotate towards a point
+- lib.point.**SnapPointsToGrid** - moves points onto a virtual grid. The produces very interesting effect, esp. when partially applied and combined with [SelectPoints].
+- lib.point.**MeshAsSpheres** - draws points as PBR shaded spheres
 - lib.anim.**SequenceAnim** - is a very nice operator for procedural animations
-- lib.point.draw.**MeshAsSpheres** - draws points as PBR shaded spheres
+- lib.img.fx.**Combine3Images** - is a flexible swiss army knife for image combination.
 - lib.img.fx.**BubbleZoom** - 
 - lib.img.fx.**ColorGradeDepth** - is a new color grading tool that uses to depth buffer for advanced adjustment effects.
-- lib.point.gpu.**SetPointW** - allows to control point weights from an input curve.
-- lib.point.gpu.**OrientPoints** - can be used to make points rotate towards a point
-- lib.point.**SnapPointsToGrid** - moves points onto a virtual grid. The produces very interesting effect, esp. when partially applied and combined with [SelectPoints].
 - lib.exec.**Group** - combines the multiinput of [Execute] and with the transform parameters of [Transform]
 - lib.io.**VideoClip** - is plays video clips and allows basic non-linear editing
 - lib.io.**MidiClip** - is a first proof-of-concept for importing and using value channel clips to drive animations.
-- lib.img.fx.**Combine3Images** - is a flexible swiss army knife for image combination.
 - lib.mesh.**LoadObj** - now supports quad-meshes without texture coordinates and a scale factor.
 - lib.math.bool.**Trigger** - shows up as nice little button on your graph canvas. Nice for testing.
 - lib.math.float.**DetectPulse** - can be helpful to detect sudden movements in sensor values like Osc or Audio levels. That's perfect for detect beats or hits.

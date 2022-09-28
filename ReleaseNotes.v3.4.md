@@ -44,7 +44,7 @@ Enable the new mini-map feature to keep the overview in large graphs, you'll nev
 You can now navigate the graph canvas with keyboard shortcuts WASD.
 
 ### Give me examples!
-Operator descriptions in the parameter window are now searched by the quick create widget (TAB key). This allows you to search for synomns like "LFO" for [AnimValue] or "filter" for [Damp]. It also lists related operators below the description so you can drag them right into your graph.
+Operator descriptions in the parameter window are now searched by the quick create widget (TAB key). This allows you to search for synonyms like "LFO" for [AnimValue] or "filter" for [Damp]. It also lists related operators below the description so you can drag them right into your graph.
 
 ### Even more...
 - Dragging the transform gizmo is more stable now.

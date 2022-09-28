@@ -6,7 +6,10 @@ Despite the summer holidays we pushed the project forward, focusing on stability
 
 ### Operator/Types/ folders is structured by namespaces
 
-This makes it much easier to migrate between versions. From now on you can copy "your namespace" to the new Tooll release to transfer all your projects. This is also the basis for automatic migration features planned for with v3.5.
+This makes it much easier to migrate between versions. From now on you can copy "your namespace" to the new Tooll release to transfer all your projects. This is also the basis for automatic migration features planned for with v3.5. 
+
+### Copying Older projects to new T3 version 
+You may copy your old files from Operators\Types\user\yournamespace to the same directory in the new version of Tooll3 once your namespace is created there..  
 
 ### Render Sequence and Video
 We can finally render content, Video and Still images with arbitrary frame rates and higher resolutions!.

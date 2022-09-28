@@ -9,10 +9,10 @@ Despite the summer holidays we pushed the project forward, focusing on stability
 This makes it much easier to migrate between versions. From now on you can copy "your namespace" to the new Tooll release to transfer all your projects. This is also the basis for automatic migration features planned for with v3.5.
 
 ### Render Sequence and Video
-We can finally render content with arbitrary frame rates and higher resolutions!.
+We can finally render content, Video and Still images with arbitrary frame rates and higher resolutions!.
 
 ### We're busy working on the documentation
-We added "HowTo..." playgrounds for animation, operator types, points image effects an many more. This makes it much easier to pick up the basics.
+We've added "HowTo..." playgrounds for animation, operator types, points image effects an many more. This makes it much easier to pick up the basics.
 
 ## User Interface improvements
 
@@ -23,13 +23,13 @@ We added "HowTo..." playgrounds for animation, operator types, points image effe
 Tooll now asks for your username at startup and automatically sorts it in new operator types,  Add -> User -> yournamespace is where you will find all your Types created in Tooll, they will also of course show up when you press TAB and begin entering the name of your custom made operators. 
 
 ### Welcome
-The new HomeCanvas operator now welcomes users with a short introduction and a list of interactive starter "HowTo's".
+The new HomeCanvas operator welcomes users with a short introduction and a list of interactive starter "HowTo's".
 
 ### Improved color picker 
 The Color picker now has a cleaner layout and supports hex values.
 
 ### Improved value ladder
-Users can now use a value ladder, to manipulate parameters in the parameter window anywhere they find them in tooll.
+Users can now use a value ladder, to quickly manipulate parameters in the parameter window anywhere they find them in Tooll.
 
 ### Better Gradients
 Gradient interpolation can now be set with a context menu and gradient presets can be stored in user settings.
@@ -38,7 +38,7 @@ Gradient interpolation can now be set with a context menu and gradient presets c
 You can now quickly take screenshots from the output window toolbar.
 
 ### Minimap for graphs
-Enable the mini-map feature to keep the overview in large graphs, you'll never lose your operators on the graph again!.
+Enable the new mini-map feature to keep the overview in large graphs, you'll never lose your operators on the graph again!.
 
 ### Scroll Canvas with keyboard
 You can now navigate the graph canvas with keyboard shortcuts WASD.
@@ -56,10 +56,10 @@ Operator descriptions in the parameter window are now searched by the quick crea
 - Many compute shader buffers are now only rebuilt when required.
 
 ## Stability
-- As always we're committed to making Tooll more stable and user friendly. We fixed countless crashes, bugs, inconsistencies and documentation.
+- As always we're committed to making Tooll more stable and user friendly. We've fixed countless crashes, bugs, inconsistencies and documentation.
 
 ## Project documentation
-As more and more people are joining the project we're refining our documentation on the [wiki pages](https://github.com/still-scene/t3/wiki). Yes, there is a long way to go (we could definitely use some help on that front) but we're making progress. We're also working hard on sorting and prioritizing bugs and feature-requests into the [Roadmap](https://github.com/orgs/still-scene/projects/1/views/2). Check it out, if you are curious what we have planned for the next release. And don't hesitate to submit feature requests or join the discussion on [Discord](https://discord.gg/YmSyQdeH3S).
+As more and more people are joining the project we're refining our documentation on the [wiki pages](https://github.com/still-scene/t3/wiki). Yes, there is a long way to go (we could definitely use some help on that front) but we're making progress. We're also working hard on sorting and prioritizing bugs and feature-requests into the [Roadmap](https://github.com/orgs/still-scene/projects/1/views/2). Check it out, if you are curious about what we have planned for the next release. And don't hesitate to submit feature requests or join the discussion on [Discord](https://discord.gg/YmSyQdeH3S).
 
 ## New Operators
 
@@ -94,5 +94,5 @@ As the main contributor this release was everything I have hoped for! We now had
 
 Here are just and few: dddd, mrvux, noice, sphynxcolt, 1x, imdom, nodeus, hollyhook, r8bhavneet, Thomas Henzle, Alkama, and... wait for it... deadmau5.
 
-We also want to thank the active, lovely community on discord with people like: Sense, Gaspode, rawr!, SonikBuster, dBiz, veiss, raztaman. It incredible to be part of this crowd.
+We also want to thank the active, lovely community on discord with people like: Sense, Gaspode, rawr!, SonikBuster, dBiz, veiss, raztaman. It's incredible to be part of this crowd.
 

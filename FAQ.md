@@ -21,7 +21,10 @@ If you have a background in .net and Vulkan helping us on that front might be th
 
 ## Is there a stand-alone version
 New Standalone Version available with significant updates and quality of life improvements.. the T3 journey continues!
+
 Get the latest Standalone version here -> https://github.com/still-scene/t3/releases/tag/v3.4.0
+Detailed information about the latest version https://github.com/still-scene/t3/releases/tag/v3.4.0
+
 
 Ar the moment, you still require:
 

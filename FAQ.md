@@ -24,8 +24,6 @@ New Standalone Version available with significant updates and quality of life im
 
 Get the latest Standalone version here -> https://github.com/still-scene/t3/releases/tag/v3.4.0
 
-More detailed information about the latest version https://github.com/still-scene/t3/releases/tag/v3.4.0
-
 
 Ar the moment, you still require:
 

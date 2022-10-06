@@ -91,6 +91,13 @@ Here are some noteworthy new building blocks:
 - examples.howto.**HowToDrawThings**
 - examples.howto.**HowToDrawPoint**
 
+
+## Notes on using the Standalone version .. 
+- Please ensure you have the correct dependancies installed.. 
+- Use "StartT3.exe" to run Tooll3.
+![image](https://user-images.githubusercontent.com/1504019/194387391-07731137-cddd-455d-abbd-9ad3b13aaddf.png)
+
+
 ## Contributions
 
 As the main contributor this release was everything I have hoped for! We now had 35 pull requests from 10 contributors with more and more sophisticated features like Video Playback, Video rendering, Midi file import, mesh generation, OSC performance, documentations and of course many many bug fixes.

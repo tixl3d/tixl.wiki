@@ -97,7 +97,9 @@ Here are some noteworthy new building blocks:
 These are as follows.. 
 
 [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
+
 [.net 4.7.1](http://go.microsoft.com/fwlink/?linkid=852092)
+
 [.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
 
 - Use "StartT3.exe" to run Tooll3.

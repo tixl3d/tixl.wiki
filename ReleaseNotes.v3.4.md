@@ -94,6 +94,12 @@ Here are some noteworthy new building blocks:
 
 ## Notes on using the Standalone version .. 
 - Please ensure you have the correct dependancies installed.. 
+These are as follows.. 
+
+[Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
+[.net 4.7.1](http://go.microsoft.com/fwlink/?linkid=852092)
+[.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
+
 - Use "StartT3.exe" to run Tooll3.
 ![image](https://user-images.githubusercontent.com/1504019/194387391-07731137-cddd-455d-abbd-9ad3b13aaddf.png)
 

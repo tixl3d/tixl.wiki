@@ -4,15 +4,18 @@
     1. Install [Node](https://nodejs.org/en/download/) and the “necessary tools” coming with its installer (this might take several minutes)
     2. Install https://soimy.github.io/msdf-bmfont-xml/
 
-    npm install msdf-bmfont-xml -g
+```
+npm install msdf-bmfont-xml -g
+```
 
 2. Open terminal and change into directory
-
-    mkdir fontConversion
-    cd fontConversion
+```
+mkdir fontConversion
+cd fontConversion
+```
 
 3. Download character set (Using the 212 characters of the extended ascii character table might be excessive):
-https://www.dropbox.com/s/paunc0qyo8alys7/eascii%20%281%29.txt?dl=0
+https://www.dropbox.com/s/paunc0qyo8alys7/eascii%20%281%29.txt?dl=1
 
 4. Download fonts (e.g. from fonts.google.com)
 Example conversion lines:

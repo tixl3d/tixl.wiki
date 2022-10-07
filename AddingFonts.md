@@ -30,9 +30,8 @@ msdf-bmfont --reuse -i eascii.txt -m 512,512 -s 43 -r 10 -p 1 -t msdf -o Roboto-
 
 - Optimize size and radius parameters to nicely fill a single atlas file
 - Copy the `.fnt` and `.png` to `T3/Resources/fonts/` folder
-- Select `.fnt` file for [RenderText] operator
+- Select `.fnt` file for [Text] operator
 
-5. Copy the `.png` and `.fnt` into your `Resources/`-folder and Load the .fnt file in Tooll.
 
 ---
 

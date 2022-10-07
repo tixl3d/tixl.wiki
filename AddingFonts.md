@@ -16,6 +16,10 @@ cd fontConversion
 
 3. Download character set (Using the 212 characters of the extended ascii character table might be excessive):
 https://www.dropbox.com/s/paunc0qyo8alys7/eascii%20%281%29.txt?dl=1
+  - Alternatively you can copy and paste the following line into a file called `eascii.txt` (Don't forget to include the leading space):
+```
+ !"#$%&()*,-./0123456789:;<>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~€‚ƒ„…ˆŠ‹ŒŽ‘’“”•–—˜™š›œžŸ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ
+```
 
 4. Download fonts (e.g. from fonts.google.com)
 Example conversion lines:

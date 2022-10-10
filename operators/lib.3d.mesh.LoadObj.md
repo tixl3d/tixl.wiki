@@ -3,11 +3,7 @@ in [lib.3d.mesh](lib)
 
 ___
 
-Generates Vertex and Index buffers from obj file.
-
-If exporting OBJs from Blender, these are settings that are reported to be working: 
-
-![image](https://user-images.githubusercontent.com/9899825/180066828-e424d600-2ebe-4ac0-9767-a4b2736ac5e5.png)
+Generates Vertex and Index buffers from obj file
 
 ___
 
@@ -20,8 +16,9 @@ ___
 |----|---|---|
 |__Path__|System.String||
 |__UseGPUCaching__|System.Boolean||
-|__SortVertices__|System.Int32||
 |__ClearGPUCache__|System.Boolean||
+|__SortVertices__|System.Int32||
+|__ScaleFactor__|System.Single||
 
 ___
 

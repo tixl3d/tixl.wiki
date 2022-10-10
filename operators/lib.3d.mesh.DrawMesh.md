@@ -3,7 +3,11 @@ in [lib.3d.mesh](lib)
 
 ___
 
-description missing
+Uses PBR rendering to draw a mesh using the current settings for material, fog, point lights, transform and camera. For convenience Tooll adds a default reflection and two point lights attached to the camera to a RenderTarget. You can override these by adding [SetEnvironment] and [SetMaterial] operators further up (further right) in your graph.
+
+You can adjust various parameters to achieve wireframe or both sided rendering.
+
+Also take a look at [DrawMeshAtPoints], [DrawMeshUnlit], [DrawMeshHashed] and the [HowToDrawThings] playground.
 
 ___
 
@@ -20,6 +24,8 @@ ___
 |__Culling__|SharpDX.Direct3D11.CullMode||
 |__EnableZTest__|System.Boolean||
 |__EnableZWrite__|System.Boolean||
+|__AlphaCutOff__|System.Single||
+|__FillMode__|System.Int32||
 
 ___
 

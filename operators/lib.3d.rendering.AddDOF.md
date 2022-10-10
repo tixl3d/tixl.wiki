@@ -12,6 +12,7 @@ ___
 |----|---|
 |__Output__|T3.Core.Command|
 |__TextureOut__|SharpDX.Direct3D11.Texture2D|
+|__Depth__|SharpDX.Direct3D11.Texture2D|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
@@ -20,6 +21,7 @@ ___
 |__FocusDistance__|System.Single||
 |__BackgroundColor__|System.Numerics.Vector4||
 |__MaxSamples__|System.Int32||
+|__NearFarRange__|System.Numerics.Vector2||
 
 ___
 

@@ -3,7 +3,7 @@ in [lib.3d.mesh](lib)
 
 ___
 
-description missing
+Displaces a Mesh with a perlin noise.
 
 ___
 

@@ -17,7 +17,7 @@ ___
 |__CullMode__|SharpDX.Direct3D11.CullMode||
 |__DepthBias__|System.Int32||
 |__DepthBiasClamp__|System.Single||
-|__FillMode__|SharpDX.Direct3D11.FillMode||
+|__FillMode__|System.Int32||
 |__AntialiasedLineEnabled__|System.Boolean||
 |__DepthClipEnabled__|System.Boolean||
 |__FrontCounterClockwise__|System.Boolean||

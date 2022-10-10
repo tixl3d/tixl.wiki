@@ -3,7 +3,10 @@ in [lib.3d](lib)
 
 ___
 
-description missing
+Moves, Scales and Rotates the sub graph. 
+Transform ops can be chained to add local pivots.
+
+Also see [HowToDraw3d] playground.
 
 ___
 
@@ -19,6 +22,7 @@ ___
 |__Rotation__|System.Numerics.Vector3||
 |__Scale__|System.Numerics.Vector3||
 |__UniformScale__|System.Single||
+|__Pivot__|System.Numerics.Vector3||
 
 ___
 

@@ -11,7 +11,12 @@ ___
 |Name|Type|
 |----|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
-|__ShaderResourceView__|SharpDX.Direct3D11.ShaderResourceView|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Path__|System.String||
+|__Volume__|System.Single||
+|__ResyncThreshold__|System.Single||
 
 ___
 

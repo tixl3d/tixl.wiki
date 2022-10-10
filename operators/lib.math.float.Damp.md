@@ -3,7 +3,7 @@ in [lib.math.float](lib)
 
 ___
 
-Damps an incoming value with the following methods:
+Damps (I.e. smooths or filters) an incoming value with the following methods:
 
 Linear interpolation: 
 Damping 0 -> instant  ... 1 -> value frozen / Target will never be reached

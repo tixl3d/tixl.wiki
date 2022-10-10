@@ -11,6 +11,7 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|SharpDX.Vector4[]|
+|__ResultInverted__|SharpDX.Vector4[]|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

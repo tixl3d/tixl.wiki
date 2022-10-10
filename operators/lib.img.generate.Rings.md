@@ -34,6 +34,7 @@ ___
 |__Distort__|System.Single||
 |__Constrast__|System.Single||
 |__Resolution__|SharpDX.Size2||
+|__Seed__|System.Int32||
 
 ___
 

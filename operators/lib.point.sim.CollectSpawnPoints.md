@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__BufferSize__|System.Int32||
 |__CollectPoints__|System.Boolean||
 |__Mode__|System.Int32||

@@ -3,7 +3,16 @@ in [lib.3d.rendering](lib)
 
 ___
 
-Intializes a buffer for the primary prb colors values
+Sets the phyical base rendering (PBR) material for the current RenderTarget which is then used by [DrawMesh] and other PBR rendering operators. Each of the material properties can be controlled by a color or by connecting a texture input.
+
+Please note that color parameter is multiplied to the texture: so to for an emissive texture to be visible, you have to first set the Emissive Color to one.
+
+The base (albedo) color can also be adjusted by the Draw operators.
+
+For the roughness rendering the draw operators need an IBL texture set by [SetEnviroment] . We uses a default IBL map as a default.
+
+
+Also see: [HowToDrawThings]
 
 ___
 

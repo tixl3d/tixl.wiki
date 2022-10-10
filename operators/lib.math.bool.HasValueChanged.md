@@ -10,14 +10,17 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__HasIncreased__|System.Boolean|
+|__HasChanged__|System.Boolean|
 |__Delta__|System.Single|
+|__DeltaOnHit__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Value__|System.Single||
 |__Threshold__|System.Single||
 |__Mode__|System.Int32||
+|__MinTimeBetweenHits__|System.Single||
+|__PreventContinuedChanges__|System.Boolean||
 
 ___
 

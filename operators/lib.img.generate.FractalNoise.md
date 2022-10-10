@@ -22,7 +22,7 @@ ___
 |__Offset__|System.Numerics.Vector2||
 |__Stretch__|System.Numerics.Vector2||
 |__Scale__|System.Single||
-|__Evolution__|System.Single||
+|__Phase__|System.Single||
 |__Bias__|System.Single||
 |__Resolution__|SharpDX.Size2||
 |__WarpOffset__|System.Numerics.Vector3||

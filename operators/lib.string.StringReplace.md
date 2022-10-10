@@ -3,9 +3,7 @@ in [lib.string](lib)
 
 ___
 
-Replaces a matching SearchPattern in OriginalString. 
-
-See [Regular Expression Language - Quick Reference](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference)
+description missing
 
 ___
 

@@ -14,14 +14,12 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D||
-|__ImageB__|SharpDX.Direct3D11.Texture2D||
+|__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
+|__ImageB__|SharpDX.Direct3D11.Texture2D|Required|
 |__ShadeColor__|System.Numerics.Vector4||
 |__Displacement__|System.Single||
 |__Shading__|System.Single||
 |__Center__|System.Numerics.Vector2||
-|__SampleRadius__|System.Single||
-|__DisplacementOffset__|System.Single||
 
 ___
 

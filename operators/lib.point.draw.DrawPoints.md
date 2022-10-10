@@ -3,7 +3,17 @@ in [lib.point.draw](lib)
 
 ___
 
-description missing
+Draws a point buffer with the set camera, transform and fog. The points are drawn as camera-facing billboards, ignoring the point orientation. The W attribute of the points is used for scaling. This can be controlled with the UseWForSize parameter.
+
+You can connect a texture to override the round shape.
+
+There are many Operators allowing you to create and manipulate point buffers in countless ways. Please have a look at the examples listed below.
+
+For additional effects you can experiment with different blend modes or disable depth testing. Note however that the points are drawn in the order they are defined in the buffer and not sorted by distance to camera. This can introduce unwanted artifacts with transparent blending.
+
+Although drawing points is fast, drawing very large points can lead to high fill rates and can drastically impact render performance.
+
+Also see: [HowToDrawThings], [HowToUsePoints]
 
 ___
 

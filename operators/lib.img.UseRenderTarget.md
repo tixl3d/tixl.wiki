@@ -10,8 +10,9 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D|
 |__Reference__|T3.Core.DataTypes.RenderTargetReference|
+|__Texture__|SharpDX.Direct3D11.Texture2D|
+|__DepthTexture__|SharpDX.Direct3D11.Texture2D|
 
 ___
 

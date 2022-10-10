@@ -20,6 +20,7 @@ ___
 |__GlowImpact__|System.Single||
 |__BlurAmount__|System.Single||
 |__Color__|System.Numerics.Vector4||
+|__OrgColor__|System.Numerics.Vector4||
 
 ___
 

@@ -5,8 +5,6 @@ ___
 
 Draws instances at Point-positions with the W-attribute driving properties like Color, Size and Offset; This can be especially useful in compbination with [CollectSpawnPoints].
 
-See https://www.youtube.com/watch?v=J2Rqx3szSus.
-
 ___
 
 ## Outputs

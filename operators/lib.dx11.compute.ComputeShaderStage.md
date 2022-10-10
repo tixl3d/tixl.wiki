@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ComputeShader__|SharpDX.Direct3D11.ComputeShader||
+|__ComputeShader__|SharpDX.Direct3D11.ComputeShader|Required|
 |__Dispatch__|SharpDX.Int3||
 |__ConstantBuffers__|SharpDX.Direct3D11.Buffer||
 |__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||

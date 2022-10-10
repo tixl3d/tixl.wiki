@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command||
+|__SubTree__|T3.Core.Command|Required|
 |__NewTime__|System.Single|Relevant|
 
 ___

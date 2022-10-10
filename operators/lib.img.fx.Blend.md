@@ -3,19 +3,7 @@ in [lib.img.fx](lib)
 
 ___
 
- BlendMode
-0 - Normal
-1 - Screen
-2 - Multiply
-3 - Overlay
-4 - Difference
-5 - Only ImageA.RGB
-
-AlphaBlendModes
-0 - normal
-1 - Use ImageA.a
-2 - Multiplay both
-3 - Alpha 1
+Blends two images.
 
 
 ___

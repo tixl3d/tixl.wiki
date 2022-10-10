@@ -3,10 +3,11 @@ in [lib.point.draw](lib)
 
 ___
 
-Renders incomming points are growing strokes. The 
-points' W attribute has the encode the U progress of 
-the the extend of the strokes. 
+Renders incomming points are growing strokes. The points' W attribute has the encode the U progress of the the extend of the strokes. 
 
+This operator requires a texture with a [LinearGradient] that is transparent that the ends.
+
+Another approach would be [SvgToPoints]->[PrepareSvgLineTransition]->[ListToBuffer]->[DrawLinesBuildup].
 
 
 ___
@@ -20,7 +21,7 @@ ___
 |----|---|---|
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
+|__LineWidth__|System.Single||
 |__ShrinkWithDistance__|System.Single||
 |__TransitionProgress__|System.Single||
 |__VisibleRange__|System.Single||

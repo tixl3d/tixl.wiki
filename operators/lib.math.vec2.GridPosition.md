@@ -21,7 +21,7 @@ ___
 |----|---|---|
 |__A__|System.Numerics.Vector2||
 |__RasterSize__|SharpDX.Size2||
-|__Index__|System.Int32||
+|__Index__|System.Int32|Required|
 
 ___
 

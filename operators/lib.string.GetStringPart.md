@@ -15,7 +15,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputText__|System.String||
+|__InputText__|System.String|Relevant|
 |__SplitInto__|System.Int32||
 |__FragmentStart__|System.Int32||
 |__FragmentCount__|System.Int32||

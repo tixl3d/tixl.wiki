@@ -1,0 +1,24 @@
+#  __SubdivideLinePoints__
+in [lib.point.generate](lib)
+
+___
+
+Inserts additional points between line points
+
+___
+
+## Outputs
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.BufferWithViews|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
+|__Count__|System.Int32||
+
+___
+
+Please help use to improve this documentation. Feel free to improve the description.
+
+⚠ Everything else is automatically generated and will be overwritten regularly.

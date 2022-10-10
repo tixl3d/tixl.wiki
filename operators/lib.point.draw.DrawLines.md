@@ -3,7 +3,17 @@ in [lib.point.draw](lib)
 
 ___
 
-description missing
+Draws the a point buffer as lines. The lines will be aligned to the camera, but their width will shrink with distance to the camera. You can override this with the ScaleWithDistance parameter. We use the point’s W attribute as a scale factor for the line width. If the W attribute of a point is NaN (Not a Number) that point is not being drawn and acts as a separator between the adjacent line segments. This allow a point buffer to contain multiple disconnected line segments.
+DrawLines ignores the orientation defined by the points. Consider using [DrawRibbons] if you need consistent orientation.
+
+Some caveats
+---------------
+Long line segments that intersect the camera plane (I.e. one point is in front of the camera and the other behind the camera) will not be rendered correctly. Please consider using [DrawRaypoints] for this.
+
+Performance considerations
+---------------
+Drawing lines is fast. Depending on your graphics card, you can draw millions of lines per frame. Performance will by impacted by the length of your lines rather than point count. This is directly related to your render target’s resolution and multi-sampling level (MSAA).
+
 
 ___
 

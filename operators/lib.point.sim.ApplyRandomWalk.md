@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews||
+|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__TriggerStep__|System.Boolean||
 |__StepWidth__|System.Single||
 |__TurnAngle__|System.Single||

@@ -106,12 +106,15 @@ These are as follows..
 
 - First make sure you build the T3 project in Visual Studio at least ONCE .. ensuring that the mode for build is set to RELEASE.
 
+
 ![image](https://user-images.githubusercontent.com/1504019/195338048-13a6763f-9b4c-44e7-9dd5-3c32ffeba9a5.png)
 
 ![image](https://user-images.githubusercontent.com/1504019/195338108-412bcfba-1e9e-4381-967a-849d028a1678.png)
 
 ![image](https://user-images.githubusercontent.com/1504019/195339667-15963cc6-158e-4a0b-85d4-f699d81f1c84.png)
+
 (you should see 5 suceeded) after building..
+
 
 - Be sure to edit the file t3\Operators\Operators.csproj to remove the highlighted lines in the image below ..
 
@@ -122,15 +125,16 @@ it should look like this ...
 ![image](https://user-images.githubusercontent.com/1504019/195337276-5386ff28-4316-4800-8526-34c36a309dfc.png)
 
 Then Run the file build-stand-alone.bat
+
 ![image](https://user-images.githubusercontent.com/1504019/195337398-835990c1-6245-46d2-b5dc-c75cb2ec8464.png)
 
 Make sure to press "A" to replace ALL when the prompt is shown in your console 
+
 ![image](https://user-images.githubusercontent.com/1504019/195339246-eb251a9e-9bcf-4191-aa2c-6a9d468cd60e.png)
 
-
 - Navigate to your T3 directory where there should now be a T3-Standalone folder
-![image](https://user-images.githubusercontent.com/1504019/195339363-a2407287-be76-4e74-8623-553a62d652e4.png)
 
+![image](https://user-images.githubusercontent.com/1504019/195339363-a2407287-be76-4e74-8623-553a62d652e4.png)
 
 - Use "StartT3.exe" to run Tooll3.
 

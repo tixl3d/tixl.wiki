@@ -113,7 +113,7 @@ These are as follows..
 
 ![image](https://user-images.githubusercontent.com/1504019/195339667-15963cc6-158e-4a0b-85d4-f699d81f1c84.png)
 
-(you should see 5 suceeded) after building..
+(you should see 5 succeeded) after building..
 
 
 - Be sure to edit the file t3\Operators\Operators.csproj to remove the highlighted lines in the image below ..

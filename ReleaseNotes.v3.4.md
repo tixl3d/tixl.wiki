@@ -105,11 +105,13 @@ These are as follows..
 - [.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
 
 - First make sure you build the T3 project in Visual Studio at least ONCE .. ensuring that the mode for build is set to RELEASE.
+
 ![image](https://user-images.githubusercontent.com/1504019/195338048-13a6763f-9b4c-44e7-9dd5-3c32ffeba9a5.png)
 
 ![image](https://user-images.githubusercontent.com/1504019/195338108-412bcfba-1e9e-4381-967a-849d028a1678.png)
-![image](https://user-images.githubusercontent.com/1504019/195338237-d6d1a122-b02b-4c3f-8d95-83a809c1fe1d.png)
 
+![image](https://user-images.githubusercontent.com/1504019/195339667-15963cc6-158e-4a0b-85d4-f699d81f1c84.png)
+(you should see 5 suceeded) after building..
 
 - Be sure to edit the file t3\Operators\Operators.csproj to remove the highlighted lines in the image below ..
 

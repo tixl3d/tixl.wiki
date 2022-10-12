@@ -92,7 +92,8 @@ Here are some noteworthy new building blocks:
 - examples.howto.**HowToDrawPoint**
 
 
-## Notes on using the Standalone version .. 
+## Notes on bulding and using the Standalone version .. 
+
 - Please ensure you have the correct dependancies installed.. 
 
 These are as follows.. 
@@ -102,6 +103,32 @@ These are as follows..
 - [.net 4.7.1](http://go.microsoft.com/fwlink/?linkid=852092)
 
 - [.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
+
+- First make sure you build the T3 project in Visual Studio at least ONCE .. ensuring that the mode for build is set to RELEASE.
+![image](https://user-images.githubusercontent.com/1504019/195338048-13a6763f-9b4c-44e7-9dd5-3c32ffeba9a5.png)
+
+![image](https://user-images.githubusercontent.com/1504019/195338108-412bcfba-1e9e-4381-967a-849d028a1678.png)
+![image](https://user-images.githubusercontent.com/1504019/195338237-d6d1a122-b02b-4c3f-8d95-83a809c1fe1d.png)
+
+
+- Be sure to edit the file t3\Operators\Operators.csproj to remove the highlighted lines in the image below ..
+
+![image](https://user-images.githubusercontent.com/1504019/195336969-9ce5a21b-b4b3-4412-ba25-2157a4fced4e.png)
+
+it should look like this ...
+
+![image](https://user-images.githubusercontent.com/1504019/195337276-5386ff28-4316-4800-8526-34c36a309dfc.png)
+
+Then Run the file build-stand-alone.bat
+![image](https://user-images.githubusercontent.com/1504019/195337398-835990c1-6245-46d2-b5dc-c75cb2ec8464.png)
+
+Make sure to press "A" to replace ALL when the prompt is shown in your console 
+![image](https://user-images.githubusercontent.com/1504019/195339246-eb251a9e-9bcf-4191-aa2c-6a9d468cd60e.png)
+
+
+- Navigate to your T3 directory where there should now be a T3-Standalone folder
+![image](https://user-images.githubusercontent.com/1504019/195339363-a2407287-be76-4e74-8623-553a62d652e4.png)
+
 
 - Use "StartT3.exe" to run Tooll3.
 

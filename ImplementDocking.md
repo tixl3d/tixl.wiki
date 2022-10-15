@@ -20,6 +20,10 @@ io.ConfigResizeWindowsFromEdges = true;
 ## Questions / Need to test:
 - How would we implement the graph over content mode? Disable docking on the fly? is this even possible?
 
+## Styling
+- [x] Change splitter color from gray to black?
+- [ ] Change active window title bar color
+- [ ] Outline active window with highlight color 
 
 ### API / DockSpace()
 

@@ -25,6 +25,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [UsingRenderDocs](UsingRenderDoc)
 - [WorkingWithGit](WorkingWithGit)
 - [CodingConventions](CodingConventions)
+- [DebuggingPlayer](DebuggingPlayer)
 
 ### Discussions
 - [UserTests.DeadMau5](UserTests.DeadMau5)

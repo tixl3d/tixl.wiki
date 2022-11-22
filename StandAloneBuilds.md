@@ -6,6 +6,9 @@
     <AssemblyVersion>0.0.0.0</AssemblyVersion>
     <FileVersion>0.0.0.0</FileVersion>
 ```
+
+![dMnWx9LVaM](https://user-images.githubusercontent.com/1504019/203183717-67e73f9e-1d17-4a6d-9062-a00567fe0dac.gif)
+
 2. In your IDE switch to release mode
 3. Rebuild the solution
 4. Restore the home-canvas with the default canvas

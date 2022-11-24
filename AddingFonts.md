@@ -1,3 +1,20 @@
+# Background information:
+
+There are many ways deal with text and render fonts. Internally Tooll already processes texts with UTF8. But these strings have to be visible in the Tooll Editor UI and eventually be rendered by Tooll with operators likes [lib.3d.Text]. 
+
+## The editor
+
+Tooll's GUI is implemented with [Dear ImGui](https://github.com/ocornut/imgui) and uses a font called [Roboto](https://fonts.google.com/specimen/Roboto). The UI font is processed on every startup into a font atlas texture. You can check this texture by using "Window->ImGUI Demo / Customization / Fonts / Atlas Texture". So extending [support of other character ranges](https://github.com/ocornut/imgui/blob/master/docs/FONTS.md#using-custom-glyph-ranges) likes Chinese, Korean or Japanese should be straight forward. Please file a feature request issue if this is of relevance for you.
+
+## Rendering Texts
+
+There are many technical methods for rendering characters in a 3d application. Tooll primarily uses a method called [Multi-Channel Signed Distance Field](https://github.com/Chlumsky/msdfgen#readme) (MSDF). It combines the benefits of sharp corners and edges at very larges sizes (1000px and more) with relatively small atlas textures size and good rendering performance. It main disadvantage is the lack of support of colors fonts (like emojis).
+
+For MSDF to work, you have to generate an Atlas-texture together with a description file that defines where each of your character is within the texture. This description file uses an [established format](https://www.angelcode.com/products/bmfont/doc/file_format.html) and also includes information for kerning (but sadly not advanced typography like ligatures).
+
+The software for generating new fonts is a free and open source and works for all True Type fonts and character ranges. Once you installed the software generating the atlas texture takes less than a minute.
+
+
 # Converting fonts to MSDF
 
 1. Install converter

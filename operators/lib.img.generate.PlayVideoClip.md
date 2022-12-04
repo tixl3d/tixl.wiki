@@ -11,11 +11,11 @@ ___
 |Name|Type|
 |----|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
-|__TimeSlot__|T3.Core.Command|
+|__TimeSlot__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command||
+|__Command__|T3.Core.DataTypes.Command||
 |__Path__|System.String||
 |__Volume__|System.Single||
 |__ResyncThreshold__|System.Single||

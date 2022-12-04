@@ -11,11 +11,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubGraph__|T3.Core.Command||
+|__SubGraph__|T3.Core.DataTypes.Command||
 |__VariableName__|System.String||
 |__Value__|System.Single||
 

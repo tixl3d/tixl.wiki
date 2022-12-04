@@ -13,11 +13,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Commands__|T3.Core.Command|
+|__Commands__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubGraph__|T3.Core.Command|Required|
+|__SubGraph__|T3.Core.DataTypes.Command|Required|
 |__TimeInBars__|System.Single||
 |__SetTrigger__|System.Boolean||
 

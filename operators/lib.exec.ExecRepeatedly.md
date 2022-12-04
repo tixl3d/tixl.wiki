@@ -11,11 +11,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command||
+|__Command__|T3.Core.DataTypes.Command||
 |__RepeatCount__|System.Int32||
 |__SkipFrameCount__|System.Int32||
 

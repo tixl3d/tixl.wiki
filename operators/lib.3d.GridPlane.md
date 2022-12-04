@@ -3,20 +3,21 @@ in [lib.3d](lib)
 
 ___
 
-description missing
+A helper gizmo that can uses a fragment shader to draw smooth grid lines.
 
 ___
 
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D||
 |__Color__|System.Numerics.Vector4||
+|__Size__|System.Single||
 |__Scale__|System.Single||
+|__Rotation__|System.Numerics.Vector3||
 
 ___
 

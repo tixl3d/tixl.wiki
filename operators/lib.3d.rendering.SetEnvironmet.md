@@ -20,11 +20,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Required|
+|__SubTree__|T3.Core.DataTypes.Command|Required|
 |__CubeMap__|SharpDX.Direct3D11.Texture2D|Required|
 |__UpdateLive__|System.Boolean||
 |__Exposure__|System.Single||

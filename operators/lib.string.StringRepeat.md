@@ -3,7 +3,7 @@ in [lib.string](lib)
 
 ___
 
-description missing
+Repeats a string multiple times.
 
 ___
 

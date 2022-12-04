@@ -3,7 +3,9 @@ in [lib.math.vec4](lib)
 
 ___
 
-description missing
+Defines a Vecor4 (I.e. a color) by  combining 4 float values.
+
+This is the opposite of [Vector4ToFloat4]
 
 ___
 

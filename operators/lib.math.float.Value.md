@@ -11,6 +11,13 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Float__|System.Single||
+|__SliderMin__|System.Single||
+|__SliderMax__|System.Single||
+|__ClampSlider__|System.Boolean||
 
 ___
 

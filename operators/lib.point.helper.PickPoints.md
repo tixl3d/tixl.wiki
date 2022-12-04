@@ -15,8 +15,8 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Count__|System.Int32||
 |__StartIndex__|System.Int32||
+|__Count__|System.Int32||
 |__ScatterSelect__|System.Single||
 |__Seed__|System.Int32||
 |__Step__|System.Single||

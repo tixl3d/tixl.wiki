@@ -15,10 +15,12 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Values__|System.Collections.Generic.List`1[System.Single]||
+|__UseFullList__|System.Boolean||
 |__RangeStart__|System.Int32||
 |__RangeEnd__|System.Int32||
 |__Gain__|System.Single||
 |__Pow__|System.Single||
+|__Direction__|System.Int32||
 
 ___
 

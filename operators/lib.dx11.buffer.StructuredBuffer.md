@@ -3,7 +3,9 @@ in [lib.dx11.buffer](lib)
 
 ___
 
-description missing
+Generates a "barebone" structured buffer with shader resource view.
+
+Usage is discuraged.  Please consider using [StructuredBuffer2]
 
 ___
 

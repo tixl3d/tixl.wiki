@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|SharpDX.Direct3D11.Texture2D||
+|__Input__|SharpDX.Direct3D11.Texture2D|Required|
 |__Index__|System.Int32||
 
 ___

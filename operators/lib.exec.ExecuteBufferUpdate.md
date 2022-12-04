@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__UpdateCommand__|T3.Core.Command|Required|
+|__UpdateCommand__|T3.Core.DataTypes.Command|Required|
 |__BufferWithViews__|T3.Core.DataTypes.BufferWithViews||
 |__IsEnabled__|System.Boolean||
 

@@ -15,8 +15,8 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Value__|System.Single||
-|__Mode__|System.Int32||
 |__TestValue__|System.Single||
+|__Mode__|System.Int32||
 |__Precision__|System.Single||
 
 ___

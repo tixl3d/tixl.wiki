@@ -10,12 +10,13 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Required|
-|__MatrixRows__|SharpDX.Vector4[]||
+|__Command__|T3.Core.DataTypes.Command|Required|
+|__WorldToCamRows__|SharpDX.Vector4[]||
+|__CamToClipSpaceRows__|SharpDX.Vector4[]||
 
 ___
 

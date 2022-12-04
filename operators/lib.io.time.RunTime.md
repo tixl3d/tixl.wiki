@@ -3,7 +3,10 @@ in [lib.io.time](lib)
 
 ___
 
-description missing
+Returns the application runtime in seconds.
+
+This is rarely useful. Consider using [Time].
+
 
 ___
 

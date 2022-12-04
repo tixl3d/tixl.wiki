@@ -10,12 +10,12 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 |__OutputTrigger__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command||
+|__Command__|T3.Core.DataTypes.Command||
 |__Trigger__|System.Boolean||
 
 ___

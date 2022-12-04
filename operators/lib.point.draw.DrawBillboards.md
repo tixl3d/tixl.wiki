@@ -14,7 +14,7 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
@@ -29,7 +29,7 @@ ___
 |__EnableDepthWrite__|System.Boolean||
 |__WSpeed__|System.Single||
 |__GradientForW__|T3.Core.DataTypes.Gradient||
-|__ScaleForW__|T3.Core.Animation.Curve||
+|__ScaleForW__|T3.Core.DataTypes.Curve||
 |__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__Texture___|SharpDX.Direct3D11.Texture2D|Relevant|
 |__AlphaCut__|System.Single||

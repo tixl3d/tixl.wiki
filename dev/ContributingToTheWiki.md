@@ -33,8 +33,6 @@ Wiki pages should follow the following guidelines:
 - Please don't create pages describing Operators because these are automatically created.
 - Linking between pages should 
 - Avoid html formatting `<br>` unless necessary.
-- 
-
 
 ## Best practices for Operator descriptions
 

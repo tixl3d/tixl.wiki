@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__UpdateCommands__|T3.Core.Command|Required|
+|__UpdateCommands__|T3.Core.DataTypes.Command|Required|
 |__Buffer__|SharpDX.Direct3D11.Buffer||
 
 ___

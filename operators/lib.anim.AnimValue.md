@@ -5,10 +5,13 @@ ___
 
 Generates a repetitive LFO-like signal syned to the current BPM rate. It supports various shapes, modes and forms.
 
-You can manipulate the rate and shape by dragging with CTRL+ left mouse button.
+You can manipulate the rate and shape directly in the graph by dragging with CTRL+ left mouse button.
 
-Please checkout the [AnimatingStuff] playbground to see some applications.
+Some tips:
+- Please checkout the [HowToAnimate] playground to see some applications.
+- You can use [SetSpeedFactors] to override the incoming rate, which is very useful for live VJ setups.
 
+- Also have a look at [AnimVec2], [AnimVec3], and [TriggerAnim].
 
 
 ___
@@ -17,6 +20,7 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
+|__WasHit__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

@@ -3,7 +3,9 @@ in [lib.img.fx](lib)
 
 ___
 
-An image effect that enlarges the inner circular region with a smooth edge.
+An image effect that enlarges the inner circular region with a smooth edge. Other words for this would be "Bulge", "Blob distort", "Fish Eye zoom".
+
+
 
 ___
 

@@ -3,7 +3,16 @@ in [lib.anim](lib)
 
 ___
 
-description missing
+Generate interactive animation values than can be triggered with a boolean value.
+It offers a variety of shapes and modes.
+
+Tips:
+- Hold CTRL to directly manipulate rate and shape in the graph.
+- Have a look at [HowToAnimate] to get some ideas on how to use this.
+
+An example setup might be:
+
+[HasValueIIncreased]->[TriggerAnim]->[SampeGradient]->[Blob]
 
 ___
 

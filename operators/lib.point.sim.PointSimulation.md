@@ -3,7 +3,7 @@ in [lib.point.sim](lib)
 
 ___
 
-Creates a simulation buffer for applying simulation like force fields, curl noise or flocking simulation. It initially creates a copy of the connected source point buffer. You can then reset to this initial state or constantly blend towards this original state. This can be very helpful to “mix in” a valid state and thus keeping a simulation under control.
+Creates a simulation buffer for applying simulation like force fields, curl noise or flocking simulation. It initially creates a copy of the connected source point buffer. You can then reset to this initial state or constantly blend towards this original state. This can be very helpful to "mix in" a valid state and thus keeping a simulation under control.
 
 The mix in factor controls how much of the original state is being restored:
 

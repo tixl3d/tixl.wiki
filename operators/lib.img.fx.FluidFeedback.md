@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Required|
+|__Command__|T3.Core.DataTypes.Command|Required|
 |__Displacement__|System.Single||
 |__Shade__|System.Single||
 |__BlurRadius__|System.Single||

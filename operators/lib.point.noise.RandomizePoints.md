@@ -23,6 +23,7 @@ ___
 |__Seed__|System.Int32||
 |__Gain__|System.Single||
 |__Offset__|System.Single||
+|__UseWAsSelection__|System.Boolean||
 
 ___
 

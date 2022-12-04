@@ -21,6 +21,7 @@ ___
 |__Resolution__|SharpDX.Size2||
 |__Bias__|System.Single||
 |__Gradient__|T3.Core.DataTypes.Gradient||
+|__DontColorAlpha__|System.Boolean||
 
 ___
 

@@ -17,6 +17,9 @@ ___
 |__ColorA__|System.Numerics.Vector4||
 |__ColorB__|System.Numerics.Vector4||
 |__Size__|System.Numerics.Vector2||
+|__UseAspectRatio__|System.Boolean||
+|__Scale__|System.Single||
+|__Offset__|System.Numerics.Vector2||
 |__Resolution__|SharpDX.Size2||
 
 ___

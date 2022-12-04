@@ -10,7 +10,7 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
@@ -27,7 +27,7 @@ ___
 |__BlendMod__|System.Int32||
 |__EnableDepthWrite__|System.Boolean||
 |__Gradient__|T3.Core.DataTypes.Gradient||
-|__Scale__|T3.Core.Animation.Curve||
+|__Scale__|T3.Core.DataTypes.Curve||
 
 ___
 

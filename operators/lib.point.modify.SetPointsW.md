@@ -23,7 +23,7 @@ ___
 |__Mode__|System.Int32||
 |__Range__|System.Single||
 |__Phase__|System.Single||
-|__WCurve__|T3.Core.Animation.Curve||
+|__WCurve__|T3.Core.DataTypes.Curve||
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
 
 ___

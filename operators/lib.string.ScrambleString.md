@@ -6,7 +6,7 @@ ___
 Produces a wide selection of text writer effects that 
 can be linked to AudioReactions. Interesting Setups are
 
-MockStrings->GetFragment->ScambleString
+[MockStrings]->[GetStringPart]->[ScambleString]
 
 ___
 

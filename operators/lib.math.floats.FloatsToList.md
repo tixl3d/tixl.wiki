@@ -3,7 +3,7 @@ in [lib.math.floats](lib)
 
 ___
 
-description missing
+Combines conneted float values into a List.
 
 ___
 

@@ -11,7 +11,7 @@ ___
 |Name|Type|
 |----|---|
 |__ImgOutput__|SharpDX.Direct3D11.Texture2D|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
@@ -21,6 +21,7 @@ ___
 |__GlowAmount__|System.Single||
 |__Offset__|System.Single||
 |__Color__|System.Numerics.Vector4||
+|__AmplifyFineBlur__|System.Single||
 
 ___
 

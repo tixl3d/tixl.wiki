@@ -3,7 +3,9 @@ in [lib.string](lib)
 
 ___
 
-description missing
+Converts an [IntValue] to a string.
+
+Tip: You can override the string formatting to something like... "{0:0} times" add prefexis or suffixes.
 
 ___
 

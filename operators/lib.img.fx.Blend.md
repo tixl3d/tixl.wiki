@@ -21,6 +21,7 @@ ___
 |__ColorB__|System.Numerics.Vector4||
 |__BlendMode__|System.Int32||
 |__AlphaMode__|System.Int32||
+|__NormalForUpperHalf__|System.Boolean||
 
 ___
 

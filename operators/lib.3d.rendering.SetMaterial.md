@@ -19,11 +19,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command||
+|__SubTree__|T3.Core.DataTypes.Command||
 |__BaseColor__|System.Numerics.Vector4||
 |__BaseColorMap__|SharpDX.Direct3D11.Texture2D||
 |__EmissiveColor__|System.Numerics.Vector4||

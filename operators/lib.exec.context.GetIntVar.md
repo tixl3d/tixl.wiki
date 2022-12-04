@@ -11,6 +11,12 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|System.Int32|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__VariableName__|System.String||
+|__FallbackValue__|System.Int32||
+|__LogUpdates__|System.Int32||
 
 ___
 

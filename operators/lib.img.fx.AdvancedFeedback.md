@@ -15,7 +15,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Required|
+|__Command__|T3.Core.DataTypes.Command|Required|
 |__Displacement__|System.Single||
 |__DisplaceOffset__|System.Single||
 |__SampleDistance__|System.Single||

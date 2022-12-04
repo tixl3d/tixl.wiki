@@ -3,19 +3,20 @@ in [lib.3d.rendering](lib)
 
 ___
 
-description missing
+Sets the camera for the subgraph.
+
 
 ___
 
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 |__Reference__|System.Object|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Required|
+|__Command__|T3.Core.DataTypes.Command|Required|
 |__Position__|System.Numerics.Vector3||
 |__Target__|System.Numerics.Vector3||
 |__Up__|System.Numerics.Vector3||
@@ -26,6 +27,7 @@ ___
 |__PositionOffset__|System.Numerics.Vector3||
 |__RotationOffset__|System.Numerics.Vector3||
 |__ViewportShift__|System.Numerics.Vector2||
+|__OffsetAffectsTarget__|System.Boolean||
 
 ___
 

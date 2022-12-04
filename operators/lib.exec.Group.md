@@ -12,17 +12,18 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Commands__|T3.Core.Command|Required|
+|__Commands__|T3.Core.DataTypes.Command|Required|
 |__Translation__|System.Numerics.Vector3||
 |__Rotation__|System.Numerics.Vector3||
 |__Scale__|System.Numerics.Vector3||
 |__UniformScale__|System.Single||
 |__IsEnabled__|System.Boolean||
 |__Color__|System.Numerics.Vector4||
+|__ForceColorUpdate__|System.Boolean||
 
 ___
 

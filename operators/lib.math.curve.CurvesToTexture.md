@@ -11,6 +11,13 @@ ___
 |Name|Type|
 |----|---|
 |__CurveTexture__|SharpDX.Direct3D11.Texture2D|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Curves__|T3.Core.DataTypes.Curve||
+|__ExportGrayScale__|System.Boolean||
+|__SampleSize__|System.Int32||
+|__Direction__|System.Int32||
 
 ___
 

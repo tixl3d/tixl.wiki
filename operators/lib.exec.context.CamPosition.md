@@ -10,7 +10,7 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Command__|T3.Core.Command|
+|__Command__|T3.Core.DataTypes.Command|
 |__Position__|System.Numerics.Vector3|
 |__Direction__|System.Numerics.Vector3|
 |__AspectRatio__|System.Single|

@@ -10,11 +10,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.String||
+|__InputText__|System.String||
 |__Color__|System.Numerics.Vector4||
 |__Shadow__|System.Numerics.Vector4||
 |__Position__|System.Numerics.Vector2||

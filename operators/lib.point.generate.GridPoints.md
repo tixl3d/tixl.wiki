@@ -30,6 +30,7 @@ ___
 |__OrientationAngle__|System.Single||
 |__Pivot__|System.Numerics.Vector3||
 |__SizeMode__|System.Int32||
+|__Tiling__|System.Int32||
 
 ___
 

@@ -11,7 +11,7 @@ ___
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-|__CombinedLayers__|T3.Core.Command|
+|__CombinedLayers__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

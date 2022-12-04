@@ -18,6 +18,7 @@ ___
 |__Center__|System.Numerics.Vector2||
 |__Width__|System.Single||
 |__Rotation__|System.Single||
+|__ShowOriginal__|System.Single||
 
 ___
 

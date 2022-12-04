@@ -3,7 +3,10 @@ in [lib.dx11.buffer](lib)
 
 ___
 
-description missing
+Generates a GPU buffer with optional shader resource view and unordered access view.
+This "BufferWithView" types makes it easier to use this buffer without generating new shader resource views.
+
+You can access the views with [GetBufferComponents].
 
 ___
 

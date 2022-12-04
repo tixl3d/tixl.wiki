@@ -4,7 +4,13 @@ in [lib.point.helper](lib)
 ___
 
 Loads an OBJ point cloud file. These files can be generated with Blender or MeshLab and can contain color information.
+
 You can use selected operators like [DrawBillboards] that can use the point rotation attribute (XYZW)  as RGBA. This is a hack.
+
+You can also use the [Lineertices] mode to import obj with line definitions and draw them as lines like so:
+[LoadObjAsPoints]->[PrepareSvgLineTransition]->[ListToBuffer]->[DrawLinesBuildup]
+
+
  
 
 ___

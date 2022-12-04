@@ -3,14 +3,14 @@ in [lib.3d.gizmo](lib)
 
 ___
 
-description missing
+This helper operator visualizes points and their orientation. This one is permanently visible, but you can toggle the default for these gizmos with the output window "Gizmo" toggle.
 
 ___
 
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

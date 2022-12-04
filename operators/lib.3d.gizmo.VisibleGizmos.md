@@ -12,12 +12,12 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Visibility__|T3.Core.Operator.GizmoVisibility||
-|__Commands__|T3.Core.Command|Required|
+|__Commands__|T3.Core.DataTypes.Command|Required|
 
 ___
 

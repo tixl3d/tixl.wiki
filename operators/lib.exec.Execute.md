@@ -15,12 +15,12 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
+|__Command__|T3.Core.DataTypes.Command|Required|
 |__IsEnabled__|System.Boolean||
-|__Command__|T3.Core.Command|Required|
 
 ___
 

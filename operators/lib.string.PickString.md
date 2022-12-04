@@ -3,7 +3,7 @@ in [lib.string](lib)
 
 ___
 
-description missing
+Picks a string of multiple connected.
 
 ___
 

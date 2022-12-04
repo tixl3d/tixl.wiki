@@ -5,6 +5,8 @@ ___
 
 A very versatile generator for rectangles, circles, blobs, vignets and many other things.
 
+Also consider using [RoundedRect]
+
 ___
 
 ## Outputs

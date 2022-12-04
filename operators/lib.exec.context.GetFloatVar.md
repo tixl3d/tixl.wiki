@@ -6,6 +6,10 @@ ___
 Fetches a float variable from the context. 
 Use [SetContextVariable] to set variable further up the graph.
 
+Important:
+
+If you're using this together with [Loop] don't forget to use f as normalized progress variable.
+
 ___
 
 ## Outputs

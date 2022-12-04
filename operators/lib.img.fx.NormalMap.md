@@ -19,7 +19,7 @@ ___
 |__SampleRadius__|System.Single||
 |__Resolution__|SharpDX.Size2||
 |__Twist__|System.Single||
-|__WriteAngleAndStrength__|System.Boolean||
+|__Mode__|System.Int32||
 
 ___
 

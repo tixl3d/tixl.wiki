@@ -3,7 +3,7 @@ in [lib.string](lib)
 
 ___
 
-description missing
+Changes a string to upper case.
 
 ___
 

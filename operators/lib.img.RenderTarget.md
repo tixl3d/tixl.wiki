@@ -34,7 +34,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command|Required|
+|__Command__|T3.Core.DataTypes.Command|Required|
 |__Resolution__|SharpDX.Size2||
 |__ClearColor__|System.Numerics.Vector4||
 |__TextureFormat__|SharpDX.DXGI.Format||
@@ -43,6 +43,7 @@ ___
 |__GenerateMips__|System.Boolean||
 |__TextureReference__|T3.Core.DataTypes.RenderTargetReference||
 |__Multisampling__|System.Int32||
+|__EnableUpdate__|System.Boolean||
 
 ___
 

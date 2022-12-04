@@ -26,6 +26,7 @@ ___
 |__SampleOffset__|System.Single||
 |__DisplaceMapOffset__|System.Numerics.Vector2||
 |__WrapMode__|SharpDX.Direct3D11.TextureAddressMode||
+|__DisplaceMode__|System.Int32||
 
 ___
 

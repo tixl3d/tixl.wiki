@@ -10,11 +10,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Result__|T3.Core.Command|
+|__Result__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command|Required|
+|__SubTree__|T3.Core.DataTypes.Command|Required|
 |__NewTime__|System.Single|Relevant|
 
 ___

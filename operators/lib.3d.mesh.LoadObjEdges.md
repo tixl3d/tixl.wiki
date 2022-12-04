@@ -3,7 +3,11 @@ in [lib.3d.mesh](lib)
 
 ___
 
-description missing
+Loads an Obj mesh file to its edges can be used for artistic line rendering.
+
+It can be used like this:
+
+[LoadObjEdges]->[ListToBuffer]->[DrawLines]
 
 ___
 

@@ -11,11 +11,11 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.Command||
+|__SubTree__|T3.Core.DataTypes.Command||
 |__Id__|System.String||
 |__PrefilteredSpecularMap__|SharpDX.Direct3D11.Texture2D||
 

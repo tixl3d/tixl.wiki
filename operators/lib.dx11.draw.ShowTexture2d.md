@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Command__|T3.Core.Command||
+|__Command__|T3.Core.DataTypes.Command||
 |__Texture__|SharpDX.Direct3D11.Texture2D||
 
 ___

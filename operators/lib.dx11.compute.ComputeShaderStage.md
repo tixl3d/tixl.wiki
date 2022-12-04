@@ -10,12 +10,12 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__ComputeShader__|SharpDX.Direct3D11.ComputeShader|Required|
-|__Dispatch__|SharpDX.Int3||
+|__Dispatch__|SharpDX.Int3|Required|
 |__ConstantBuffers__|SharpDX.Direct3D11.Buffer||
 |__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
 |__SamplerStates__|SharpDX.Direct3D11.SamplerState||

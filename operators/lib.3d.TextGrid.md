@@ -3,14 +3,15 @@ in [lib.3d](lib)
 
 ___
 
-description missing
+An experiment that users a texture to shade text characters written in a text block.
+This is 
 
 ___
 
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

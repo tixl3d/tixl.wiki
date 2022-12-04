@@ -17,7 +17,7 @@ ___
 |__Points__|T3.Core.DataTypes.BufferWithViews||
 |__NearRange__|System.Single||
 |__FarRange__|System.Single||
-|__WForDistance__|T3.Core.Animation.Curve||
+|__WForDistance__|T3.Core.DataTypes.Curve||
 
 ___
 

@@ -11,7 +11,7 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 |__Pos__|System.Numerics.Vector3|
 ## Parameters
 |Name|Type|Relevancy|

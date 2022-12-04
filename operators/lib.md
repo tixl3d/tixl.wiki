@@ -1,71 +1,74 @@
+## lib.2d.helper
+- lib.2d.helper [__Sketch__](lib.2d.helper.Sketch)  -- Allows to add sketches as annoations or storyboards.
 ## lib.3d
-- lib.3d [__DrawScreenQuad__](lib.3d.DrawScreenQuad) 
-- lib.3d [__GridPlane__](lib.3d.GridPlane) 
+- lib.3d [__GridPlane__](lib.3d.GridPlane)  -- A helper gizmo that can uses a fragment shader to draw smooth grid lines.
 - lib.3d [__Layer2d__](lib.3d.Layer2d) 
-- lib.3d [__RenderQuad__](lib.3d.RenderQuad) 
 - lib.3d [__Shear__](lib.3d.Shear)  -- Applies a shearing transformation to the transform matrix.
 - lib.3d [__Text__](lib.3d.Text) 
-- lib.3d [__TextGrid__](lib.3d.TextGrid) 
+- lib.3d [__TextGrid__](lib.3d.TextGrid)  -- An experiment that users a texture to shade text characters written in a text block.
 - lib.3d [__TextOutlines__](lib.3d.TextOutlines) 
 - lib.3d [__Transform__](lib.3d.Transform)  -- Moves, Scales and Rotates the sub graph. 
+## lib.3d.fx
+- lib.3d.fx [__DustParticles__](lib.3d.fx.DustParticles)  -- Draws points that repeated wrapped and animated around the current camera position.
+- lib.3d.fx [__SSAO__](lib.3d.fx.SSAO) 
 ## lib.3d.gizmo
+- lib.3d.gizmo [__BoundingBox__](lib.3d.gizmo.BoundingBox) 
 - lib.3d.gizmo [__BoundingSphere__](lib.3d.gizmo.BoundingSphere)  -- A gizmo for debug visualization
-- lib.3d.gizmo [__GridPlaneGizmo__](lib.3d.gizmo.GridPlaneGizmo) 
 - lib.3d.gizmo [__Locator__](lib.3d.gizmo.Locator)  -- Provides a 3d position in world space that can but used to drive other components.
 - lib.3d.gizmo [__SphereGizmo__](lib.3d.gizmo.SphereGizmo) 
 - lib.3d.gizmo [__VisibleGizmos__](lib.3d.gizmo.VisibleGizmos)  -- Only executes the subgraph if the set visibility matches the visibility of the evaluation context.
-- lib.3d.gizmo [__VisualizePoints__](lib.3d.gizmo.VisualizePoints) 
+- lib.3d.gizmo [__VisualizePoints__](lib.3d.gizmo.VisualizePoints)  -- This helper operator visualizes points and their orientation. This one is permanently visible, but you can toggle the default for these gizmos with the output window "Gizmo" toggle.
 ## lib.3d.helper
 - lib.3d.helper [__ApplyTransformMatrix__](lib.3d.helper.ApplyTransformMatrix) 
+- lib.3d.helper [__DrawCamGizmos__](lib.3d.helper.DrawCamGizmos)  -- An attempt to draw camera gizmos.
 - lib.3d.helper [__DrawLineGrid__](lib.3d.helper.DrawLineGrid)  -- Renders a grid of lines in the given scaling. 
+- lib.3d.helper [__FadingSlideShow__](lib.3d.helper.FadingSlideShow)  -- Blends smoothly between image files read from a directory.
+- lib.3d.helper [__ReprojectToUV__](lib.3d.helper.ReprojectToUV)  -- Uses a camera projection and the UV layout of the incoming mesh to reproject an image onto a geometry.
 - lib.3d.helper [__SwitchBlendState__](lib.3d.helper.SwitchBlendState)  -- Switches between different blend state ops.
+- lib.3d.helper [__TextSprites__](lib.3d.helper.TextSprites)  -- Creates Points and Sprites from a text that can be animated and then rendered with [DrawPointSprites] or [DrawPointSpritesShaded].
 - lib.3d.helper [__TransformMatrix__](lib.3d.helper.TransformMatrix)  -- Composes a transformation matrix from translate, scale and rotation that can be used inside shaders
 - lib.3d.helper [__VisualizeTBN__](lib.3d.helper.VisualizeTBN)  -- Draws normals, Tangents and Bitangents as lines. This can be useful to verify that TBN space is spatially consitent.
 ## lib.3d.mesh
-- lib.3d.mesh [__AssembleMeshBuffers__](lib.3d.mesh.AssembleMeshBuffers) 
-- lib.3d.mesh [__CubeMesh__](lib.3d.mesh.CubeMesh)  -- Generates are Mesh that can be rendered with [DrawMesh].
-- lib.3d.mesh [__CylinderMesh__](lib.3d.mesh.CylinderMesh) 
-- lib.3d.mesh [__DisplaceMesh__](lib.3d.mesh.DisplaceMesh)  -- Displaces a Mesh with a perlin noise.
-- lib.3d.mesh [__DrawMesh__](lib.3d.mesh.DrawMesh)  -- Uses PBR rendering to draw a mesh using the current settings for material, fog, point lights, transform and camera. For convenience Tooll adds a default reflection and two point lights attached to the camera to a RenderTarget. You can override these by adding [SetEnvironment] and [SetMaterial] operators further up (further right) in your graph.
-- lib.3d.mesh [__DrawMeshAtPoints__](lib.3d.mesh.DrawMeshAtPoints)  -- Draws PBR shaded instances of a mesh defined by the connected point buffer. It uses the current settings for material, point lights, fog and environment. It can use the point’s W attribute to control the size of the instances.
-- lib.3d.mesh [__DrawMeshHatched__](lib.3d.mesh.DrawMeshHatched)  -- A more abstract shading style
-- lib.3d.mesh [__DrawMeshUnlit__](lib.3d.mesh.DrawMeshUnlit)  -- Draws a mesh without any shading.
-- lib.3d.mesh [__ExtrudeCurves__](lib.3d.mesh.ExtrudeCurves)  -- Generates a mesh by extrudes a set of points along a set of other points.
-- lib.3d.mesh [__FirstValidBuffer__](lib.3d.mesh.FirstValidBuffer)  -- Checks all connected <BufferWithView> buffers and picks the first one with a valid (Not NULL) input. This can be useful for overriding buffers.
-- lib.3d.mesh [__LoadGltf__](lib.3d.mesh.LoadGltf) 
-- lib.3d.mesh [__LoadObj__](lib.3d.mesh.LoadObj)  -- Generates Vertex and Index buffers from obj file
-- lib.3d.mesh [__LoadObjEdges__](lib.3d.mesh.LoadObjEdges) 
-- lib.3d.mesh [__MeshBufferComponents__](lib.3d.mesh.MeshBufferComponents)  -- Gives access to Vertex and Index-Buffers of a mesh.
-- lib.3d.mesh [__MoveMeshToPointLine__](lib.3d.mesh.MoveMeshToPointLine)  -- Deforms a mesh in world space origin along a line define by points.
-- lib.3d.mesh [__NGonMesh__](lib.3d.mesh.NGonMesh) 
-- lib.3d.mesh [__PickBuffer__](lib.3d.mesh.PickBuffer)  -- Pick on of the connected GPU buffers. This can be useful for switching between differen sets of Points or Vertices.
+- lib.3d.mesh [__LoadObjEdges__](lib.3d.mesh.LoadObjEdges)  -- Loads an Obj mesh file to its edges can be used for artistic line rendering.
 - lib.3d.mesh [__PickMeshBuffer__](lib.3d.mesh.PickMeshBuffer)  -- Switch between different mesh buffers
-- lib.3d.mesh [__QuadMesh__](lib.3d.mesh.QuadMesh)  -- Generates are tesselated mesh.
-- lib.3d.mesh [__RepeatMeshAtPoints__](lib.3d.mesh.RepeatMeshAtPoints)  -- Creates a new mesh that repeats the incoming mesh at each point.
-- lib.3d.mesh [__SelectVertices__](lib.3d.mesh.SelectVertices)  -- Sets the selection property of mesh vertices from a volume. This can later be used to selectively apply manipulations like displace.
-- lib.3d.mesh [__SphereMesh__](lib.3d.mesh.SphereMesh) 
-- lib.3d.mesh [__SplitMeshVertices__](lib.3d.mesh.SplitMeshVertices)  -- This can be relevant to "scatter" smooth shaded geometry or change shading to flat.
-- lib.3d.mesh [__TorusMesh__](lib.3d.mesh.TorusMesh) 
-- lib.3d.mesh [__TransformMesh__](lib.3d.mesh.TransformMesh)  -- Generates a new set of transformed vertices for a mesh.
-- lib.3d.mesh [__TransformMeshUVs__](lib.3d.mesh.TransformMeshUVs) 
-## lib.3d.mesh.fx
-- lib.3d.mesh.fx [__MeshProjectUV__](lib.3d.mesh.fx.MeshProjectUV)  -- Sets the UV coordinates of the mesh.
-- lib.3d.mesh.fx [__ScatterMeshFaces__](lib.3d.mesh.fx.ScatterMeshFaces)  -- This op is similar to [DisplaceMesh]. However it uses faces centers instead of the vertices, to can "scatters" a mesh while keeping the size of the individual faces.
+## lib.3d.mesh.draw
+- lib.3d.mesh.draw [__DrawMesh__](lib.3d.mesh.draw.DrawMesh)  -- Uses PBR rendering to draw a mesh using the current settings for material, fog, point lights, transform and camera. For convenience Tooll adds a default reflection and two point lights attached to the camera to a RenderTarget. You can override these by adding [SetEnvironment] and [SetMaterial] operators further up (further right) in your graph.
+- lib.3d.mesh.draw [__DrawMeshAtPoints__](lib.3d.mesh.draw.DrawMeshAtPoints)  -- Draws PBR shaded instances of a mesh defined by the connected point buffer. It uses the current settings for material, point lights, fog and environment. It can use the point's W attribute to control the size of the instances.
+- lib.3d.mesh.draw [__DrawMeshHatched__](lib.3d.mesh.draw.DrawMeshHatched)  -- A more abstract shading style
+- lib.3d.mesh.draw [__DrawMeshUnlit__](lib.3d.mesh.draw.DrawMeshUnlit)  -- Draws a mesh without any shading.
+## lib.3d.mesh.generate
+- lib.3d.mesh.generate [__CubeMesh__](lib.3d.mesh.generate.CubeMesh)  -- Generates are Mesh that can be rendered with [DrawMesh].
+- lib.3d.mesh.generate [__CylinderMesh__](lib.3d.mesh.generate.CylinderMesh)  -- Creates a cylinder mesh with or without closing caps. You can use the Height, Fill, and RadiusOffset parameters to generate things like pie charts, torus diagrams, Cones and other shapes.
+- lib.3d.mesh.generate [__ExtrudeCurves__](lib.3d.mesh.generate.ExtrudeCurves)  -- Generates a mesh by extrudes a set of points along a set of other points.
+- lib.3d.mesh.generate [__LoadObj__](lib.3d.mesh.generate.LoadObj)  -- Generates Vertex and Index buffers from obj file
+- lib.3d.mesh.generate [__NGonMesh__](lib.3d.mesh.generate.NGonMesh)  -- Generates a flat circular mesh with a joined center vertex.
+- lib.3d.mesh.generate [__QuadMesh__](lib.3d.mesh.generate.QuadMesh)  -- Generates are tesselated mesh.
+- lib.3d.mesh.generate [__RepeatMeshAtPoints__](lib.3d.mesh.generate.RepeatMeshAtPoints)  -- Creates a new mesh that repeats the incoming mesh at each point.
+- lib.3d.mesh.generate [__SphereMesh__](lib.3d.mesh.generate.SphereMesh)  -- Generate a UV sphere mesh with the given tesselation.
+- lib.3d.mesh.generate [__TorusMesh__](lib.3d.mesh.generate.TorusMesh) 
+## lib.3d.mesh.modify
+- lib.3d.mesh.modify [__DisplaceMesh__](lib.3d.mesh.modify.DisplaceMesh)  -- Displaces a Mesh with a perlin noise.
+- lib.3d.mesh.modify [__MeshProjectUV__](lib.3d.mesh.modify.MeshProjectUV)  -- Sets the UV coordinates of the mesh.
+- lib.3d.mesh.modify [__MoveMeshToPointLine__](lib.3d.mesh.modify.MoveMeshToPointLine)  -- Deforms a mesh in world space origin along a line define by points.
+- lib.3d.mesh.modify [__ScatterMeshFaces__](lib.3d.mesh.modify.ScatterMeshFaces)  -- This op is similar to [DisplaceMesh]. However it uses faces centers instead of the vertices, to can "scatters" a mesh while keeping the size of the individual faces.
+- lib.3d.mesh.modify [__SelectVertices__](lib.3d.mesh.modify.SelectVertices)  -- Sets the selection property of mesh vertices from a volume. This can later be used to selectively apply manipulations like displace.
+- lib.3d.mesh.modify [__SplitMeshVertices__](lib.3d.mesh.modify.SplitMeshVertices)  -- This can be relevant to "scatter" smooth shaded geometry or change shading to flat.
+- lib.3d.mesh.modify [__TransformMesh__](lib.3d.mesh.modify.TransformMesh)  -- Generates a new set of transformed vertices for a mesh.
+- lib.3d.mesh.modify [__TransformMeshUVs__](lib.3d.mesh.modify.TransformMeshUVs) 
 ## lib.3d.rendering
-- lib.3d.rendering [__AddDOF__](lib.3d.rendering.AddDOF)  -- Adds a depth of field effect
-- lib.3d.rendering [__Camera__](lib.3d.rendering.Camera) 
-- lib.3d.rendering [__ContextCBuffers__](lib.3d.rendering.ContextCBuffers)  -- Get constant buffers (e.g. for rendering parameters) from  evaluation context.
-- lib.3d.rendering [__DrawSprites__](lib.3d.rendering.DrawSprites)  -- Draws 2D Sprites defined in a sprite buffer. This can be used to render things like lense flare quads or other effects.
-- lib.3d.rendering [__FourPointLights__](lib.3d.rendering.FourPointLights)  -- A simple test setup
-- lib.3d.rendering [__GeometryShader__](lib.3d.rendering.GeometryShader) 
+- lib.3d.rendering [__Camera__](lib.3d.rendering.Camera)  -- Sets the camera for the subgraph.
+- lib.3d.rendering [__DepthOfField__](lib.3d.rendering.DepthOfField)  -- Adds a depth of field effect
+- lib.3d.rendering [__DrawPointSprites__](lib.3d.rendering.DrawPointSprites) 
+- lib.3d.rendering [__DrawScreenQuad__](lib.3d.rendering.DrawScreenQuad) 
 - lib.3d.rendering [__GetCamProperties__](lib.3d.rendering.GetCamProperties)  -- Gets properties of a camera operator further down (further left) in the render graph. This can be useful for effects like motion blur.
 - lib.3d.rendering [__GetCamProperties2__](lib.3d.rendering.GetCamProperties2) 
 - lib.3d.rendering [__GetPbrParameters__](lib.3d.rendering.GetPbrParameters)  -- Fetches the current render setting buffers from the context. This includes things like materials.
 - lib.3d.rendering [__GetTextureFromContext__](lib.3d.rendering.GetTextureFromContext) 
+- lib.3d.rendering [__Legacy_DrawSprites__](lib.3d.rendering.Legacy_DrawSprites)  -- Draws 2D Sprites defined in a sprite buffer. This can be used to render things like lense flare quads or other effects.
+- lib.3d.rendering [__OrbitCamera__](lib.3d.rendering.OrbitCamera)  -- Provides common camera movement utilities for an easy dynamic camera setup
 - lib.3d.rendering [__OrthographicCamera__](lib.3d.rendering.OrthographicCamera) 
 - lib.3d.rendering [__PickBlendMode__](lib.3d.rendering.PickBlendMode)  -- Provides a opinionat set of hareware blendstates.
 - lib.3d.rendering [__PointLight__](lib.3d.rendering.PointLight)  -- A point light with gizmo
-- lib.3d.rendering [__RandomCamera__](lib.3d.rendering.RandomCamera) 
 - lib.3d.rendering [__SetContextTexture__](lib.3d.rendering.SetContextTexture)  -- An internal op that sets the prefilter specular map 
 - lib.3d.rendering [__SetEnvironmet__](lib.3d.rendering.SetEnvironmet)  -- Sets the image based lighting (IBL) for the current RenderTarget. This texture can then be used by drawing operators for physically based rendering (PBR) further left in the graph.
 - lib.3d.rendering [__SetFog__](lib.3d.rendering.SetFog)  -- Set fog rendering properties for the sub tree.
@@ -76,14 +79,13 @@
 - lib.3d.rendering.lenseflares [__DrawShimmer__](lib.3d.rendering.lenseflares.DrawShimmer)  -- Draw a lense flare shimmer effect at the given points.
 ## lib.anim
 - lib.anim [__AnimValue__](lib.anim.AnimValue)  -- Generates a repetitive LFO-like signal syned to the current BPM rate. It supports various shapes, modes and forms.
-- lib.anim [__AnimVec3__](lib.anim.AnimVec3) 
+- lib.anim [__AnimVec2__](lib.anim.AnimVec2)  -- Generates a repetitive LFO-like signal syned to the current BPM rate. It supports various shapes, modes and forms.
+- lib.anim [__AnimVec3__](lib.anim.AnimVec3)  -- Generates a repetitive LFO-like signal syned to the current BPM rate. It supports various shapes, modes and forms.
 - lib.anim [__Counter__](lib.anim.Counter)  -- A very versatile operator that uses beat time to increment values periodically.
-- lib.anim [__Jitter__](lib.anim.Jitter) 
-- lib.anim [__Jitter2d__](lib.anim.Jitter2d)  --  Generates randomly moving position with within an area. 
 - lib.anim [__OscillateVec2__](lib.anim.OscillateVec2) 
 - lib.anim [__OscillateVec3__](lib.anim.OscillateVec3)  -- A helper that combines 3 sin waves into a vector
 - lib.anim [__SequenceAnim__](lib.anim.SequenceAnim) 
-- lib.anim [__TriggerAnim__](lib.anim.TriggerAnim) 
+- lib.anim [__TriggerAnim__](lib.anim.TriggerAnim)  -- Generate interactive animation values than can be triggered with a boolean value.
 ## lib.color
 - lib.color [__AColor__](lib.color.AColor) 
 - lib.color [__BlendColors__](lib.color.BlendColors) 
@@ -91,28 +93,21 @@
 - lib.color [__DefineGradient__](lib.color.DefineGradient)  -- Defines a Gradient from a set of Colors and positions.
 - lib.color [__GradientsToTexture__](lib.color.GradientsToTexture) 
 - lib.color [__HSBToColor__](lib.color.HSBToColor) 
+- lib.color [__PickColorFromImage__](lib.color.PickColorFromImage)  -- Gets the color of a certain position in the texture
 - lib.color [__SampleGradient__](lib.color.SampleGradient) 
-## lib.data
-- lib.data [__DataList__](lib.data.DataList)  -- Shows a list table for the connected StructuredList input
-- lib.data [__GetIteratedFloat__](lib.data.GetIteratedFloat) 
-- lib.data [__GetIteratedVec3__](lib.data.GetIteratedVec3) 
-- lib.data [__GetIteration__](lib.data.GetIteration)  -- Returns index and progress of iteration
-- lib.data [__GetListItemAttribute__](lib.data.GetListItemAttribute)  -- Fetches a float from a list item attribute via Reflection. This is slow.
-- lib.data [__IterateList__](lib.data.IterateList)  -- Iterates over the elements of a structured list
-- lib.data [__Iterator__](lib.data.Iterator)  -- Returns the current element of the [IterateList] 
-- lib.data [__JoinLists__](lib.data.JoinLists) 
-- lib.data [__ListToBuffer__](lib.data.ListToBuffer) 
-- lib.data [__PointList__](lib.data.PointList) 
 ## lib.dx11.buffer
 - lib.dx11.buffer [__FloatsToBuffer__](lib.dx11.buffer.FloatsToBuffer) 
 - lib.dx11.buffer [__GetBufferComponents__](lib.dx11.buffer.GetBufferComponents) 
 - lib.dx11.buffer [__IndirectBuffer__](lib.dx11.buffer.IndirectBuffer) 
+- lib.dx11.buffer [__ListToBuffer__](lib.dx11.buffer.ListToBuffer) 
 - lib.dx11.buffer [__ParamConstBuffer__](lib.dx11.buffer.ParamConstBuffer) 
+- lib.dx11.buffer [__PickBuffer__](lib.dx11.buffer.PickBuffer)  -- Pick on of the connected GPU buffers. This can be useful for switching between differen sets of Points or Vertices.
 - lib.dx11.buffer [__ResolutionConstBuffer__](lib.dx11.buffer.ResolutionConstBuffer) 
 - lib.dx11.buffer [__SrvFromStructuredBuffer__](lib.dx11.buffer.SrvFromStructuredBuffer) 
-- lib.dx11.buffer [__StructuredBuffer__](lib.dx11.buffer.StructuredBuffer) 
-- lib.dx11.buffer [__StructuredBuffer2__](lib.dx11.buffer.StructuredBuffer2) 
+- lib.dx11.buffer [__StructuredBuffer__](lib.dx11.buffer.StructuredBuffer)  -- Generates a "barebone" structured buffer with shader resource view.
+- lib.dx11.buffer [__StructuredBuffer2__](lib.dx11.buffer.StructuredBuffer2)  -- Generates a GPU buffer with optional shader resource view and unordered access view.
 - lib.dx11.buffer [__SwapBuffers__](lib.dx11.buffer.SwapBuffers)  -- A helper that swaps two Structured buffers if set.
+- lib.dx11.buffer [__SwapTextures__](lib.dx11.buffer.SwapTextures)  -- A helper to swappes textures buffers. This can be useful for implementing buffer buffering in compute shader effects.
 - lib.dx11.buffer [__TimeConstBuffer__](lib.dx11.buffer.TimeConstBuffer) 
 - lib.dx11.buffer [__TransformsConstBuffer__](lib.dx11.buffer.TransformsConstBuffer) 
 - lib.dx11.buffer [__UavFromBuffer__](lib.dx11.buffer.UavFromBuffer) 
@@ -154,6 +149,7 @@
 - lib.dx11.tex [__Texture3dComponents__](lib.dx11.tex.Texture3dComponents) 
 - lib.dx11.tex [__UavFromTexture2d__](lib.dx11.tex.UavFromTexture2d) 
 ## lib.exec
+- lib.exec [__BlendScenes__](lib.exec.BlendScenes)  -- Uses a float index to alpha blend between draw scenes.
 - lib.exec [__ExecRepeatedly__](lib.exec.ExecRepeatedly)  -- Controls how frequently the sub graph is being executed. 
 - lib.exec [__Execute__](lib.exec.Execute)  -- Performs a sequence of drawing operations and then restores the graphics context. You can use it for grouping or activating and deactivating parts of your graphs.
 - lib.exec [__ExecuteBufferUpdate__](lib.exec.ExecuteBufferUpdate) 
@@ -164,13 +160,18 @@
 - lib.exec [__Loop__](lib.exec.Loop)  -- Executes the sub graph multiple times. This can be very useful for iterating a drawing functions.
 - lib.exec [__Once__](lib.exec.Once) 
 - lib.exec [__ResetSubtreeTrigger__](lib.exec.ResetSubtreeTrigger) 
+- lib.exec [__SpreadLayout__](lib.exec.SpreadLayout)  -- Spatially distributes the incoming graph elements.
 - lib.exec [__Switch__](lib.exec.Switch) 
 - lib.exec [__TimeClip__](lib.exec.TimeClip) 
 ## lib.exec.context
 - lib.exec.context [__CamPosition__](lib.exec.context.CamPosition)  -- Returns the currentCamera properties
 - lib.exec.context [__GetFloatVar__](lib.exec.context.GetFloatVar)  -- Fetches a float variable from the context. 
+- lib.exec.context [__GetForegroundColor__](lib.exec.context.GetForegroundColor)  -- Gets the current foreground color from context.
 - lib.exec.context [__GetIntVar__](lib.exec.context.GetIntVar)  -- Reads a variable from context
+- lib.exec.context [__GetPosition__](lib.exec.context.GetPosition)  -- Gets the current position, rotation and scale in world so it can be applied to other transforms.
+- lib.exec.context [__LogMessage__](lib.exec.context.LogMessage)  -- Prints a message to console log. 
 - lib.exec.context [__SetContextVariable__](lib.exec.context.SetContextVariable)  -- Writes a float value to the context float variable dictionary. 
+- lib.exec.context [__SetIntVariable__](lib.exec.context.SetIntVariable)  -- Sets or overwrite an int variable that can be retrieved by [GetIntVar] further down (left in) the graph.
 ## lib.img
 - lib.img [__PickPointList__](lib.img.PickPointList)  -- Switches between different point buffers.
 - lib.img [__PickTexture__](lib.img.PickTexture) 
@@ -183,7 +184,9 @@
 - lib.img.adjust [__ColorGrade__](lib.img.adjust.ColorGrade) 
 - lib.img.adjust [__ColorGradeDepth__](lib.img.adjust.ColorGradeDepth)  -- A advanced color grade that uses a depth buffer based gradient look for additional effects.
 - lib.img.adjust [__Crop__](lib.img.adjust.Crop)  -- Crops an image. Negative crop values add padding to the image with giving background colorl
+- lib.img.adjust [__DepthBufferAsGrayScale__](lib.img.adjust.DepthBufferAsGrayScale)  -- Converts the provided depth buffer into a gray scale texture.
 - lib.img.adjust [__DirectionalBlur__](lib.img.adjust.DirectionalBlur)  -- Blurs the incoming image along a direction angle. 
+- lib.img.adjust [__KeyColor__](lib.img.adjust.KeyColor)  -- A simple color keyer
 - lib.img.adjust [__RemapColor__](lib.img.adjust.RemapColor)  -- Replaces the colors of an image with a gradient depending on its brightness. 
 - lib.img.adjust [__Tint__](lib.img.adjust.Tint)  -- Tints the bright and dark colors of an image.
 - lib.img.adjust [__ToneMapping__](lib.img.adjust.ToneMapping) 
@@ -198,7 +201,7 @@
 - lib.img.fx [__AsciiRender__](lib.img.fx.AsciiRender) 
 - lib.img.fx [__Blend__](lib.img.fx.Blend)  -- Blends two images.
 - lib.img.fx [__BlendWithMask__](lib.img.fx.BlendWithMask)  -- Blends two images by the brightness of a 3rd mask image.
-- lib.img.fx [__BubbleZoom__](lib.img.fx.BubbleZoom)  -- An image effect that enlarges the inner circular region with a smooth edge.
+- lib.img.fx [__BubbleZoom__](lib.img.fx.BubbleZoom)  -- An image effect that enlarges the inner circular region with a smooth edge. Other words for this would be "Bulge", "Blob distort", "Fish Eye zoom".
 - lib.img.fx [__ChromaticDistortion__](lib.img.fx.ChromaticDistortion) 
 - lib.img.fx [__Combine3Images__](lib.img.fx.Combine3Images)  -- A node to combine 3 input images into the RGBA-channels of a new one.
 - lib.img.fx [__Displace__](lib.img.fx.Displace) 
@@ -213,6 +216,8 @@
 - lib.img.fx [__MotionBlur__](lib.img.fx.MotionBlur)  -- Applies a post processing motion blur to a RenderTaget texture and its DepthBuffer.
 - lib.img.fx [__NormalMap__](lib.img.fx.NormalMap)  -- Converts a brightnes of an image into normal map that can be use with [SetMaterial].
 - lib.img.fx [__OBSOLETE_Displace__](lib.img.fx.OBSOLETE_Displace)  --  An earlier test with compute shader. This is obsolete.
+- lib.img.fx [__SimpleLiquid__](lib.img.fx.SimpleLiquid)  -- A port of " simple detailed fluid" https://www.shadertoy.com/view/sl3Szs by lomateron
+- lib.img.fx [__SimpleLiquid2__](lib.img.fx.SimpleLiquid2)  -- This Simple Detailed Fluid effect is a port the of https://www.shadertoy.com/view/sl3Szs by Lomateron.
 - lib.img.fx [__SortPixelGlitch__](lib.img.fx.SortPixelGlitch)  -- veAn interesting image glitch effect
 - lib.img.fx [__Steps__](lib.img.fx.Steps) 
 - lib.img.fx [__TransformImage__](lib.img.fx.TransformImage)  -- Rotates, Offsets and scales the incoming image
@@ -221,6 +226,7 @@
 - lib.img.fx.obsolete [__AfterGlow__](lib.img.fx.obsolete.AfterGlow) 
 ## lib.img.generate
 - lib.img.generate [__Blob__](lib.img.generate.Blob)  -- A very versatile generator for rectangles, circles, blobs, vignets and many other things.
+- lib.img.generate [__Blob2__](lib.img.generate.Blob2)  -- An updated version of Blob with easier to control parameters.
 - lib.img.generate [__CheckerBoard__](lib.img.generate.CheckerBoard) 
 - lib.img.generate [__DetectEdges__](lib.img.generate.DetectEdges) 
 - lib.img.generate [__FractalNoise__](lib.img.generate.FractalNoise)  -- Generates an animated 2d perlin noise. 
@@ -228,8 +234,8 @@
 - lib.img.generate [__ImageSequenceClip__](lib.img.generate.ImageSequenceClip)  -- Loads an image sequence from a folder.
 - lib.img.generate [__KochKaleidoskope__](lib.img.generate.KochKaleidoskope) 
 - lib.img.generate [__LinearGradient__](lib.img.generate.LinearGradient)  -- Renders a linear color ramp defined by a gradient. Can be very useful in combination with [Steps].
+- lib.img.generate [__LoadImage__](lib.img.generate.LoadImage)  -- Loads an image file as a Texture2d.
 - lib.img.generate [__LoadImageFromUrl__](lib.img.generate.LoadImageFromUrl)  -- Loads an image file with the given URL. Does not do any caching
-- lib.img.generate [__LoadTexture2d__](lib.img.generate.LoadTexture2d)  -- Loads an image file. 
 - lib.img.generate [__NGon__](lib.img.generate.NGon)  -- Renders a polygone shape similar to [Blob] or [RoundedRect]
 - lib.img.generate [__NumberPattern__](lib.img.generate.NumberPattern) 
 - lib.img.generate [__PlayVideo__](lib.img.generate.PlayVideo) 
@@ -242,6 +248,7 @@
 - lib.img.generate [__RyojiPattern1__](lib.img.generate.RyojiPattern1) 
 - lib.img.generate [__RyojiPattern2__](lib.img.generate.RyojiPattern2)  -- A pattern generator inspired by the work of Ryoji Ikeda. It subdivides the image space recursesivly and can generate a range of different patterns.
 - lib.img.generate [__SinForm__](lib.img.generate.SinForm) 
+- lib.img.generate [__SlidingHistory__](lib.img.generate.SlidingHistory)  -- Generates a wave form image by feeding in a horizontal texture line at the bottom of the texture.
 - lib.img.generate [__VoronoiCells__](lib.img.generate.VoronoiCells) 
 ## lib.io
 - lib.io [__KeyboardInput__](lib.io.KeyboardInput) 
@@ -249,31 +256,35 @@
 ## lib.io.audio
 - lib.io.audio [__AudioFrequencies__](lib.io.audio.AudioFrequencies) 
 - lib.io.audio [__AudioReaction__](lib.io.audio.AudioReaction) 
+- lib.io.audio [__DetectBeatOffset__](lib.io.audio.DetectBeatOffset)  -- Experimental attempt to constantly adjust BPM rate and sync offset to external audio source.
 - lib.io.audio [__DetectBpm__](lib.io.audio.DetectBpm) 
-- lib.io.audio [__SoundTrackLevels__](lib.io.audio.SoundTrackLevels) 
 ## lib.io.file
 - lib.io.file [__FilesInFolder__](lib.io.file.FilesInFolder) 
 - lib.io.file [__LoadSvg__](lib.io.file.LoadSvg)  -- Loads an SVG file as points so it can be rendered as points or lines.
+- lib.io.file [__ReadFile__](lib.io.file.ReadFile) 
 - lib.io.file [__UnsplashAPI__](lib.io.file.UnsplashAPI)  -- Fetch image urls from Unsplash API. Use [LoadImageFromUrl] to load the results.
+- lib.io.file [__WriteToFile__](lib.io.file.WriteToFile) 
 ## lib.io.midi
 - lib.io.midi [__MidiClip__](lib.io.midi.MidiClip) 
 - lib.io.midi [__MidiInput__](lib.io.midi.MidiInput)  -- Provides input from connected Midi devices. As a default, the Midi range from 0 ... 127 is mapped to an output range from 0 .. 1 which can be adjusted with the parameters.
 - lib.io.midi [__SelectFloatFromDict__](lib.io.midi.SelectFloatFromDict)  -- Parses a dictionary and converts a single value to a float
 ## lib.io.osc
 - lib.io.osc [__OscInput__](lib.io.osc.OscInput) 
-## lib.io.presets
-- lib.io.presets [__ActivatePresets__](lib.io.presets.ActivatePresets)  -- Presets are a very powerful tool to switch between different parameter sets with the help of a midi controller. 
 ## lib.io.time
 - lib.io.time [__ClipTime__](lib.io.time.ClipTime) 
-- lib.io.time [__ForwardBeatTaps__](lib.io.time.ForwardBeatTaps)  -- A helper op that forwards beat tapping to T3 interfaces. 
 - lib.io.time [__LastFrameDuration__](lib.io.time.LastFrameDuration) 
-- lib.io.time [__RunTime__](lib.io.time.RunTime) 
-- lib.io.time [__SetBpm__](lib.io.time.SetBpm)  -- DANGER: Overriding the BPM-rate will interfere with your playback and animation speed. 
+- lib.io.time [__RunTime__](lib.io.time.RunTime)  -- Returns the application runtime in seconds.
 - lib.io.time [__SetCommandTime__](lib.io.time.SetCommandTime)  -- Overrides the animation time of a sub command graph.
 - lib.io.time [__SetPlaybackTime__](lib.io.time.SetPlaybackTime)  -- An advanced playback control that will move the current playhead to the defined time. 
-- lib.io.time [__SetTime__](lib.io.time.SetTime) 
 - lib.io.time [__StopWatch__](lib.io.time.StopWatch)  -- A stopwatch that can stop, measure and keep time and thus measure durations.
 - lib.io.time [__Time__](lib.io.time.Time) 
+## lib.io.time.vj
+- lib.io.time.vj [__ForwardBeatTaps__](lib.io.time.vj.ForwardBeatTaps)  -- A helper op that forwards beat tapping to T3 interfaces. 
+- lib.io.time.vj [__SetBpm__](lib.io.time.vj.SetBpm)  -- DANGER: Overriding the BPM-rate will interfere with your playback and animation speed. 
+- lib.io.time.vj [__SetSpeedFactors__](lib.io.time.vj.SetSpeedFactors)  -- Speed factors are multiplied to most animation operators like [AnimValue] and [Counter].
+## lib.io.video
+- lib.io.video [__SpoutInput__](lib.io.video.SpoutInput)  -- Spout live video input
+- lib.io.video [__SpoutOutput__](lib.io.video.SpoutOutput)  -- Spout live video output
 ## lib.math.bool
 - lib.math.bool [__And__](lib.math.bool.And) 
 - lib.math.bool [__Any__](lib.math.bool.Any)  -- Returns true if any of its inputs are true
@@ -294,17 +305,20 @@
 - lib.math.float [__Abs__](lib.math.float.Abs)  -- the absolute value of a number
 - lib.math.float [__Add__](lib.math.float.Add) 
 - lib.math.float [__AmplifyValues__](lib.math.float.AmplifyValues)  -- A helper that  smooths or amplifies a value list over time.
+- lib.math.float [__Atan2__](lib.math.float.Atan2)  -- Returns the arc tangents of a vector.
 - lib.math.float [__BlendValues__](lib.math.float.BlendValues) 
 - lib.math.float [__Ceil__](lib.math.float.Ceil)  -- Rounds to the next highest integer value.
 - lib.math.float [__Clamp__](lib.math.float.Clamp) 
 - lib.math.float [__Compare__](lib.math.float.Compare) 
 - lib.math.float [__Cos__](lib.math.float.Cos) 
 - lib.math.float [__Damp__](lib.math.float.Damp)  -- Damps (I.e. smooths or filters) an incoming value with the following methods:
+- lib.math.float [__DampVec3__](lib.math.float.DampVec3)  -- Damps the incoming vector.
 - lib.math.float [__DetectPulse__](lib.math.float.DetectPulse)  -- Detects if rapid changes within an input signal exceed a threshold. This can be useful for detecting beats in OSC or audio signals.
 - lib.math.float [__Div__](lib.math.float.Div) 
 - lib.math.float [__FloatToInt__](lib.math.float.FloatToInt) 
 - lib.math.float [__Floor__](lib.math.float.Floor) 
 - lib.math.float [__HasValueDecreased__](lib.math.float.HasValueDecreased) 
+- lib.math.float [__InvertFloat__](lib.math.float.InvertFloat)  -- Negates a float value.
 - lib.math.float [__IsGreater__](lib.math.float.IsGreater) 
 - lib.math.float [__Modulo__](lib.math.float.Modulo) 
 - lib.math.float [__Multiply__](lib.math.float.Multiply) 
@@ -327,10 +341,12 @@
 - lib.math.floats [__DampPeakDecay__](lib.math.floats.DampPeakDecay)  -- Compares the current input value to the current damped value. If the input value is great, it is imediately used and no damping applied.
 - lib.math.floats [__DeltaSinceLastFrame__](lib.math.floats.DeltaSinceLastFrame)  -- Returns the change of the value during the last frame (or a giving smoothing average).
 - lib.math.floats [__FloatListLength__](lib.math.floats.FloatListLength) 
-- lib.math.floats [__FloatsToList__](lib.math.floats.FloatsToList) 
+- lib.math.floats [__FloatsToList__](lib.math.floats.FloatsToList)  -- Combines conneted float values into a List.
+- lib.math.floats [__KeepFloatValues__](lib.math.floats.KeepFloatValues)  -- Builds a list of float values (e.g. a Cycle buffer) but collecting float values at the beginning of the list.
 - lib.math.floats [__PlaybackFFT__](lib.math.floats.PlaybackFFT)  -- Returns the bass audio FFT buffer during soundtrack playback.
 - lib.math.floats [__RemapValues__](lib.math.floats.RemapValues)  -- Takes in a list of Vector2 and picks the y component of the pair where X is closest to LoopupValue
 - lib.math.floats [__SelectFloatFromList__](lib.math.floats.SelectFloatFromList) 
+- lib.math.floats [__SmoothValues__](lib.math.floats.SmoothValues)  -- Smooths a list of value by applying a smoothing window.
 - lib.math.floats [__SumRange__](lib.math.floats.SumRange)  -- Takes a <FloatList> and sums up the values of the given index range'  limits.
 - lib.math.floats [__ValuesToTexture__](lib.math.floats.ValuesToTexture) 
 ## lib.math.int
@@ -359,6 +375,7 @@
 - lib.math.size2 [__Size2Components__](lib.math.size2.Size2Components) 
 ## lib.math.vec2
 - lib.math.vec2 [__AddVec2__](lib.math.vec2.AddVec2) 
+- lib.math.vec2 [__DampVec2__](lib.math.vec2.DampVec2)  -- Smooths the incoming Vector2.
 - lib.math.vec2 [__Float2ToVector2__](lib.math.vec2.Float2ToVector2) 
 - lib.math.vec2 [__GridPosition__](lib.math.vec2.GridPosition)  -- Converts an index to a grid raster position and sizes that can be used to draw a [Layer2d].
 - lib.math.vec2 [__Int2ToVector2__](lib.math.vec2.Int2ToVector2) 
@@ -378,9 +395,8 @@
 - lib.math.vec3 [__ScaleVector3__](lib.math.vec3.ScaleVector3) 
 - lib.math.vec3 [__Vector3ToFloat3__](lib.math.vec3.Vector3ToFloat3) 
 ## lib.math.vec4
-- lib.math.vec4 [__Float4ToVector4__](lib.math.vec4.Float4ToVector4) 
+- lib.math.vec4 [__Float4ToVector4__](lib.math.vec4.Float4ToVector4)  -- Defines a Vecor4 (I.e. a color) by  combining 4 float values.
 - lib.math.vec4 [__PickColor__](lib.math.vec4.PickColor)  -- Picks a color of the connected inputs
-- lib.math.vec4 [__PickSDXVector4__](lib.math.vec4.PickSDXVector4)  -- A helper to access elements of a transform matrix stored in a SharpDX.Vector4[]
 - lib.math.vec4 [__Vector4ToFloat4__](lib.math.vec4.Vector4ToFloat4) 
 ## lib.point.combine
 - lib.point.combine [__CombineBuffers__](lib.point.combine.CombineBuffers)  -- Combines multiple buffers of the same type (like points).
@@ -394,6 +410,7 @@
 - lib.point.draw [__DrawLinesBuildup__](lib.point.draw.DrawLinesBuildup)  -- Renders incomming points are growing strokes. The points' W attribute has the encode the U progress of the the extend of the strokes. 
 - lib.point.draw [__DrawPoints__](lib.point.draw.DrawPoints)  -- Draws a point buffer with the set camera, transform and fog. The points are drawn as camera-facing billboards, ignoring the point orientation. The W attribute of the points is used for scaling. This can be controlled with the UseWForSize parameter.
 - lib.point.draw [__DrawPointsAsSpheres__](lib.point.draw.DrawPointsAsSpheres)  -- Draws a point buffer as PBR shaded balls using the attributes defined by [SetMaterial].
+- lib.point.draw [__DrawPointSpritesShaded__](lib.point.draw.DrawPointSpritesShaded) 
 - lib.point.draw [__DrawQuads__](lib.point.draw.DrawQuads)  -- Draws 3d rotated quads at point positions.
 - lib.point.draw [__DrawRayLines__](lib.point.draw.DrawRayLines)  -- A special line renderer that draws camera facing 3d geometry lines without corner metering that can intersect the near plane.
 - lib.point.draw [__DrawRibbons__](lib.point.draw.DrawRibbons) 
@@ -401,6 +418,7 @@
 ## lib.point.generate
 - lib.point.generate [__APoint__](lib.point.generate.APoint)  -- A single point. You can use [JoinLists] and [ListToBuffer] to convert to GPU points.
 - lib.point.generate [__GridPoints__](lib.point.generate.GridPoints)  -- Creates a buffer of GPU points distributed on a rectangular grid.
+- lib.point.generate [__HexGridPoints__](lib.point.generate.HexGridPoints) 
 - lib.point.generate [__LinePoints__](lib.point.generate.LinePoints)  -- Define points from a source position to a direction.
 - lib.point.generate [__MeshVerticesToPoints__](lib.point.generate.MeshVerticesToPoints)  -- A helper method to analyze meshes.
 - lib.point.generate [__PointsOnMesh__](lib.point.generate.PointsOnMesh)  -- Get evenly distributed points on mesh. Note that the initial evaluation of the Mesh is extremely slow and should not be done on every frame.
@@ -433,7 +451,7 @@
 - lib.point.sim [__DispersePoints__](lib.point.sim.DispersePoints)  -- A test to get nearest neighbour search working.
 - lib.point.sim [__GridWalkPoints__](lib.point.sim.GridWalkPoints)  -- Move Points as agents along grid lines. This can be useful in combination with [CollectSpawnPoints]
 - lib.point.sim [__GrowStrains__](lib.point.sim.GrowStrains)  -- Uses CollectedSpawnPoints and lines to animate W
-- lib.point.sim [__PointSimulation__](lib.point.sim.PointSimulation)  -- Creates a simulation buffer for applying simulation like force fields, curl noise or flocking simulation. It initially creates a copy of the connected source point buffer. You can then reset to this initial state or constantly blend towards this original state. This can be very helpful to “mix in” a valid state and thus keeping a simulation under control.
+- lib.point.sim [__PointSimulation__](lib.point.sim.PointSimulation)  -- Creates a simulation buffer for applying simulation like force fields, curl noise or flocking simulation. It initially creates a copy of the connected source point buffer. You can then reset to this initial state or constantly blend towards this original state. This can be very helpful to "mix in" a valid state and thus keeping a simulation under control.
 - lib.point.sim [__SimBlendTo__](lib.point.sim.SimBlendTo) 
 - lib.point.sim [__SimCentricalForce__](lib.point.sim.SimCentricalForce)  -- Applies are directed force to points (acceleration stored in W). Use [SimForwardMovement] to move them as agents.
 - lib.point.sim [__SimDirectedForce__](lib.point.sim.SimDirectedForce) 
@@ -451,27 +469,28 @@
 - lib.point.transform [__TransformPoints__](lib.point.transform.TransformPoints)  -- Transforms incoming points.
 - lib.point.transform [__WrapPoints__](lib.point.transform.WrapPoints)  -- Wraps points within a boundary volume.
 ## lib.string
-- lib.string [__BlendDates__](lib.string.BlendDates) 
-- lib.string [__BufferToString__](lib.string.BufferToString) 
+- lib.string [__AString__](lib.string.AString)  -- Can be used to define a text string that can be used later.
 - lib.string [__CombineStrings__](lib.string.CombineStrings)  -- Combines any number with strings with the provided optional seperator.
-- lib.string [__CountDown__](lib.string.CountDown)  -- Prints a formatted string counting down a duration or time to/since a fixed date
-- lib.string [__DateTimeToString__](lib.string.DateTimeToString) 
-- lib.string [__FloatToString__](lib.string.FloatToString) 
-- lib.string [__GetStringPart__](lib.string.GetStringPart)  -- Gets a lines, words or charactsr from the input string. Good for type writer effects, etc.
-- lib.string [__IntToString__](lib.string.IntToString) 
+- lib.string [__FloatToString__](lib.string.FloatToString)  -- Converts a float value into a string.
+- lib.string [__IntToString__](lib.string.IntToString)  -- Converts an [IntValue] to a string.
 - lib.string [__MockStrings__](lib.string.MockStrings)  -- A small selection of strings of different categories.
-- lib.string [__PickFromStrings__](lib.string.PickFromStrings) 
-- lib.string [__PickString__](lib.string.PickString) 
-- lib.string [__ReadFile__](lib.string.ReadFile) 
-- lib.string [__ScrambleBuffer__](lib.string.ScrambleBuffer) 
+- lib.string [__PickString__](lib.string.PickString)  -- Picks a string of multiple connected.
+- lib.string [__PickStringPart__](lib.string.PickStringPart)  -- Gets a lines, words or charactsr from the input string. Good for type writer effects, etc.
+- lib.string [__RandomString__](lib.string.RandomString)  -- Returns a random word per beat.
 - lib.string [__ScrambleString__](lib.string.ScrambleString)  -- Produces a wide selection of text writer effects that 
-- lib.string [__SplitString__](lib.string.SplitString) 
-- lib.string [__String__](lib.string.String) 
-- lib.string [__StringBuilder__](lib.string.StringBuilder) 
-- lib.string [__StringInsert__](lib.string.StringInsert) 
-- lib.string [__StringLength__](lib.string.StringLength) 
-- lib.string [__StringRepeat__](lib.string.StringRepeat) 
-- lib.string [__StringReplace__](lib.string.StringReplace) 
-- lib.string [__TimeToString__](lib.string.TimeToString) 
-- lib.string [__ToUpperCase__](lib.string.ToUpperCase) 
-- lib.string [__WriteToFile__](lib.string.WriteToFile) 
+- lib.string [__SearchAndReplace__](lib.string.SearchAndReplace)  -- Looks for an characters or strings in within another string and returns are new string with the matches replaced.
+- lib.string [__StringRepeat__](lib.string.StringRepeat)  -- Repeats a string multiple times.
+- lib.string [__ToUpperCase__](lib.string.ToUpperCase)  -- Changes a string to upper case.
+## lib.string.buffers
+- lib.string.buffers [__BufferToString__](lib.string.buffers.BufferToString) 
+- lib.string.buffers [__ScrambleBuffer__](lib.string.buffers.ScrambleBuffer) 
+- lib.string.buffers [__StringBuilder__](lib.string.buffers.StringBuilder) 
+- lib.string.buffers [__StringInsert__](lib.string.buffers.StringInsert) 
+## lib.string.datetime
+- lib.string.datetime [__CountDown__](lib.string.datetime.CountDown)  -- Prints a formatted string counting down a duration or time to/since a fixed date
+- lib.string.datetime [__DateTimeToString__](lib.string.datetime.DateTimeToString) 
+- lib.string.datetime [__TimeToString__](lib.string.datetime.TimeToString) 
+## lib.string.list
+- lib.string.list [__PickFromStringList__](lib.string.list.PickFromStringList) 
+- lib.string.list [__SplitString__](lib.string.list.SplitString)  -- Splits a string by the provided separation character.
+- lib.string.list [__StringLength__](lib.string.list.StringLength) 

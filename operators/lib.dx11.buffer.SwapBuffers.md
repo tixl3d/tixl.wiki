@@ -16,8 +16,8 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__BufferAInput__|T3.Core.DataTypes.BufferWithViews||
-|__BufferBInput__|T3.Core.DataTypes.BufferWithViews||
+|__BufferAInput__|T3.Core.DataTypes.BufferWithViews|Required|
+|__BufferBInput__|T3.Core.DataTypes.BufferWithViews|Required|
 |__EnableSwap__|System.Boolean||
 
 ___

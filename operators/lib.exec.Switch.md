@@ -10,12 +10,12 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Output__|T3.Core.Command|
+|__Output__|T3.Core.DataTypes.Command|
 |__Count__|System.Int32|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Commands__|T3.Core.Command|Required|
+|__Commands__|T3.Core.DataTypes.Command|Required|
 |__Index__|System.Int32||
 |__OptimizeInvalidation__|System.Boolean||
 

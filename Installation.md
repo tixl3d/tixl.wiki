@@ -26,7 +26,7 @@ For developing and debugging c# Operators we recommend setting up the developmen
    In the installer, make sure to select the features...
    1. .net Desktop Application development
    2. .net 4.7.1  (on the right side)
-4. Install [.net 5.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.404-windows-x64-installer)
+4. Download and install [.net 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.403-windows-x64-installer)
 3. You might also want to download and install a git client, like https://git-fork.com/ . Alternatively, you can install the bare bone git scm.
 4. On Windows 10, you also need to install [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
 

@@ -17,6 +17,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 ### Updates
 - [Namespace folders](update.NamespaceFolders)
 - [Release Notes v3.4](ReleaseNotes.v3.4)
+- [Berlin Workshop #1](update.BerlinWorkshop1)
 
 ### Development
 - [Contributing](Contributing)

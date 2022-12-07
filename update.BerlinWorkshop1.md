@@ -5,7 +5,7 @@ We're organizing a hands on workshop in Berlin.
 
 If you're interested, you need to register by contacting pixtur on discord. We've a maximum of 6 seats. First come first serve.
 
-If you can't make it at 11am you can join later. We will close the event at 10pm.
+If you can't make it at 12:00 you can join later. We will close the event at 10pm.
 
 ## We will cover...
 

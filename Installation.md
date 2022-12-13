@@ -22,7 +22,7 @@ For developing and debugging c# Operators we recommend setting up the developmen
 ### Dependencies
 
 1. We only test on Win10. But Win11 might work too.
-2. If you don't have a .net IDE installed already, download and install the [Community Edition of Visual Studio  v16.11 (or later)](https://visualstudio.microsoft.com/downloads/).
+2. If you don't have a .net IDE installed already, download and install [Microsoft Visual Studio Community](https://visualstudio.microsoft.com/downloads/).
    In the installer, make sure to select the features...
    1. .net Desktop Application development
    2. .net 4.7.1  (on the right side)

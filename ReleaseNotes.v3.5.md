@@ -39,7 +39,7 @@ We restructured the namespaces for all operators, wrote documentation and
 - Add [CustomPointShader] for live editing compute shaders.
 - Add [PickColorFromImage] to pick colors from textures
 - [SliceViewPort] and [DrawAsSplitView] can be used to slice the rendering into rasters.
-- [Sketch] can be used for annotations, feedback and storyboarding aswell as a point generator.
+- [Sketch] can be used for annotations, feedback and storyboarding aswell as generating points.
 - [FadingSlideShow] plays back the images in a folder with transitions and other effects.
 - [Group] supports color override for the complete subgraph which can be used to fade out graphs.
 - [ReprojectToUV] can be used for complex project mapping.

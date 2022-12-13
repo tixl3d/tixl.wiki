@@ -2,16 +2,16 @@
 - Download end extract the zip-file from the _Assets_ below
 - and follow the [installation guide](https://github.com/still-scene/t3/wiki/Installation)
 
-In the last three months of Tooll we focuses on usability, quality and life and stability. But of course we snug in plenty of new features and effects too. The list is long so let's jump right in:
+In the last three months of Tooll we focuses on usability, quality and life and stability. But of course we snuck in plenty of new features and effects too. The list is long so let's jump right in:
 
 ## Interface
-- We added a _New_ dialog the provides a selection of *Operator templates* to get you started: from a simple empty project to a ready made compute shader setup. It will create, name and setup all dependencies and directories for you.
+- We added a _New_ dialog that provides a selection of *Operator templates* to get you started: from a simple empty project to a ready made compute shader setup. It will create, name and setup all dependencies and directories for you.
 - You can now migrate your projects from other versions of Tooll: Open the dialog with _Files_ > _Import_, select a directory with a Tooll installation. Tooll will then use your nickname to detect Operators that can be imported. It will also copy all your resources from the other version.
 - We completely overhauled the interface system: Window panels can how be docked and grouped making it much more intuitive to setup the perfect layout.
 - We rewrote the parameter editing gizmo to improve usability and readability.
 - Gradients can now be stored as presets.
-- In the rare event that something prevents the correct startup, Tooll will offer to restore the last backup. Backups are stored every 3 minutes and kept with decreasing frequency so not to clutter your hard drive.
-- We improved the layout of the _Symbol Browser_ window to make it easier to discover useful Operators.
+- In the rare event that something prevents the correct startup, Tooll will offer to restore the last backup. Backups are stored every 3 minutes and kept with decreasing frequency to not clutter your hard drive.
+- We improved the layout of the _Symbol Browser_ window making it easier to discover useful Operators.
 - The console log window now shows an unlimited amount of lines and can be easily filtered. Hovering over a console log line will show its source which then can be clicked and focused.
 - Required inputs with a missing connection have a small indicator.
 - We restructured the application menu to for better readability.
@@ -20,7 +20,7 @@ In the last three months of Tooll we focuses on usability, quality and life and 
 - We improved the design and usability of the Settings window.
 - Pressing the BPM? button will try to detect the current bpm for an audio input.
 - We improved the pixel alignment of key-frames in the timeline.
-- The Symbol browser now fades out non-relevant internal or Operators by other users.
+- The Symbol browser now fades out non-relevant internal Operators or Operators by other users.
 - We improved countless smaller details like icons, colors and layout and we added a small application icon.
 
 - ## Fixes

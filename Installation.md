@@ -23,7 +23,8 @@ For developing and debugging c# Operators we recommend setting up the developmen
 
 1. We only test on Win10. But Win11 might work too.
 2. If you don't have a .net IDE installed already, download and install [Microsoft Visual Studio Community Edition](https://visualstudio.microsoft.com/downloads/) 
-   In the installer, make sure to select the features...
+   
+In the installer, make sure to select the features...
    1. .net Desktop Application development
    2. .net 4.7.1  (on the right side)
 4. Download and install [.net 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.403-windows-x64-installer)

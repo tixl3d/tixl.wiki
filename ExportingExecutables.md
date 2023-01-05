@@ -44,7 +44,7 @@ You can rename the executable (e.g. to a Demo title). It will also use the `Proj
 
 ## Advanced inputs / customization
 
-For advanced use cases you could use the [ReadFile] operator to read your own settings and parse them within your demo-operator on startup. (e.g. to customize texts).
+For advanced use cases you could use the lib.io.file [__ReadFile__](lib.io.file.ReadFile) operator to read your own settings and parse them within your demo-operator on startup. (e.g. to customize texts).
 
 
 # Some caveats

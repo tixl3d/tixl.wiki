@@ -15,6 +15,37 @@ Then...
 
 ![Animation](https://user-images.githubusercontent.com/1732545/175700494-348644a7-a68f-41d9-b6b8-f3cfd8d612a3.gif)
 
+# Running the executable
+
+## the executable `Player.exe` is a stand alone application that handles operator loading, pre-initialization and audio playback. It comes with a number of command line arguments:
+
+```
+c:\Users\pixtur\dev\tooll\t3\Export>player.exe --help
+Debug: still::partial - v0.1
+Copyright (c) 2021 lucid & pixtur
+
+  --novsync     (Default: false) Disable vsync
+  --width       (Default: 1920) Defines the width
+  --height      (Default: 1080) Defines the height
+  --windowed    (Default: false) Run in windowed mode
+  --loop        (Default: false) Loops the demo
+  --logging     (Default: true) Show log messages.
+  --help        Display this help screen.
+```
+
+You can use this to create a batch file to enforce a certain resolution or run in windowed mode:
+
+`player-windowed.bat`:
+```
+Player.exe --width 1280 --height 720 --windowed true
+```
+
+You can rename the executable (e.g. to a Demo title). It will also use the `ProjectSettings.json` to determine the correct soundtrack or audio input source.
+
+## Advanced inputs / customization
+
+For advanced use cases you could use the [ReadFile] operator to read your own settings and parse them within your demo-operator on startup. (e.g. to customize texts).
+
 
 # Some caveats
 

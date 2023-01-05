@@ -17,7 +17,7 @@ Then...
 
 # Running the executable
 
-## the executable `Player.exe` is a stand alone application that handles operator loading, pre-initialization and audio playback. It comes with a number of command line arguments:
+The executable `Player.exe` is a stand alone application that handles operator loading, pre-initialization and audio playback. It comes with a number of command line arguments:
 
 ```
 c:\Users\pixtur\dev\tooll\t3\Export>player.exe --help

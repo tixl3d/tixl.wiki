@@ -10,6 +10,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [How Tool Works](HowToollWorks)
 - [Keyboard shortcuts](T3KeyboardShortcuts)
 - [Video tutorials](VideoTutorials)
+- [Creating Operators](CreatingOps)
 - [Exporting to Executable](ExportingExecutables)
 - [List of Operators](lib) (WIP)
 - [Adding new fonts](AddingFonts)

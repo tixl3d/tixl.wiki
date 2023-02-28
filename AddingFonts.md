@@ -56,19 +56,7 @@ Download and adjust the following bat:
 msdf-bmfont --reuse -i eascii.txt -m 1024,1024 -s 80 -r 4 -p 4 -t msdf -o <YourFontName>.png <YourFontName>.ttf
 ```
 
-- Optimize size and radius parameters to nicely fill a single atlas file
-- Copy the `.fnt` and `.png` to `T3/Resources/fonts/` folder
-- Select `.fnt` file for [Text] operator
+- Optimize size and radius parameters to nicely fill a single atlas file.
+- Copy the `.fnt` and `.png` to `T3/Resources/fonts/` folder.
+- Select `.fnt` file for [Text] operator.
 
-
----
-
-
-
-
-⚠Not supported by T3:
-Combining multiple fonts into a single atlas (e.g. for bold/light rendering within a single draw call)
-
-```
-msdf-bmfont --reuse -i eascii.txt  -m 1024,512 -s 40 -r 10 -p 1 -t msdf -o Roboto-LightBlack.png Roboto-Black.ttf
-```

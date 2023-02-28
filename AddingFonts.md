@@ -35,14 +35,25 @@ cd fontConversion
 https://www.dropbox.com/s/paunc0qyo8alys7/eascii%20%281%29.txt?dl=1
   - Alternatively you can copy and paste the following line into a file called `eascii.txt` (Don't forget to include the leading space):
 ```
- !"#$%&()*,-./0123456789:;<>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~€‚ƒ„…ˆŠ‹ŒŽ‘’“”•–—˜™š›œžŸ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ
+ !'"#$%&()*,-./0123456789:;<>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~€‚ƒ„…ˆŠ‹ŒŽ‘’“”•–—˜™š›œžŸ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ
 ```
 
 4. Download fonts (e.g. from fonts.google.com)
-Example conversion lines:
+
+Download and adjust the following bat:
 
 ```
-msdf-bmfont --reuse -i eascii.txt -m 512,512 -s 43 -r 10 -p 1 -t msdf -o Roboto-Black.png Roboto-Black.ttf
+:: Create atlas texture with...
+::
+:: -m 1024px dimension -> Use 2048 for fonts with fine structures or curves 
+:: -s 80 size -> Increase if too much empty space in created image; decrease if two images were created
+:: -r 4 Distance range -> This will impact the softness of the font rendering and range of shadow. Too low causes aliasing. Too high artifacts.
+:: -p 10 padding -> I recommend 10 for 2048
+::
+:: Replace the <YourFontName> with the ttf filename
+:: After conversion only copy .fnt and .png to your Tooll3-Resources folder
+
+msdf-bmfont --reuse -i eascii.txt -m 1024,1024 -s 80 -r 4 -p 4 -t msdf -o <YourFontName>.png <YourFontName>.ttf
 ```
 
 - Optimize size and radius parameters to nicely fill a single atlas file

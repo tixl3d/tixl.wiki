@@ -47,9 +47,9 @@ Programming this in C# is often thought to be a bit of a square peg, but audio l
 When passing `SampleBuffer`s from op to op, each op should maintain its own copy of that buffer - its output buffer. This should be considered immutable. Essentially, operations should work something like OutputSampleBuffer[i] = TransformSample(InputSampleBuffer[i]). Working solely with value-types in this way and not creating new SampleBuffer objects means we should be set up for success for efficient operations. Ideally, any object instantiated at runtime should be pooled if discarded.
 
 ### SIMD
-We should also look into the potential for utilizing SIMD vector operations wherever possible - if we can turn a 1024-length buffer into something the CPU considers to be a 256-length buffer, that'd be wonderful. I don't know a ton about that, though, and it would need to be investigated. Using `Span`s to create `Vector4`s out of an array should be trivial, though, if that's even necessary. 
+We should also look into the potential for utilizing SIMD vector operations wherever possible - if we can turn a 1024-length buffer into something the CPU considers to be a 256-length buffer, that'd be wonderful. I don't know a ton about that, though, and it would need to be investigated. Using `Span`s to create `Vector4`s out of an array should be trivial, though, if that's even necessary. (Edit: I actually found a [wonderful library](https://github.com/giladfrid009/SimpleSIMD) for exactly this, and it's something we should probably use for other things too)
 
-Edit: I actually found a [wonderful library](https://github.com/giladfrid009/SimpleSIMD) for exactly this, and it's something we should probably use for other things too 
+Here's what might be a [helpful guide](https://github.com/CBGonzalez/SIMDIntro) to using .Net's native SIMD stuff.
 
 SIMD seems to be unavailable for things compiled by Roslyn, just for things compiled by RyuJIT. Idk what the project uses for its non-operator compilation, but we may want to see if we can compile `Core` and `Editor` with RyuJIT (if it's not the default already) and call those functions from operators and still reap the benefits of SIMD instructions
 

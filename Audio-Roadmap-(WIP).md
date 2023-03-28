@@ -10,6 +10,7 @@ For the backend, NAudio and BASS may already have everything we need to make thi
 
 ### Things that still need to be considered:
 - If most operators are lazily evaluated (aka outside the [AudioOutput] loop), then FFT and other effects driving visuals won't be sample-accurate. is that ok? (probably...)
+- How does Unreal and other similar tools handle the UX for this?
 - many other things im sure
 
 # `AudioEngine`

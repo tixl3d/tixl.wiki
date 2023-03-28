@@ -46,7 +46,12 @@ Programming this in C# is often thought to be a bit of a square peg, but audio l
 
 When passing `SampleBuffer`s from op to op, each op should maintain its own copy of that buffer - its output buffer. This should be considered immutable. Essentially, operations should work something like OutputSampleBuffer[i] = TransformSample(InputSampleBuffer[i]). Working solely with value-types in this way and not creating new SampleBuffer objects means we should be set up for success for efficient operations. Ideally, any object instantiated at runtime should be pooled if discarded.
 
-We should also look into the potential for utilizing SIMD vector operations wherever possible - if we can turn a 1024-length buffer into something the CPU considers to be a 256-length buffer, that'd be wonderful. I don't know a ton about that, though, and it would need to be investigated. Using `Span`s to create `Vector4`s out of an array should be trivial, though, if that's even necessary. Edit: I actually found a [wonderful library](https://github.com/giladfrid009/SimpleSIMD) for exactly this, and it's something we should probably use for other things too 
+### SIMD
+We should also look into the potential for utilizing SIMD vector operations wherever possible - if we can turn a 1024-length buffer into something the CPU considers to be a 256-length buffer, that'd be wonderful. I don't know a ton about that, though, and it would need to be investigated. Using `Span`s to create `Vector4`s out of an array should be trivial, though, if that's even necessary. 
+
+Edit: I actually found a [wonderful library](https://github.com/giladfrid009/SimpleSIMD) for exactly this, and it's something we should probably use for other things too 
+
+SIMD seems to be unavailable for things compiled by Roslyn, just for things compiled by RyuJIT. Idk what the project uses for its non-operator compilation, but we may want to see if we can compile `Core` and `Editor` with RyuJIT (if it's not the default already) and call those functions from operators and still reap the benefits of SIMD instructions
 
 # Library approach
 Much of this may sound like it warrants reinventing the wheel, however BASS and NAudio, both of which are currently referenced in the Tooll project, are well-respected libraries for doing everything we're talking about here. Where we can offload work to these libraries, we probably should, and we should investigate opportunities for that. We need to research what kinds of inputs and outputs these libraries give us for audio streams, and whether we can use those outputs with little enough overhead or GC pressure to still enable our Tooll tom-foolery

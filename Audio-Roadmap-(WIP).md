@@ -8,6 +8,9 @@ Integrating VST/CLAP effects would be a real game changer here.
 
 For the backend, NAudio and BASS may already have everything we need to make this happen, so long as it's handled carefully. If not, we may need to seek an alternative.
 
+### Things that still need to be considered:
+- If most operators are lazily evaluated (aka outside the [AudioOutput] loop), then FFT and other effects driving visuals won't be sample-accurate. is that ok? (probably...)
+
 
 # `AudioEngine`
 
@@ -50,6 +53,8 @@ Much of this may sound like it warrants reinventing the wheel, however BASS and 
 # Operators (Realtime)
 
 I propose the following operators for realtime audio work - meaning these will be updated by the `AudioEngine`, independently of Tooll's typical [Command] or `DirtyFlag`-oriented approach. Not to say they won't have `DirtyFlag`s - it's just that if any non-audio op requests its output, it will almost certainly always be dirty.
+
+I also think that [AudioSource] and [AudioClip] should still not even bother updating its outputs unless they're requested - they can be marked dirty with each sample from the `AudioEngine`, but only copy its contents to its output when Update() is called.
 
 ## [AudioSource]
 This is the live audio input - on the operator you can select from a list of audio sources available on your system, and that audio will play back in real time. You can have as many instances of each device as you like, as on the `AudioEngine` they should only be references to the actual device. As such, they can share data, allowing multiple references to have little computational overhead.

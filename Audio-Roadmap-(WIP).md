@@ -102,7 +102,7 @@ It may be worth considering this operator as functioning similarly to [RenderTar
 These operators will be totally divorced from the `AudioEngine` class (with the *potential* exception of [AudioFile]). They will be evaluated in the same way as every other operator in Tooll - evaluated as needed. If they are placed in a place that has an [AudioOutput] upstream, they will of course run in lockstep with the `AudioEngine`.
 
 ## Bus
-This is where the magic happens. This operator provides a convenient place to merge different audio streams together to make your audio pipeline more manageable, more efficient, or reroute specific sounds, devices, or channels to achieve specific visual or auditory effects. It's very dumb, though I'm probably underestimating the engineering required to properly mix different sample streams together. In *theory*, it would just output the sum of its inputs, but further research is required. This may be one of those things BASS or NAudio needs to help with if it proves to be too complicated.
+This is where the magic happens. This operator provides a convenient place to merge different audio streams together to make your audio pipeline more manageable, more efficient, or reroute specific sounds, devices, or channels to achieve specific visual or auditory effects. It's very dumb, though I'm probably underestimating the engineering required to properly mix different sample streams together. In *theory*, it would just output the sum of its inputs (via FFT), but further research is required. This may be one of those things BASS or NAudio needs to help with if it proves to be too complicated.
 
 #### Input
 - `SampleBuffer[]` or `SampleBufferGroup` (Multi-Input Slot)

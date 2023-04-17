@@ -33,7 +33,8 @@ You can enable or disable live previews with the context menu.
 
 Note: Rendering of thumbnails will interfere with effects that rely on feedback rendering, eg. [AdvancedFeedback] or [SimpleLiquid]. 
 
-In these cases you should disable live thumbnails and hover preview. <b>
+In these cases you should disable live thumbnails and hover preview.
+
 ![image](https://user-images.githubusercontent.com/1504019/232598204-70d2be3f-5697-4ed9-9912-e2b2eacee749.png)
 
 

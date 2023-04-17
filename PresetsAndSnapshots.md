@@ -1,4 +1,4 @@
-Working with presets and Snapshots is one of the best features in Tooll. You can find them in the "Variations" window which should be open in most of the default layouts.
+Working with Presets and Snapshots is one of the best features in Tooll. You can find them in the "Variations" window which should be open in most of the default layouts.
 
 Variations come in two flavours: Presets and Snapshots. Internally they are using the same method jointly called "Variation"
 
@@ -8,7 +8,7 @@ Variations come in two flavours: Presets and Snapshots. Internally they are usin
 
 ## Working with snapshots
 
-**Snapshots** are parameter sets stored for a group of operator _instances_ in a composition. E.g. in an project for a live VJ-set you can use the context menu to activate snap shots for some or all of operators in that composition. You can then use the + icon to save all parameters into a single preset. 
+**Snapshots** are parameter sets stored for a group of operator _instances_ in a composition. E.g. in an project for a live VJ-set you can use the context menu to activate Snapshots for some of the operators in that project. You can then use the + icon to save (I.e. create a snapshot of) the current state of all parameters of these operators into a single Snapshot. 
 
 ![snapshots1](https://user-images.githubusercontent.com/1732545/232545725-7d528af0-325e-4b31-9bcc-812ecc595878.gif)
 
@@ -30,7 +30,7 @@ By default Tooll3 will generate live thumbnails for your currently pinned output
 
 You can enable or disable live previews with the context menu. 
 
-Note: Rendering of thumbnails will interfere with effects that rely on feedback rendering, esp. [AdvancedFeedback] or [SimpleFluid]. In these cases you used disable live thumbnails and hover preview.
+Note: Rendering of thumbnails will interfere with effects that rely on feedback rendering, esp. [AdvancedFeedback] or [SimpleFluid]. In these cases you should disable live thumbnails and hover preview.
 
 
 ### Blending between Variations

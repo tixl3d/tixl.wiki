@@ -5,6 +5,7 @@ Variations come in two flavours: Presets and Snapshots. Internally they are usin
 ## Working with presets
 
 **Presets** are settings for Operator _symbols_ like [Blob] or [Layer2d].
+
 Presets showcase whats possible with an operator, and highlight options and parameter combinations you might not have discovered.
 
 ## Working with snapshots

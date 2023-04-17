@@ -22,7 +22,7 @@ Additional interaction for APC-Mini are:
 
 
 ## Live previews and hover view
-The Variation window provides some very power options to explore presets:
+The Variation window provides some very powerful options to explore presets:
 
 ### Live Thumbnails
 By default Tooll3 will generate live thumbnails for your currently pinned output. This means, that even the presets for the currently selected operator are not the final output, you can see how that preset would affect the final output further down the stream:

@@ -2,8 +2,9 @@ Working with presets and Snapshots is one of the best features in Tooll. You can
 
 Variations come in two flavours: Presets and Snapshots. Internally they are using the same method jointly called "Variation"
 
-**Presets** are settings for Operator _symbols_ likes [Blob] or [Layer2d]. As you would expect, these are presets that showcases whats possible with an operator and highlight nice options you might not have expected.
+## Working with presets
 
+**Presets** are settings for Operator _symbols_ likes [Blob] or [Layer2d]. As you would expect, these are presets that showcases whats possible with an operator and highlight nice options you might not have expected.
 
 ## Working with snapshots
 
@@ -17,5 +18,37 @@ Snapshots are incredibly powerful with combination with a launch-pad controller 
 Additional interaction for APC-Mini are:
 - Holding Clip Stop will activate the deletion mode (indicated by a red flashing line). Clicking green buttons will remove those snapshots.
 - Holding the Shift Button with a Scene button will activate smooth blending with the slider below the Shift button. Moving the slider all the way up will fully transition into that snapshot. Moving the slider down will restore the state at the start of the blending. Tapping the shift button will disable blending.
+
+
+## Live previews and hover view
+The Variation window provides some very power option to explore presets:
+
+### Live Thumbnails
+By default Tooll3 will generate live thumbnails for your currently pinned output. This means, that even the presets for currently selected operator are not the final output, I can still see how the that preset would affect the final output further down the stream:
+
+![preset-preview](https://user-images.githubusercontent.com/1732545/232548921-d204da36-67af-4f3f-b2ee-ab8af5dc7625.gif)
+
+You can enable or disable live previews with the context menu. 
+
+Note: Rendering of thumbnails will interfere with effects that rely on feedback rendering, esp. [AdvancedFeedback] or [SimpleFluid]. In these cases you used disable live thumbnails and hover preview.
+
+
+### Blending between Variations
+
+There are multiple options to preview, mix and apply both presets and snapshots:
+
+1. Click to apply
+2. With hover preview enabled, hover of the thumbnails and then apply.
+3. Hold ALT-Key and hover to blend between variations. 
+
+You can select variation thumbnails (without applying them) by dragging a selection frame on the background. With this variations selected you can...
+
+4. Select only one presets and use ALT to Mix in that variation
+5. Select two to blend between them.
+
+Notice how you can mix with ratio below 0 or above 100%!
+
+
+
 
 

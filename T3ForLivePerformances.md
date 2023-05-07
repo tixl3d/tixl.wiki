@@ -110,7 +110,9 @@ Projection Mapping: We are developing new tools for projection mapping, allowing
 
 Multi-Client Rendering: We are working on a new feature that will allow you to distribute the rendering load across multiple machines, making it possible to create even larger and more complex visual setups.
 
-Conclusion
+## Conclusion
 
 Tooll3 is a powerful tool for creating live visual performances, with a wide range of features and capabilities that can help you bring your ideas to life. Whether you're a musician, a VJ, or an artist, Tooll3 offers a flexible, customizable platform for creating stunning visual experiences. With its intuitive interface and powerful tools, Tooll3 makes it easy to create everything from simple visualizations to complex, multi-layered performances. So why not give it a try and see what you can create?
+
+As always, if you have any questions, ideas or suggestions, [join us on Discord](https://discord.com/invite/YmSyQdeH3S) and let us know.
 

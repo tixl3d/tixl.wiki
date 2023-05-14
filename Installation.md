@@ -74,9 +74,19 @@ Note: As of 2021-11-05 we no longer use submodules, so you don't have to care ab
 ## Setting the startup directory in Visual Studio:
 ![image](https://user-images.githubusercontent.com/1732545/174494539-39e09a80-89df-4ffd-8c5d-67f93fc249a1.png)
 
+## Here is a Video showing the entire Visual Studio Install and Build process.. once you have sucessfully created a Tooll3 repo from Github ..
+
+
+https://github.com/still-scene/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
+
+
+
 ## Setting the startup directory in Rider:
 ![image](https://user-images.githubusercontent.com/1732545/174494554-190fc962-c2ee-419d-b607-3702a77a6fc7.png)
 ![image](https://user-images.githubusercontent.com/1732545/174494573-e8d10034-bbdc-4d17-af09-c9e901ede688.png)
+
+
+
 
 
 # Pitfalls

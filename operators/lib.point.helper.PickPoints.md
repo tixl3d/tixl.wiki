@@ -20,6 +20,7 @@ ___
 |__ScatterSelect__|System.Single||
 |__Seed__|System.Int32||
 |__Step__|System.Single||
+|__StepInt__|System.Int32||
 
 ___
 

@@ -11,6 +11,12 @@ ___
 |Name|Type|
 |----|---|
 |__GradientsTexture__|SharpDX.Direct3D11.Texture2D|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Gradients__|T3.Core.DataTypes.Gradient||
+|__Resolution__|System.Int32||
+|__Direction__|System.Int32||
 
 ___
 

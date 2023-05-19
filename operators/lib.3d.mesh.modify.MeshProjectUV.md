@@ -19,7 +19,6 @@ ___
 |__Rotate__|System.Numerics.Vector3||
 |__Stretch__|System.Numerics.Vector3||
 |__Scale__|System.Single||
-|__Mapping__|System.Int32||
 
 ___
 

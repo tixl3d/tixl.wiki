@@ -11,6 +11,8 @@ ___
 |Name|Type|
 |----|---|
 |__Measurements__|System.Collections.Generic.List`1[System.Single]|
+|__Peak__|System.Single|
+|__Confidence__|System.Single|
 
 ___
 

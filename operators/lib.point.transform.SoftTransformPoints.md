@@ -21,17 +21,20 @@ ___
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews||
 |__Translate__|System.Numerics.Vector3||
+|__Dither__|System.Single||
 |__Stretch__|System.Numerics.Vector3||
 |__Scale__|System.Single||
 |__Rotate__|System.Numerics.Vector3||
-|__VolumeType__|System.Int32||
+|__ScaleW__|System.Single||
+|__OffsetW__|System.Single||
 |__VolumeCenter__|System.Numerics.Vector3||
+|__VolumeType__|System.Int32||
 |__VolumeStretch__|System.Numerics.Vector3||
 |__VolumeSize__|System.Single||
 |__FallOff__|System.Single||
 |__Bias__|System.Single||
-|__Dither__|System.Single||
 |__UseWAsWeight__|System.Boolean||
+|__Visibility__|T3.Core.Operator.GizmoVisibility||
 
 ___
 

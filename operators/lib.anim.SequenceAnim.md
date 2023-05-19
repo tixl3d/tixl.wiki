@@ -24,6 +24,7 @@ ___
 |__MaxValue__|System.Single||
 |__Bias__|System.Single||
 |__RecordValue__|System.Single||
+|__OverrideTime__|System.Single||
 
 ___
 

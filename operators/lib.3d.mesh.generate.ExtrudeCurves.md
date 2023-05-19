@@ -14,8 +14,10 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__RailPoints__|T3.Core.DataTypes.BufferWithViews||
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
+|__RailPoints__|T3.Core.DataTypes.BufferWithViews|Required|
+|__ProfilePoints__|T3.Core.DataTypes.BufferWithViews|Required|
+|__UseWAsWidth__|System.Boolean||
+|__Width__|System.Single||
 
 ___
 

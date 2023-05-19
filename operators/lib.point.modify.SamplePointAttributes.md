@@ -27,9 +27,13 @@ ___
 |__Blue__|System.Int32||
 |__BlueFactor__|System.Single||
 |__BlueOffset__|System.Single||
+|__Mode__|System.Int32||
+|__TranslationSpace__|System.Int32||
+|__RotationSpace__|System.Int32||
 |__Texture__|SharpDX.Direct3D11.Texture2D|Required|
 |__Center__|System.Numerics.Vector3||
-|__TextureScale__|System.Numerics.Vector2||
+|__Stretch__|System.Numerics.Vector2||
+|__Scale__|System.Single||
 |__TextureRotate__|System.Numerics.Vector3||
 |__TextureMode__|SharpDX.Direct3D11.TextureAddressMode||
 |__Visibility__|T3.Core.Operator.GizmoVisibility||

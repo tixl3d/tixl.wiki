@@ -24,6 +24,7 @@ ___
 |__EnableDepthWrite__|System.Boolean||
 |__BlendMod__|System.Int32||
 |__Culling__|SharpDX.Direct3D11.CullMode||
+|__UseWAsWeight__|System.Boolean||
 
 ___
 

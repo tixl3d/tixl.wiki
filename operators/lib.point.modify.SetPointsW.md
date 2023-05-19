@@ -9,6 +9,8 @@ Different modes allow to...
 - distribute the curve range along all points
 - or use different mapping ranges.
 
+You can also connect a texture to provide override the curve.
+
 ___
 
 ## Outputs
@@ -25,6 +27,7 @@ ___
 |__Phase__|System.Single||
 |__WCurve__|T3.Core.DataTypes.Curve||
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
+|__ValueTexture__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

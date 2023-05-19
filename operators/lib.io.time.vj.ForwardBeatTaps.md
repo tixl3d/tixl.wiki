@@ -19,6 +19,7 @@ ___
 |__SubTree__|T3.Core.DataTypes.Command||
 |__TriggerBeatTap__|System.Boolean||
 |__TriggerResync__|System.Boolean||
+|__SlideSyncTimeOffset__|System.Single||
 
 ___
 

@@ -20,6 +20,7 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
+|__HasCompleted__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
@@ -31,6 +32,7 @@ ___
 |__EndValue__|System.Single||
 |__Delay__|System.Single||
 |__Bias__|System.Single||
+|__TimeMode__|System.Int32||
 
 ___
 

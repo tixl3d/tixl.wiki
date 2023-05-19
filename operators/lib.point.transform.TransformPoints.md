@@ -21,16 +21,18 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
 |__Translation__|System.Numerics.Vector3||
 |__Rotation__|System.Numerics.Vector3||
-|__Scale__|System.Numerics.Vector3||
-|__UniformScale__|System.Single||
+|__Stretch__|System.Numerics.Vector3||
+|__Scale__|System.Single||
 |__UpdateRotation__|System.Boolean||
+|__Shearing__|System.Numerics.Vector3||
 |__ScaleW__|System.Single||
 |__OffsetW__|System.Single||
 |__Space__|System.Int32||
 |__WIsWeight__|System.Boolean||
+|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
+|__Pivot__|System.Numerics.Vector3||
 
 ___
 

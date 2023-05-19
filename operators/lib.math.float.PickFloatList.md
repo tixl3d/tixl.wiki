@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.Collections.Generic.List`1[System.Single]||
+|__Input__|System.Collections.Generic.List`1[System.Single]|Required|
 |__Index__|System.Int32||
 
 ___

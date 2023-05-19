@@ -5,7 +5,7 @@ ___
 
 A very versatile generator for rectangles, circles, blobs, vignets and many other things.
 
-Also consider using [RoundedRect]
+Also consider using [RoundedRect] and [RadialGradient].
 
 ___
 
@@ -27,6 +27,7 @@ ___
 |__Resolution__|SharpDX.Size2||
 |__Rotate__|System.Single||
 |__GenerateMips__|System.Boolean||
+|__BlendMode__|System.Int32||
 
 ___
 

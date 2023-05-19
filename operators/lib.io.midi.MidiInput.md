@@ -9,6 +9,8 @@ For smoothing the output damping is enabled by default. Reduce the damping param
 If you want to react to a range for controls (I.e. to the range of keys on a keyboard), you can use the ControlRange parameter. If this is something else than [0, 0] we map its range to the OutputRange.
 (e.g. you could map two octaves of your keyboard to output values from 0 ... 1).
 
+To support controllers that have controllers and note buttons with overlapping control-Ids (like the APC Mini) we distinguish between different event types.
+
 ___
 
 ## Outputs
@@ -23,6 +25,7 @@ ___
 |__DefaultOutputValue__|System.Single||
 |__Damping__|System.Single||
 |__TeachTrigger__|System.Boolean||
+|__EventType__|System.Int32||
 |__Device__|System.String||
 |__Channel__|System.Int32||
 |__Control__|System.Int32||

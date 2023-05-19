@@ -3,7 +3,12 @@ in [lib.color](lib)
 
 ___
 
-description missing
+Defines a gradient that can then be sampled into a color or used further by [GradientsToTexture] or other operators.
+
+The first output returns the sampled color.
+The second output the gradient structure.
+
+Right click in the parameter window gradient to adjust interpolation mode or save presets.
 
 ___
 

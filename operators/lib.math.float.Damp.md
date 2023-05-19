@@ -29,6 +29,7 @@ ___
 |__Value__|System.Single|Required|
 |__Damping__|System.Single||
 |__Method__|System.Int32||
+|__UseAppRunTime__|System.Boolean||
 
 ___
 

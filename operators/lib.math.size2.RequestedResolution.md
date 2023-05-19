@@ -14,6 +14,7 @@ ___
 |__Size__|SharpDX.Size2|
 |__Width__|System.Int32|
 |__Height__|System.Int32|
+|__AspectRatio__|System.Single|
 
 ___
 

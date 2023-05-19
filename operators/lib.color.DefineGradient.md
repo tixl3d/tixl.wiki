@@ -6,6 +6,8 @@ ___
 Defines a Gradient from a set of Colors and positions.
 This can be useful for animating gradients.
 
+Position outside the range of 0 ... 1 will be ignored.
+
 ___
 
 ## Outputs
@@ -15,14 +17,15 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Color1Pos__|System.Single||
 |__Color1__|System.Numerics.Vector4||
-|__Color2Pos__|System.Single||
+|__Color1Pos__|System.Single||
 |__Color2__|System.Numerics.Vector4||
-|__Color3Pos__|System.Single||
+|__Color2Pos__|System.Single||
 |__Color3__|System.Numerics.Vector4||
-|__Color4Pos__|System.Single||
+|__Color3Pos__|System.Single||
 |__Color4__|System.Numerics.Vector4||
+|__Color4Pos__|System.Single||
+|__Interpolation__|System.Int32||
 
 ___
 

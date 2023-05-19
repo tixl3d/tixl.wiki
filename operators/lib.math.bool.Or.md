@@ -5,6 +5,8 @@ ___
 
 Returns true if one of it's to imputs is true.
 
+Consider using [Any] if you want to test more than two booleans.
+
 ___
 
 ## Outputs

@@ -11,12 +11,13 @@ ___
 |Name|Type|
 |----|---|
 |__HasChanged__|System.Boolean|
+|__DebugValue__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
 |__Value__|System.Single||
-|__Damping__|System.Single||
 |__Threshold__|System.Single||
+|__Damping__|System.Single||
 |__MinTimeBetweenHits__|System.Single||
 
 ___

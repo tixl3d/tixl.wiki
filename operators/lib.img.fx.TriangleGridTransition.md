@@ -26,7 +26,7 @@ ___
 |__EffectWidth__|System.Single||
 |__EffectCenter__|System.Numerics.Vector2||
 |__Resolution__|SharpDX.Size2||
-|__TestParam__|System.Single||
+|__Scatter__|System.Single||
 
 ___
 

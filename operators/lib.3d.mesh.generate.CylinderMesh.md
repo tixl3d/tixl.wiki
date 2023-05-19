@@ -29,6 +29,7 @@ ___
 |__Fill__|System.Single||
 |__BasePivot__|System.Single||
 |__CapSegments__|System.Int32||
+|__Rotation__|System.Numerics.Vector3||
 
 ___
 

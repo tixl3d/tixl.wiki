@@ -17,8 +17,9 @@ ___
 |----|---|---|
 |__InputMesh__|T3.Core.DataTypes.MeshBuffers|Required|
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__UseWForSize__|System.Boolean||
 |__Scale__|System.Single||
+|__UseWForSize__|System.Boolean||
+|__WStretchAmount__|System.Numerics.Vector3||
 
 ___
 

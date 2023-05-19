@@ -3,7 +3,9 @@ in [lib.img.fx](lib)
 
 ___
 
-Repeats pixel values found along a line
+Repeats (stretches) pixels of the input image along a line.
+
+Please explore the presets.
 
 ___
 
@@ -14,18 +16,15 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Image__|SharpDX.Direct3D11.Texture2D|Required|
 |__Fill__|System.Numerics.Vector4||
 |__Background__|System.Numerics.Vector4||
 |__LineColor__|System.Numerics.Vector4||
 |__Center__|System.Numerics.Vector2||
 |__Width__|System.Single||
 |__Rotation__|System.Single||
-|__PingPong__|System.Single||
 |__LineThickness__|System.Single||
-|__SmoothGradient__|System.Single||
 |__Resolution__|SharpDX.Size2||
-|__Bias__|System.Single||
 
 ___
 

@@ -13,6 +13,7 @@ ___
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 |__Pos__|System.Numerics.Vector3|
+|__DistanceToCamera__|System.Single|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

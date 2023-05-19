@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Filepath__|System.String||
+|__FilePath__|System.String||
 |__TriggerUpdate__|System.Boolean||
 
 ___

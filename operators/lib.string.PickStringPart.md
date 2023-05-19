@@ -17,7 +17,7 @@ ___
 |----|---|---|
 |__InputText__|System.String|Relevant|
 |__SplitInto__|System.Int32||
-|__FragmentStart__|System.Int32||
+|__FragmentStart__|System.Int32|Relevant|
 |__FragmentCount__|System.Int32||
 
 ___

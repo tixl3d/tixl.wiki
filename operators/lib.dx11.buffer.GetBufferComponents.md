@@ -13,6 +13,7 @@ ___
 |__Buffer__|SharpDX.Direct3D11.Buffer|
 |__ShaderResourceView__|SharpDX.Direct3D11.ShaderResourceView|
 |__UnorderedAccessView__|SharpDX.Direct3D11.UnorderedAccessView|
+|__Length__|System.Int32|
 
 ___
 

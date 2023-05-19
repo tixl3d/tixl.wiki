@@ -20,6 +20,7 @@ ___
 |__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
 |__IsEnabled__|System.Boolean||
 |__Texture__|SharpDX.Direct3D11.Texture2D||
+|__UseVertexSelection__|System.Boolean||
 
 ___
 

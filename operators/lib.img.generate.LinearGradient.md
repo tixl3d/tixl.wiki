@@ -14,16 +14,20 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
+|__Gradient__|T3.Core.DataTypes.Gradient||
 |__Center__|System.Numerics.Vector2||
-|__Width__|System.Single||
 |__Rotation__|System.Single||
+|__Size__|System.Single||
+|__Offset__|System.Single||
 |__PingPong__|System.Boolean||
 |__Repeat__|System.Boolean||
-|__Resolution__|SharpDX.Size2||
 |__Bias__|System.Single||
-|__Gradient__|T3.Core.DataTypes.Gradient||
-|__Offset__|System.Single||
+|__Resolution__|SharpDX.Size2||
+|__SizeMode__|System.Int32||
+|__OffsetMode__|System.Int32||
+|__GenerateMips__|System.Boolean||
+|__Image__|SharpDX.Direct3D11.Texture2D||
+|__BlendMode__|System.Int32||
 
 ___
 

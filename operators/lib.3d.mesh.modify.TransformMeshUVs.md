@@ -14,12 +14,13 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__InputMesh__|T3.Core.DataTypes.MeshBuffers||
+|__InputMesh__|T3.Core.DataTypes.MeshBuffers|Required|
 |__Translate__|System.Numerics.Vector3||
 |__Stretch__|System.Numerics.Vector3||
 |__Scale__|System.Single||
 |__Rotate__|System.Numerics.Vector3||
 |__UseVertexSelection__|System.Boolean||
+|__Pivot__|System.Numerics.Vector3||
 
 ___
 

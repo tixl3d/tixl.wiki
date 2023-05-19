@@ -3,7 +3,7 @@ in [lib.math.float](lib)
 
 ___
 
-description missing
+Blend a number of incoming values with a float value.
 
 ___
 
@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Values__|System.Single||
+|__Values__|System.Single|Required|
 |__F__|System.Single||
 
 ___

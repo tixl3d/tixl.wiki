@@ -10,7 +10,8 @@ ___
 ## Outputs
 |Name|Type|
 |----|---|
-|__Result__|T3.Core.DataTypes.StructuredList|
+|__CpuBuffer__|T3.Core.DataTypes.StructuredList|
+|__GpuBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
 

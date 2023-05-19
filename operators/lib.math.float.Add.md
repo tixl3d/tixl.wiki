@@ -15,7 +15,7 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Input1__|System.Single|Relevant|
-|__Input2__|System.Single||
+|__Input2__|System.Single|Relevant|
 
 ___
 

@@ -3,7 +3,9 @@ in [lib.dx11.buffer](lib)
 
 ___
 
-description missing
+Sends the incoming structured list as StructedBuffers to the GPU.
+
+This is frequently used to upload multiple [APoint]s for further usages on the graphics card.
 
 ___
 

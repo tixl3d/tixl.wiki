@@ -16,11 +16,12 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__GTargets__|T3.Core.DataTypes.BufferWithViews|Required|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__ApplyTargetOrientation__|System.Boolean||
 |__ApplyTargetScaleW__|System.Boolean||
 |__MultiplyTargetW__|System.Boolean||
+|__Scale__|System.Single||
 |__ConnectLines__|System.Int32||
 
 ___

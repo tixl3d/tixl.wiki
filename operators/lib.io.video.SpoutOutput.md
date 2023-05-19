@@ -3,7 +3,12 @@ in [lib.io.video](lib)
 
 ___
 
-Spout live video output
+Spout live video output.
+
+We recommend to use the R8G8B8A8_UNorm texture format for output. You adjust the render form by using a [RenderTarget] like in this example:
+
+[TorusMesh]->[DrawMesh]->[RenderTarget]->[SpoutOutput].
+
 
 ___
 
@@ -15,7 +20,6 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|Required|
-|__Command__|T3.Core.DataTypes.Command||
 |__SenderName__|System.String||
 
 ___

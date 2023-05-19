@@ -15,12 +15,12 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Center__|System.Numerics.Vector3||
-|__Stretch__|System.Numerics.Vector3||
-|__Scale__|System.Single||
-|__Rotate__|System.Numerics.Vector3||
-|__FallOff__|System.Single||
 |__VolumeShape__|System.Int32||
+|__VolumeCenter__|System.Numerics.Vector3||
+|__VolumeStretch__|System.Numerics.Vector3||
+|__VolumeScale__|System.Single||
+|__VolumeRotate__|System.Numerics.Vector3||
+|__FallOff__|System.Single||
 |__Mode__|System.Int32||
 |__ClampResult__|System.Boolean||
 |__Strength__|System.Single||

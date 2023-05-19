@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command||
+|__SubGraph__|T3.Core.DataTypes.Command|Required|
 |__VariableName__|System.String||
 |__Value__|System.Int32||
 |__LogLevel__|System.Int32||

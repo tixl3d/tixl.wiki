@@ -12,6 +12,11 @@ ___
 |----|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
 |__ShaderResourceView__|SharpDX.Direct3D11.ShaderResourceView|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Url__|System.String||
+|__TriggerUpdate__|System.Boolean||
 
 ___
 

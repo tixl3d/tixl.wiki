@@ -3,7 +3,18 @@ in [lib.img.adjust](lib)
 
 ___
 
-description missing
+Adjusts the color grading of the incoming image for the Gain (highlights), Gamma (mid tones), Lift (Shadows).
+
+Gray values are neutral. Alpha can be used to amplify the effect. 
+Vignette color, size and possition can be used for additional effects.
+
+Try...
+- ...blending by by hovering presets while holding the ALT key.
+- ...dragging the parameter color swatches vertically with the left and right mouse button to quickly adjust brightness and alpha.
+- ...adding a [WaveForm2] operator to visualize the image properties.
+
+Also consider using [AdjustColors]
+
 
 ___
 
@@ -23,6 +34,7 @@ ___
 |__VignetteRadius__|System.Single||
 |__VignetteFeather__|System.Single||
 |__VignetteCenter__|System.Numerics.Vector2||
+|__GenerateMipmaps__|System.Boolean||
 
 ___
 

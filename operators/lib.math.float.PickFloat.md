@@ -3,7 +3,7 @@ in [lib.math.float](lib)
 
 ___
 
-description missing
+Picks a Value from the connected float inputs.
 
 ___
 
@@ -14,7 +14,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.Single||
+|__FloatValues__|System.Single|Required|
 |__Index__|System.Int32||
 
 ___

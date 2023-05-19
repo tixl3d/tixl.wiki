@@ -3,7 +3,8 @@ in [lib.img.generate](lib)
 
 ___
 
-description missing
+Renders columns for values numbers that can be driven be an input texture. 
+This can be a nice effect overlay.
 
 ___
 

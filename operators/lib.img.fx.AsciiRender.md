@@ -3,7 +3,9 @@ in [lib.img.fx](lib)
 
 ___
 
-description missing
+Draws the incoming image as shaded ascii characters similar to the matrix.
+
+Tip: You can connect [AnimVec2] with the "Endless vertical" to the offset.
 
 ___
 
@@ -14,7 +16,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D||
+|__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
 |__Fill__|System.Numerics.Vector4||
 |__Background__|System.Numerics.Vector4||
 |__Offset__|System.Numerics.Vector2||

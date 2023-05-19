@@ -23,8 +23,8 @@ ___
 |__WOffset__|System.Single||
 |__OrientationAngle__|System.Single||
 |__Twist__|System.Single||
-|__OrientationAxis__|System.Numerics.Vector3||
 |__Orientation__|System.Int32||
+|__OrientationAxis__|System.Numerics.Vector3||
 |__AddSeparator__|System.Boolean||
 
 ___

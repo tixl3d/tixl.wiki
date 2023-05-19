@@ -32,6 +32,7 @@ ___
 |__LimitBrights__|System.Single||
 |__SampleRadius__|System.Single||
 |__IsEnabled__|System.Boolean||
+|__Reset__|System.Boolean||
 
 ___
 

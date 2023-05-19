@@ -16,7 +16,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command||
+|__SubGraph__|T3.Core.DataTypes.Command|Required|
 |__BpmRate__|System.Single||
 |__TriggerUpdate__|System.Boolean||
 

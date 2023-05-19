@@ -23,7 +23,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__SubTree__|T3.Core.DataTypes.Command||
+|__SubTree__|T3.Core.DataTypes.Command|Required|
 |__BaseColor__|System.Numerics.Vector4||
 |__BaseColorMap__|SharpDX.Direct3D11.Texture2D||
 |__EmissiveColor__|System.Numerics.Vector4||

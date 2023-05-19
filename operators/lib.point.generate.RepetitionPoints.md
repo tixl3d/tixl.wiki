@@ -21,12 +21,12 @@ ___
 |----|---|---|
 |__Count__|System.Int32||
 |__StartPosition__|System.Numerics.Vector3||
+|__StartW__|System.Single||
 |__Translate__|System.Numerics.Vector3||
 |__Scale__|System.Single||
 |__Rotate__|System.Numerics.Vector3||
-|__Offset__|System.Single||
 |__Pivot__|System.Numerics.Vector3||
-|__StartW__|System.Single||
+|__Phase__|System.Single||
 |__AddSeparator__|System.Boolean||
 
 ___

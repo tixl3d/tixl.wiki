@@ -3,7 +3,7 @@ in [lib.math.curve](lib)
 
 ___
 
-description missing
+Tip: Hold Shift for snapping. Press F to extend view to selection.
 
 ___
 

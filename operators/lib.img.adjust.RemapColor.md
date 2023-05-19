@@ -8,6 +8,8 @@ This can be used to emulate gradient curves or level adjustments.
 
 Note that you can use the gradient's alpha channel to control the intensity of the effect.
 
+Also consider using [Tint]
+
 ___
 
 ## Outputs
@@ -19,9 +21,9 @@ ___
 |----|---|---|
 |__Image__|SharpDX.Direct3D11.Texture2D||
 |__Resolution__|SharpDX.Size2||
-|__Bias__|System.Single||
 |__Gradient__|T3.Core.DataTypes.Gradient||
 |__DontColorAlpha__|System.Boolean||
+|__Mode__|System.Int32||
 
 ___
 

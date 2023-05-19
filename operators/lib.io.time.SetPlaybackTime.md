@@ -19,7 +19,9 @@ ___
 |----|---|---|
 |__SubGraph__|T3.Core.DataTypes.Command|Required|
 |__TimeInBars__|System.Single||
-|__SetTrigger__|System.Boolean||
+|__Enabled__|System.Boolean||
+|__TriggerMode__|System.Int32||
+|__ShowLogMessages__|System.Boolean||
 
 ___
 

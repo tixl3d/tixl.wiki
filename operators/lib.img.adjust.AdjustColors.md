@@ -3,7 +3,9 @@ in [lib.img.adjust](lib)
 
 ___
 
-description missing
+Adjusts various color properties of the incoming image and adds a slight vignette.
+
+Also consider using [ColorGrade]
 
 ___
 

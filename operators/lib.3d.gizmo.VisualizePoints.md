@@ -15,10 +15,15 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Points__|T3.Core.DataTypes.BufferWithViews||
-|__Size__|System.Single||
-|__Visibility__|T3.Core.Operator.GizmoVisibility||
+|__ShowCenterPoints__|System.Boolean||
 |__PointSize__|System.Single||
+|__ShowAxis__|System.Boolean||
+|__Size__|System.Single||
 |__LineThickness__|System.Single||
+|__Visibility__|T3.Core.Operator.GizmoVisibility||
+|__ShowIndices__|System.Boolean||
+|__ShowAttributeList__|System.Boolean||
+|__StartIndex__|System.Int32||
 
 ___
 

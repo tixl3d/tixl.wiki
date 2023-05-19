@@ -16,6 +16,7 @@ ___
 |----|---|---|
 |__SubTree__|T3.Core.DataTypes.Command|Required|
 |__NewTime__|System.Single|Relevant|
+|__OffsetMode__|System.Int32||
 
 ___
 

@@ -3,7 +3,12 @@ in [lib.point.generate](lib)
 
 ___
 
-description missing
+A versatile generate of circual point sets that can create a variaty of circles, spirals, helixes, etc.
+
+Try the presets to get an overview.
+
+The CloseCircleLine option is only required, when drawing lines. It will add an overlapping point and a seperator, so the number of cornes will be Count - 2.
+
 
 ___
 

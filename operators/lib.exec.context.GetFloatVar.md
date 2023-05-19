@@ -16,6 +16,11 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__Variable__|System.String||
+|__FallbackDefault__|System.Single||
 
 ___
 

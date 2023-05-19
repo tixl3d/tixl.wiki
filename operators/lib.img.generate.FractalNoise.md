@@ -5,7 +5,11 @@ ___
 
 Generates an animated 2d perlin noise. 
 
-NOTE: This is very expensive for higher resolution. and might not run in realtime in 1080p.
+NOTE:  The legacy version is very expensive for higher resolution. and might not run in realtime in 1080p.
+
+The OpenSimplex is a faster implementation from https://www.shadertoy.com/view/ttdGR8
+
+
 
 ___
 
@@ -27,7 +31,7 @@ ___
 |__Resolution__|SharpDX.Size2||
 |__WarpOffset__|System.Numerics.Vector3||
 |__Iterations__|System.Int32||
-|__TestParam__|System.Single||
+|__Method__|System.Int32||
 
 ___
 

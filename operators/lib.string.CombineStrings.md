@@ -18,7 +18,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Input__|System.String||
+|__Input__|System.String|Required|
 |__Separator__|System.String||
 
 ___

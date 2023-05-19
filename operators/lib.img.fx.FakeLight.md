@@ -3,7 +3,7 @@ in [lib.img.fx](lib)
 
 ___
 
-description missing
+Applies a fake shading to the image.
 
 ___
 
@@ -16,7 +16,7 @@ ___
 |----|---|---|
 |__Amount__|System.Single||
 |__HeightMap__|SharpDX.Direct3D11.Texture2D|Required|
-|__LightMap__|SharpDX.Direct3D11.Texture2D|Required|
+|__LightMap__|SharpDX.Direct3D11.Texture2D|Relevant|
 |__Specularity__|System.Single||
 |__Shade__|System.Single||
 |__Twist__|System.Single||

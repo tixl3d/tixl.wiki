@@ -13,6 +13,7 @@ ___
 |__Size__|SharpDX.Size2|
 |__SizeFloat__|System.Numerics.Vector2|
 |__TotalSize__|System.Int32|
+|__IsTextureValid__|System.Boolean|
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|

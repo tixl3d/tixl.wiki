@@ -15,13 +15,14 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D||
+|__Texture__|SharpDX.Direct3D11.Texture2D|Required|
 |__BlurRadius__|System.Single||
 |__Samples__|System.Single||
 |__GlowAmount__|System.Single||
 |__Offset__|System.Single||
 |__Color__|System.Numerics.Vector4||
 |__AmplifyFineBlur__|System.Single||
+|__BlendMode__|System.Int32||
 
 ___
 

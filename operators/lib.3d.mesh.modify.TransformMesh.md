@@ -20,6 +20,7 @@ ___
 |__Scale__|System.Numerics.Vector3||
 |__UniformScale__|System.Single||
 |__UseVertexSelection__|System.Boolean||
+|__Pivot__|System.Numerics.Vector3||
 
 ___
 

@@ -11,6 +11,11 @@ ___
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__A__|System.Single||
+|__Invert__|System.Boolean||
 
 ___
 

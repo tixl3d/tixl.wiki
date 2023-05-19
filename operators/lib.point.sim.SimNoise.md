@@ -14,9 +14,9 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
+|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__Amount__|System.Single||
 |__Frequency__|System.Single||
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 |__Phase__|System.Single||
 |__Variation__|System.Single||
 |__AmountDistribution__|System.Numerics.Vector3||

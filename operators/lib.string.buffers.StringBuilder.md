@@ -11,6 +11,11 @@ ___
 |Name|Type|
 |----|---|
 |__Builder__|System.Text.StringBuilder|
+## Parameters
+|Name|Type|Relevancy|
+|----|---|---|
+|__ClearTrigger__|System.Boolean||
+|__InitialString__|System.String||
 
 ___
 

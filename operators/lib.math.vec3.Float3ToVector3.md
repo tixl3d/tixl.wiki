@@ -14,9 +14,9 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__X__|System.Single||
-|__Y__|System.Single||
-|__Z__|System.Single||
+|__X__|System.Single|Relevant|
+|__Y__|System.Single|Relevant|
+|__Z__|System.Single|Relevant|
 
 ___
 

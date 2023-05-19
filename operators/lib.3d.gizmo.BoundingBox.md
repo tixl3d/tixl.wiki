@@ -15,7 +15,8 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__Value__|System.Numerics.Vector4||
-|__Size__|System.Numerics.Vector3||
+|__Stretch__|System.Numerics.Vector3||
+|__Scale__|System.Single||
 |__Position__|System.Numerics.Vector3||
 
 ___

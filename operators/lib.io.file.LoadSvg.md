@@ -31,7 +31,7 @@ ___
 ## Parameters
 |Name|Type|Relevancy|
 |----|---|---|
-|__FilePath__|System.String|Required|
+|__FilePath__|System.String||
 |__Scale__|System.Single||
 |__CenterToBounds__|System.Boolean||
 |__ScaleToBounds__|System.Boolean||

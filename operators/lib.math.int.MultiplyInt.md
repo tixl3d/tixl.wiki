@@ -15,7 +15,7 @@ ___
 |Name|Type|Relevancy|
 |----|---|---|
 |__A__|System.Int32||
-|__B__|System.Int32||
+|__B__|System.Int32|Relevant|
 
 ___
 

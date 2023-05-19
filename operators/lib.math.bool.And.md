@@ -3,7 +3,9 @@ in [lib.math.bool](lib)
 
 ___
 
-description missing
+Returns True if both inputs are true.
+
+Consider using [All] if you want to test more than two booleans for true.
 
 ___
 

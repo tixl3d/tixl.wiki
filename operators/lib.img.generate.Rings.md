@@ -35,6 +35,7 @@ ___
 |__Constrast__|System.Single||
 |__Resolution__|SharpDX.Size2||
 |__Seed__|System.Int32||
+|__BlendMode__|System.Int32||
 
 ___
 

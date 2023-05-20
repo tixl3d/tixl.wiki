@@ -17,6 +17,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [List of Operators](lib) (WIP)
 - [Adding new fonts](AddingFonts)
 - [Creating and using Single line SvgFonts](SvgLineFonts)
+- [Using backups](Backups)
 
 ### Updates
 - [Namespace folders](update.NamespaceFolders)

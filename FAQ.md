@@ -62,7 +62,7 @@ This feature is on our roadmap https://github.com/still-scene/t3/issues/16
 
 ## Tooll won't doesn't start
 We're sad to hear that. But not all is lost. Tooll automatically saves backups every 3 minutes.
-[Read more about backups]()
+[Read more about backups](https://github.com/still-scene/t3/wiki/T3Concepts#backups)
 
 
 ### Fixing startup problems

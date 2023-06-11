@@ -1,5 +1,11 @@
+# Exporting content as stand alone executables
+
 Video tutorial [here](https://youtu.be/oW-TuDdLExI?t=208).
 
+## Introduction
+Exporting as executable is an automatic process the most of the time works out of the box. This page provides more detail information on how this works. When exporting an operator, Tooll will gather all depending operators types and the link file resources like textures, soundtrack etc. and copy these into a folder called `Export`. It will then add the `Player.exe` executable that will look for the main-operator listed in `ProjectSettings.json`.  
+
+## How to export
 To export an executable you first make sure that...
 
 1. You're running t3 in release mode.
@@ -15,7 +21,7 @@ Then...
 
 ![Animation](https://user-images.githubusercontent.com/1732545/175700494-348644a7-a68f-41d9-b6b8-f3cfd8d612a3.gif)
 
-# Running the executable
+## Running the executable
 
 The executable `Player.exe` is a stand alone application that handles operator loading, pre-initialization and audio playback. It comes with a number of command line arguments:
 
@@ -51,14 +57,18 @@ For advanced use cases you could use the lib.io.file [__ReadFile__](lib.io.file.
 
 ## Missing resources
 
-Tooll will scan your project operators for string parameters with FilePath property. You this will not work if you...
-- dynamically create paths by combining strings
-- use [FilesInDirectories]
-- Add custom fonts.
+Tooll will scan your project operators for string parameters with FilePath property. Note that this will not work if you...
+- dynamically create paths by combining strings and connect them to a filepath parameter.
+- use the [FilesInDirectories] operator
+- Add custom fonts
+- Your resources are not located in the `./Resources/` folder or use absolute filepaths like `c:/myfile.mp3`.
 
-In these cases you have to add the files manually to the `Export/Resources/` folder.
+In these cases you have to add the files manually to the `Export/Resources/` folder. When exporting, Tooll will warn you about these issues.
+
 
 ## Looking for problems
+Here are some things you can try when starting the `player.exe` doesn't yield the expected results.
 
-Look into the `Log/` directory and scan the logfiles for problems.
+Look into the `Log/` directory and scan the log files for problems. 
+
 

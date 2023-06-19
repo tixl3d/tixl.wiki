@@ -20,18 +20,15 @@ If you have a background in .net and Vulkan helping us on that front might be th
 
 
 ## Is there a stand-alone version
-New Standalone Version available with significant updates and quality of life improvements.. the T3 journey continues!
+New Standalone Version available with significant updates and quality of life improvements...
 
-Get the latest Standalone version here -> https://github.com/still-scene/t3/releases/tag/v3.4.0
+Get the latest Standalone version here -> https://github.com/still-scene/t3/releases/
 
+At the moment, you still require:
 
-Ar the moment, you still require:
-
-* [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
-
-* [.net 4.7.1](http://go.microsoft.com/fwlink/?linkid=852092)
-
-* [.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
+- [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
+- [.net 4.7.1](http://go.microsoft.com/fwlink/?linkid=852092)
+- [.net 5](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-5.0.408-windows-x64-installer)
 
 # How To
 

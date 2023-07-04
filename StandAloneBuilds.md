@@ -1,19 +1,27 @@
 ## Building a stand alone version
 
-1. Modify `/Operators/operators.csproj` and uncomment the following lines:
-```
-    <PackageVersion>0.0.0</PackageVersion>
-    <AssemblyVersion>0.0.0.0</AssemblyVersion>
-    <FileVersion>0.0.0.0</FileVersion>
-```
+NOTE: This process changed with [this commit](https://github.com/tooll3/t3/commit/01ee927906d9d767c57eddf30119ee6ec4e08045)
 
-![dMnWx9LVaM](https://user-images.githubusercontent.com/1504019/203183717-67e73f9e-1d17-4a6d-9062-a00567fe0dac.gif)
 
-2. In your IDE switch to release mode
-3. Rebuild the solution
-4. Restore the home-canvas with the default canvas
-5. Run `build-stand-alone.bat` -> A stand alone version is created in `..\T3-Stand-alone`
-6. Potentially clean up unwanted resource files
+### Building a stand alone player...
+
+1. If not already run `Install\install.bat`  to make sure bass.dll is copied to release build folders.
+1. In your IDE switch to release mode
+1. Rebuild the solution
+1. Switch configuration to "PlayerWithDeps" and build
+
+![image](https://github.com/tooll3/t3/assets/1732545/27ac4b63-38f2-4b6d-a428-b03eeed53f3c)
+
+This will generate a packaged build with all .net dependencies in `Player\bin\Release\net6.0-windows\`. Although this player executable is large, it no longer requires additional installation of .net depedencies.
+
+An exporter executable project can the look like this:
+
+![image](https://github.com/tooll3/t3/assets/1732545/080e1e7a-0770-4726-a06a-e927587a250c)
+
+1. Restore the home-canvas with the default canvas
+1. Run `build-stand-alone.bat` -> A stand alone version is created in `..\T3-Stand-alone`
+1. Potentially clean up unwanted resource files
+
 
 Testing the build.
 1. Run `StartT3.exe` (ideally with Shift Return to keep the console output open).

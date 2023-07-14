@@ -57,7 +57,12 @@ Note: As of 2021-11-05 we no longer use submodules, so you don't have to care ab
 
 ### Completing the installation
 
-   1. Start `Install/install.bat` To initialize some dependencies and the default view layouts. If you cleaned your solution with Visual Studio, you might need to run the install.bat script again.
+   1. Initialize dependencies and the default view layouts. If you cleaned your solution with Visual Studio, you might need to run the install.bat script again. This script should be run from its parent folder like so:
+
+```ps
+cd .\Install
+.\install.bat
+```
 
 ## Building and starting
 

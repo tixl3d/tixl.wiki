@@ -29,7 +29,7 @@ In the installer, make sure to select the features...
    2. .net 4.7.1  (on the right side)
 4. Download and install [.net 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.403-windows-x64-installer)
 3. You might also want to download and install a git client, like https://git-fork.com/ . Alternatively, you can install the bare bone git scm.
-4. On Windows 10, you also need to install [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
+4. You also need to install [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
 
 ### Cloning the repository
 
@@ -92,8 +92,6 @@ https://github.com/still-scene/t3/assets/1504019/2163e280-9754-4857-9b73-283517a
 
 
 
-
-
 # Pitfalls
 
 ## Bass.DLL not found...
@@ -103,6 +101,7 @@ Solution: Make sure to run `Install/install.bat`.
 
 ## Can't create fonts texture
 ![image](https://user-images.githubusercontent.com/1732545/174491197-b217aa4b-6a1a-4955-a71f-18a6aeaf2c47.png)
+
 
 Solution: Make sure to properly adjust the working directory.
 

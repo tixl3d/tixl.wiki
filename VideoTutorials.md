@@ -14,7 +14,7 @@ This is a collection of video tutorials to get you started with Tooll3
 [Introduction Video on Tooll3](https://youtu.be/PrxhwOC9hLw)
 
 ## Working with Points
-https://youtu.be/pL96WNs9Pho
+[Tutorial on working with points](https://youtu.be/pL96WNs9Pho)
 
 ## Rendering
 

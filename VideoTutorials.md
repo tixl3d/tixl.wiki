@@ -11,7 +11,7 @@ This is a collection of video tutorials to get you started with Tooll3
 - [Tooll3 Tutorials playlist](https://www.youtube.com/playlist?list=PLj-rnPROvbn3LigXGRSDvmLtgTwmNHcQs)
 
 ## Introduction
-https://youtu.be/PrxhwOC9hLw
+[Introduction Video on Tooll3](https://youtu.be/PrxhwOC9hLw)
 
 ## Working with Points
 https://youtu.be/pL96WNs9Pho

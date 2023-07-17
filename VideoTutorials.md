@@ -1,7 +1,8 @@
 This is a collection of video tutorials to get you started with Tooll3
 
- 
-[What is Tooll?](https://www.youtube.com/watch?v=PrxhwOC9hLw)
+## Introduction - What is Tooll?
+- [Introduction Video on Tooll3](https://youtu.be/PrxhwOC9hLw)
+
 
 # Howto
 ## Installation

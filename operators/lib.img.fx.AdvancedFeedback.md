@@ -3,7 +3,7 @@ in [lib.img.fx](lib)
 
 ___
 
-An advanced version of the [FluidFeedback] effect which much more versatile but harder to control.
+An advanced version of the [FluidFeedback] effect, much more versatile but harder to control.
 It also utilizes [DetectEdges] and stabilizes the feedbackback buffer to a meaningful value range and thus avoiding black or overly bright values.
 
 ___

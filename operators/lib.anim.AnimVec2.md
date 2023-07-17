@@ -3,7 +3,7 @@ in [lib.anim](lib)
 
 ___
 
-Generates a repetitive LFO-like signal syned to the current BPM rate. It supports various shapes, modes and forms.
+Generates a repetitive LFO-like signal synced to the current BPM rate. It supports various shapes, modes and forms.
 
 You can manipulate the rate and shape directly in the graph by dragging with CTRL+ left mouse button.
 

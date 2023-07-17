@@ -4,6 +4,7 @@ in [lib.anim](lib)
 ___
 
 AnimVec2 - Vector2 Variation of AnimValue 
+
 Generates a repetitive LFO-like signal synced to the current BPM rate. It supports various shapes, modes and forms.
 
 You can manipulate the rate and shape directly in the graph by dragging with CTRL+ left mouse button.

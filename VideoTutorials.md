@@ -13,6 +13,7 @@ This is a collection of video tutorials to get you started with Tooll3
 ## Introduction
 
 ## Working with Points
+https://youtu.be/pL96WNs9Pho
 
 ## Rendering
 

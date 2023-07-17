@@ -11,10 +11,10 @@ This is a collection of video tutorials to get you started with Tooll3
 - [Tooll3 Tutorials playlist](https://www.youtube.com/playlist?list=PLj-rnPROvbn3LigXGRSDvmLtgTwmNHcQs)
 
 ## Introduction
-[Introduction Video on Tooll3](https://youtu.be/PrxhwOC9hLw)
+- [Introduction Video on Tooll3](https://youtu.be/PrxhwOC9hLw)
 
 ## Working with Points
-[Tutorial on working with points](https://youtu.be/pL96WNs9Pho)
+- [Tutorial on working with points](https://youtu.be/pL96WNs9Pho)
 
 ## Rendering
 
@@ -24,15 +24,15 @@ This is a collection of video tutorials to get you started with Tooll3
 
 
 # Operators
-[List of many Operators](https://github.com/tooll3/t3/wiki/lib)
+- [List of many Operators](https://github.com/tooll3/t3/wiki/lib)
 
 ## Rings
-- https://youtu.be/Zp0kDW1vikQ
+- [The Rings Operator how it works and Applications](https://youtu.be/Zp0kDW1vikQ)
 
 ## Raster
-- https://youtu.be/Jpvyg-LR3f0
+- [The Raster Effect](https://youtu.be/Jpvyg-LR3f0)
 
 ## RenderWithMotionBlur
-- https://youtu.be/WK4j0H-oM3g?t=619
+- [Rendering With Motion Blur Effect](https://youtu.be/WK4j0H-oM3g?t=619)
 
 

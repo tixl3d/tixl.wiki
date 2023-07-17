@@ -24,6 +24,7 @@ This is a collection of video tutorials to get you started with Tooll3
 
 
 # Operators
+[List of many Operators](https://github.com/tooll3/t3/wiki/lib)
 
 ## Rings
 - https://youtu.be/Zp0kDW1vikQ

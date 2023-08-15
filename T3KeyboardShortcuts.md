@@ -27,7 +27,7 @@
  | ToggleDisabled | D (NeedsWindowFocus) | 
  | PinToOutputWindow | P (NeedsWindowFocus) | 
  | DisplayImageAsBackground | ctrl + P | 
- | ClearBackgroundImage | ctrl + P, shift (NeedsWindowFocus) | 
+ | ClearBackgroundImage | ctrl + P (NeedsWindowFocus) or use Clear BG button  | 
  | LoadBookmark1 | ctrl + D1 | 
  | LoadBookmark2 | ctrl + D2 | 
  | LoadBookmark3 | ctrl + D3 | 

@@ -1,8 +1,8 @@
 
 ## Hotkeys
- | Add Operator | Tab |
  | action  |  Key | 
- | --- | --- | 
+ | --- | --- |
+ | Add New Operator | Tab | 
  | PlaybackForward | L | 
  | PlaybackForwardHalfSpeed | Shift + L| 
  | PlaybackBackwards | J | 

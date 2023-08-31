@@ -2,7 +2,7 @@
 ## Hotkeys
  | action  |  Key | 
  | --- | --- |
- | Add New Operator | Tab | 
+ | Add New Operator | Tab | (Context search type name)
  | PlaybackForward | L | 
  | PlaybackForwardHalfSpeed | Shift + L| 
  | PlaybackBackwards | J | 

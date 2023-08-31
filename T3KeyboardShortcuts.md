@@ -1,6 +1,6 @@
 
 ## Hotkeys
-
+ | Add Operator | Tab |
  | action  |  Key | 
  | --- | --- | 
  | PlaybackForward | L | 
@@ -67,7 +67,7 @@
  | SaveLayout6 | ctrl + F7 | 
  | SaveLayout7 | ctrl + F8 | 
  | SaveLayout8 | ctrl + F9 | 
- | SaveLayout9 | ctrl + F10 | 
+ | SaveLayout9 | ctrl + F10 |  
  | LayoutSelection | G | 
  | ToggleFullScreenGraph | ctrl + F11 | 
  | ToggleFocusMode | Shift + Esc| 

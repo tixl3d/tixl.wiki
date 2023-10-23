@@ -1,8 +1,10 @@
+# A quick introduction to Tooll3
+
 Tooll3 is a new software for motion graphics, live visuals or creative coding. It's fun, it's easy and -- the best part -- it's totally free. We're developing this not for profit, but because we love motion graphics.
 
 In the next 15 minutes, you will learn everything you need to know to start your adventure into procedural motion graphics.
 
-## download
+## Download
 
 Use the link in the description to download the latest version from github. For this video we're using 3.5.
 Unzip the archive and run StartT3. Currently Tooll is only working on Windows, but the Team is already working on a port to Mac and Linux.
@@ -52,13 +54,13 @@ A nice trick is, that you can also insert formulas into the value field, for ins
 You can click on the parameter name to reset it.
 
 The Ryoji-Operator also has some color parameters. You can click on the color field to bring up the color picker. It's looks and works similar like other applications. But is as a couple of hidden tricks: 
-- You can hold ctrl to enable HDR editing and pick colors brighter than one. By default Tooll uses hdr colors which looks great with glow and color grading.
-- You can hold the alt key to pick colors from the screen.
+
+1. You can hold ctrl to enable HDR editing and pick colors brighter than one. By default Tooll uses hdr colors which looks great with glow and color grading.
+2. You can hold the alt key to pick colors from the screen.
  
 There is one more trick when working with colors: You can drag a color switch and drag up or down to adjust its opacity -- or when dragging with the right mouse button -- its brightness.
 
 Below the parameters many operators list a short description on how to use them, and sometimes a small example. Just with the symbol-library you can drag these examples onto the canvas and study them. 
-
 
 ## Presets
 Many of Tooll's operators are surprisingly versatile. To help you understand their possibilities or to allow to quickly access frequent configurations, you can use the preset window. 
@@ -68,8 +70,6 @@ Click the plus icon to create you own presets.
 
 You can also hold the alt key to blend into one presets, between two presets, or between three if non are selected.
 
-
-
 ## Graph window
 Tooll's true power comes from combining operators into graphs, and we do this on the graph canvas. Let's add more operators to our scene: In the symbol library, open the image.fx section. Then, with [RyojiPattern] selected, click on the [Glow] operator to connect it. However, it might not appear in the output window until it's pinned.
 
@@ -77,9 +77,9 @@ Nice! Also, notice how the preset thumbnails are rendered on the fly to give you
 
 So far, we've only been working with images, but Tooll is actually a 3D rendering engine. Let's add some more operators:
 
-    Select the Glow operator and press Tab; this will open the symbol browser. Once you're familiar with some of the ops, it's a very fast option to find operators.
-    With the symbol browser open, type "D" "M" "U" to search for "DrawMeshUnlit" and press Enter.
-    This new operator has two required inputs. We've already connected the texture, but the small dot indicator tells us that the mesh input is missing.
+1. Select the Glow operator and press Tab; this will open the symbol browser. Once you're familiar with some of the ops, it's a very fast option to find operators.
+2. With the symbol browser open, type "D" "M" "U" to search for "DrawMeshUnlit" and press Enter.
+3. This new operator has two required inputs. We've already connected the texture, but the small dot indicator tells us that the mesh input is missing.
 
 Let's click on that input; the symbol browser opens again and suggests operators that are frequently used in this situation. We can pick [TorusMesh] here, but I encourage you to try out the other suggestions.
 
@@ -87,21 +87,21 @@ Once we pin the new operator in the output window, we can observe the result. Th
 
 You can also toggle the "Gizmo" icon to display a floor grid.
 
-We can see that although the glow operator is still active, its effect is less pronounced on the torus. To improve that, it needs to be applied after rendering the torus:
+We can see that although the glow operator is still active, its effect is less pronounced on the torus. To improve that, it needs to be applied after rendering the torus. 
 
-    We can "shake" the [Glow] Operator to disconnect it from our graph.
+We can "shake" the [Glow] Operator to disconnect it from our graph.
 
 However, we can't connect the output of the DrawMesh into the [Glow] because the types do not match. We first have to render the Torus into a new image:
 
-    Click on the output indicator of the [DrawMesh] and select [RenderTarget].
-    Now, drag the first output of the renderTarget into the input of [Glow]. Nice.
+1. Click on the output indicator of the [DrawMesh] and select [RenderTarget].
+2. Now, drag the first output of the renderTarget into the input of [Glow]. Nice.
 
 To tidy up our graph, select the [Glow] operator and choose "arrange subgraph" from the context menu, or press G on your keyboard.
 
 You might have noticed that the Torus is now rendered with the default camera. This is because we're no longer using the camera of the output window. To add some animation to our scene, we can insert an Orbit camera:
 
-    Once again, click on the output of the [DrawMesh] to open the Symbol browser. Alternatively, you can also select that op and press Tab on your keyboard.
-    From the suggestions, pick [OrbitCamera].
+1. Once again, click on the output of the [DrawMesh] to open the Symbol browser. Alternatively, you can also select that op and press Tab on your keyboard.
+2. From the suggestions, pick [OrbitCamera].
 
 As you can see, working with Tooll's graph can be a lot of fun. You can play around with other suggested operators and explore their presets. Or you can check out the HowTo's on the home canvas to find more ideas.
 
@@ -112,16 +112,16 @@ There are numerous methods for animating in T3, including keyframes, MIDI contro
 
 Let's begin by adding a soundtrack to our project:
 
-- Open the playback settings with the gear icon.
-- Add a soundtrack file to our project. By convention, we should copy this to the Resources folder that was created with our project.
-- Shortly after adding the MP3, Tooll will display a visualization of the track, which is awesome for syncing.
-- We should also set up the correct BPM rate for our project. Although we could display the time in frames or seconds, internally T3 uses bars as a time unit. That's awesome because you can adjust the BPM rate later or even while playing, and everything will stay in sync.
+1. Open the playback settings with the gear icon.
+2. Add a soundtrack file to our project. By convention, we should copy this to the Resources folder that was created with our project.
+3. Shortly after adding the MP3, Tooll will display a visualization of the track, which is awesome for syncing.
+4. We should also set up the correct BPM rate for our project. Although we could display the time in frames or seconds, internally T3 uses bars as a time unit. That's awesome because you can adjust the BPM rate later or even while playing, and everything will stay in sync.
 
 Let's quickly add some keyframes to the camera distance and the color:
 
-- Select an operator and click the parameter controller while holding the ALT key.
-- Keyframes will automatically be inserted when the value changes.
-- You can also click into the dope-sheet view in the timeline.
+1. Select an operator and click the parameter controller while holding the ALT key.
+2. Keyframes will automatically be inserted when the value changes.
+3. You can also click into the dope-sheet view in the timeline.
 
 Speaking of the dope-sheet view, I personally like to enable the auto-view keyframe mode here. This will keep animated parameters visible even when switching between operators.
 
@@ -182,9 +182,6 @@ In this video, we only scratched the surface of what's possible with Tooll. No t
 Whether you're a visual artist, a VJ, or a hardcore developer, Tooll offers the right UX for your level. You should give it a try and join us on Discord if you have any questions or suggestions.
 
 Thanks for watching and hit the subscribe button, if you want to keep updated on Tutorials and new Releases.
-
-
-
 
 
 

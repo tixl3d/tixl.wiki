@@ -1,6 +1,6 @@
 # Building an Image Mosaic Effect with Tooll3
 
-In this article, we will build an effect that uses a large set of images to reconstruct a reference image. This challenge was proposed by newemka on Tooll's challenge channel after seeing [this tutorial for TouchDesigner](https://www.youtube.com/watch?v=BtUkUp0JtI4&t=262s). He was also kind enough to provide a set of 1001 images.
+In this article, we will build an effect that uses a large set of images to reconstruct a reference image. This challenge was proposed by *Changes* on Tooll's [challenge channel](https://discord.gg/wgqtmxqV5v) after seeing [this tutorial for TouchDesigner](https://www.youtube.com/watch?v=BtUkUp0JtI4&t=262s). He was also kind enough to provide a set of 1001 images.
 
 I thought that this task is a great example of a more complex shader setup in Tooll and wanted to give it a try. To make it slightly more interesting, I didn't watch the original video to see what I would come up with.
 

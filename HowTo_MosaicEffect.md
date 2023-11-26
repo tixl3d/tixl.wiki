@@ -6,6 +6,8 @@ I thought that this task is a great example of a more complex shader setup in To
 
 This tutorial nicely covers the technical details of both ComputeShader and Vertex and PixelShader development with T3 
 
+![Overview](images/howto-mosiac/overview.gif)
+
 ## Initial Thoughts
 
 At first glance, this effect seems very related to the [AsciRender] and the [DrawBillBoards] effect:

@@ -13,6 +13,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Tooll for live performances](T3ForLivePerformances)
 - [Presets and Snapshots](PresetsAndSnapshots)
 - [Creating new Operators](CreatingNewOps)
+- [Writing complex compute shaders](HowTo_MosaicEffect)
 - [Exporting to Executable](ExportingExecutables)
 - [List of Operators](lib) (WIP)
 - [Adding new fonts](AddingFonts)

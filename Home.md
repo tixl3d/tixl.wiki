@@ -25,6 +25,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Release Notes v3.4](ReleaseNotes.v3.4)
 - [Release Notes v3.5](ReleaseNotes.v3.5)
 - [Berlin Workshop #1](update.BerlinWorkshop1)
+- [New Points with Colors](update.BetterPoints)
 
 ### Development
 - [Contributing](Contributing)

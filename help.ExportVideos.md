@@ -13,11 +13,10 @@ You can use Tooll to render your project as a video or image sequence:
 
 ### Settings
 
-- **Time Format** - Switching between bars (tooll's default method of storing time), seconds or frames
-- **Time reference** - FPS
+- **Time Format** - Switch between bars (Tooll's default method of storing time), seconds or frames
 - **Use range** - Select *Custom* to define a precise start and end time. If you added *Soundtrack* to your project, you can also select that. Finally you can enable the the *Loop* option in the time line controls, adjust it's range and use that option.
 - **Motion Blur Samples** - is only useful when adding a [RenderWithMotionBlur] operator to your project (see below)
-- When rendering as video **Bitrate** handles the quality of your output. It defines the number of bits used for each second of your video. To make this more readable, an we give an indication of the current setting for your current resolution and framerate: 
+- When rendering as video **Bitrate** handles the quality of your output. It defines the number of bits used for each second of your video. To make this more readable, Tooll gives an indication of the current setting for your current resolution and framerate: 
 
 ![Alt text](images/03-quality-preview.gif)
 

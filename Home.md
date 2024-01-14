@@ -14,7 +14,7 @@ Getting started
 - [How Tooll Works](help.HowToollWorks)
 - [Keyboard shortcuts](help.KeyboardShortcuts)
 - [Video tutorials](help.VideoTutorials)
-- [Rendering Videos](help.ExportVideos.md)
+- [Rendering Videos](help.ExportVideos)
 - [Exporting to Executable](help.ExportExecutables)
 - [Creating new Operators](help.CreatingNewOps)
 - [Tooll for live performances](help.LivePerformances)
@@ -38,7 +38,7 @@ Advanced features
 
 ### Development
 
-- [Contributing](dev.Contributing.md)
+- [Contributing](dev.Contributing)
 - [ContributingToTheWiki](dev.ContributingToTheWiki)
 - [StandAloneBuilds](dev.StandAloneBuilds)
 - [UsingRenderDocs](dev.UsingRenderDoc)

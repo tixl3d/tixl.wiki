@@ -1,23 +1,28 @@
 ## [Tooll3](Home)
 
-### User Guide
-- [FAQ](FAQ)  
-- [Installation](Installation)
-- [User Inteface](T3UserInterface)
-- [Basic Concepts](T3Concepts)
-- [How Tool Works](HowToollWorks)
-- [Keyboard shortcuts](T3KeyboardShortcuts)
-- [Video tutorials](VideoTutorials)
-- [Exporting to Executable](ExportingExecutables)
+Reference
+
+- [FAQ](help.FAQ)
+- [Installation](help.Installation)
+- [Introduction](help.Introduction)
+
+Getting started
+
+- [Basic Concepts](help.Concepts)
+- [How Tooll Works](help.HowToollWorks)
+- [Keyboard shortcuts](help.KeyboardShortcuts)
+- [Video tutorials](help.VideoTutorials)
+- [Rendering Videos](help.ExportVideos.md)
+- [Exporting to Executable](help.ExportExecutables)
+- [Creating new Operators](help.CreatingNewOps)
+- [Tooll for live performances](help.LivePerformances)
+- [Presets and Snapshots](help.PresetsAndSnapshots)
+- [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
+- [Using backups](help.Backups)
+
+Advanced features
+
+- [Writing complex compute shaders](help.ShaderDevelopmentExample)
+- [Adding new fonts](help.AddingFonts)
+- [Creating and using Single line SvgFonts](help.SvgLineFonts)
 - [List of Operators](lib) (WIP)
-- [Adding new fonts](AddingFonts)
-
-### Updates
-- [Namespace folders](update.NamespaceFolders)
-
-### Development
-- [Contributing](Contributing)
-- [ContributingToTheWiki](ContributingToTheWiki)
-- [StandAloneBuilds](StandAloneBuilds)
-- [UsingRenderDocs](UsingRenderDoc)
-- [WorkingWithGit](WorkingWithGit)

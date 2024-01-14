@@ -6,7 +6,7 @@ ___
 Damps (I.e. smooths or filters) an incoming value with the following methods:
 
 Linear interpolation: 
-Damping 0 -> instant  ... 1 -> value frozen / Target will never be reached
+Damping 0 → instant  ... 1 → value frozen / Target will never be reached
 
 Spring Damp: 
 - Uses a "critically damped spring" that will provide a very smooth interpolation that will never overshoot.
@@ -20,16 +20,16 @@ Have look at the example.
 ___
 
 ## Outputs
-|Name|Type|
-|----|---|
-|__Result__|System.Single|
+| Name       | Type          |
+| ---------- | ------------- |
+| __Result__ | System.Single |
 ## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single|Required|
-|__Damping__|System.Single||
-|__Method__|System.Int32||
-|__UseAppRunTime__|System.Boolean||
+| Name              | Type           | Relevancy |
+| ----------------- | -------------- | --------- |
+| __Value__         | System.Single  | Required  |
+| __Damping__       | System.Single  |           |
+| __Method__        | System.Int32   |           |
+| __UseAppRunTime__ | System.Boolean |           |
 
 ___
 

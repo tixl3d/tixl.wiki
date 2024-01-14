@@ -11,27 +11,27 @@ To compute this IBL map [SetEnvironment] needs a cube map texture. As of now you
 
 NOTICE: For the background environment to have the correctly aligment, the camera must be set after the environment:
 
-[DrawMesh]->[SetMaterial]->[SetPointLight]->[SetEnvironment]->[SetCamera].
+[DrawMesh]→[SetMaterial]→[SetPointLight]→[SetEnvironment]→[SetCamera].
 
 Also see: [HowToDrawThings]
 
 ___
 
 ## Outputs
-|Name|Type|
-|----|---|
-|__Output__|T3.Core.DataTypes.Command|
+| Name       | Type                      |
+| ---------- | ------------------------- |
+| __Output__ | T3.Core.DataTypes.Command |
 ## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubTree__|T3.Core.DataTypes.Command|Required|
-|__CubeMap__|SharpDX.Direct3D11.Texture2D|Required|
-|__UpdateLive__|System.Boolean||
-|__Exposure__|System.Single||
-|__RenderBackground__|System.Boolean||
-|__BackgroundBlur__|System.Single||
-|__BackgroundColor__|System.Numerics.Vector4||
-|__BackgroundDistance__|System.Single||
+| Name                   | Type                         | Relevancy |
+| ---------------------- | ---------------------------- | --------- |
+| __SubTree__            | T3.Core.DataTypes.Command    | Required  |
+| __CubeMap__            | SharpDX.Direct3D11.Texture2D | Required  |
+| __UpdateLive__         | System.Boolean               |           |
+| __Exposure__           | System.Single                |           |
+| __RenderBackground__   | System.Boolean               |           |
+| __BackgroundBlur__     | System.Single                |           |
+| __BackgroundColor__    | System.Numerics.Vector4      |           |
+| __BackgroundDistance__ | System.Single                |           |
 
 ___
 

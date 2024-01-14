@@ -7,7 +7,7 @@ It's freeware and you can download the windows version from https://renderdoc.or
 After installation, ...
 
 - exit T3.exe, if it's running
-- in your IDE (Rider or Visual Studio) use Build -> Build Solution
+- in your IDE (Rider or Visual Studio) use Build → Build Solution
 - start RenderDoc
 - find the "Launch Application" tab
 - setup the Executable Path and Working directory. For me this looks like:

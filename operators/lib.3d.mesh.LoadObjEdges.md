@@ -7,14 +7,14 @@ Loads an Obj mesh file to its edges can be used for artistic line rendering.
 
 It can be used like this:
 
-[LoadObjEdges]->[ListToBuffer]->[DrawLines]
+[LoadObjEdges]→[ListToBuffer]→[DrawLines]
 
 ___
 
 ## Outputs
-|Name|Type|
-|----|---|
-|__Data__|T3.Core.DataTypes.StructuredList|
+| Name     | Type                             |
+| -------- | -------------------------------- |
+| __Data__ | T3.Core.DataTypes.StructuredList |
 
 ___
 

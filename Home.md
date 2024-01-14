@@ -3,38 +3,48 @@
 Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](ContributingToTheWiki) ).
 
 ### User Guide
-- [FAQ](FAQ)
-- [Installation](Installation)
-- [User Inteface](T3UserInterface)
-- [Basic Concepts](T3Concepts)
-- [How Tooll Works](HowToollWorks)
-- [Keyboard shortcuts](T3KeyboardShortcuts)
-- [Video tutorials](VideoTutorials)
-- [Tooll for live performances](T3ForLivePerformances)
-- [Presets and Snapshots](PresetsAndSnapshots)
-- [Creating new Operators](CreatingNewOps)
-- [Writing complex compute shaders](HowTo_MosaicEffect)
-- [Exporting to Executable](ExportingExecutables)
-- [List of Operators](lib) (WIP)
-- [Adding new fonts](AddingFonts)
-- [Creating and using Single line SvgFonts](SvgLineFonts)
-- [Using backups](Backups)
 
-### Updates
-- [Namespace folders](update.NamespaceFolders)
-- [Release Notes v3.4](ReleaseNotes.v3.4)
-- [Release Notes v3.5](ReleaseNotes.v3.5)
-- [Berlin Workshop #1](update.BerlinWorkshop1)
+- [FAQ](help.FAQ)
+- [Installation](help.Installation)
+- [Introduction](help.Introduction)
+
+Getting started
+
+- [Basic Concepts](help.Concepts)
+- [How Tooll Works](help.HowToollWorks)
+- [Keyboard shortcuts](help.KeyboardShortcuts)
+- [Video tutorials](help.VideoTutorials)
+- [Rendering Videos](help.ExportVideos.md)
+- [Exporting to Executable](help.ExportExecutables)
+- [Creating new Operators](help.CreatingNewOps)
+- [Tooll for live performances](help.LivePerformances)
+- [Presets and Snapshots](help.PresetsAndSnapshots)
+- [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
+- [Using backups](help.Backups)
+
+Advanced features
+
+- [Writing complex compute shaders](help.ShaderDevelopmentExample)
+- [Adding new fonts](help.AddingFonts)
+- [Creating and using Single line SvgFonts](help.SvgLineFonts)
+- [List of Operators](lib) (WIP)
+
+### Updates and new Features
+
 - [New Points with Colors](update.BetterPoints)
+- [Namespace folders](update.NamespaceFolders)
+- [Release Notes v3.5](ReleaseNotes.v3.5)
+- [Release Notes v3.4](ReleaseNotes.v3.4)
 
 ### Development
-- [Contributing](Contributing)
-- [ContributingToTheWiki](ContributingToTheWiki)
-- [StandAloneBuilds](StandAloneBuilds)
-- [UsingRenderDocs](UsingRenderDoc)
-- [WorkingWithGit](WorkingWithGit)
-- [CodingConventions](CodingConventions)
-- [DebuggingPlayer](DebuggingPlayer)
+
+- [Contributing](dev.Contributing.md)
+- [ContributingToTheWiki](dev.ContributingToTheWiki)
+- [StandAloneBuilds](dev.StandAloneBuilds)
+- [UsingRenderDocs](dev.UsingRenderDoc)
+- [WorkingWithGit](dev.WorkingWithGit)
+- [CodingConventions](dev.CodingConventions)
+- [DebuggingPlayer](dev.DebuggingPlayer)
 
 ### Discussions
 - [UserTests.DeadMau5](UserTests.DeadMau5)

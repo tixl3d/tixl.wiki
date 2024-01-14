@@ -54,7 +54,7 @@ Operator/
 
 ## Background
 
-This feature is massive refactoring touching many aspects of Tooll's core. When you're starting Tooll with this new feature and click on **File -> Save All** all Operators will automatically be moved according to their namespaces. This will fail if...
+This feature is massive refactoring touching many aspects of Tooll's core. When you're starting Tooll with this new feature and click on **File → Save All** all Operators will automatically be moved according to their namespaces. This will fail if...
 
 - the source filename does not match the Symbol class name (e.g. `Int3FromInt.cs` vs `Int3FromInts`)
 - the namespace is empty or contain invalid characters.

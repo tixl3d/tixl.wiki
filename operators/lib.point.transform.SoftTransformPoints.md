@@ -7,34 +7,34 @@ Transforms points inside a volume. Experimenting with different FallOff paramete
 
 We provide the rotation not as 3 combined euler angles to allow multiple revolutions.
 
-This Operator is almost identical to combining [SelectPoints] -> [TransformPoints]. 
+This Operator is almost identical to combining [SelectPoints] → [TransformPoints]. 
 
 
 ___
 
 ## Outputs
-|Name|Type|
-|----|---|
-|__Output__|T3.Core.DataTypes.BufferWithViews|
+| Name       | Type                              |
+| ---------- | --------------------------------- |
+| __Output__ | T3.Core.DataTypes.BufferWithViews |
 ## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews||
-|__Translate__|System.Numerics.Vector3||
-|__Dither__|System.Single||
-|__Stretch__|System.Numerics.Vector3||
-|__Scale__|System.Single||
-|__Rotate__|System.Numerics.Vector3||
-|__ScaleW__|System.Single||
-|__OffsetW__|System.Single||
-|__VolumeCenter__|System.Numerics.Vector3||
-|__VolumeType__|System.Int32||
-|__VolumeStretch__|System.Numerics.Vector3||
-|__VolumeSize__|System.Single||
-|__FallOff__|System.Single||
-|__Bias__|System.Single||
-|__UseWAsWeight__|System.Boolean||
-|__Visibility__|T3.Core.Operator.GizmoVisibility||
+| Name              | Type                              | Relevancy |
+| ----------------- | --------------------------------- | --------- |
+| __Points__        | T3.Core.DataTypes.BufferWithViews |           |
+| __Translate__     | System.Numerics.Vector3           |           |
+| __Dither__        | System.Single                     |           |
+| __Stretch__       | System.Numerics.Vector3           |           |
+| __Scale__         | System.Single                     |           |
+| __Rotate__        | System.Numerics.Vector3           |           |
+| __ScaleW__        | System.Single                     |           |
+| __OffsetW__       | System.Single                     |           |
+| __VolumeCenter__  | System.Numerics.Vector3           |           |
+| __VolumeType__    | System.Int32                      |           |
+| __VolumeStretch__ | System.Numerics.Vector3           |           |
+| __VolumeSize__    | System.Single                     |           |
+| __FallOff__       | System.Single                     |           |
+| __Bias__          | System.Single                     |           |
+| __UseWAsWeight__  | System.Boolean                    |           |
+| __Visibility__    | T3.Core.Operator.GizmoVisibility  |           |
 
 ___
 

@@ -4,6 +4,8 @@ In live performance situations, Tooll3 stands out for its real-time rendering ef
 
 Tooll3 has been developed to take VJing from "rehashing canned video snippets" to crafting and designing visuals on the fly. This article will guide you through setting up and getting started with Tooll3.
 
+
+
 ## Inputs
 
 Tooll3 supports many input channels that you can use to control or sync your visuals, including:
@@ -69,7 +71,10 @@ The central operator for MIDI is [MidiInput]. You can create it by:
 - Finding the operator in the main menu under Add → Lib → Io → Midi.
 - The coolest option is finding the parameter you want to control and dragging the “+” icon on the left side of the parameter name onto the graph canvas, searching for “midi…” and pressing Return. This will immediately create the connection to the parameter.
 
-Check out [this YouTube tutorial](https://youtu.be/QJ0-qZgS8Dw?t=54) for an in-depth video tutorial on how to use MIDI with Tooll3.
+This tutorial also showcases some of the live performance features:
+
+[![Introduction](https://img.youtube.com/vi/QJ0-qZgS8Dw/maxresdefault.jpg)](https://www.youtube.com/watch?v=QJ0-qZgS8Dw)
+
 
 ### Syncing using MIDI Clock
 

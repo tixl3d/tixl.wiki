@@ -8,9 +8,9 @@ This Simple Detailed Fluid effect is a port the of https://www.shadertoy.com/vie
 Parameters:
 
 It yields very interesting results when combined with an FX Texture that can include the following channels:
-- RB -> Velocity vectors (0.5 neutral)
-- G -> Mass
-- A -> Effect Amount 
+- RB → Velocity vectors (0.5 neutral)
+- G → Mass
+- A → Effect Amount 
 
 Each of these channels can then multiplied with the ApplyFxTexture parameter.
 
@@ -27,26 +27,26 @@ Iteration count will speed up the processing my app
 ___
 
 ## Outputs
-|Name|Type|
-|----|---|
-|__ColorBuffer__|SharpDX.Direct3D11.Texture2D|
+| Name            | Type                         |
+| --------------- | ---------------------------- |
+| __ColorBuffer__ | SharpDX.Direct3D11.Texture2D |
 ## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__TriggerReset__|System.Boolean||
-|__Gravity__|System.Numerics.Vector2||
-|__BorderStrength__|System.Single||
-|__MassAttraction__|System.Single||
-|__ApplyFxTexture__|System.Single||
-|__FX_RG_Velocity__|System.Single||
-|__FX_B_AddRemoveMass__|System.Single||
-|__SpeedFactor__|System.Single||
-|__StabilizeFactor__|System.Single||
-|__ResetFillFactor__|System.Single||
-|__MouseClick_Force__|System.Single||
-|__OnClick_AddRemoveMass__|System.Single||
-|__FxTexture__|SharpDX.Direct3D11.Texture2D||
-|__Iterations__|System.Int32||
+| Name                      | Type                         | Relevancy |
+| ------------------------- | ---------------------------- | --------- |
+| __TriggerReset__          | System.Boolean               |           |
+| __Gravity__               | System.Numerics.Vector2      |           |
+| __BorderStrength__        | System.Single                |           |
+| __MassAttraction__        | System.Single                |           |
+| __ApplyFxTexture__        | System.Single                |           |
+| __FX_RG_Velocity__        | System.Single                |           |
+| __FX_B_AddRemoveMass__    | System.Single                |           |
+| __SpeedFactor__           | System.Single                |           |
+| __StabilizeFactor__       | System.Single                |           |
+| __ResetFillFactor__       | System.Single                |           |
+| __MouseClick_Force__      | System.Single                |           |
+| __OnClick_AddRemoveMass__ | System.Single                |           |
+| __FxTexture__             | SharpDX.Direct3D11.Texture2D |           |
+| __Iterations__            | System.Int32                 |           |
 
 ___
 

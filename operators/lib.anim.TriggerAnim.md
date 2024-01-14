@@ -12,27 +12,27 @@ Tips:
 
 An example setup might be:
 
-[HasValueIIncreased]->[TriggerAnim]->[SampeGradient]->[Blob]
+[HasValueIIncreased]→[TriggerAnim]→[SampeGradient]→[Blob]
 
 ___
 
 ## Outputs
-|Name|Type|
-|----|---|
-|__Result__|System.Single|
-|__HasCompleted__|System.Boolean|
+| Name             | Type           |
+| ---------------- | -------------- |
+| __Result__       | System.Single  |
+| __HasCompleted__ | System.Boolean |
 ## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Trigger__|System.Boolean|Relevant|
-|__Shape__|System.Int32||
-|__AnimMode__|System.Int32||
-|__Duration__|System.Single||
-|__StartValue__|System.Single||
-|__EndValue__|System.Single||
-|__Delay__|System.Single||
-|__Bias__|System.Single||
-|__TimeMode__|System.Int32||
+| Name           | Type           | Relevancy |
+| -------------- | -------------- | --------- |
+| __Trigger__    | System.Boolean | Relevant  |
+| __Shape__      | System.Int32   |           |
+| __AnimMode__   | System.Int32   |           |
+| __Duration__   | System.Single  |           |
+| __StartValue__ | System.Single  |           |
+| __EndValue__   | System.Single  |           |
+| __Delay__      | System.Single  |           |
+| __Bias__       | System.Single  |           |
+| __TimeMode__   | System.Int32   |           |
 
 ___
 

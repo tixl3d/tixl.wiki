@@ -1,3 +1,5 @@
+# Presets and Snapshots
+
 Working with Presets and Snapshots is one of the best features in Tooll. You can find them in the "Variations" window which should be open in most of the default layouts.
 
 Variations come in two flavours: Presets and Snapshots. Internally they are using the same method jointly called "Variation"

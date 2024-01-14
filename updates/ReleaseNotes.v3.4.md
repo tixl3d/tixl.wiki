@@ -23,7 +23,7 @@ We've added "HowTo..." playgrounds for animation, operator types, points image e
 ![r3 4-scale-ui](https://user-images.githubusercontent.com/1732545/192639068-9a49f794-5a99-40e0-82f3-6fd8af6a5ec7.gif)
 
 ### Your personal workspace
-Tooll now asks for your username at startup and automatically sorts it in new operator types,  Add -> User -> yournamespace is where you will find all your Types created in Tooll, they will also of course show up when you press TAB and begin entering the name of your custom made operators. 
+Tooll now asks for your username at startup and automatically sorts it in new operator types,  Add → User → yournamespace is where you will find all your Types created in Tooll, they will also of course show up when you press TAB and begin entering the name of your custom made operators. 
 
 ### Welcome
 The new HomeCanvas operator welcomes users with a short introduction and a list of interactive starter "HowTo's".

@@ -1,4 +1,6 @@
-This page is work in progress.
+# Coding Conventions
+
+# 
 
 
 ## Return statements should be in a separate line

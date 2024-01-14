@@ -15,9 +15,9 @@ This setup works for me with Rider:
 6. In startup configurations adjust the startup folder and add `--windowed true` argument.
 ![image](https://user-images.githubusercontent.com/1732545/199837584-9f3209c9-8db1-40ff-95fc-4e917a2a0afb.png)
 
-7. Temporarily rename (or move) `Operators/` -> `_keepOperators/`
+7. Temporarily rename (or move) `Operators/` → `_keepOperators/`
 8. Move everything from `Export/` one up into the project folder.
-9. Move `Player/bin/release/.net6.0-windows/Player.exe` -> to your project folder.
+9. Move `Player/bin/release/.net6.0-windows/Player.exe` → to your project folder.
 10. In Rider switch to Player project:
 ![image](https://user-images.githubusercontent.com/1732545/199838141-945792b1-a83b-4132-8035-c4ab80d22de9.png)
 

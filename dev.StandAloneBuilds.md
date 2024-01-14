@@ -19,15 +19,15 @@ An exporter executable project can the look like this:
 ![image](https://github.com/tooll3/t3/assets/1732545/080e1e7a-0770-4726-a06a-e927587a250c)
 
 1. Restore the home-canvas with the default canvas
-1. Run `build-stand-alone.bat` -> A stand alone version is created in `..\T3-Stand-alone`
+1. Run `build-stand-alone.bat` → A stand alone version is created in `..\T3-Stand-alone`
 1. Potentially clean up unwanted resource files
 
 
 Testing the build.
 1. Run `StartT3.exe` (ideally with Shift Return to keep the console output open).
-   - Make sure there are no errors -> See fix Operator build errors
+   - Make sure there are no errors → See fix Operator build errors
 2. Run `Editor.exe`  (ideally with Shift Return to keep the console output open).
-   - Make sure there are no errors -> See fixing Startup errors
+   - Make sure there are no errors → See fixing Startup errors
 
 # Pitfalls
 
@@ -42,7 +42,7 @@ Info:  read symbol: `Operators\Types\lib\3d\helper\TextSprites_1a6a58ea-c63a-4c9
 Error: The type initializer for 'T3.Editor.Gui.T3Ui' threw an exception.
    at T3.Editor.Program.Main(String[] args) in C:\Users\pixtur\dev\tooll\t3\Editor\Program.cs:line 122
 Unhandled exception. System.TypeInitializationException: The type initializer for 'T3.Editor.Gui.T3Ui' threw an exception.
----> System.TypeLoadException: Could not load type 'Operators.Utils.BmFontDescription+VerticalAligns' from assembly 'Operators, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'.
+--→ System.TypeLoadException: Could not load type 'Operators.Utils.BmFontDescription+VerticalAligns' from assembly 'Operators, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null'.
    at System.Reflection.CustomAttribute._GetPropertyOrFieldData(RuntimeModule pModule, Byte** ppBlobStart, Byte* pBlobEnd, String& name, Boolean& bIsProperty, RuntimeType& type, Object& value)
 ...
    at T3.Editor.Gui.UiModel.Init() in C:\Users\pixtur\dev\tooll\t3\Editor\Gui\UiModel.cs:line 223
@@ -89,7 +89,7 @@ We don't necessarily need an IDE like visual studio to rebuild Operators.dll. In
 Now for the tricky parts: 
 
 - Operator.dll can't be written, while its being used - so we need a stand alone executable that does this job before starting tooll.
-- To correctly build the operators.dll that is usable for t3-editor, the compiler needs some additional references -> currently we are resolve these by using a "Reference" operators.dll.
+- To correctly build the operators.dll that is usable for t3-editor, the compiler needs some additional references → currently we are resolve these by using a "Reference" operators.dll.
 - Assembly versions, targets frameworks and architecture must match precisely
 - For building we need quite a lot of dependencies, which makes the t3 directory rather polluted. With .netcore defining additional sub folders for assemblies is no longer supported.
 

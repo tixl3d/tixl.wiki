@@ -52,14 +52,14 @@ In the Long run this method should be improved with more comfortable migration f
 
 
 ## Exporting an executable
-See [export executables](export-executables)
+See [export executables](help.ExportExecutables)
 
 ## Export Image-Sequence
-See [Exporting Videos](export.videos)
+See [Exporting Videos](help.ExportVideos)
 
 ## Tooll won't doesn't start
 We're sad to hear that. But not all is lost. Tooll automatically saves backups every 3 minutes.
-[Read more about backups](https://github.com/still-scene/t3/wiki/T3Concepts#backups)
+[Read more about backups](help.Backups)
 
 
 ### Fixing startup problems

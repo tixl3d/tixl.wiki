@@ -1,4 +1,4 @@
-This sections is WIP. 
+_This section is a WIP._
 # Tooll3 - Basic Concepts
 
 ## Working with Operators
@@ -8,7 +8,7 @@ Depending on the context we sometimes call _Operators_...
 - "Symbols" - if we're referring to the thing they're describing
 - "Instances" - if we're talking about the children within an Operator.
 
-Withing the visual programming community terms like "ops", "nodes" or "patches" are also used, which would be synonyms for "Operator". 
+Within the visual programming community, terms like "ops", "nodes" or "patches" are also used, which would be synonyms for "Operator". 
 
 The _Symbol_ defines an operator. This includes...
 
@@ -19,7 +19,7 @@ The _Symbol_ defines an operator. This includes...
 - animations
 - and many other things.
 
-_Operators_ can be nested (I.e. they can container other Operators), they can create code and -- of course -- they can be reused.
+_Operators_ can be nested (I.e. they can contain other Operators), they can create code, and - of course - they can be reused.
 
 If you change any of those all its instances are immediately updated.
 - _Instances_ of Symbols (I.e. children within a symbol) are defined by other symbols. The parameters of _Instances_ define how Symbols are used. The [technical details] are more complex but not necessary to understand.
@@ -37,10 +37,10 @@ The names of Operators are special, because internally they're full featured C# 
 
 
 
-You will find the definition of all Symbols in the folder `Types/Operators/`. Notice how each definition contains of 3 files:
+You will find the definition of all Symbols in the folder `Types/Operators/`. Notice how each definition consists of 3 files:
 - `.cs` - includes the c# code
 - `.t3` - is definition of all children, connections and animations
-- `.t3ui` - contains information that makes a symbol human readable but is not required when [exporting a project as executable](export).
+- `.t3ui` - contains information that makes a symbol human-readable. Not required when [exporting a project as an executable](help.ExportExecutables).
 
 
 ### Namespaces
@@ -68,10 +68,10 @@ We recommend following this guideline
 <img src="https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif" width="25%">
 
 ### Descriptions
-We highly recommend to add short descriptions to all Operator-Symbols. If available this inline documentation will display where ever possible and also improve searching for Operators by synonyms.
+We highly recommend adding a short description to any Operator-Symbols you create. If available, this inline documentation will display wherever possible, and also make it easier to search for Operators by synonyms.
 
 ### GUIDs
-You might have notices that Tooll works a lot with numbers like these `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so called random unique identifiers. Tooll uses these identifies extensively for referencing between objects. This allows us to rename symbols or its parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+You might have notices that Tooll works a lot with numbers like these: `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so-called random unique identifiers. Tooll uses these identifiers extensively for referencing between objects. This allows us to rename symbols or their parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
 
 ------
 
@@ -79,11 +79,9 @@ You might have notices that Tooll works a lot with numbers like these `723cd13e-
 
 ## Performance 
 
-Tooll uses realtime rendering and an Library called [Dear ImGui](https://github.com/ocornut/imgui) to render its user interface. For many reasons the user interface refresh rate is directly synced to the content rendering. This means, if your scenes are too slow to rendering withing 16ms Toolls user interface will become less responsive. In extreme cases it might become unusable.
+Tooll uses realtime rendering, and a library called [Dear ImGui](https://github.com/ocornut/imgui) to render its user interface. The refresh rate of the user interface is directly synchronized with that of the Output window - this means that more performance-intensive scenes, where a single frame takes longer than 16ms to render, will cause Tooll's interface to become less responsive. Be aware of this before experimenting with rendering millions of points!
 
-Tooll3 is a very powerful application this means in many places with can't (and don't want to) limit quality settings. If you wanna render 10 millions points, you can if you have the graphics card for it. If you don't well... tooll will run slow.
-
-also see 
+See also:
 
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
 
@@ -91,27 +89,27 @@ also see
 
 ## File structure
 
-Tools directory structure is work in process and is likely to change in the future. At the moment here is a list of relevant directories and their purpose.
+Tooll's directory structure is a work in process, and is likely to change in the future. Here is a list of the current relevant directories and their purpose.
 
 - `Operators/` - 
   - `Types/` - The database of all defined Operators
 
 - `Resources/` - Contains all resources used by tool. It should follow the structure defined by operator [namespaces](#namespaces).
-    `lib/` - resources like shaders
-    `common/` - some common resources that can be used in by all projects.
-    `fonts/` - fonts used by Tooll (see [How to generate fonts])
-    `user/` 
+    - `lib/` - resources like shaders
+    - `common/` - some common resources that can be used in by all projects.
+    - `fonts/` - fonts used by Tooll. (See also: [Adding new fonts](help.AddingFonts))
+    - `user/` 
       `<yourname>/` 
-        `<yourproject1>/` - You should store project related resources likes images here.
+        `<yourproject1>/` - You should store project-related resources like images here.
 
-- `.t3/` - your personaly settings and temporary files
-    - `backup\` - This is very [backups]  are saved every 3 minutes. 
+- `.t3/` - Your personal settings and temporary files
+    - `backup\` - Where [backups](help.Backups) are saved.
     - `layouts\`
     - `log\`
     - `screenshots\`
     - `Temp\`
 
-- `.Variations/` - Contains [Presets](#presets) and snapshots for Operators
+- `.Variations/` - Contains [presets and snapshots](help.PresetsAndSnapshots) for Operators.
 - `Export/` - 
 - `Install/` - 
 - `Render/` - 
@@ -122,7 +120,7 @@ The following directories are only relevant for developers:
 - `.git/` - contains the source code version control (only for devs)
 - `Core/` - project for Tooll's core data storage features
 - `T3/` - project for Tooll Editor UI.
-- `Player/` - a project that builds the stand alone exectable player.
+- `Player/` - a project that builds the standalone exectable player.
 - `DdsImport/` - a project that builds a helper to load images in the DDS format
 - `CoreTests/` - 
 - `OperatorTests/` - a project to do automatic testing. Not in use.

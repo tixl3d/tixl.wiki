@@ -1,6 +1,6 @@
 # Tooll3 
 
-Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](ContributingToTheWiki) ).
+Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](dev.ContributingToTheWiki) ).
 
 ### User Guide
 

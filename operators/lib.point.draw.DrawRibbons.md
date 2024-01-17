@@ -7,24 +7,24 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GPoints__ (BufferWithViewsRequired)|-|
+|__Color__ (Vector4)|-|
+|__Width__ (Single)|-|
+|__Spin__ (Single)|-|
+|__Twist__ (Single)|-|
+|__TextureMode__ (Int32)|-|
+|__TextureRange__ (Vector2)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__BlendMod__ (Int32)|-|
+|__Culling__ (CullMode)|-|
+|__UseWAsWeight__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4||
-|__Width__|System.Single||
-|__Spin__|System.Single||
-|__Twist__|System.Single||
-|__TextureMode__|System.Int32||
-|__TextureRange__|System.Numerics.Vector2||
-|__EnableDepthWrite__|System.Boolean||
-|__BlendMod__|System.Int32||
-|__Culling__|SharpDX.Direct3D11.CullMode||
-|__UseWAsWeight__|System.Boolean||
 
 ___
 

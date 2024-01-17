@@ -3,21 +3,21 @@ in [lib.math.bool](lib)
 
 ___
 
-Triggers a bool, if time was scrubbed back in timeline by user or by looping
+Triggers a bool if time was scrubbed back in the timeline by the user or by looping. Also known as: DidTimeChange.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Threshold__ (Single)|-|
+|__Mode__ (Int32)|-|
+|__WhichTime__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__HasChanged__|System.Boolean|
 |__DeltaTime__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Threshold__|System.Single||
-|__Mode__|System.Int32||
-|__WhichTime__|System.Int32||
 
 ___
 

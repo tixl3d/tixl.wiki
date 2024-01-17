@@ -3,30 +3,35 @@ in [lib.img.adjust](lib)
 
 ___
 
-Blurs the incoming image along a direction angle. 
-You can override the angle and strength through an FXTexture with...
+Blurs the incoming image along a directional angle.
 
+You can override the angle and strength through an FXTexture with:
 R - Angle
 G - Strength
 
+Using an effects texture, especially one that is a blurred version of the input image, is particularly interesting.
+
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__Size__ (Single)|-|
+|__Samples__ (Single)|-|
+|__Angle__ (Single)|-|
+|__FxAngleFactor__ (Single)|-|
+|__FxSizeFactor__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__Wrap__ (TextureAddressMode)|-|
+|__FxTextures__ (Texture2D)|-|
+|__RefinementPass__ (Boolean)|-|
+|__RefinementSamples__ (Int32)|-|
+|__RefineSizeFactor__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__Size__|System.Single||
-|__Samples__|System.Single||
-|__Angle__|System.Single||
-|__FxAngleFactor__|System.Single||
-|__FxSizeFactor__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Wrap__|SharpDX.Direct3D11.TextureAddressMode||
-|__FxTextures__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

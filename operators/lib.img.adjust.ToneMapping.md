@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Mode__ (Int32)|-|
+|__CorrectGamma__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Mode__|System.Int32||
-|__CorrectGamma__|System.Boolean||
 
 ___
 

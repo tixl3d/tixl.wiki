@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Vector3)|-|
+|__B__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Numerics.Vector3||
-|__B__|System.Single||
 
 ___
 

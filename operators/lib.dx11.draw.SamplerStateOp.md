@@ -7,22 +7,22 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Filter__ (Filter)|-|
+|__AddressU__ (TextureAddressMode)|-|
+|__AddressV__ (TextureAddressMode)|-|
+|__AddressW__ (TextureAddressMode)|-|
+|__MipLoadBias__ (Single)|-|
+|__MaximumAnisotropy__ (Int32)|-|
+|__ComparisonFunction__ (Comparison)|-|
+|__MinimumLod__ (Single)|-|
+|__MaximumLod__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__SamplerState__|SharpDX.Direct3D11.SamplerState|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Filter__|SharpDX.Direct3D11.Filter||
-|__AddressU__|SharpDX.Direct3D11.TextureAddressMode||
-|__AddressV__|SharpDX.Direct3D11.TextureAddressMode||
-|__AddressW__|SharpDX.Direct3D11.TextureAddressMode||
-|__MipLoadBias__|System.Single||
-|__MaximumAnisotropy__|System.Int32||
-|__ComparisonFunction__|SharpDX.Direct3D11.Comparison||
-|__MinimumLod__|System.Single||
-|__MaximumLod__|System.Single||
 
 ___
 

@@ -10,19 +10,19 @@ Also see [HowToDraw3d] playground.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__Translation__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
+|__Scale__ (Vector3)|-|
+|__UniformScale__ (Single)|-|
+|__Pivot__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__Translation__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
-|__Scale__|System.Numerics.Vector3||
-|__UniformScale__|System.Single||
-|__Pivot__|System.Numerics.Vector3||
 
 ___
 

@@ -3,27 +3,25 @@ in [lib.img.fx](lib)
 
 ___
 
-An image effect that enlarges the inner circular region with a smooth edge. Other words for this would be "Bulge", "Blob distort", "Fish Eye zoom".
-
-
+An image effect that enlarges the inner circular region with a smooth edge. Other terms for this would be 'Bulge', 'Blob distort', 'Fish Eye zoom'.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Center__ (Vector2)|-|
+|__ScaleFactor__ (Single)|-|
+|__Width__ (Single)|-|
+|__Radius__ (Single)|-|
+|__Bias__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__Gradient__ (Gradient)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Center__|System.Numerics.Vector2||
-|__ScaleFactor__|System.Single||
-|__Width__|System.Single||
-|__Radius__|System.Single||
-|__Bias__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Gradient__|T3.Core.DataTypes.Gradient||
 
 ___
 

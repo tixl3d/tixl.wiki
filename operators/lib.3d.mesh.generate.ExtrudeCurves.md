@@ -3,21 +3,26 @@ in [lib.3d.mesh.generate](lib)
 
 ___
 
-Generates a mesh by extrudes a set of points along a set of other points.
+Generates a mesh by extruding a set of points along a set of other points.
+
+The extrusion is done along the z-axis. This means that the rail points should be aligned in a way that z is pointing along the rail.
+
+Also the normals are directly taken from the extruded points z-axis. You can use the [VisualizePoints] to verify the alignment and adjust it it [TransformPoints] in point space.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__RailPoints__ (BufferWithViewsRequired)|-|
+|__ProfilePoints__ (BufferWithViewsRequired)|-|
+|__UseWAsWidth__ (Boolean)|-|
+|__Width__ (Single)|-|
+|__UseExtend__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output2__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__RailPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__ProfilePoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__UseWAsWidth__|System.Boolean||
-|__Width__|System.Single||
 
 ___
 

@@ -3,24 +3,24 @@ in [lib.math.vec3](lib)
 
 ___
 
-Blends between two values (Lerp). 
+Blends between two values (Lerp).
 
-Also see...
-- [BlendVector3] to blend between more vector3s
+Also see:
+- [BlendVector3] to blend between more Vector3s.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Vector3)|-|
+|__B__ (Vector3)|-|
+|__F__ (Single)|-|
+|__Clamp__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Numerics.Vector3||
-|__B__|System.Numerics.Vector3||
-|__F__|System.Single||
-|__Clamp__|System.Boolean||
 
 ___
 

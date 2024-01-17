@@ -3,35 +3,35 @@ in [lib.img.generate](lib)
 
 ___
 
-description missing
+Generates animated patterns inspired by Ryoji Ikeda. It subdivides the image into smaller and smaller segments and can produce a wide variety of effects. Please check the presets and the example.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Background__ (Vector4)|-|
+|__Foreground__ (Vector4)|-|
+|__Highlight__ (Vector4)|-|
+|__Iterations__ (Single)|-|
+|__Splits__ (Vector2)|-|
+|__SplitProbability__ (Vector2)|-|
+|__ScrollSpeed__ (Vector2)|-|
+|__ScrollProbability__ (Vector2)|-|
+|__Padding__ (Vector2)|-|
+|__Contrast__ (Single)|-|
+|__Seed__ (Single)|-|
+|__ForgroundRatio__ (Single)|-|
+|__HighlightProbability__ (Single)|-|
+|__MixOriginal__ (Single)|-|
+|__HighlightSeed__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__GenerateMipmaps__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Background__|System.Numerics.Vector4||
-|__Foreground__|System.Numerics.Vector4||
-|__Highlight__|System.Numerics.Vector4||
-|__Splits__|System.Numerics.Vector2||
-|__SplitProbability__|System.Numerics.Vector2||
-|__ScrollSpeed__|System.Numerics.Vector2||
-|__ScrollProbability__|System.Numerics.Vector2||
-|__Padding__|System.Numerics.Vector2||
-|__Contrast__|System.Single||
-|__Iterations__|System.Single||
-|__Seed__|System.Single||
-|__ForgroundRatio__|System.Single||
-|__HighlightProbability__|System.Single||
-|__MixOriginal__|System.Single||
-|__HighlightSeed__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__GenerateMipmaps__|System.Boolean||
 
 ___
 

@@ -7,26 +7,26 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Steps__ (Int32)|-|
+|__Scale__ (Single)|-|
+|__Center__ (Vector3)|-|
+|__W__ (Single)|-|
+|__OrientationAxis__ (Vector3)|-|
+|__OrientationAngle__ (Single)|-|
+|__P__ (Int32)|-|
+|__Q__ (Int32)|-|
+|__Offset__ (Single)|-|
+|__Bias__ (Single)|-|
+|__CutOff__ (Single)|-|
+|__CutOff2__ (Single)|-|
+|__Bias2__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Steps__|System.Int32||
-|__Scale__|System.Single||
-|__Center__|System.Numerics.Vector3||
-|__W__|System.Single||
-|__OrientationAxis__|System.Numerics.Vector3||
-|__OrientationAngle__|System.Single||
-|__P__|System.Int32||
-|__Q__|System.Int32||
-|__Offset__|System.Single||
-|__Bias__|System.Single||
-|__CutOff__|System.Single||
-|__CutOff2__|System.Single||
-|__Bias2__|System.Single||
 
 ___
 

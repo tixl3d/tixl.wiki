@@ -3,21 +3,21 @@ in [lib.math.vec3](lib)
 
 ___
 
-Rotates a vector around an axis
+Rotates a vector around an axis.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__VectorA__ (Vector3)|-|
+|__Angle__ (Single)|-|
+|__Axis__ (Vector3)|-|
+|__Scale__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__VectorA__|System.Numerics.Vector3||
-|__Angle__|System.Single||
-|__Axis__|System.Numerics.Vector3||
-|__Scale__|System.Single||
 
 ___
 

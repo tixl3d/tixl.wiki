@@ -5,7 +5,7 @@ ___
 
 Can be used to define a text string that can be used later.
 
-TIP: To increas the size of the input pannel,  you can right click on the edge of the operator and switch display to "Resizable".
+TIP: To increase the size of the input panel, you can right-click on the edge of the operator and switch display to "Resizable".
 
 ___
 

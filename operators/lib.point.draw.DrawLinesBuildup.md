@@ -3,32 +3,31 @@ in [lib.point.draw](lib)
 
 ___
 
-Renders incomming points are growing strokes. The points' W attribute has the encode the U progress of the the extend of the strokes. 
+Renders incoming points as growing strokes. The points' W attribute encodes the U progress of the extension of the strokes.
 
-This operator requires a texture with a [LinearGradient] that is transparent that the ends.
+This operator requires a texture with a [LinearGradient] that is transparent at the ends.
 
-Another approach would be [SvgToPoints]→[PrepareSvgLineTransition]→[ListToBuffer]→[DrawLinesBuildup].
-
+Another approach would be [SvgToPoints]->[PrepareSvgLineTransition]->[ListToBuffer]->[DrawLinesBuildup].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GPoints__ (BufferWithViewsRequired)|-|
+|__Color__ (Vector4)|-|
+|__LineWidth__ (Single)|-|
+|__ShrinkWithDistance__ (Single)|-|
+|__TransitionProgress__ (Single)|-|
+|__VisibleRange__ (Single)|-|
+|__Texture___ (Texture2D)|-|
+|__EnableTest__ (Boolean)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__BlendMod__ (Int32)|-|
 ## Outputs
-| Name       | Type                      |
-| ---------- | ------------------------- |
-| __Output__ | T3.Core.DataTypes.Command |
-## Parameters
-| Name                   | Type                              | Relevancy |
-| ---------------------- | --------------------------------- | --------- |
-| __GPoints__            | T3.Core.DataTypes.BufferWithViews | Required  |
-| __Color__              | System.Numerics.Vector4           |           |
-| __LineWidth__          | System.Single                     |           |
-| __ShrinkWithDistance__ | System.Single                     |           |
-| __TransitionProgress__ | System.Single                     |           |
-| __VisibleRange__       | System.Single                     |           |
-| __Texture___           | SharpDX.Direct3D11.Texture2D      |           |
-| __EnableTest__         | System.Boolean                    |           |
-| __EnableDepthWrite__   | System.Boolean                    |           |
-| __BlendMod__           | System.Int32                      |           |
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.Command|
 
 ___
 

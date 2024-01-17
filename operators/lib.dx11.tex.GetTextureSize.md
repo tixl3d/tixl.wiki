@@ -3,22 +3,24 @@ in [lib.dx11.tex](lib)
 
 ___
 
-description missing
+Returns the dimensions (resolution) of the connected texture in pixels.
+
+It can also check if the texture is valid or undefined (i.e., Null).
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture__ (Texture2DRequired)|-|
+|__OverrideSize__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
-|__Size__|SharpDX.Size2|
+|__Size__|T3.Core.DataTypes.Vector.Int2|
 |__SizeFloat__|System.Numerics.Vector2|
 |__TotalSize__|System.Int32|
 |__IsTextureValid__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Required|
-|__OverrideSize__|SharpDX.Size2||
 
 ___
 

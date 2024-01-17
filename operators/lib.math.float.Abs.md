@@ -3,7 +3,7 @@ in [lib.math.float](lib)
 
 ___
 
-the absolute value of a number
+The absolute value of a number.
 
 ___
 

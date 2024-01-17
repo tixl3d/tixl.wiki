@@ -3,8 +3,8 @@ in [lib.exec.context](lib)
 
 ___
 
-Gets the current foreground color from context.
-This can then be used to apply it to drawing operators, they can be affected by the primary drawing color.
+Gets the current foreground color from the context.
+This can then be used to apply it to drawing operators, which can be affected by the primary drawing color.
 
 ___
 

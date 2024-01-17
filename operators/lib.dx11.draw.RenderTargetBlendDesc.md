@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__BlendEnabled__ (Boolean)|-|
+|__SourceBlend__ (BlendOption)|-|
+|__DestinationBlend__ (BlendOption)|-|
+|__BlendOperation__ (BlendOperation)|-|
+|__SourceAlphaBlend__ (BlendOption)|-|
+|__DestinationAlphaBlend__ (BlendOption)|-|
+|__AlphaBlendOperation__ (BlendOperation)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.RenderTargetBlendDescription|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__BlendEnabled__|System.Boolean||
-|__SourceBlend__|SharpDX.Direct3D11.BlendOption||
-|__DestinationBlend__|SharpDX.Direct3D11.BlendOption||
-|__BlendOperation__|SharpDX.Direct3D11.BlendOperation||
-|__SourceAlphaBlend__|SharpDX.Direct3D11.BlendOption||
-|__DestinationAlphaBlend__|SharpDX.Direct3D11.BlendOption||
-|__AlphaBlendOperation__|SharpDX.Direct3D11.BlendOperation||
 
 ___
 

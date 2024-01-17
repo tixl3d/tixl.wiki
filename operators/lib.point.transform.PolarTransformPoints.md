@@ -3,24 +3,23 @@ in [lib.point.transform](lib)
 
 ___
 
-Reprojects points from a rectangular space to radial coordinate system
-
+Reprojects points from a rectangular space to a radial coordinate system.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Translation__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
+|__Scale__ (Vector3)|-|
+|__UniformScale__ (Single)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Translation__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
-|__Scale__|System.Numerics.Vector3||
-|__UniformScale__|System.Single||
-|__Mode__|System.Int32||
 
 ___
 

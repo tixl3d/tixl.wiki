@@ -7,24 +7,24 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Gradient__ (Gradient)|-|
+|__Center__ (Vector2)|-|
+|__Width__ (Single)|-|
+|__Offset__ (Single)|-|
+|__PingPong__ (Boolean)|-|
+|__Repeat__ (Boolean)|-|
+|__PolarOrientation__ (Boolean)|-|
+|__Bias__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__BlendMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Gradient__|T3.Core.DataTypes.Gradient||
-|__Center__|System.Numerics.Vector2||
-|__Width__|System.Single||
-|__Offset__|System.Single||
-|__PingPong__|System.Boolean||
-|__Repeat__|System.Boolean||
-|__PolarOrientation__|System.Boolean||
-|__Bias__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__BlendMode__|System.Int32||
 
 ___
 

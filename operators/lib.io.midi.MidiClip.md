@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Filename__ (String)|-|
+|__PrintLogMessages__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Values__|T3.Core.DataTypes.Dict`1[System.Single]|
 |__ChannelNames__|System.Collections.Generic.List`1[System.String]|
 |__DeltaTicksPerQuarterNote__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Filename__|System.String||
-|__PrintLogMessages__|System.Boolean||
 
 ___
 

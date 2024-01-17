@@ -7,15 +7,15 @@ Spout live video input
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__ReceiverName__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__ReceiverName__|System.String||
 
 ___
 

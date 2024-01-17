@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__Texture__ (Texture2D)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__Texture__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

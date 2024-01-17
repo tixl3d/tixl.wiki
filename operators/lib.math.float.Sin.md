@@ -7,18 +7,18 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (Single)|-|
+|__Period__ (Single)|-|
+|__Phase__ (Single)|-|
+|__Amplitude__ (Single)|-|
+|__Offset__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Single||
-|__Period__|System.Single||
-|__Phase__|System.Single||
-|__Amplitude__|System.Single||
-|__Offset__|System.Single||
 
 ___
 

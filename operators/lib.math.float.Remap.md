@@ -7,19 +7,19 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__RangeInMin__ (Single)|-|
+|__RangeInMax__ (Single)|-|
+|__RangeOutMin__ (Single)|-|
+|__RangeOutMax__ (Single)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__RangeInMin__|System.Single||
-|__RangeInMax__|System.Single||
-|__RangeOutMin__|System.Single||
-|__RangeOutMax__|System.Single||
-|__Mode__|System.Int32||
 
 ___
 

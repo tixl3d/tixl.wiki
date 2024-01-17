@@ -3,22 +3,22 @@ in [lib.img.analyze](lib)
 
 ___
 
-Visualize the image brightness distribution of an an image.
+Visualizes the image brightness distribution of an image.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Center__ (Vector2)|-|
+|__Width__ (Single)|-|
+|__Rotation__ (Single)|-|
+|__ShowOriginal__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Center__|System.Numerics.Vector2||
-|__Width__|System.Single||
-|__Rotation__|System.Single||
-|__ShowOriginal__|System.Single||
 
 ___
 

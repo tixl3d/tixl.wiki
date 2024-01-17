@@ -7,24 +7,24 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Resolution__ (Int2)|-|
+|__Image__ (Texture2D)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Size__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
+|__OffsetCopies__ (Vector2)|-|
+|__Rotate__ (Single)|-|
+|__LineWidth__ (Single)|-|
+|__Fade__ (Single)|-|
+|__Copies__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Resolution__|SharpDX.Size2||
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Size__|System.Numerics.Vector2||
-|__Offset__|System.Numerics.Vector2||
-|__OffsetCopies__|System.Numerics.Vector2||
-|__Rotate__|System.Single||
-|__LineWidth__|System.Single||
-|__Fade__|System.Single||
-|__Copies__|System.Single||
 
 ___
 

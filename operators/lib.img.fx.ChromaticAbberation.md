@@ -7,18 +7,18 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__Size__ (Single)|-|
+|__Strength__ (Single)|-|
+|__SampleCount__ (Int32)|-|
+|__Distort__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__Size__|System.Single||
-|__Strength__|System.Single||
-|__SampleCount__|System.Int32||
-|__Distort__|System.Single||
 
 ___
 

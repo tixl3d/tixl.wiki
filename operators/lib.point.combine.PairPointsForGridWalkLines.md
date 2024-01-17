@@ -7,21 +7,21 @@ Special effects operator that works nicely with [CollectSpawnPoints].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__StartPoints__ (BufferWithViews)|-|
+|__TargetPoints__ (BufferWithViews)|-|
+|__GridSize__ (Vector3)|-|
+|__GridOffset__ (Vector3)|-|
+|__RandomizeGrid__ (Vector3)|-|
+|__StrokeLength__ (Single)|-|
+|__Speed__ (Single)|-|
+|__PhaseOffset__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__StartPoints__|T3.Core.DataTypes.BufferWithViews||
-|__TargetPoints__|T3.Core.DataTypes.BufferWithViews||
-|__GridSize__|System.Numerics.Vector3||
-|__GridOffset__|System.Numerics.Vector3||
-|__RandomizeGrid__|System.Numerics.Vector3||
-|__StrokeLength__|System.Single||
-|__Speed__|System.Single||
-|__PhaseOffset__|System.Single||
 
 ___
 

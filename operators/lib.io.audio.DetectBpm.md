@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__LowerLimit__ (Int32)|-|
+|__UpperLimit__ (Int32)|-|
+|__BufferDurationSec__ (Single)|-|
+|__LowestBpm__ (Int32)|-|
+|__HighestBpm__ (Int32)|-|
+|__LockItFactor__ (Single)|-|
+|__FftInput__ (List`1)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Measurements__|System.Collections.Generic.List`1[System.Single]|
 |__DetectedBpm__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__LowerLimit__|System.Int32||
-|__UpperLimit__|System.Int32||
-|__BufferDurationSec__|System.Single||
-|__LowestBpm__|System.Int32||
-|__HighestBpm__|System.Int32||
-|__LockItFactor__|System.Single||
-|__FftInput__|System.Collections.Generic.List`1[System.Single]||
 
 ___
 

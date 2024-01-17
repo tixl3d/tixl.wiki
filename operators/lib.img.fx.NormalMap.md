@@ -3,23 +3,23 @@ in [lib.img.fx](lib)
 
 ___
 
-Converts a brightnes of an image into normal map that can be use with [SetMaterial].
+Converts the brightness of an image into a normal map that can be used with [SetMaterial].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__LightMap__ (Texture2D)|-|
+|__Impact__ (Single)|-|
+|__SampleRadius__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__Twist__ (Single)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__LightMap__|SharpDX.Direct3D11.Texture2D||
-|__Impact__|System.Single||
-|__SampleRadius__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Twist__|System.Single||
-|__Mode__|System.Int32||
 
 ___
 

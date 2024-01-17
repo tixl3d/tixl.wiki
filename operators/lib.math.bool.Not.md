@@ -7,15 +7,15 @@ Combines two boolean values with a not operation.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Boolean)|-|
+|__B__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Boolean||
-|__B__|System.Boolean||
 
 ___
 

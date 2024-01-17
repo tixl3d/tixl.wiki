@@ -3,34 +3,34 @@ in [lib.3d.mesh.modify](lib)
 
 ___
 
-This op is similar to [DisplaceMesh]. However it uses faces centers instead of the vertices, to can "scatters" a mesh while keeping the size of the individual faces.
+This op is similar to [DisplaceMesh]. However, it uses faces centers instead of the vertices to "scatter" a mesh while keeping the size of the individual faces.
 
-Please note that this effects works best with flat shader meshes created by [SplitMeshVertices], because this operator will generate artefacts for Meshes that use shared vertices.
+Please note that this effects works best with flat shader meshes created by [SplitMeshVertices], because this operator will generate artifacts for Meshes that use shared vertices.
 
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputMesh__ (MeshBuffers)|-|
+|__Direction__ (Int32)|-|
+|__Amount__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__Push__ (Single)|-|
+|__Shrink__ (Single)|-|
+|__Scatter__ (Single)|-|
+|__Distort__ (Single)|-|
+|__NoiseAmount__ (Single)|-|
+|__NoiseFrequency__ (Single)|-|
+|__NoisePhase__ (Single)|-|
+|__NoiseVariation__ (Single)|-|
+|__UseVertexSelection__ (Boolean)|-|
+|__AmountDistribution__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputMesh__|T3.Core.DataTypes.MeshBuffers||
-|__Direction__|System.Int32||
-|__Amount__|System.Single||
-|__Rotate__|System.Single||
-|__Push__|System.Single||
-|__Shrink__|System.Single||
-|__Scatter__|System.Single||
-|__Distort__|System.Single||
-|__NoiseAmount__|System.Single||
-|__NoiseFrequency__|System.Single||
-|__NoisePhase__|System.Single||
-|__NoiseVariation__|System.Single||
-|__UseVertexSelection__|System.Boolean||
-|__AmountDistribution__|System.Numerics.Vector3||
 
 ___
 

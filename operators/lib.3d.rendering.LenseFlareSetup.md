@@ -9,17 +9,17 @@ Require at least one [PointLight] on the left side.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Brightness__ (Single)|-|
+|__RandomSeed__ (Int32)|-|
+|__LightIndex__ (Int32)|-|
+|__RandomizeColor__ (Vector4)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Brightness__|System.Single||
-|__RandomSeed__|System.Int32||
-|__LightIndex__|System.Int32||
-|__RandomizeColor__|System.Numerics.Vector4||
 
 ___
 

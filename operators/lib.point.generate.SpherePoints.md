@@ -7,18 +7,18 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Count__ (Int32)|-|
+|__Radius__ (Single)|-|
+|__Center__ (Vector3)|-|
+|__StartAngle__ (Single)|-|
+|__Scatter__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Count__|System.Int32||
-|__Radius__|System.Single||
-|__Center__|System.Numerics.Vector3||
-|__StartAngle__|System.Single||
-|__Scatter__|System.Single||
 
 ___
 

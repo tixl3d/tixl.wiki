@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ClearColor__ (Vector4)|-|
+|__RenderTarget__ (RenderTargetView)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ClearColor__|System.Numerics.Vector4||
-|__RenderTarget__|SharpDX.Direct3D11.RenderTargetView||
 
 ___
 

@@ -3,22 +3,22 @@ in [lib.exec.context](lib)
 
 ___
 
-Writes a float value to the context float variable dictionary. 
+Writes a float value to the context's float variable dictionary.
 Use [ContextFloat] to read this value further down the graph.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubGraph__ (Command)|-|
+|__VariableName__ (String)|-|
+|__Value__ (Single)|-|
+|__ClearAfterExecution__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command||
-|__VariableName__|System.String||
-|__Value__|System.Single||
-|__ClearAfterExecution__|System.Boolean||
 
 ___
 

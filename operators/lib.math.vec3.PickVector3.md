@@ -3,19 +3,19 @@ in [lib.math.vec3](lib)
 
 ___
 
-Select one Vector3 of many, like a switch.
+Selects one Vector3 from many, like a switch.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (Vector3)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Numerics.Vector3||
-|__Index__|System.Int32||
 
 ___
 

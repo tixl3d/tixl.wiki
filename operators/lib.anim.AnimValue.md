@@ -16,23 +16,23 @@ Some tips:
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Shape__ (Int32)|-|
+|__Rate__ (Single)|-|
+|__Ratio__ (Single)|-|
+|__Phase__ (Single)|-|
+|__Amplitude__ (Single)|-|
+|__Offset__ (Single)|-|
+|__Bias__ (Single)|-|
+|__OverrideTime__ (Single)|-|
+|__AllowSpeedFactor__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
 |__WasHit__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Shape__|System.Int32||
-|__Rate__|System.Single||
-|__Ratio__|System.Single||
-|__Phase__|System.Single||
-|__Amplitude__|System.Single||
-|__Offset__|System.Single||
-|__Bias__|System.Single||
-|__OverrideTime__|System.Single||
-|__AllowSpeedFactor__|System.Int32||
 
 ___
 

@@ -3,19 +3,19 @@ in [lib.math.vec4](lib)
 
 ___
 
-Picks a color of the connected inputs
+Picks a color from the connected inputs.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (Vector4Required)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.Numerics.Vector4|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Numerics.Vector4|Required|
-|__Index__|System.Int32||
 
 ___
 

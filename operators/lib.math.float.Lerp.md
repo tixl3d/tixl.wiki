@@ -3,25 +3,21 @@ in [lib.math.float](lib)
 
 ___
 
-Blends between two values (lerp). 
-
-Also see...
-- [BlendValues] to blend between more values.
-- [Remap] blend between two value ranges
+Blends between two values (lerp). Also see [BlendValues] to blend between more values and [Remap] to blend between two value ranges.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Single)|-|
+|__B__ (Single)|-|
+|__F__ (Single)|-|
+|__Clamp__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Single||
-|__B__|System.Single||
-|__F__|System.Single||
-|__Clamp__|System.Boolean||
 
 ___
 

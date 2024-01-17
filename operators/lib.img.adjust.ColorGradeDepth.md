@@ -7,26 +7,26 @@ A advanced color grade that uses a depth buffer based gradient look for addition
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__PreSaturate__ (Single)|-|
+|__Gain__ (Vector4)|-|
+|__Gamma__ (Vector4)|-|
+|__Lift__ (Vector4)|-|
+|__VignetteColor__ (Vector4)|-|
+|__VignetteRadius__ (Single)|-|
+|__VignetteFeather__ (Single)|-|
+|__VignetteCenter__ (Vector2)|-|
+|__DepthBuffer__ (Texture2DRequired)|-|
+|__Gradient__ (Gradient)|-|
+|__GradientDepthRange__ (Vector2)|-|
+|__CamNearFarClip__ (Vector2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__PreSaturate__|System.Single||
-|__Gain__|System.Numerics.Vector4||
-|__Gamma__|System.Numerics.Vector4||
-|__Lift__|System.Numerics.Vector4||
-|__VignetteColor__|System.Numerics.Vector4||
-|__VignetteRadius__|System.Single||
-|__VignetteFeather__|System.Single||
-|__VignetteCenter__|System.Numerics.Vector2||
-|__DepthBuffer__|SharpDX.Direct3D11.Texture2D|Required|
-|__Gradient__|T3.Core.DataTypes.Gradient||
-|__GradientDepthRange__|System.Numerics.Vector2||
-|__CamNearFarClip__|System.Numerics.Vector2||
 
 ___
 

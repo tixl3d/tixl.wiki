@@ -3,19 +3,19 @@ in [lib.math.floats](lib)
 
 ___
 
-Smooths a list of value by applying a smoothing window.
+Smooths a list of values by applying a smoothing window.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (List`1)|-|
+|__WindowSize__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Collections.Generic.List`1[System.Single]|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Collections.Generic.List`1[System.Single]||
-|__WindowSize__|System.Int32||
 
 ___
 

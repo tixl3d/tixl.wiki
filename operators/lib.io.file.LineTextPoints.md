@@ -7,23 +7,23 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Text__ (String)|-|
+|__Position__ (Vector3)|-|
+|__Size__ (Single)|-|
+|__LineHeight__ (Single)|-|
+|__VerticalAlign__ (Int32)|-|
+|__HorizontalAlign__ (Int32)|-|
+|__Spacing__ (Single)|-|
+|__FilePath__ (String)|-|
+|__ReduceCurveThreshold__ (Single)|-|
+|__CornerWeightBalance__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ResultList__|T3.Core.DataTypes.StructuredList|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Text__|System.String||
-|__Position__|System.Numerics.Vector3||
-|__Size__|System.Single||
-|__LineHeight__|System.Single||
-|__VerticalAlign__|System.Int32||
-|__HorizontalAlign__|System.Int32||
-|__Spacing__|System.Single||
-|__FilePath__|System.String||
-|__ReduceCurveThreshold__|System.Single||
-|__CornerWeightBalance__|System.Single||
 
 ___
 

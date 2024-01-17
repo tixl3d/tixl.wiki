@@ -7,15 +7,15 @@ Combines multiple buffers of the same type (like points).
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (BufferWithViewsRequired)|-|
+|__IsEnabled__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|T3.Core.DataTypes.BufferWithViews|Required|
-|__IsEnabled__|System.Boolean||
 
 ___
 

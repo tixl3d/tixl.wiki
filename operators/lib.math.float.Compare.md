@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__TestValue__ (Single)|-|
+|__Mode__ (Int32)|-|
+|__Precision__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__IsTrue__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__TestValue__|System.Single||
-|__Mode__|System.Int32||
-|__Precision__|System.Single||
 
 ___
 

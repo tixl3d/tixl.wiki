@@ -3,26 +3,26 @@ in [lib.img.fx](lib)
 
 ___
 
-Creates custom shader from a source parameter. This can be useful for prototyping.
+Creates a custom shader from a source parameter. This can be useful for prototyping.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ShaderCode__ (String)|-|
+|__Center__ (Vector2)|-|
+|__A__ (Single)|-|
+|__B__ (Single)|-|
+|__C__ (Single)|-|
+|__D__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__FxTexture__ (Texture2D)|-|
+|__IgnoreTemplate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ShaderCode__|System.String||
-|__Center__|System.Numerics.Vector2||
-|__A__|System.Single||
-|__B__|System.Single||
-|__C__|System.Single||
-|__D__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__FxTexture__|SharpDX.Direct3D11.Texture2D||
-|__IgnoreTemplate__|System.Boolean||
 
 ___
 

@@ -3,8 +3,6 @@ in [lib.anim](lib)
 
 ___
 
-AnimVec2 - Vector2 Variation of AnimValue 
-
 Generates a repetitive LFO-like signal synced to the current BPM rate. It supports various shapes, modes and forms.
 
 You can manipulate the rate and shape directly in the graph by dragging with CTRL+ left mouse button.
@@ -18,24 +16,24 @@ Some tips:
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__OverrideTime__ (Single)|-|
+|__Shape__ (Int32)|-|
+|__Rates__ (Vector2)|-|
+|__RateFactor__ (Single)|-|
+|__Phases__ (Vector2)|-|
+|__Amplitudes__ (Vector2)|-|
+|__AmplitudeFactor__ (Single)|-|
+|__Offsets__ (Vector2)|-|
+|__Bias__ (Single)|-|
+|__Ratio__ (Single)|-|
+|__AllowSpeedFactor__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__OverrideTime__|System.Single||
-|__Shape__|System.Int32||
-|__Rates__|System.Numerics.Vector2||
-|__RateFactor__|System.Single||
-|__Phases__|System.Numerics.Vector2||
-|__Amplitudes__|System.Numerics.Vector2||
-|__AmplitudeFactor__|System.Single||
-|__Offsets__|System.Numerics.Vector2||
-|__Bias__|System.Single||
-|__Ratio__|System.Single||
-|__AllowSpeedFactor__|System.Int32||
 
 ___
 

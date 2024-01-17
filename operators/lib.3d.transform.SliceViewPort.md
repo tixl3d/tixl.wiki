@@ -10,19 +10,19 @@ In a more complex setup it can be combined with Loop to draw a grid of render pa
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubGraph__ (CommandRequired)|-|
+|__CellIndex__ (Int32Required)|-|
+|__CellCounts__ (Int2)|-|
+|__Stretch__ (Vector2)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 |__Count__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command|Required|
-|__CellIndex__|System.Int32|Required|
-|__CellCounts__|SharpDX.Size2||
-|__Stretch__|System.Numerics.Vector2||
-|__Mode__|System.Int32||
 
 ___
 

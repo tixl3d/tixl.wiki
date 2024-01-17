@@ -3,32 +3,32 @@ in [lib.3d.mesh.modify](lib)
 
 ___
 
-Uses a projected texture with a normal map to dispace the mesh. 
+Uses a projected texture with a normal map to displace the mesh. 
 
-This similar to [SamplePointAttributes].
+This is similar to [SamplePointAttributes].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Center__ (Vector3)|-|
+|__Stretch__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__TextureRotate__ (Vector3)|-|
+|__Amount__ (Single)|-|
+|__AmountDistribution__ (Vector3)|-|
+|__RotationSpace__ (Int32)|-|
+|__RotationLookupDistance__ (Single)|-|
+|__UseVertexSelection__ (Boolean)|-|
+|__TextureMode__ (TextureAddressMode)|-|
+|__Visibility__ (GizmoVisibility)|-|
+|__Mesh__ (MeshBuffersRequired)|-|
+|__Texture__ (Texture2DRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__DisplacedMesh__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Center__|System.Numerics.Vector3||
-|__Stretch__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__TextureRotate__|System.Numerics.Vector3||
-|__Amount__|System.Single||
-|__AmountDistribution__|System.Numerics.Vector3||
-|__RotationSpace__|System.Int32||
-|__RotationLookupDistance__|System.Single||
-|__UseVertexSelection__|System.Boolean||
-|__TextureMode__|SharpDX.Direct3D11.TextureAddressMode||
-|__Visibility__|T3.Core.Operator.GizmoVisibility||
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Required|
 
 ___
 

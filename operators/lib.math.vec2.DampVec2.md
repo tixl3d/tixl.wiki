@@ -7,16 +7,16 @@ Smooths the incoming Vector2.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Vector2)|-|
+|__Damping__ (Single)|-|
+|__Method__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Numerics.Vector2||
-|__Damping__|System.Single||
-|__Method__|System.Int32||
 
 ___
 

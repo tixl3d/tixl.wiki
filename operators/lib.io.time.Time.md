@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Mode__ (Int32)|-|
+|__SpeedFactor__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TimeInBars__|System.Single|
 |__TimeInSecs__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Mode__|System.Int32||
-|__SpeedFactor__|System.Single||
 
 ___
 

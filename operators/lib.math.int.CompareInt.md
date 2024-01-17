@@ -7,19 +7,19 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Int32)|-|
+|__TestValue__ (Int32)|-|
+|__Mode__ (Int32)|-|
+|__ResultForTrue__ (Int32)|-|
+|__ResultForFalse__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__IsTrue__|System.Boolean|
 |__ResultValue__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Int32||
-|__TestValue__|System.Int32||
-|__Mode__|System.Int32||
-|__ResultForTrue__|System.Int32||
-|__ResultForFalse__|System.Int32||
 
 ___
 

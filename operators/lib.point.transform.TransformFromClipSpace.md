@@ -3,7 +3,7 @@ in [lib.point.transform](lib)
 
 ___
 
-Transforms Point positions from world to clipspace.
+Transforms Point positions from world to clip space.
 
 ___
 

@@ -3,19 +3,19 @@ in [lib.math.float](lib)
 
 ___
 
-Blend a number of incoming values with a float value.
+Blends a number of incoming values with a float value.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Values__ (SingleRequired)|-|
+|__F__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Values__|System.Single|Required|
-|__F__|System.Single||
 
 ___
 

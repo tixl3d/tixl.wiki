@@ -1,0 +1,22 @@
+#  __Int2Components__
+in [lib.math.int2](lib)
+
+___
+
+description missing
+
+___
+
+## Outputs
+|Name|Type|
+|----|---|
+|__Width__|System.Int32|
+|__Height__|System.Int32|
+|__Length__|System.Int32|
+|__AspectRatio__|System.Single|
+
+___
+
+Please help use to improve this documentation. Feel free to improve the description.
+
+⚠ Everything else is automatically generated and will be overwritten regularly.

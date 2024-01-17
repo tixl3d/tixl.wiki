@@ -7,18 +7,18 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__Path__ (String)|-|
+|__Volume__ (Single)|-|
+|__ResyncThreshold__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
 |__TimeSlot__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__Path__|System.String||
-|__Volume__|System.Single||
-|__ResyncThreshold__|System.Single||
 
 ___
 

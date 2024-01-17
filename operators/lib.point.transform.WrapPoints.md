@@ -7,16 +7,16 @@ Wraps points within a boundary volume.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViews)|-|
+|__Position__ (Vector3)|-|
+|__Size__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews||
-|__Position__|System.Numerics.Vector3||
-|__Size__|System.Numerics.Vector3||
 
 ___
 

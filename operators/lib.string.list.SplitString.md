@@ -3,21 +3,20 @@ in [lib.string.list](lib)
 
 ___
 
-Splits a string by the provided separation character.
-Returns a List<string> that can be parsed with [PickFromStringList].
+Splits a string by the provided separation character. Returns a List<string> that can be parsed with [PickFromStringList].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__String__ (String)|-|
+|__Split__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Fragments__|System.Collections.Generic.List`1[System.String]|
 |__Count__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__String__|System.String||
-|__Split__|System.String||
 
 ___
 

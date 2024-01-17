@@ -7,25 +7,25 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputText__ (String)|-|
+|__Color__ (Vector4)|-|
+|__Shadow__ (Vector4)|-|
+|__Position__ (Vector2)|-|
+|__Size__ (Single)|-|
+|__LineHeight__ (Single)|-|
+|__VerticalAlign__ (Int32)|-|
+|__HorizontalAlign__ (Int32)|-|
+|__Spacing__ (Single)|-|
+|__FontPath__ (String)|-|
+|__CullMode__ (CullMode)|-|
+|__EnableZTest__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputText__|System.String||
-|__Color__|System.Numerics.Vector4||
-|__Shadow__|System.Numerics.Vector4||
-|__Position__|System.Numerics.Vector2||
-|__Size__|System.Single||
-|__LineHeight__|System.Single||
-|__VerticalAlign__|System.Int32||
-|__HorizontalAlign__|System.Int32||
-|__Spacing__|System.Single||
-|__FontPath__|System.String||
-|__CullMode__|SharpDX.Direct3D11.CullMode||
-|__EnableZTest__|System.Boolean||
 
 ___
 

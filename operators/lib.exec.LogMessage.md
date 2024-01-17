@@ -8,16 +8,16 @@ This can be useful for debugging updates, caching and timing in complex graph ne
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubGraph__ (Command)|-|
+|__Message__ (String)|-|
+|__LogLevel__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command||
-|__Message__|System.String||
-|__LogLevel__|System.Int32||
 
 ___
 

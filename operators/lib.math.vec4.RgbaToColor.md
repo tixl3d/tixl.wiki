@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__R__ (Single)|-|
+|__G__ (Single)|-|
+|__B__ (Single)|-|
+|__A__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector4|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__R__|System.Single||
-|__G__|System.Single||
-|__B__|System.Single||
-|__A__|System.Single||
 
 ___
 

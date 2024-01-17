@@ -7,15 +7,15 @@ Picks a string of multiple connected.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (StringRequired)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.String|Required|
-|__Index__|System.Int32||
 
 ___
 

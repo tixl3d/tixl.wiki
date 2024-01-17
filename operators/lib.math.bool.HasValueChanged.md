@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__Threshold__ (Single)|-|
+|__Mode__ (Int32)|-|
+|__MinTimeBetweenHits__ (Single)|-|
+|__PreventContinuedChanges__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__HasChanged__|System.Boolean|
 |__Delta__|System.Single|
 |__DeltaOnHit__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Threshold__|System.Single||
-|__Mode__|System.Int32||
-|__MinTimeBetweenHits__|System.Single||
-|__PreventContinuedChanges__|System.Boolean||
 
 ___
 

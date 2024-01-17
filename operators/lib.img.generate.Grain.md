@@ -3,26 +3,26 @@ in [lib.img.generate](lib)
 
 ___
 
-Adds animated grain or (I.e. pixel noise) to an image.
+Adds animated grain, or pixel noise, to an image.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Amount__ (Single)|-|
+|__Color__ (Single)|-|
+|__Exponent__ (Single)|-|
+|__Brightness__ (Single)|-|
+|__Speed__ (Single)|-|
+|__Scale__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__GenerateMipmaps__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Amount__|System.Single||
-|__Color__|System.Single||
-|__Exponent__|System.Single||
-|__Brightness__|System.Single||
-|__Speed__|System.Single||
-|__Scale__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__GenerateMipmaps__|System.Boolean||
 
 ___
 

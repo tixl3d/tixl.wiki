@@ -3,31 +3,32 @@ in [lib.img.fx](lib)
 
 ___
 
-Draws the incoming image as shaded ascii characters similar to the matrix.
+Draws the incoming image as shaded ASCII characters, similar to 'The Matrix'.
 
-Tip: You can connect [AnimVec2] with the "Endless vertical" to the offset.
+Tip: You can connect [AnimVec2] with the 'Endless vertical' to the offset.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ImageA__ (Texture2DRequired)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Offset__ (Vector2)|-|
+|__FontCharSize__ (Int2)|-|
+|__ScaleFactor__ (Single)|-|
+|__Bias__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__FontFilePath__ (String)|-|
+|__FilterCharacters__ (String)|-|
+|__MixInColors__ (Single)|-|
+|__Randomize__ (Single)|-|
+|__GenerateMips__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Offset__|System.Numerics.Vector2||
-|__FontCharSize__|SharpDX.Size2||
-|__ScaleFactor__|System.Single||
-|__Bias__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__FontFilePath__|System.String||
-|__FilterCharacters__|System.String||
-|__MixInColors__|System.Single||
-|__Randomize__|System.Single||
 
 ___
 

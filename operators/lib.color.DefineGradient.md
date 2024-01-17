@@ -10,22 +10,22 @@ Position outside the range of 0 ... 1 will be ignored.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Color1__ (Vector4)|-|
+|__Color1Pos__ (Single)|-|
+|__Color2__ (Vector4)|-|
+|__Color2Pos__ (Single)|-|
+|__Color3__ (Vector4)|-|
+|__Color3Pos__ (Single)|-|
+|__Color4__ (Vector4)|-|
+|__Color4Pos__ (Single)|-|
+|__Interpolation__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutGradient__|T3.Core.DataTypes.Gradient|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Color1__|System.Numerics.Vector4||
-|__Color1Pos__|System.Single||
-|__Color2__|System.Numerics.Vector4||
-|__Color2Pos__|System.Single||
-|__Color3__|System.Numerics.Vector4||
-|__Color3Pos__|System.Single||
-|__Color4__|System.Numerics.Vector4||
-|__Color4Pos__|System.Single||
-|__Interpolation__|System.Int32||
 
 ___
 

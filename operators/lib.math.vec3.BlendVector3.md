@@ -3,19 +3,19 @@ in [lib.math.vec3](lib)
 
 ___
 
-Blends (lerps) two vectors
+Blends (lerps) two vectors.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Vectors__ (Vector3)|-|
+|__F__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Vectors__|System.Numerics.Vector3||
-|__F__|System.Single||
 
 ___
 

@@ -9,22 +9,22 @@ Please explore the presets.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__LineColor__ (Vector4)|-|
+|__Center__ (Vector2)|-|
+|__Width__ (Single)|-|
+|__Rotation__ (Single)|-|
+|__LineThickness__ (Single)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__LineColor__|System.Numerics.Vector4||
-|__Center__|System.Numerics.Vector2||
-|__Width__|System.Single||
-|__Rotation__|System.Single||
-|__LineThickness__|System.Single||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

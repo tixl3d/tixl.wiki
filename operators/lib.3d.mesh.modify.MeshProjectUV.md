@@ -7,18 +7,18 @@ Sets the UV coordinates of the mesh.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Mesh__ (MeshBuffers)|-|
+|__Translate__ (Vector3)|-|
+|__Rotate__ (Vector3)|-|
+|__Stretch__ (Vector3)|-|
+|__Scale__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Mesh__|T3.Core.DataTypes.MeshBuffers||
-|__Translate__|System.Numerics.Vector3||
-|__Rotate__|System.Numerics.Vector3||
-|__Stretch__|System.Numerics.Vector3||
-|__Scale__|System.Single||
 
 ___
 

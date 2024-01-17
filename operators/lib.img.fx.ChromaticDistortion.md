@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Center__ (Vector2)|-|
+|__Size__ (Single)|-|
+|__Colorize__ (Single)|-|
+|__Distort__ (Single)|-|
+|__DistortOffset__ (Single)|-|
+|__ScaleImage__ (Single)|-|
+|__SampleCount__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Center__|System.Numerics.Vector2||
-|__Size__|System.Single||
-|__Colorize__|System.Single||
-|__Distort__|System.Single||
-|__DistortOffset__|System.Single||
-|__ScaleImage__|System.Single||
-|__SampleCount__|System.Int32||
 
 ___
 

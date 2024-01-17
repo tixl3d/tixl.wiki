@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__EdgeColor__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Inverted__ (Boolean)|-|
+|__Scale__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__Radius__ (Single)|-|
+|__LineWidth__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__EdgeColor__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Inverted__|System.Boolean||
-|__Scale__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Radius__|System.Single||
-|__LineWidth__|System.Single||
 
 ___
 

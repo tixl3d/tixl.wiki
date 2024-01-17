@@ -3,29 +3,29 @@ in [lib.io.audio](lib)
 
 ___
 
-description missing
+Creates audio reaction from audio inputs.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputBand__ (Int32)|-|
+|__WindowCenter__ (Single)|-|
+|__WindowEdge__ (Single)|-|
+|__WindowWidth__ (Single)|-|
+|__Threshold__ (Single)|-|
+|__MinTimeBetweenHits__ (Single)|-|
+|__Output__ (Int32)|-|
+|__Amplitude__ (Single)|-|
+|__Bias__ (Single)|-|
+|__Reset__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Level__|System.Single|
 |__WasHit__|System.Boolean|
 |__HitCount__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputBand__|System.Int32||
-|__WindowCenter__|System.Single||
-|__WindowEdge__|System.Single||
-|__WindowWidth__|System.Single||
-|__Threshold__|System.Single||
-|__MinTimeBetweenHits__|System.Single||
-|__Output__|System.Int32||
-|__Amplitude__|System.Single||
-|__Bias__|System.Single||
-|__Reset__|System.Boolean||
 
 ___
 

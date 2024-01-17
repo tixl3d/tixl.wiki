@@ -3,19 +3,19 @@ in [lib.math.float](lib)
 
 ___
 
-Picks a Value from the connected float inputs.
+Picks a value from the connected float inputs.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__FloatValues__ (SingleRequired)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__FloatValues__|System.Single|Required|
-|__Index__|System.Int32||
 
 ___
 

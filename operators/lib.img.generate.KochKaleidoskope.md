@@ -3,27 +3,28 @@ in [lib.img.generate](lib)
 
 ___
 
-description missing
+This effect is based on Koch snowflake fractal curve.
+Angle starts working with Steps set to 2 and above.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Scale__ (Single)|-|
+|__Center__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
+|__Angle__ (Single)|-|
+|__Steps__ (Int32)|-|
+|__ShadeSteps__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__ShadeFolds__ (Single)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Scale__|System.Single||
-|__Center__|System.Numerics.Vector2||
-|__Offset__|System.Numerics.Vector2||
-|__Angle__|System.Single||
-|__Steps__|System.Int32||
-|__ShadeSteps__|System.Single||
-|__Rotate__|System.Single||
-|__ShadeFolds__|System.Single||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

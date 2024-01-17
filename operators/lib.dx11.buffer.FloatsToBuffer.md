@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Vec4Params__ (Vector4[])|-|
+|__Params__ (SingleRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Buffer__|SharpDX.Direct3D11.Buffer|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Vec4Params__|SharpDX.Vector4[]||
-|__Params__|System.Single|Required|
 
 ___
 

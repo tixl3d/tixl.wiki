@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__VertexCount__ (Int32)|-|
+|__VertexStartLocation__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__VertexCount__|System.Int32||
-|__VertexStartLocation__|System.Int32||
 
 ___
 

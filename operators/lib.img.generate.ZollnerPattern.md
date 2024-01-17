@@ -7,31 +7,31 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Stretch__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__Feather__ (Single)|-|
+|__BarWidth__ (Single)|-|
+|__HookRotation__ (Single)|-|
+|__HookLength__ (Single)|-|
+|__HookWidth__ (Single)|-|
+|__RowSwift__ (Single)|-|
+|__RAffects_BarWidth__ (Single)|-|
+|__GAffects_HookLength__ (Single)|-|
+|__BAffects_HookRotation__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__AmplifyIllusion__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Stretch__|System.Numerics.Vector2||
-|__Offset__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Rotate__|System.Single||
-|__Feather__|System.Single||
-|__BarWidth__|System.Single||
-|__HookRotation__|System.Single||
-|__HookLength__|System.Single||
-|__HookWidth__|System.Single||
-|__RowSwift__|System.Single||
-|__RAffects_BarWidth__|System.Single||
-|__GAffects_HookLength__|System.Single||
-|__BAffects_HookRotation__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__AmplifyIllusion__|System.Single||
 
 ___
 

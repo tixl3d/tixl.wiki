@@ -3,21 +3,20 @@ in [lib.math.floats](lib)
 
 ___
 
-Picks a float value from the connected float list. 
-
+Picks a float value from the connected float list.
 Also see [PickFloat].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (List`1Required)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Collections.Generic.List`1[System.Single]|Required|
-|__Index__|System.Int32||
 
 ___
 

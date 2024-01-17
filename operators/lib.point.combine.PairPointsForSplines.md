@@ -5,25 +5,25 @@ ___
 
 Combines two lists of points into a buffer for rendering them as splines.
 
-
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GPoints__ (BufferWithViewsRequired)|-|
+|__GTargets__ (BufferWithViewsRequired)|-|
+|__SetWTo01__ (Boolean)|-|
+|__Segments__ (Int32)|-|
+|__TangentDirection__ (Vector3)|-|
+|__TangentA__ (Single)|-|
+|__TangentA_WFactor__ (Single)|-|
+|__TangentB__ (Single)|-|
+|__TangentB_WFactor__ (Single)|-|
+|__Debug__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__GTargets__|T3.Core.DataTypes.BufferWithViews|Required|
-|__SetWTo01__|System.Boolean||
-|__Segments__|System.Int32||
-|__TangentDirection__|System.Numerics.Vector3||
-|__TangentA__|System.Single||
-|__TangentA_WFactor__|System.Single||
-|__TangentB__|System.Single||
-|__TangentB_WFactor__|System.Single||
 
 ___
 

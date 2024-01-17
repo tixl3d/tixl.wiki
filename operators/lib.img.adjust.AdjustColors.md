@@ -5,28 +5,28 @@ ___
 
 Adjusts various color properties of the incoming image and adds a slight vignette.
 
-Also consider using [ColorGrade]
+Also consider using [ColorGrade].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Colorize__ (Vector4)|-|
+|__Exposure__ (Single)|-|
+|__Contrast__ (Single)|-|
+|__Saturation__ (Single)|-|
+|__OrangeTeal__ (Single)|-|
+|__PreventClamping__ (Vector2)|-|
+|__Brightness__ (Single)|-|
+|__Hue__ (Single)|-|
+|__Vignette__ (Single)|-|
+|__Background__ (Vector4)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Colorize__|System.Numerics.Vector4||
-|__Exposure__|System.Single||
-|__Contrast__|System.Single||
-|__Saturation__|System.Single||
-|__OrangeTeal__|System.Single||
-|__PreventClamping__|System.Numerics.Vector2||
-|__Brightness__|System.Single||
-|__Hue__|System.Single||
-|__Vignette__|System.Single||
-|__Background__|System.Numerics.Vector4||
 
 ___
 

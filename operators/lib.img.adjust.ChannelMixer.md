@@ -5,34 +5,35 @@ ___
 
 Adjusts the color of an incoming image.
 
-Each row defined a color-channel of the output where as the incoming components are multiplied by a factor summed up .
-Finnally a value is added to each component.
+Each row defines a color channel of the output, whereas the incoming components are multiplied by a factor and summed up.
+Finally, a value is added to each component.
 
-You can do a lot of things with this operator, like
+You can do a lot of things with this operator, like:
 - converting to grayscale
 - extracting an alpha channel to grayscale
-- invert an image
-- swap color channels.
+- inverting an image
+- swapping color channels.
 
 Check the presets for examples.
-For a more natural color correction try [Adjust Color]
+For more natural color correction, try [Adjust Color].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__MultiplyR__ (Vector4)|-|
+|__MultiplyG__ (Vector4)|-|
+|__MultiplyB__ (Vector4)|-|
+|__MultiplyA__ (Vector4)|-|
+|__Add__ (Vector4)|-|
+|__GenerateMipmaps__ (Boolean)|-|
+|__ClampResult__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__MultiplyR__|System.Numerics.Vector4||
-|__MultiplyG__|System.Numerics.Vector4||
-|__MultiplyB__|System.Numerics.Vector4||
-|__MultiplyA__|System.Numerics.Vector4||
-|__Add__|System.Numerics.Vector4||
-|__GenerateMipmaps__|System.Boolean||
 
 ___
 

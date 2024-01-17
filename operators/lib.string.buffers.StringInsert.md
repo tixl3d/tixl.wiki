@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Original__ (String)|-|
+|__Insertion__ (String)|-|
+|__Position__ (Int32)|-|
+|__UseModuloPosition__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Original__|System.String||
-|__Insertion__|System.String||
-|__Position__|System.Int32||
-|__UseModuloPosition__|System.Boolean||
 
 ___
 

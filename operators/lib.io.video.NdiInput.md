@@ -11,12 +11,7 @@ ___
 |Name|Type|
 |----|---|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__SourceName__|System.String||
-|__SourceNumber__|System.Int32||
+|__UploadTime__|System.Single|
 
 ___
 

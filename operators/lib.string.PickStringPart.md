@@ -3,22 +3,22 @@ in [lib.string](lib)
 
 ___
 
-Gets a lines, words or charactsr from the input string. Good for type writer effects, etc.
+Gets a lines, words, or characters from the input string. Good for typewriter effects, etc.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputText__ (StringRelevant)|-|
+|__SplitInto__ (Int32)|-|
+|__FragmentStart__ (Int32Relevant)|-|
+|__FragmentCount__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Fragments__|System.String|
 |__TotalCount__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputText__|System.String|Relevant|
-|__SplitInto__|System.Int32||
-|__FragmentStart__|System.Int32|Relevant|
-|__FragmentCount__|System.Int32||
 
 ___
 

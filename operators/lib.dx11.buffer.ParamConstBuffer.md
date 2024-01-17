@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Param1__ (Single)|-|
+|__Param2__ (Single)|-|
+|__Param3__ (Single)|-|
+|__Param4__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Buffer__|SharpDX.Direct3D11.Buffer|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Param1__|System.Single||
-|__Param2__|System.Single||
-|__Param3__|System.Single||
-|__Param4__|System.Single||
 
 ___
 

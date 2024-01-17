@@ -7,6 +7,12 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__Threshold__ (Single)|-|
+|__MinTimeBetweenPeaks__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
@@ -14,12 +20,6 @@ ___
 |__FoundPeak__|System.Boolean|
 |__TimeSincePeak__|System.Single|
 |__MovingSum__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Threshold__|System.Single||
-|__MinTimeBetweenPeaks__|System.Single||
 
 ___
 

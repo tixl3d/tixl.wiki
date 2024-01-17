@@ -7,16 +7,16 @@ Converts a 2d texture into a cube map that can then be used by [SetEnvironment] 
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Orientation__ (Single)|-|
+|__Image__ (Texture2DRequired)|-|
+|__Resolution__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutputTexture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Orientation__|System.Single||
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__Resolution__|System.Int32||
 
 ___
 

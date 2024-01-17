@@ -3,27 +3,26 @@ in [lib.img.fx](lib)
 
 ___
 
-Applies a polar coordiante transformation that converts between circular and rectangluar coordinates. 
-I.e. It (un)wraps round images.
+Applies a polar coordinate transformation that converts between circular and rectangular coordinates. In other words, it wraps and unwraps round images.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__Center__ (Vector2)|-|
+|__Radius__ (Single)|-|
+|__RadialBias__ (Single)|-|
+|__RadialOffset__ (Single)|-|
+|__Twist__ (Single)|-|
+|__Stretch__ (Vector2)|-|
+|__Resolution__ (Int2)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__Center__|System.Numerics.Vector2||
-|__Radius__|System.Single||
-|__RadialBias__|System.Single||
-|__RadialOffset__|System.Single||
-|__Twist__|System.Single||
-|__Stretch__|System.Numerics.Vector2||
-|__Resolution__|SharpDX.Size2||
-|__Mode__|System.Int32||
 
 ___
 

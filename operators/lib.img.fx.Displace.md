@@ -7,27 +7,27 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__DisplaceMap__ (Texture2DRequired)|-|
+|__Displacement__ (Single)|-|
+|__DisplacementOffset__ (Single)|-|
+|__Twist__ (Single)|-|
+|__Shade__ (Single)|-|
+|__SampleCount__ (Int32)|-|
+|__DisplaceMapSampling__ (Single)|-|
+|__SampleSpread__ (Single)|-|
+|__SampleOffset__ (Single)|-|
+|__DisplaceMapOffset__ (Vector2)|-|
+|__WrapMode__ (TextureAddressMode)|-|
+|__DisplaceMode__ (Int32)|-|
+|__GenerateMips__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__DisplaceMap__|SharpDX.Direct3D11.Texture2D|Required|
-|__Displacement__|System.Single||
-|__DisplacementOffset__|System.Single||
-|__Twist__|System.Single||
-|__Shade__|System.Single||
-|__SampleCount__|System.Int32||
-|__DisplaceMapSampling__|System.Single||
-|__SampleSpread__|System.Single||
-|__SampleOffset__|System.Single||
-|__DisplaceMapOffset__|System.Numerics.Vector2||
-|__WrapMode__|SharpDX.Direct3D11.TextureAddressMode||
-|__DisplaceMode__|System.Int32||
-|__GenerateMips__|System.Boolean||
 
 ___
 

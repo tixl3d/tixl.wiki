@@ -3,25 +3,26 @@ in [lib.img.adjust](lib)
 
 ___
 
-A simple color keyer
+A simple color keyer.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Key__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Exposure__ (Single)|-|
+|__WeightHue__ (Single)|-|
+|__WeightSaturation__ (Single)|-|
+|__WeightBrightness__ (Single)|-|
+|__Amplify__ (Single)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Colorize__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Exposure__|System.Single||
-|__WeightHue__|System.Single||
-|__WeightSaturation__|System.Single||
-|__WeightBrightness__|System.Single||
-|__Amplify__|System.Single||
 
 ___
 

@@ -7,17 +7,17 @@ A helper gizmo that can uses a fragment shader to draw smooth grid lines.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
+|__Scale__ (Single)|-|
+|__Rotation__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
-|__Scale__|System.Single||
-|__Rotation__|System.Numerics.Vector3||
 
 ___
 

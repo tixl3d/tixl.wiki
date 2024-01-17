@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Key__ (Int32)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Key__|System.Int32||
-|__Mode__|System.Int32||
 
 ___
 

@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__BlurAmount__ (Single)|-|
+|__GlowImpact__ (Single)|-|
+|__DecayRate__ (Single)|-|
+|__ContrastOffset2__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__Color__ (Vector4)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
 |__CombinedLayers__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__BlurAmount__|System.Single||
-|__GlowImpact__|System.Single||
-|__DecayRate__|System.Single||
-|__ContrastOffset2__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Color__|System.Numerics.Vector4||
 
 ___
 

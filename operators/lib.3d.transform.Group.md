@@ -3,27 +3,28 @@ in [lib.3d.transform](lib)
 
 ___
 
-Transforms a incoming connections. 
+Groups a sequence of incoming draw commands.
 
-This is a combination of [Execute] and [Transform]  for more flexible and compact graphs.
+Although similar to [Execute] it also allows to [Transform] and override the color multiply for all operators further down (I.e. left) in the graph.
+
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Commands__ (CommandRequired)|-|
+|__Translation__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
+|__Scale__ (Vector3)|-|
+|__UniformScale__ (Single)|-|
+|__IsEnabled__ (Boolean)|-|
+|__Color__ (Vector4)|-|
+|__ForceColorUpdate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Commands__|T3.Core.DataTypes.Command|Required|
-|__Translation__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
-|__Scale__|System.Numerics.Vector3||
-|__UniformScale__|System.Single||
-|__IsEnabled__|System.Boolean||
-|__Color__|System.Numerics.Vector4||
-|__ForceColorUpdate__|System.Boolean||
 
 ___
 

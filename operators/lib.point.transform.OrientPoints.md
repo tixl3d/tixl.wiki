@@ -3,24 +3,23 @@ in [lib.point.transform](lib)
 
 ___
 
-Orients the rotation of points so that Z points towards a center. 
-
+Orients the rotation of points so that Z points towards a center.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Amount__ (Single)|-|
+|__Center__ (Vector3)|-|
+|__UpVector__ (Vector3)|-|
+|__WIsWeight__ (Boolean)|-|
+|__Flip__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Amount__|System.Single||
-|__Center__|System.Numerics.Vector3||
-|__UpVector__|System.Numerics.Vector3||
-|__WIsWeight__|System.Boolean||
-|__Flip__|System.Boolean||
 
 ___
 

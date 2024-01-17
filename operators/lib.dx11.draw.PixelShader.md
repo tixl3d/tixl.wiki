@@ -7,16 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Source__ (String)|-|
+|__EntryPoint__ (String)|-|
+|__DebugName__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Shader__|SharpDX.Direct3D11.PixelShader|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Source__|System.String||
-|__EntryPoint__|System.String||
-|__DebugName__|System.String||
+|__Warning__|System.String|
 
 ___
 

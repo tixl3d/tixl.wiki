@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Hue__ (Single)|-|
+|__Saturation__ (Single)|-|
+|__Brightness__ (Single)|-|
+|__Alpha__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Color__|System.Numerics.Vector4|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Hue__|System.Single||
-|__Saturation__|System.Single||
-|__Brightness__|System.Single||
-|__Alpha__|System.Single||
 
 ___
 

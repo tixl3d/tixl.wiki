@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Seed__ (Int32)|-|
+|__Frequency__ (Single)|-|
+|__Octaves__ (Int32)|-|
+|__RangeMin__ (Vector2)|-|
+|__RangeMax__ (Vector2)|-|
+|__ScaleXY__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__OverrideTime__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Seed__|System.Int32||
-|__Frequency__|System.Single||
-|__Octaves__|System.Int32||
-|__RangeMin__|System.Numerics.Vector2||
-|__RangeMax__|System.Numerics.Vector2||
-|__ScaleXY__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__OverrideTime__|System.Single|Required|
 
 ___
 

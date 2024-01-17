@@ -3,7 +3,7 @@ in [lib.math.float](lib)
 
 ___
 
-Returns the arc tangents of a vector.
+Returns the arctangent of a vector.
 
 ___
 

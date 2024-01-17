@@ -3,22 +3,21 @@ in [lib.dx11.buffer](lib)
 
 ___
 
-A helper that swaps two Structured buffers if set.
-
+A helper that swaps two StructuredBuffers if set.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__BufferAInput__ (BufferWithViewsRequired)|-|
+|__BufferBInput__ (BufferWithViewsRequired)|-|
+|__EnableSwap__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__BufferA__|T3.Core.DataTypes.BufferWithViews|
 |__BufferB__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__BufferAInput__|T3.Core.DataTypes.BufferWithViews|Required|
-|__BufferBInput__|T3.Core.DataTypes.BufferWithViews|Required|
-|__EnableSwap__|System.Boolean||
 
 ___
 

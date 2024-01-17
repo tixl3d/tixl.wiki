@@ -9,19 +9,19 @@ Also consider using [CylinderMesh].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Stretch__ (Vector2)|-|
+|__Center__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
+|__Segments__ (Int32)|-|
+|__Radius__ (Single)|-|
+|__TextureMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Data__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Stretch__|System.Numerics.Vector2||
-|__Center__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
-|__Segments__|System.Int32||
-|__Radius__|System.Single||
-|__TextureMode__|System.Int32||
 
 ___
 

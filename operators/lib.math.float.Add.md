@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input1__ (SingleRelevant)|-|
+|__Input2__ (SingleRelevant)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input1__|System.Single|Relevant|
-|__Input2__|System.Single|Relevant|
 
 ___
 

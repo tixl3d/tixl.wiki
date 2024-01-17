@@ -4,22 +4,22 @@ in [lib.io.time.vj](lib)
 ___
 
 A helper op that forwards beat tapping to T3 interfaces. 
-This can be useful for tapping bpm rate with midi-controller.
+This can be useful for tapping BPM rate with a MIDI controller.
 
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubTree__ (Command)|-|
+|__TriggerBeatTap__ (Boolean)|-|
+|__TriggerResync__ (Boolean)|-|
+|__SlideSyncTimeOffset__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubTree__|T3.Core.DataTypes.Command||
-|__TriggerBeatTap__|System.Boolean||
-|__TriggerResync__|System.Boolean||
-|__SlideSyncTimeOffset__|System.Single||
 
 ___
 

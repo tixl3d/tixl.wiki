@@ -9,22 +9,22 @@ Hint: Use a [Locator] and its DistanceToCamera output to use automatic focus dis
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__TextureBuffer__ (Texture2DRequired)|-|
+|__DepthBuffer__ (Texture2DRequired)|-|
+|__Amount__ (Single)|-|
+|__FocusDistance__ (Single)|-|
+|__BackgroundColor__ (Vector4)|-|
+|__MaxSamples__ (Int32)|-|
+|__NearFarRange__ (Vector2)|-|
+|__Command__ (Command)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOut__|SharpDX.Direct3D11.Texture2D|
 |__Depth__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__TextureBuffer__|SharpDX.Direct3D11.Texture2D|Required|
-|__DepthBuffer__|SharpDX.Direct3D11.Texture2D|Required|
-|__Amount__|System.Single||
-|__FocusDistance__|System.Single||
-|__BackgroundColor__|System.Numerics.Vector4||
-|__MaxSamples__|System.Int32||
-|__NearFarRange__|System.Numerics.Vector2||
-|__Command__|T3.Core.DataTypes.Command||
 
 ___
 

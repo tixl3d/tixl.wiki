@@ -7,27 +7,27 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__PointsA___ (BufferWithViews)|-|
+|__CellSize__ (Single)|-|
+|__TestIndex__ (Int32)|-|
+|__IsEnabled__ (Boolean)|-|
+|__StepCount__ (Int32)|-|
+|__LinesPerStep__ (Int32)|-|
+|__ColorOverLifetime__ (Gradient)|-|
+|__Color__ (Vector4)|-|
+|__LineWidth__ (Single)|-|
+|__ScatterLookUp__ (Single)|-|
+|__LineGradient__ (Gradient)|-|
+|__BlendMode__ (Int32)|-|
+|__EnableZWrite__ (Boolean)|-|
+|__Reset__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__PointsA___|T3.Core.DataTypes.BufferWithViews||
-|__CellSize__|System.Single||
-|__TestIndex__|System.Int32||
-|__IsEnabled__|System.Boolean||
-|__StepCount__|System.Int32||
-|__LinesPerStep__|System.Int32||
-|__ColorOverLifetime__|T3.Core.DataTypes.Gradient||
-|__Color__|System.Numerics.Vector4||
-|__LineWidth__|System.Single||
-|__ScatterLookUp__|System.Single||
-|__LineGradient__|T3.Core.DataTypes.Gradient||
-|__BlendMode__|System.Int32||
-|__EnableZWrite__|System.Boolean||
-|__Reset__|System.Boolean||
 
 ___
 

@@ -7,16 +7,16 @@ Gets the color of a certain position in the texture
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputImage__ (Texture2DRequired)|-|
+|__Position__ (Vector2)|-|
+|__AlwaysUpdate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|System.Numerics.Vector4|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputImage__|SharpDX.Direct3D11.Texture2D|Required|
-|__Position__|System.Numerics.Vector2||
-|__AlwaysUpdate__|System.Boolean||
 
 ___
 

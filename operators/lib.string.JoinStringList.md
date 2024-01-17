@@ -3,19 +3,19 @@ in [lib.string](lib)
 
 ___
 
-Joins the members of a string with with a separator.
+Joins the members of a string with a separator.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (List`1Required)|-|
+|__Separator__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Collections.Generic.List`1[System.String]|Required|
-|__Separator__|System.String||
 
 ___
 

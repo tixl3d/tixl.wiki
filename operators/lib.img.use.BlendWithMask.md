@@ -9,19 +9,19 @@ In the mask, fully black areas will only render that portion of image A, and ful
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ImageA__ (Texture2DRequired)|-|
+|__ColorA__ (Vector4)|-|
+|__ImageB__ (Texture2DRequired)|-|
+|__ColorB__ (Vector4)|-|
+|__Mask__ (Texture2DRequired)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorA__|System.Numerics.Vector4||
-|__ImageB__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorB__|System.Numerics.Vector4||
-|__Mask__|SharpDX.Direct3D11.Texture2D|Required|
-|__Resolution__|SharpDX.Size2||
 
 ___
 

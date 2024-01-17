@@ -3,19 +3,19 @@ in [lib.io.midi](lib)
 
 ___
 
-Parses a dictionary and converts a single value to a float
+Parses a dictionary and converts a single value to a float.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__DictionaryInput__ (Dict`1Required)|-|
+|__Select__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__DictionaryInput__|T3.Core.DataTypes.Dict`1[System.Single]|Required|
-|__Select__|System.String||
 
 ___
 

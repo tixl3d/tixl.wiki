@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputMesh__ (MeshBuffersRequired)|-|
+|__Translate__ (Vector3)|-|
+|__Stretch__ (Vector3)|-|
+|__Scale__ (Single)|-|
+|__Rotate__ (Vector3)|-|
+|__UseVertexSelection__ (Boolean)|-|
+|__Pivot__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputMesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__Translate__|System.Numerics.Vector3||
-|__Stretch__|System.Numerics.Vector3||
-|__Scale__|System.Single||
-|__Rotate__|System.Numerics.Vector3||
-|__UseVertexSelection__|System.Boolean||
-|__Pivot__|System.Numerics.Vector3||
 
 ___
 

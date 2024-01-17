@@ -7,18 +7,18 @@ Detects if rapid changes within an input signal exceed a threshold. This can be 
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__Threshold__ (Single)|-|
+|__Damping__ (Single)|-|
+|__MinTimeBetweenHits__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__HasChanged__|System.Boolean|
 |__DebugValue__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Threshold__|System.Single||
-|__Damping__|System.Single||
-|__MinTimeBetweenHits__|System.Single||
 
 ___
 

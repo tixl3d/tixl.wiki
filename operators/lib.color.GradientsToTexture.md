@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Gradients__ (Gradient)|-|
+|__Resolution__ (Int32)|-|
+|__Direction__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__GradientsTexture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Gradients__|T3.Core.DataTypes.Gradient||
-|__Resolution__|System.Int32||
-|__Direction__|System.Int32||
 
 ___
 

@@ -7,16 +7,16 @@ Damps the incoming vector.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Vector3)|-|
+|__Damping__ (Single)|-|
+|__Method__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Numerics.Vector3||
-|__Damping__|System.Single||
-|__Method__|System.Int32||
 
 ___
 

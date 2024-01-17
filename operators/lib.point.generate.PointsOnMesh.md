@@ -3,24 +3,24 @@ in [lib.point.generate](lib)
 
 ___
 
-Get evenly distributed points on mesh. Note that the initial evaluation of the Mesh is extremely slow and should not be done on every frame.
+Get evenly distributed points on a mesh. Note that the initial evaluation of the mesh is extremely slow and should not be done on every frame.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Seed__ (Single)|-|
+|__Count__ (Int32)|-|
+|__Mesh__ (MeshBuffersRequired)|-|
+|__IsEnabled__ (Boolean)|-|
+|__Texture__ (Texture2D)|-|
+|__UseVertexSelection__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ResultPoints__|T3.Core.DataTypes.BufferWithViews|
 |__Colors__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Seed__|System.Single||
-|__Count__|System.Int32||
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__IsEnabled__|System.Boolean||
-|__Texture__|SharpDX.Direct3D11.Texture2D||
-|__UseVertexSelection__|System.Boolean||
 
 ___
 

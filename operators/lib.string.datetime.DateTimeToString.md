@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (DateTimeRequired)|-|
+|__Format__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.DateTime||
-|__Format__|System.String||
 
 ___
 

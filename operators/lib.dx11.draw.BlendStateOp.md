@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__RenderTargets__ (RenderTargetBlendDescription)|-|
+|__AlphaToCoverageEnable__ (Boolean)|-|
+|__IndependentBlendEnable__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__BlendState__|SharpDX.Direct3D11.BlendState|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__RenderTargets__|SharpDX.Direct3D11.RenderTargetBlendDescription||
-|__AlphaToCoverageEnable__|System.Boolean||
-|__IndependentBlendEnable__|System.Boolean||
 
 ___
 

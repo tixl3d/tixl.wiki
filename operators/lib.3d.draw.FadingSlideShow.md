@@ -4,27 +4,27 @@ in [lib.3d.draw](lib)
 ___
 
 Blends smoothly between image files read from a directory.
-Blendspeed  controls the speed of the transition.
+BlendSpeed controls the speed of the transition.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__IndexAndFraction__ (SingleRelevant)|-|
+|__BlendSpeed__ (Single)|-|
+|__Scale__ (Single)|-|
+|__Position__ (Vector2)|-|
+|__RandomOffset__ (Single)|-|
+|__FolderWithImages__ (String)|-|
+|__Color__ (Vector4)|-|
+|__BackgroundColor__ (Vector4)|-|
+|__ScaleMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__IndexAndFraction__|System.Single|Relevant|
-|__BlendSpeed__|System.Single||
-|__Scale__|System.Single||
-|__Position__|System.Numerics.Vector2||
-|__RandomOffset__|System.Single||
-|__FolderWithImages__|System.String||
-|__Color__|System.Numerics.Vector4||
-|__BackgroundColor__|System.Numerics.Vector4||
-|__ScaleMode__|System.Int32||
 
 ___
 

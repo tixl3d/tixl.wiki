@@ -3,22 +3,20 @@ in [lib.io.time](lib)
 
 ___
 
-An advanced option that allows to slowdown the playback (including audio). 
-
-This might be useful in some situations, though some details might not work as expected.
+An advanced option that allows you to slow down the playback (including audio). This might be useful in some situations, though some details might not work as expected.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubGraph__ (Command)|-|
+|__SpeedFactor__ (Single)|-|
+|__TriggerUpdate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Commands__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command||
-|__SpeedFactor__|System.Single||
-|__TriggerUpdate__|System.Boolean||
 
 ___
 

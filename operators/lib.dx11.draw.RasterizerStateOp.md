@@ -7,23 +7,23 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__CullMode__ (CullMode)|-|
+|__DepthBias__ (Int32)|-|
+|__DepthBiasClamp__ (Single)|-|
+|__FillMode__ (Int32)|-|
+|__AntialiasedLineEnabled__ (Boolean)|-|
+|__DepthClipEnabled__ (Boolean)|-|
+|__FrontCounterClockwise__ (Boolean)|-|
+|__MultiSampleEnabled__ (Boolean)|-|
+|__ScissorEnabled__ (Boolean)|-|
+|__SlopeScaledDepthBias__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__RasterizerState__|SharpDX.Direct3D11.RasterizerState|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__CullMode__|SharpDX.Direct3D11.CullMode||
-|__DepthBias__|System.Int32||
-|__DepthBiasClamp__|System.Single||
-|__FillMode__|System.Int32||
-|__AntialiasedLineEnabled__|System.Boolean||
-|__DepthClipEnabled__|System.Boolean||
-|__FrontCounterClockwise__|System.Boolean||
-|__MultiSampleEnabled__|System.Boolean||
-|__ScissorEnabled__|System.Boolean||
-|__SlopeScaledDepthBias__|System.Single||
 
 ___
 

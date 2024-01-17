@@ -6,28 +6,26 @@ ___
 Generate a list of points by repeating a transform operation.
 This can be very useful in combination with [DrawMeshAtPoints].
 
-Also by driving the .Offset parameter with an LFO can
-produce seamlessly animated endless scenes. This can
-be useful for VJ-projects.
+Also, by driving the Offset parameter with an LFO, you can produce seamlessly animated endless scenes. This can be useful for VJ projects.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Count__ (Int32)|-|
+|__StartPosition__ (Vector3)|-|
+|__StartW__ (Single)|-|
+|__Translate__ (Vector3)|-|
+|__Scale__ (Single)|-|
+|__Rotate__ (Vector3)|-|
+|__Pivot__ (Vector3)|-|
+|__Phase__ (Single)|-|
+|__AddSeparator__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ResultList__|T3.Core.DataTypes.StructuredList|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Count__|System.Int32||
-|__StartPosition__|System.Numerics.Vector3||
-|__StartW__|System.Single||
-|__Translate__|System.Numerics.Vector3||
-|__Scale__|System.Single||
-|__Rotate__|System.Numerics.Vector3||
-|__Pivot__|System.Numerics.Vector3||
-|__Phase__|System.Single||
-|__AddSeparator__|System.Boolean||
 
 ___
 

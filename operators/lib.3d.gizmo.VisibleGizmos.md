@@ -9,15 +9,15 @@ The user can toggle the gizmo visibility by the gizmo icon in the output window.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Visibility__ (GizmoVisibilityRequired)|-|
+|__Commands__ (CommandRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Visibility__|T3.Core.Operator.GizmoVisibility||
-|__Commands__|T3.Core.DataTypes.Command|Required|
 
 ___
 

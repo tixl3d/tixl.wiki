@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__UpdateCommand__ (CommandRequired)|-|
+|__BufferWithViews__ (BufferWithViews)|-|
+|__IsEnabled__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output2__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__UpdateCommand__|T3.Core.DataTypes.Command|Required|
-|__BufferWithViews__|T3.Core.DataTypes.BufferWithViews||
-|__IsEnabled__|System.Boolean||
 
 ___
 

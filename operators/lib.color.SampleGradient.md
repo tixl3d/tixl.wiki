@@ -12,17 +12,17 @@ Right click in the parameter window gradient to adjust interpolation mode or sav
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SamplePos__ (SingleRelevant)|-|
+|__Gradient__ (Gradient)|-|
+|__Interpolation__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Color__|System.Numerics.Vector4|
 |__OutGradient__|T3.Core.DataTypes.Gradient|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Gradient__|T3.Core.DataTypes.Gradient||
-|__SamplePos__|System.Single|Relevant|
-|__Interpolation__|System.Int32||
 
 ___
 

@@ -3,28 +3,28 @@ in [lib.img.use](lib)
 
 ___
 
-A node to combine 3 input images into the RGBA-channels of a new one.
+A node to combine 3 input images into the RGBA channels of a new one.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ImageA__ (Texture2DRequired)|-|
+|__ColorA__ (Vector4)|-|
+|__ImageB__ (Texture2DRequired)|-|
+|__ColorB__ (Vector4)|-|
+|__ImageC__ (Texture2DRequired)|-|
+|__ColorC__ (Vector4)|-|
+|__SelectChannel_R__ (Int32)|-|
+|__SelectChannel_G__ (Int32)|-|
+|__SelectChannel_B__ (Int32)|-|
+|__SelectAlphaChannel__ (Int32)|-|
+|__GenerateMips__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorA__|System.Numerics.Vector4||
-|__ImageB__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorB__|System.Numerics.Vector4||
-|__ImageC__|SharpDX.Direct3D11.Texture2D|Required|
-|__ColorC__|System.Numerics.Vector4||
-|__SelectChannel_R__|System.Int32||
-|__SelectChannel_G__|System.Int32||
-|__SelectChannel_B__|System.Int32||
-|__SelectAlphaChannel__|System.Int32||
-|__GenerateMips__|System.Boolean||
 
 ___
 

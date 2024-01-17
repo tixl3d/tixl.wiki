@@ -3,27 +3,27 @@ in [lib.img.fx](lib)
 
 ___
 
-A port of " simple detailed fluid" https://www.shadertoy.com/view/sl3Szs by lomateron
+A port of 'simple detailed fluid' from 'https://www.shadertoy.com/view/sl3Szs' by Lomateron.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ShouldReset__ (Single)|-|
+|__Gravity__ (Vector2)|-|
+|__BorderStrength__ (Single)|-|
+|__Damping__ (Single)|-|
+|__MassAttraction__ (Single)|-|
+|__Brightness__ (Single)|-|
+|__StabilizeMass__ (Single)|-|
+|__StabilizeMassTarget__ (Single)|-|
+|__FxTexture__ (Texture2D)|-|
+|__ApplyFxTexture__ (Vector4)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ColorBuffer__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ShouldReset__|System.Single||
-|__Gravity__|System.Numerics.Vector2||
-|__BorderStrength__|System.Single||
-|__Damping__|System.Single||
-|__MassAttraction__|System.Single||
-|__Brightness__|System.Single||
-|__StabilizeMass__|System.Single||
-|__StabilizeMassTarget__|System.Single||
-|__FxTexture__|SharpDX.Direct3D11.Texture2D||
-|__ApplyFxTexture__|System.Numerics.Vector4||
 
 ___
 

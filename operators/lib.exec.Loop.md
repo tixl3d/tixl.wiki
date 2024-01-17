@@ -7,7 +7,7 @@ Executes the sub graph multiple times. This can be very useful for iterating a d
 
 You can use [GetFloatVar] and [GetIntVar] to access the iterator variables. 
 
-Please note that this operation creates draw calls for each iteraction and thus is not meant for loop counts exceeding 1000 or more.
+Please note that this operation creates draw calls for each interaction and thus is not meant for loop counts exceeding 1000 or more.
 
 Please check the example.
 
@@ -16,17 +16,17 @@ Please check the example.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__Count__ (Int32)|-|
+|__IndexVariable__ (String)|-|
+|__ProgressVariable__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__Count__|System.Int32||
-|__IndexVariable__|System.String||
-|__ProgressVariable__|System.String||
 
 ___
 

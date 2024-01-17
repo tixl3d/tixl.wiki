@@ -3,43 +3,43 @@ in [lib.img.fx](lib)
 
 ___
 
-A vintage tv-glitch effect
+Creates a vintage TV-glitch effect.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Visibility__ (Single)|-|
+|__PatternAmount__ (Single)|-|
+|__ImageBrightess__ (Single)|-|
+|__BlackLevel__ (Single)|-|
+|__ImageContrast__ (Single)|-|
+|__BlurImage__ (Single)|-|
+|__GlowIntensity__ (Single)|-|
+|__GlowBlur__ (Single)|-|
+|__PatternSize__ (Single)|-|
+|__ShiftColumns__ (Single)|-|
+|__Gaps__ (Single)|-|
+|__PatternBlur__ (Vector2)|-|
+|__GlitchAmount__ (Single)|-|
+|__GlitchFlicker__ (Single)|-|
+|__GlitchTimeOverride__ (Single)|-|
+|__GlitchDistort__ (Single)|-|
+|__ShadeDistortion__ (Single)|-|
+|__NoiseForDistortion__ (Single)|-|
+|__Noise__ (Single)|-|
+|__NoiseSpeed__ (Single)|-|
+|__NoiseExponent__ (Single)|-|
+|__NoiseColorize__ (Single)|-|
+|__Buldge__ (Single)|-|
+|__Vignette__ (Single)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Visibility__|System.Single||
-|__PatternAmount__|System.Single||
-|__ImageBrightess__|System.Single||
-|__BlackLevel__|System.Single||
-|__ImageContrast__|System.Single||
-|__BlurImage__|System.Single||
-|__GlowIntensity__|System.Single||
-|__GlowBlur__|System.Single||
-|__PatternSize__|System.Single||
-|__ShiftColumns__|System.Single||
-|__Gaps__|System.Single||
-|__PatternBlur__|System.Numerics.Vector2||
-|__GlitchAmount__|System.Single||
-|__GlitchFlicker__|System.Single||
-|__GlitchTimeOverride__|System.Single||
-|__GlitchDistort__|System.Single||
-|__ShadeDistortion__|System.Single||
-|__NoiseForDistortion__|System.Single||
-|__Noise__|System.Single||
-|__NoiseSpeed__|System.Single||
-|__NoiseExponent__|System.Single||
-|__NoiseColorize__|System.Single||
-|__Buldge__|System.Single||
-|__Vignette__|System.Single||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

@@ -3,24 +3,22 @@ in [lib.math.float](lib)
 
 ___
 
-A helper that  smooths or amplifies a value list over time.
-This can be used to extract beats in an audio spectrum.
-
+A helper that smooths or amplifies a value list over time. This can be used to extract beats in an audio spectrum.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Smoothing__ (Single)|-|
+|__MixAverage__ (Single)|-|
+|__MixCurrent__ (Single)|-|
+|__MixAboveAverage__ (Single)|-|
+|__Input__ (List`1)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|System.Collections.Generic.List`1[System.Single]|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Smoothing__|System.Single||
-|__MixAverage__|System.Single||
-|__MixCurrent__|System.Single||
-|__MixAboveAverage__|System.Single||
-|__Input__|System.Collections.Generic.List`1[System.Single]||
 
 ___
 

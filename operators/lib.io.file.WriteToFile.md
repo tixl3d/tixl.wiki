@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Content__ (String)|-|
+|__Filepath__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
 |__OutFilepath__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Content__|System.String||
-|__Filepath__|System.String||
 
 ___
 

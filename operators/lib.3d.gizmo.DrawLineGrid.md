@@ -8,16 +8,16 @@ This might be useful for debugging or to use as content.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__UniformScale__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__UniformScale__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
 
 ___
 

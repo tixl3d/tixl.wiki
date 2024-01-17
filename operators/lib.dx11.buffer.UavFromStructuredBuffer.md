@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Buffer__ (Buffer)|-|
+|__BufferFlags__ (UnorderedAccessViewBufferFlags)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__UnorderedAccessView__|SharpDX.Direct3D11.UnorderedAccessView|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Buffer__|SharpDX.Direct3D11.Buffer||
-|__BufferFlags__|SharpDX.Direct3D11.UnorderedAccessViewBufferFlags||
 
 ___
 

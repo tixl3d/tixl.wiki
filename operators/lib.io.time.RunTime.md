@@ -3,10 +3,7 @@ in [lib.io.time](lib)
 
 ___
 
-Returns the application runtime in seconds.
-
-This is rarely useful. Consider using [Time].
-
+Returns the application runtime in seconds. This is rarely useful. Consider using [Time].
 
 ___
 

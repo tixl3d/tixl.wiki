@@ -3,27 +3,27 @@ in [lib.point.svg](lib)
 
 ___
 
-This will iterate over the length all line segments and compute offsets into W. 
+This will iterate over the length of all line segments and compute offsets into W.
 DrawLines can then use this offset for animation effects.
 
-Spread: 
+Spread:
 0 - 
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Spread__ (Single)|-|
+|__SpreadMode__ (Int32)|-|
+|__RandomizeStart__ (Single)|-|
+|__RandomizeDuration__ (Single)|-|
+|__SourcePoints__ (StructuredList)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ResultList__|T3.Core.DataTypes.StructuredList|
 |__StrokeCount__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Spread__|System.Single||
-|__SpreadMode__|System.Int32||
-|__RandomizeStart__|System.Single||
-|__RandomizeDuration__|System.Single||
-|__SourcePoints__|T3.Core.DataTypes.StructuredList||
 
 ___
 

@@ -3,36 +3,31 @@ in [lib.img.generate](lib)
 
 ___
 
-Allows to add sketches as annoations or storyboards.
+Allows adding sketches as annotations or storyboards. You can create multiple pages and switch between them by selecting or animating the PageIndex. Use the ShowAs parameter to toggle between showing the sketches as a single frame (e.g., as a comment), until the next frame (e.g., as a storyboard or animation), or with onion skinning. You can also use the following keyboard shortcuts:
 
-You create multiple pages and switch between them by selecting or animating the PageIndex.
-Use the ShowAs parameter to toggle between showing the sketches as a single frame (e.g. as a comment), until the next frame (e.g. as a story board or animation), or with onion skinning.
-
-You can also use the following keyboard short-cuts:
-
-[P] -  Draw mode
+[P] - Draw mode
 [E] - Erase mode
 [0-9] - Select brush size
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__StrokeSize__ (Single)|-|
+|__StrokeColor__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Filename__ (String)|-|
+|__Scene__ (Command)|-|
+|__InputImage__ (Texture2D)|-|
+|__ShowOnionSkin__ (Boolean)|-|
+|__OverridePageIndex__ (Int32)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ColorBuffer__|SharpDX.Direct3D11.Texture2D|
 |__Points__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__StrokeSize__|System.Single||
-|__StrokeColor__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Filename__|System.String||
-|__Scene__|T3.Core.DataTypes.Command||
-|__InputImage__|SharpDX.Direct3D11.Texture2D||
-|__ShowOnionSkin__|System.Boolean||
-|__OverridePageIndex__|System.Int32||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

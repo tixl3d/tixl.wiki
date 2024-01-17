@@ -12,15 +12,15 @@ An alternative to [Execute] is [Group], which can also have a translation and mu
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__IsEnabled__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__IsEnabled__|System.Boolean||
 
 ___
 

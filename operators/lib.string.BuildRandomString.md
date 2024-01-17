@@ -6,32 +6,32 @@ ___
 Produces a wide selection of text writer effects that 
 can be linked to AudioReactions. Interesting Setups are
 
-[MockStrings]→[GetStringPart]→[ScambleString]
+[MockStrings]->[GetStringPart]->[ScrambleString]
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__WriteMode__ (Int32)|-|
+|__Clear__ (Boolean)|-|
+|__Insert__ (Boolean)|-|
+|__JumpToRandomPos__ (Boolean)|-|
+|__InsertString__ (String)|-|
+|__Separator__ (String)|-|
+|__OverwriteOffset__ (Int32)|-|
+|__MaxLength__ (Int32)|-|
+|__WrapLines__ (Int32)|-|
+|__WrapLineColumn__ (Int32)|-|
+|__ScrambleRatio__ (Single)|-|
+|__Scramble__ (Boolean)|-|
+|__ScrambleSeed__ (Int32)|-|
+|__OverrideBuilder__ (StringBuilder)|-|
 ## Outputs
-| Name        | Type                      |
-| ----------- | ------------------------- |
-| __Result__  | System.String             |
-| __Builder__ | System.Text.StringBuilder |
-## Parameters
-| Name                | Type                      | Relevancy |
-| ------------------- | ------------------------- | --------- |
-| __WriteMode__       | System.Int32              |           |
-| __Clear__           | System.Boolean            |           |
-| __Insert__          | System.Boolean            |           |
-| __JumpToRandomPos__ | System.Boolean            |           |
-| __InsertString__    | System.String             |           |
-| __Separator__       | System.String             |           |
-| __OverwriteOffset__ | System.Int32              |           |
-| __MaxLength__       | System.Int32              |           |
-| __WrapLines__       | System.Int32              |           |
-| __WrapLineColumn__  | System.Int32              |           |
-| __ScrambleRatio__   | System.Single             |           |
-| __Scramble__        | System.Boolean            |           |
-| __ScrambleSeed__    | System.Int32              |           |
-| __OverrideBuilder__ | System.Text.StringBuilder |           |
+|Name|Type|
+|----|---|
+|__Result__|System.String|
+|__Builder__|System.Text.StringBuilder|
 
 ___
 

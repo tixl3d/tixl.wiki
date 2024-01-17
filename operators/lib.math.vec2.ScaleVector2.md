@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Vector2)|-|
+|__B__ (Vector2)|-|
+|__UniformScale__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Numerics.Vector2||
-|__B__|System.Numerics.Vector2||
-|__UniformScale__|System.Single||
 
 ___
 

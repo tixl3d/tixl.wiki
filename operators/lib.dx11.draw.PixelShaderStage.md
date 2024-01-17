@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SamplerStates__ (SamplerState)|-|
+|__ConstantBuffers__ (Buffer)|-|
+|__PixelShader__ (PixelShader)|-|
+|__ShaderResources__ (ShaderResourceView)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__PixelShader__|SharpDX.Direct3D11.PixelShader||
-|__ConstantBuffers__|SharpDX.Direct3D11.Buffer||
-|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
-|__SamplerStates__|SharpDX.Direct3D11.SamplerState||
 
 ___
 

@@ -3,23 +3,22 @@ in [lib.img.analyze](lib)
 
 ___
 
-A simple helper to verify an image effect before and after. 
-It show
+A simple helper to verify an image effect before and after. It shows...
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d2__ (Texture2DRequired)|-|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Rotate__ (Single)|-|
+|__Center__ (Vector2)|-|
+|__IntensityRange__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d2__|SharpDX.Direct3D11.Texture2D|Required|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Rotate__|System.Single||
-|__Center__|System.Numerics.Vector2||
-|__IntensityRange__|System.Single||
 
 ___
 

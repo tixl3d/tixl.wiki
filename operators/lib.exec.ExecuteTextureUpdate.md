@@ -7,16 +7,17 @@ A helper that first evaluates a command input before returning a texture2d. This
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__UpdateCommands__ (CommandRequired)|-|
+|__Texture__ (Texture2DRequired)|-|
+|__TriggerTexture__ (Texture2D)|-|
+|__IsEnabled__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__UpdateCommands__|T3.Core.DataTypes.Command|Required|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Required|
-|__TriggerTexture__|SharpDX.Direct3D11.Texture2D||
 
 ___
 

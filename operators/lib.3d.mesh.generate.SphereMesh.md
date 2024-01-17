@@ -3,20 +3,20 @@ in [lib.3d.mesh.generate](lib)
 
 ___
 
-Generate a UV sphere mesh with the given tesselation.
+Generate a UV sphere mesh with the given tessellation.
 
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Radius__ (Single)|-|
+|__Segments__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Data__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Radius__|System.Single||
-|__Segments__|SharpDX.Size2||
 
 ___
 

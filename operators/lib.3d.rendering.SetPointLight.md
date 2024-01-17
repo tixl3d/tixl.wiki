@@ -7,19 +7,19 @@ Adds a point light to the evaluation context. The maximum number of lights is 8.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__Position__ (Vector3)|-|
+|__Intensity__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__Range__ (Single)|-|
+|__Decay__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__Position__|System.Numerics.Vector3||
-|__Intensity__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__Range__|System.Single||
-|__Decay__|System.Single||
 
 ___
 

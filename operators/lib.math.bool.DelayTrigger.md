@@ -3,28 +3,22 @@ in [lib.math.bool](lib)
 
 ___
 
-Delays the change of boolean flag. This can be useful for implementation interaction where a value needs to stay true for minimum duration.
-
-In "DelayTrue" mode, it will immediately switch to true, but delay switching back to false.
-
-Note: This is NOT a queue. Frequent changes of the incoming signal can lead to the delayed state filter out changes within the delay duration.
-
-In vvvv this op is called a MonoFlop.
+Delays the change of a boolean flag. This can be useful for implementing interactions where a value needs to stay true for a minimum duration. In "DelayTrue" mode, it will immediately switch to true but delay switching back to false. Note: This is NOT a queue. Frequent changes of the incoming signal can lead to the delayed state filtering out changes within the delay duration. In vvvv, this op is called a MonoFlop.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Trigger__ (BooleanRequired)|-|
+|__DelayDuration__ (Single)|-|
+|__Mode__ (Int32)|-|
+|__TimeMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__DelayedTrigger__|System.Boolean|
 |__RemainingTime__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Trigger__|System.Boolean|Required|
-|__DelayDuration__|System.Single||
-|__Mode__|System.Int32||
-|__TimeMode__|System.Int32||
 
 ___
 

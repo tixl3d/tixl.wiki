@@ -3,36 +3,36 @@ in [lib.img.generate](lib)
 
 ___
 
-A pattern generator inspired by the work of Ryoji Ikeda. It subdivides the image space recursesivly and can generate a range of different patterns.
+A pattern generator inspired by the work of Ryoji Ikeda. It subdivides the image space recursively and can generate a range of different patterns.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Background__ (Vector4)|-|
+|__Foreground__ (Vector4)|-|
+|__Highlight__ (Vector4)|-|
+|__Splits__ (Vector2)|-|
+|__SplitB__ (Vector2)|-|
+|__SplitC__ (Vector2)|-|
+|__SplitProbability__ (Vector2)|-|
+|__ScrollSpeed__ (Vector2)|-|
+|__ScrollProbability__ (Vector2)|-|
+|__Padding__ (Vector2)|-|
+|__Contrast__ (Single)|-|
+|__Seed__ (Single)|-|
+|__ForgroundRatio__ (Single)|-|
+|__HighlightProbability__ (Single)|-|
+|__MixOriginal__ (Single)|-|
+|__ScrollOffset__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__HighlightSeed__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Background__|System.Numerics.Vector4||
-|__Foreground__|System.Numerics.Vector4||
-|__Highlight__|System.Numerics.Vector4||
-|__Splits__|System.Numerics.Vector2||
-|__SplitB__|System.Numerics.Vector2||
-|__SplitC__|System.Numerics.Vector2||
-|__SplitProbability__|System.Numerics.Vector2||
-|__ScrollSpeed__|System.Numerics.Vector2||
-|__ScrollProbability__|System.Numerics.Vector2||
-|__Padding__|System.Numerics.Vector2||
-|__Contrast__|System.Single||
-|__Seed__|System.Single||
-|__ForgroundRatio__|System.Single||
-|__HighlightProbability__|System.Single||
-|__MixOriginal__|System.Single||
-|__ScrollOffset__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__HighlightSeed__|System.Int32||
 
 ___
 

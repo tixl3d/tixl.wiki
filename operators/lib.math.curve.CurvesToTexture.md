@@ -3,21 +3,21 @@ in [lib.math.curve](lib)
 
 ___
 
-Tip: Hold Shift for snapping. Press F to extend view to selection.
+Tip: Hold Shift for snapping. Press F to extend the view to the selection.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Curves__ (Curve)|-|
+|__ExportGrayScale__ (Boolean)|-|
+|__SampleSize__ (Int32)|-|
+|__Direction__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__CurveTexture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Curves__|T3.Core.DataTypes.Curve||
-|__ExportGrayScale__|System.Boolean||
-|__SampleSize__|System.Int32||
-|__Direction__|System.Int32||
 
 ___
 

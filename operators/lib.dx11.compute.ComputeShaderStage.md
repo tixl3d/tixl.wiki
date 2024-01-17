@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ComputeShader__ (ComputeShaderRequired)|-|
+|__Dispatch__ (Int3Required)|-|
+|__ConstantBuffers__ (Buffer)|-|
+|__ShaderResources__ (ShaderResourceView)|-|
+|__SamplerStates__ (SamplerState)|-|
+|__Uavs__ (UnorderedAccessView)|-|
+|__UavBufferCounter__ (Int32)|-|
+|__DispatchCallCount__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ComputeShader__|SharpDX.Direct3D11.ComputeShader|Required|
-|__Dispatch__|SharpDX.Int3|Required|
-|__ConstantBuffers__|SharpDX.Direct3D11.Buffer||
-|__ShaderResources__|SharpDX.Direct3D11.ShaderResourceView||
-|__SamplerStates__|SharpDX.Direct3D11.SamplerState||
-|__Uavs__|SharpDX.Direct3D11.UnorderedAccessView||
-|__UavBufferCount__|System.Int32||
-|__DispatchCallCount__|System.Int32||
 
 ___
 

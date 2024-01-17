@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__FilePath__ (String)|-|
+|__TriggerUpdate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__FilePath__|System.String||
-|__TriggerUpdate__|System.Boolean||
 
 ___
 

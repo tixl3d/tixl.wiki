@@ -3,21 +3,21 @@ in [lib.dx11.buffer](lib)
 
 ___
 
-Generates a "barebone" structured buffer with shader resource view.
+Generates a 'barebone' structured buffer with a shader resource view.
 
-Usage is discuraged.  Please consider using [StructuredBuffer2]
+Usage is discouraged. Please consider using [StructuredBuffer2].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Stride__ (Int32)|-|
+|__Count__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Buffer__|SharpDX.Direct3D11.Buffer|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Stride__|System.Int32||
-|__Count__|System.Int32||
 
 ___
 

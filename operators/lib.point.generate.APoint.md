@@ -7,19 +7,23 @@ A single point. You can use [JoinLists] and [ListToBuffer] to convert to GPU poi
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Position__ (Vector3)|-|
+|__RotationAxis__ (Vector3)|-|
+|__RotationAngle__ (Single)|-|
+|__W__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__Extend__ (Vector3)|-|
+|__Selected__ (Single)|-|
+|__AddSeparator__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
+|__Buffer__|T3.Core.DataTypes.BufferWithViews|
 |__ResultList__|T3.Core.DataTypes.StructuredList|
 |__OutPosition__|System.Numerics.Vector3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Position__|System.Numerics.Vector3||
-|__RotationAxis__|System.Numerics.Vector3||
-|__RotationAngle__|System.Single||
-|__W__|System.Single||
-|__AddSeparator__|System.Boolean||
 
 ___
 

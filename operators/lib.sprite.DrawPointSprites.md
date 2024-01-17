@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViewsRequired)|-|
+|__SpriteBuffer__ (BufferWithViewsRequired)|-|
+|__Texture___ (Texture2DRequired)|-|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__BlendMod__ (Int32)|-|
+|__AlphaCutOff__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__SpriteBuffer__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Texture___|SharpDX.Direct3D11.Texture2D|Required|
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
-|__EnableDepthWrite__|System.Boolean||
-|__BlendMod__|System.Int32||
-|__AlphaCutOff__|System.Single||
 
 ___
 

@@ -3,7 +3,7 @@ in [lib.math.bool](lib)
 
 ___
 
-Returns true if any of its inputs are true
+Returns true if any of its inputs are true.
 
 ___
 

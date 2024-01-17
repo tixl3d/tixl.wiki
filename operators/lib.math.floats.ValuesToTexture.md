@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Values__ (List`1)|-|
+|__UseFullList__ (Boolean)|-|
+|__RangeStart__ (Int32)|-|
+|__RangeEnd__ (Int32)|-|
+|__Gain__ (Single)|-|
+|__Pow__ (Single)|-|
+|__Direction__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__CurveTexture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Values__|System.Collections.Generic.List`1[System.Single]||
-|__UseFullList__|System.Boolean||
-|__RangeStart__|System.Int32||
-|__RangeEnd__|System.Int32||
-|__Gain__|System.Single||
-|__Pow__|System.Single||
-|__Direction__|System.Int32||
 
 ___
 

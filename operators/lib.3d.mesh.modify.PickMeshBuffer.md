@@ -7,15 +7,15 @@ Switch between different mesh buffers
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Index__ (Int32)|-|
+|__Input__ (MeshBuffers)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Index__|System.Int32||
-|__Input__|T3.Core.DataTypes.MeshBuffers||
 
 ___
 

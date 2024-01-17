@@ -7,18 +7,18 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Count__ (Int32)|-|
+|__SmoothDistance__ (Single)|-|
+|__SampleMode__ (Int32)|-|
+|__SampleRange__ (Vector2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Count__|System.Int32||
-|__SmoothDistance__|System.Single||
-|__SampleMode__|System.Int32||
-|__SampleRange__|System.Numerics.Vector2||
 
 ___
 

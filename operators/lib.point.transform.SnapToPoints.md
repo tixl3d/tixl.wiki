@@ -3,23 +3,23 @@ in [lib.point.transform](lib)
 
 ___
 
-Generate a new point buffer with points snapped to other points if distance is below a threshold.
+Generate a new point buffer with points snapped to other points if the distance is below a threshold.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__BlendMode__ (Int32)|-|
+|__BlendValue__ (Single)|-|
+|__Distance__ (Single)|-|
+|__MaxAmount__ (Single)|-|
+|__PointsA___ (BufferWithViewsRequired)|-|
+|__PointsB___ (BufferWithViewsRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__BlendMode__|System.Int32||
-|__BlendValue__|System.Single||
-|__Distance__|System.Single||
-|__MaxAmount__|System.Single||
-|__PointsA___|T3.Core.DataTypes.BufferWithViews|Required|
-|__PointsB___|T3.Core.DataTypes.BufferWithViews|Required|
 
 ___
 

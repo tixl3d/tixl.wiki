@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__Texture__ (Texture3dWithViews)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|T3.Core.DataTypes.Texture3dWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__Texture__|T3.Core.DataTypes.Texture3dWithViews||
 
 ___
 

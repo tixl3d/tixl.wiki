@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ColorA__ (Vector4)|-|
+|__ColorB__ (Vector4)|-|
+|__Size__ (Vector2)|-|
+|__UseAspectRatio__ (Boolean)|-|
+|__Scale__ (Single)|-|
+|__Offset__ (Vector2)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ColorA__|System.Numerics.Vector4||
-|__ColorB__|System.Numerics.Vector4||
-|__Size__|System.Numerics.Vector2||
-|__UseAspectRatio__|System.Boolean||
-|__Scale__|System.Single||
-|__Offset__|System.Numerics.Vector2||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

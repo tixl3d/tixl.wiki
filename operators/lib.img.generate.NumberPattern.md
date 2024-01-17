@@ -3,30 +3,29 @@ in [lib.img.generate](lib)
 
 ___
 
-Renders columns for values numbers that can be driven be an input texture. 
-This can be a nice effect overlay.
+Renders columns for values that can be driven by an input texture. This can create a nice effect as an overlay.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture__ (Texture2D)|-|
+|__TextColor__ (Vector4)|-|
+|__LineColor__ (Vector4)|-|
+|__Highlight__ (Vector4)|-|
+|__OriginalImage__ (Vector4)|-|
+|__CellSize__ (Vector2)|-|
+|__CellRange__ (Vector2)|-|
+|__Position__ (Vector2)|-|
+|__Offset__ (Single)|-|
+|__ScrollOffset__ (Single)|-|
+|__ScrollSpeed__ (Single)|-|
+|__HighlightThreshold__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D||
-|__TextColor__|System.Numerics.Vector4||
-|__LineColor__|System.Numerics.Vector4||
-|__Highlight__|System.Numerics.Vector4||
-|__OriginalImage__|System.Numerics.Vector4||
-|__CellSize__|System.Numerics.Vector2||
-|__CellRange__|System.Numerics.Vector2||
-|__Position__|System.Numerics.Vector2||
-|__Offset__|System.Single||
-|__ScrollOffset__|System.Single||
-|__ScrollSpeed__|System.Single||
-|__HighlightThreshold__|System.Single||
 
 ___
 

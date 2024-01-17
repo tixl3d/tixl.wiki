@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__BlendValue__ (Single)|-|
+|__BlendMode__ (Int32)|-|
+|__Pairing__ (Int32)|-|
+|__PointsA___ (BufferWithViewsRequired)|-|
+|__PointsB___ (BufferWithViewsRequired)|-|
+|__RangeWidth__ (Single)|-|
+|__Scatter__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__BlendValue__|System.Single||
-|__BlendMode__|System.Int32||
-|__Pairing__|System.Int32||
-|__PointsA___|T3.Core.DataTypes.BufferWithViews|Required|
-|__PointsB___|T3.Core.DataTypes.BufferWithViews|Required|
-|__RangeWidth__|System.Single||
-|__Scatter__|System.Single||
 
 ___
 

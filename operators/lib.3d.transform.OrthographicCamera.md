@@ -9,20 +9,21 @@ Note that this projection uses a special z-buffer depth that might be incompatib
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__Position__ (Vector3)|-|
+|__Target__ (Vector3)|-|
+|__Up__ (Vector3)|-|
+|__Roll__ (Single)|-|
+|__NearFarClip__ (Vector2)|-|
+|__Size__ (Vector2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__Position__|System.Numerics.Vector3||
-|__Target__|System.Numerics.Vector3||
-|__Up__|System.Numerics.Vector3||
-|__Roll__|System.Single||
-|__NearFarClip__|System.Numerics.Vector2||
-|__Size__|System.Numerics.Vector2||
+|__Reference__|System.Object|
 
 ___
 

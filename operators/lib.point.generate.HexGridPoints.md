@@ -7,24 +7,24 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__CountX__ (Int32)|-|
+|__CountY__ (Int32)|-|
+|__CountZ__ (Int32)|-|
+|__Size__ (Vector3)|-|
+|__Scale__ (Single)|-|
+|__Center__ (Vector3)|-|
+|__W__ (Single)|-|
+|__OrientationAxis__ (Vector3)|-|
+|__OrientationAngle__ (Single)|-|
+|__Pivot__ (Vector3)|-|
+|__SizeMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__CountX__|System.Int32||
-|__CountY__|System.Int32||
-|__CountZ__|System.Int32||
-|__Size__|System.Numerics.Vector3||
-|__Scale__|System.Single||
-|__Center__|System.Numerics.Vector3||
-|__W__|System.Single||
-|__OrientationAxis__|System.Numerics.Vector3||
-|__OrientationAngle__|System.Single||
-|__Pivot__|System.Numerics.Vector3||
-|__SizeMode__|System.Int32||
 
 ___
 

@@ -3,7 +3,9 @@ in [lib.exec.context](lib)
 
 ___
 
-Returns the currentCamera properties
+Returns the current camera properties. This can be very useful for positioning or emitting things in front of the camera.
+
+Please consider looking at the example.
 
 ___
 

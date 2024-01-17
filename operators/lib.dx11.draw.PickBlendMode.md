@@ -3,9 +3,9 @@ in [lib.dx11.draw](lib)
 
 ___
 
-Provides a opinionat set of hareware blendstates.
+Provides a set of hardware blend states.
 
-Graphics card (output merger) blend modes are kind of hard to get right. Feel free to suggest additional modes.
+Graphics card (output merger) blend modes are hard to get right. Feel free to suggest additional modes.
 
 ___
 

@@ -8,26 +8,26 @@ Sets the camera for the subgraph.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__Position__ (Vector3)|-|
+|__Target__ (Vector3)|-|
+|__Up__ (Vector3)|-|
+|__AspectRatio__ (Single)|-|
+|__NearFarClip__ (Vector2)|-|
+|__Fov__ (Single)|-|
+|__Roll__ (Single)|-|
+|__PositionOffset__ (Vector3)|-|
+|__RotationOffset__ (Vector3)|-|
+|__ViewportShift__ (Vector2)|-|
+|__OffsetAffectsTarget__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 |__Reference__|System.Object|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__Position__|System.Numerics.Vector3||
-|__Target__|System.Numerics.Vector3||
-|__Up__|System.Numerics.Vector3||
-|__AspectRatio__|System.Single||
-|__NearFarClip__|System.Numerics.Vector2||
-|__Fov__|System.Single||
-|__Roll__|System.Single||
-|__PositionOffset__|System.Numerics.Vector3||
-|__RotationOffset__|System.Numerics.Vector3||
-|__ViewportShift__|System.Numerics.Vector2||
-|__OffsetAffectsTarget__|System.Boolean||
 
 ___
 

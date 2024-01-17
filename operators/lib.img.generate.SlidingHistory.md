@@ -3,21 +3,23 @@ in [lib.img.generate](lib)
 
 ___
 
-Generates a wave form image by feeding in a horizontal texture line at the bottom of the texture.
+Generates a waveform image by feeding in a horizontal texture line at the bottom of the texture.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__HistoryLength__ (Int32)|-|
+|__IsEnabled__ (Boolean)|-|
+|__ResetTrigger__ (Boolean)|-|
+|__Direction__ (Int32)|-|
+|__SourceSlice__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__ResetTrigger__|System.Boolean||
-|__HistoryLength__|System.Int32||
-|__IsEnabled__|System.Boolean||
 
 ___
 

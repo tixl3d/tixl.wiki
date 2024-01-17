@@ -3,24 +3,24 @@ in [lib.io.osc](lib)
 
 ___
 
-description missing
+Receives OSC input from a connected server.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Port__ (Int32)|-|
+|__Address__ (String)|-|
+|__DefaultOutputValue__ (Single)|-|
+|__TeachTrigger__ (Boolean)|-|
+|__PrintLogMessages__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__FirstResult__|System.Single|
 |__Results__|System.Collections.Generic.List`1[System.Single]|
 |__LastMessageTime__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Port__|System.Int32||
-|__Address__|System.String||
-|__DefaultOutputValue__|System.Single||
-|__TeachTrigger__|System.Boolean||
-|__PrintLogMessages__|System.Boolean||
 
 ___
 

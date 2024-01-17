@@ -3,19 +3,19 @@ in [lib.math.int](lib)
 
 ___
 
-Modulo for integers
+Modulo for integers.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Int32)|-|
+|__Mod__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Int32||
-|__Mod__|System.Int32||
 
 ___
 

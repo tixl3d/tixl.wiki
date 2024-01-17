@@ -7,22 +7,22 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__RotateMirror__ (Single)|-|
+|__RotateImage__ (Single)|-|
+|__Width__ (Single)|-|
+|__Offset__ (Single)|-|
+|__Offsetimage__ (Vector2)|-|
+|__ShadeAmount__ (Single)|-|
+|__ShadeColor__ (Vector4)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__RotateMirror__|System.Single||
-|__RotateImage__|System.Single||
-|__Width__|System.Single||
-|__Offset__|System.Single||
-|__Offsetimage__|System.Numerics.Vector2||
-|__ShadeAmount__|System.Single||
-|__ShadeColor__|System.Numerics.Vector4||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__Threshold__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__HasDecreased__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Threshold__|System.Single||
 
 ___
 

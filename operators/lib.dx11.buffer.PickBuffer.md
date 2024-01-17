@@ -3,20 +3,20 @@ in [lib.dx11.buffer](lib)
 
 ___
 
-Pick on of the connected GPU buffers. This can be useful for switching between differen sets of Points or Vertices.
+Picks one of the connected GPU buffers. This can be useful for switching between different sets of Points or Vertices.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Index__ (Int32)|-|
+|__Input__ (BufferWithViewsRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
 |__Count__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Index__|System.Int32||
-|__Input__|T3.Core.DataTypes.BufferWithViews|Required|
 
 ___
 

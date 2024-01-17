@@ -3,19 +3,20 @@ in [lib.math.floats](lib)
 
 ___
 
-Returns the change of the value during the last frame (or a giving smoothing average).
+Returns the change of the value during the last frame (or a given smoothing average).
+Please note that this time is not frame-locked and will jitter slightly.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__Threshold__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Change__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Threshold__|System.Single||
 
 ___
 

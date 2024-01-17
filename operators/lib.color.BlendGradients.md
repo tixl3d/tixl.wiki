@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GradientA__ (Gradient)|-|
+|__GradientB__ (Gradient)|-|
+|__BlendMode__ (Int32)|-|
+|__MixFactor__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.Gradient|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__GradientA__|T3.Core.DataTypes.Gradient||
-|__GradientB__|T3.Core.DataTypes.Gradient||
-|__BlendMode__|System.Int32||
-|__MixFactor__|System.Single||
 
 ___
 

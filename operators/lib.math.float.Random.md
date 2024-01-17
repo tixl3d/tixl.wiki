@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Seed__ (Int32)|-|
+|__Min__ (Single)|-|
+|__Max__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Seed__|System.Int32||
-|__Min__|System.Single||
-|__Max__|System.Single||
 
 ___
 

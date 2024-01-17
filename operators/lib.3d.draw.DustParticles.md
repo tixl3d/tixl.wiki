@@ -9,31 +9,31 @@ Tip: This effect can be combined with [SetFog].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Count__ (Int32)|-|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
+|__WrapSize__ (Single)|-|
+|__NoiseAmount__ (Single)|-|
+|__NoiseFrequency__ (Single)|-|
+|__NoiseVariation__ (Single)|-|
+|__Phase__ (Single)|-|
+|__TrailLength__ (Int32)|-|
+|__TrailColor__ (Vector4)|-|
+|__TrailWidth__ (Single)|-|
+|__Reset__ (Boolean)|-|
+|__Gravity__ (Vector3)|-|
+|__OffsetVolume__ (Vector3)|-|
+|__FadeNearest__ (Single)|-|
+|__EnableZWrite__ (Boolean)|-|
+|__BlendMode__ (Int32)|-|
+|__Texture___ (Texture2D)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Count__|System.Int32||
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
-|__WrapSize__|System.Single||
-|__NoiseAmount__|System.Single||
-|__NoiseFrequency__|System.Single||
-|__NoiseVariation__|System.Single||
-|__Phase__|System.Single||
-|__TrailLength__|System.Int32||
-|__TrailColor__|System.Numerics.Vector4||
-|__TrailWidth__|System.Single||
-|__Reset__|System.Boolean||
-|__Gravity__|System.Numerics.Vector3||
-|__OffsetVolume__|System.Numerics.Vector3||
-|__FadeNearest__|System.Single||
-|__EnableZWrite__|System.Boolean||
-|__BlendMode__|System.Int32||
-|__Texture___|SharpDX.Direct3D11.Texture2D||
 
 ___
 

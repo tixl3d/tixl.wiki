@@ -4,22 +4,24 @@ in [lib.3d.mesh.generate](lib)
 ___
 
 Creates a new mesh that repeats the incoming mesh at each point.
-Note: With large meshes or point sets this can quickly result in excessively large meshes.
+Note: With large meshes or point sets, this can quickly result in excessively large meshes.
+
+Also see: [DrawMeshAtPoints]
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputMesh__ (MeshBuffersRequired)|-|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Scale__ (Single)|-|
+|__UseWForSize__ (Boolean)|-|
+|__WStretchAmount__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputMesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Scale__|System.Single||
-|__UseWForSize__|System.Boolean||
-|__WStretchAmount__|System.Numerics.Vector3||
 
 ___
 

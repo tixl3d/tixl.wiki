@@ -3,35 +3,35 @@ in [lib.img.generate](lib)
 
 ___
 
-Basis for the Fräser spiral illusion
+The basis for the Fräser spiral illusion.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Fill__ (Vector4)|-|
+|__FillB__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Size__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__Feather__ (Single)|-|
+|__RotateShapes__ (Single)|-|
+|__ShapeSize__ (Single)|-|
+|__BarWidth__ (Single)|-|
+|__BorderWidth__ (Single)|-|
+|__RowSwift__ (Single)|-|
+|__RAffects_BarWidth__ (Single)|-|
+|__GAffects_ShapeSize__ (Single)|-|
+|__BAffects_LineRatio__ (Single)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Fill__|System.Numerics.Vector4||
-|__FillB__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Size__|System.Numerics.Vector2||
-|__Offset__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Rotate__|System.Single||
-|__Feather__|System.Single||
-|__RotateShapes__|System.Single||
-|__ShapeSize__|System.Single||
-|__BarWidth__|System.Single||
-|__BorderWidth__|System.Single||
-|__RowSwift__|System.Single||
-|__RAffects_BarWidth__|System.Single||
-|__GAffects_ShapeSize__|System.Single||
-|__BAffects_LineRatio__|System.Single||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

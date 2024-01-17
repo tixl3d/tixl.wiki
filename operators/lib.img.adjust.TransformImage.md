@@ -3,26 +3,28 @@ in [lib.img.adjust](lib)
 
 ___
 
-Rotates, Offsets and scales the incoming image
+Rotates, offsets, and scales the incoming image.
+It includes texture wrapping modes: Repeat, Mirror, Clamp, Border...
+It's a powerful and versatile operator with many use cases such as tiling textures, patterns, decals...
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Offset__ (Vector2)|-|
+|__Stretch__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Rotation__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__GenerateMips__ (Boolean)|-|
+|__Filter__ (Filter)|-|
+|__WrapMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Offset__|System.Numerics.Vector2||
-|__Stretch__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Rotation__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Mirror__|System.Boolean||
-|__GenerateMips__|System.Boolean||
-|__Filter__|SharpDX.Direct3D11.Filter||
 
 ___
 

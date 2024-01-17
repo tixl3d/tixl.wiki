@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input1__ (Vector2)|-|
+|__Input2__ (Vector2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input1__|System.Numerics.Vector2||
-|__Input2__|System.Numerics.Vector2||
 
 ___
 

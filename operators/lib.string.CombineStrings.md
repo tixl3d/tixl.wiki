@@ -3,7 +3,7 @@ in [lib.string](lib)
 
 ___
 
-Combines any number with strings with the provided optional seperator.
+Combines any number with strings with the provided optional separator.
 
 To add line breaks use "\n".
 
@@ -11,15 +11,15 @@ Alternative titles: Concat, Join
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (StringRequired)|-|
+|__Separator__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.String|Required|
-|__Separator__|System.String||
 
 ___
 

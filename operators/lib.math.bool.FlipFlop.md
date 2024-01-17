@@ -3,22 +3,20 @@ in [lib.math.bool](lib)
 
 ___
 
-Hold the "activated" state of a boolean.
-
-Also check [DelayTrigger]
+Holds the "activated" state of a boolean. Also check [DelayTrigger].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Trigger__ (BooleanRequired)|-|
+|__ResetTrigger__ (Boolean)|-|
+|__DefaultValue__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Trigger__|System.Boolean|Required|
-|__ResetTrigger__|System.Boolean||
-|__DefaultValue__|System.Boolean||
 
 ___
 

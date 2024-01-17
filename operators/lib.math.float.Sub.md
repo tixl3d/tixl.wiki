@@ -3,19 +3,19 @@ in [lib.math.float](lib)
 
 ___
 
-Substracts two float values.
+Subtracts two float values.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input1__ (SingleRelevant)|-|
+|__Input2__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input1__|System.Single|Relevant|
-|__Input2__|System.Single||
 
 ___
 

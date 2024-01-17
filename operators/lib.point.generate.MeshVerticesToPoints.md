@@ -7,16 +7,16 @@ A helper method to analyze meshes.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__W__ (Single)|-|
+|__Mesh__ (MeshBuffersRequired)|-|
+|__OffsetByTBN__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__W__|System.Single||
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__OffsetByTBN__|System.Numerics.Vector3||
 
 ___
 

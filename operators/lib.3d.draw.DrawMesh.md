@@ -11,21 +11,23 @@ Also take a look at [DrawMeshAtPoints], [DrawMeshUnlit], [DrawMeshHashed] and th
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Mesh__ (MeshBuffersRequired)|-|
+|__Color__ (Vector4)|Additional color that gets multiplied on result of mesh material settings.|
+|__BlendMode__ (Int32)|-|
+|__Culling__ (CullMode)|-|
+|__EnableZTest__ (Boolean)|If enabled discards fragments sorted out by by z-buffer.|
+|__EnableZWrite__ (Boolean)|-|
+|__AlphaCutOff__ (Single)|-|
+|__FillMode__ (Int32)|-|
+|__Filter__ (Filter)|-|
+|__AddressU__ (TextureAddressMode)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Color__|System.Numerics.Vector4||
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__BlendMode__|System.Int32||
-|__Culling__|SharpDX.Direct3D11.CullMode||
-|__EnableZTest__|System.Boolean||
-|__EnableZWrite__|System.Boolean||
-|__AlphaCutOff__|System.Single||
-|__FillMode__|System.Int32||
 
 ___
 

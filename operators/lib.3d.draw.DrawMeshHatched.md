@@ -7,26 +7,26 @@ A more abstract shading style
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Color__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__LineWidth__ (Single)|-|
+|__FollowSurface__ (Single)|-|
+|__OffsetDirection__ (Single)|-|
+|__RandomFaceDirection__ (Single)|-|
+|__RandomFaceLighting__ (Single)|-|
+|__Shading__ (Gradient)|-|
+|__Culling__ (CullMode)|-|
+|__EnableZTest__ (Boolean)|-|
+|__EnableZWrite__ (Boolean)|-|
+|__ColorMap__ (Texture2D)|-|
+|__Mesh__ (MeshBuffersRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Color__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__LineWidth__|System.Single||
-|__FollowSurface__|System.Single||
-|__OffsetDirection__|System.Single||
-|__RandomFaceDirection__|System.Single||
-|__RandomFaceLighting__|System.Single||
-|__Shading__|T3.Core.DataTypes.Gradient||
-|__Culling__|SharpDX.Direct3D11.CullMode||
-|__EnableZTest__|System.Boolean||
-|__EnableZWrite__|System.Boolean||
-|__ColorMap__|SharpDX.Direct3D11.Texture2D||
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
 
 ___
 

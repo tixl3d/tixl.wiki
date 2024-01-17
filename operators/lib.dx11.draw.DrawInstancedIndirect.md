@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Buffer__ (Buffer)|-|
+|__AlignedByteOffsetForArgs__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Buffer__|SharpDX.Direct3D11.Buffer||
-|__AlignedByteOffsetForArgs__|System.Int32||
 
 ___
 

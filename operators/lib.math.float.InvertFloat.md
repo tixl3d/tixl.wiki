@@ -7,15 +7,15 @@ Negates a float value.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Single)|-|
+|__Invert__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Single||
-|__Invert__|System.Boolean||
 
 ___
 

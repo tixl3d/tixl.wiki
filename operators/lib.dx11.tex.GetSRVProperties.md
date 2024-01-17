@@ -3,7 +3,7 @@ in [lib.dx11.tex](lib)
 
 ___
 
-Returns the properties of a ShaderResourceView
+Returns the properties of a ShaderResourceView.
 
 ___
 

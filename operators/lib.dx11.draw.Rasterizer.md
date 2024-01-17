@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__RasterizerState__ (RasterizerState)|-|
+|__Viewports__ (RawViewportF)|-|
+|__ScissorRectangles__ (RawRectangle)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__RasterizerState__|SharpDX.Direct3D11.RasterizerState||
-|__Viewports__|SharpDX.Mathematics.Interop.RawViewportF||
-|__ScissorRectangles__|SharpDX.Mathematics.Interop.RawRectangle||
 
 ___
 

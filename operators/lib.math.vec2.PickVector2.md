@@ -3,19 +3,19 @@ in [lib.math.vec2](lib)
 
 ___
 
-Select one Vector2 of many, like a switch.
+Selects one Vector2 of many, like a switch.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (Vector2)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.Numerics.Vector2||
-|__Index__|System.Int32||
 
 ___
 

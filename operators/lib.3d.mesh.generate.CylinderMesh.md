@@ -3,33 +3,36 @@ in [lib.3d.mesh.generate](lib)
 
 ___
 
-Creates a cylinder mesh with or without closing caps. You can use the Height, Fill, and RadiusOffset parameters to generate things like pie charts, torus diagrams, Cones and other shapes.
+Creates a cylinder mesh with or without closing caps. You can use the Height, Fill, and RadiusOffset parameters to generate things like pie charts, torus diagrams, cones, and other shapes.
 
 Check the presets.
+
+Tip:
+- set the cap segments to 0 to skip drawing caps.
 
 Also see [NGonMesh]
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Center__ (Vector3)|-|
+|__Radius__ (Single)|-|
+|__RadiusOffset__ (Single)|-|
+|__Height__ (Single)|-|
+|__Rows__ (Int32)|-|
+|__Columns__ (Int32)|-|
+|__Spin__ (Single)|-|
+|__Twist__ (Single)|-|
+|__Fill__ (Single)|-|
+|__BasePivot__ (Single)|-|
+|__CapSegments__ (Int32)|-|
+|__Rotation__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Data__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Center__|System.Numerics.Vector3||
-|__Radius__|System.Single||
-|__RadiusOffset__|System.Single||
-|__Height__|System.Single||
-|__Rows__|System.Int32||
-|__Columns__|System.Int32||
-|__Spin__|System.Single||
-|__Twist__|System.Single||
-|__Fill__|System.Single||
-|__BasePivot__|System.Single||
-|__CapSegments__|System.Int32||
-|__Rotation__|System.Numerics.Vector3||
 
 ___
 

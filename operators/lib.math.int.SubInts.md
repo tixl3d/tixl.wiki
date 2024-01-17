@@ -3,19 +3,19 @@ in [lib.math.int](lib)
 
 ___
 
-Substracts int B from int A.
+Subtracts int B from int A.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input1__ (Int32)|-|
+|__Input2__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input1__|System.Int32||
-|__Input2__|System.Int32||
 
 ___
 

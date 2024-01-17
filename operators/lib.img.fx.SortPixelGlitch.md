@@ -3,32 +3,32 @@ in [lib.img.fx](lib)
 
 ___
 
-veAn interesting image glitch effect
+An interesting image glitch effect.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture2d__ (Texture2DRequired)|-|
+|__Vertical__ (Boolean)|-|
+|__ScanHighlights__ (Boolean)|-|
+|__Threshold__ (Single)|-|
+|__Extend__ (Single)|-|
+|__BackgroundColor__ (Vector4)|-|
+|__StreakColor__ (Vector4)|-|
+|__GradientBias__ (Single)|-|
+|__ScatterThreshold__ (Single)|-|
+|__Offset__ (Single)|-|
+|__ScatterOffset__ (Single)|-|
+|__AddGrain__ (Single)|-|
+|__MaxSteps__ (Single)|-|
+|__FadeStreaks__ (Single)|-|
+|__LumaBias__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture2d__|SharpDX.Direct3D11.Texture2D|Required|
-|__Vertical__|System.Boolean||
-|__ScanHighlights__|System.Boolean||
-|__Threshold__|System.Single||
-|__Extend__|System.Single||
-|__BackgroundColor__|System.Numerics.Vector4||
-|__StreakColor__|System.Numerics.Vector4||
-|__GradientBias__|System.Single||
-|__ScatterThreshold__|System.Single||
-|__Offset__|System.Single||
-|__ScatterOffset__|System.Single||
-|__AddGrain__|System.Single||
-|__MaxSteps__|System.Single||
-|__FadeStreaks__|System.Single||
-|__LumaBias__|System.Single||
 
 ___
 

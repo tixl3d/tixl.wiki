@@ -3,7 +3,7 @@ in [lib.math.vec3](lib)
 
 ___
 
-Converts 3 euler angels headling, pitch, yaw into an axis and angle representation.
+Converts 3 Euler angles (heading, pitch, yaw) into an axis and angle representation.
 
 ___
 

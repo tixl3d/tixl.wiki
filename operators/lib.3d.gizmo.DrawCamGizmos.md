@@ -7,15 +7,15 @@ An attempt to draw camera gizmos.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Visibility__ (GizmoVisibility)|-|
+|__Size__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Visibility__|T3.Core.Operator.GizmoVisibility||
-|__Size__|System.Single||
 
 ___
 

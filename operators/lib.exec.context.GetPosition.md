@@ -3,7 +3,7 @@ in [lib.exec.context](lib)
 
 ___
 
-Gets the current position, rotation and scale in world so it can be applied to other transforms.
+Gets the current position, rotation, and scale in the world so it can be applied to other transforms.
 
 ___
 
@@ -13,7 +13,7 @@ ___
 |__UpdateCommand__|T3.Core.DataTypes.Command|
 |__Position__|System.Numerics.Vector3|
 |__Scale__|System.Numerics.Vector3|
-|__ObjectToWorld__|SharpDX.Vector4[]|
+|__ObjectToWorld__|System.Numerics.Vector4[]|
 
 ___
 

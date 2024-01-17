@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__PrimitiveTopology__ (PrimitiveTopology)|-|
+|__InputLayout__ (InputLayout)|-|
+|__VertexBuffers__ (Buffer)|-|
+|__IndexBuffer__ (Buffer)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__PrimitiveTopology__|SharpDX.Direct3D.PrimitiveTopology||
-|__InputLayout__|SharpDX.Direct3D11.InputLayout||
-|__VertexBuffers__|SharpDX.Direct3D11.Buffer||
-|__IndexBuffer__|SharpDX.Direct3D11.Buffer||
 
 ___
 

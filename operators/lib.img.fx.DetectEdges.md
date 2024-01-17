@@ -3,25 +3,26 @@ in [lib.img.fx](lib)
 
 ___
 
-Detect edges in the incoming image. 
+Detects edges in the incoming image.
 
 Try the presets.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__SampleRadius__ (Single)|-|
+|__Strength__ (Single)|-|
+|__Contrast__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__MixOriginal__ (Single)|-|
+|__OutputAsTransparent__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__SampleRadius__|System.Single||
-|__Strength__|System.Single||
-|__Contrast__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__MixOriginal__|System.Single||
 
 ___
 

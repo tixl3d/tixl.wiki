@@ -3,23 +3,23 @@ in [lib.3d.mesh.generate](lib)
 
 ___
 
-Generates are Mesh that can be rendered with [DrawMesh].
+Generates a mesh that can be rendered with [DrawMesh].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Segments__ (Int3)|-|
+|__Stretch__ (Vector3)|-|
+|__Scale__ (Single)|-|
+|__Pivot__ (Vector3)|-|
+|__Center__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Data__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Segments__|SharpDX.Int3||
-|__Stretch__|System.Numerics.Vector3||
-|__Scale__|System.Single||
-|__Pivot__|System.Numerics.Vector3||
-|__Center__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
 
 ___
 

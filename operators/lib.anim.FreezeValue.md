@@ -8,17 +8,17 @@ This can be useful for building interactive features like stop watches.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (SingleRequired)|-|
+|__Freeze__ (Boolean)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
 |__DeltaSinceFreeze__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Freeze__|System.Boolean||
-|__Mode__|System.Int32||
 
 ___
 

@@ -3,36 +3,35 @@ in [lib.img.fx](lib)
 
 ___
 
-An advanced version of the [FluidFeedback] effect, much more versatile but harder to control.
-It also utilizes [DetectEdges] and stabilizes the feedbackback buffer to a meaningful value range and thus avoiding black or overly bright values.
+An advanced version of the [FluidFeedback] effect is much more versatile but harder to control. It also utilizes [DetectEdges] and stabilizes the feedback buffer to a meaningful value range, thus avoiding black or overly bright values.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__Displacement__ (Single)|-|
+|__DisplaceOffset__ (Single)|-|
+|__SampleDistance__ (Single)|-|
+|__Shade__ (Single)|-|
+|__BlurRadius__ (Single)|-|
+|__Twist__ (Single)|-|
+|__Zoom__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__Offset__ (Vector2)|-|
+|__ShiftHue__ (Single)|-|
+|__ShiftSaturation__ (Single)|-|
+|__ShiftBrightness__ (Single)|-|
+|__AmplifyEdges__ (Single)|-|
+|__LimitBrights__ (Single)|-|
+|__SampleRadius__ (Single)|-|
+|__IsEnabled__ (Boolean)|-|
+|__Reset__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__ColorBuffer__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__Displacement__|System.Single||
-|__DisplaceOffset__|System.Single||
-|__SampleDistance__|System.Single||
-|__Shade__|System.Single||
-|__BlurRadius__|System.Single||
-|__Twist__|System.Single||
-|__Zoom__|System.Single||
-|__Rotate__|System.Single||
-|__Offset__|System.Numerics.Vector2||
-|__ShiftHue__|System.Single||
-|__ShiftSaturation__|System.Single||
-|__ShiftBrightness__|System.Single||
-|__AmplifyEdges__|System.Single||
-|__LimitBrights__|System.Single||
-|__SampleRadius__|System.Single||
-|__IsEnabled__|System.Boolean||
-|__Reset__|System.Boolean||
 
 ___
 

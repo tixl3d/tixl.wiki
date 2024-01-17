@@ -7,30 +7,30 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (String)|-|
+|__Color__ (Vector4)|-|
+|__Position__ (Vector2)|-|
+|__Size__ (Single)|-|
+|__LineHeight__ (Single)|-|
+|__VerticalAlign__ (Int32)|-|
+|__HorizontalAlign__ (Int32)|-|
+|__Spacing__ (Single)|-|
+|__FontPath__ (String)|-|
+|__Count__ (Int32)|-|
+|__Range__ (Single)|-|
+|__RangeOffset__ (Single)|-|
+|__StrokeRatio__ (Single)|-|
+|__Feather__ (Single)|-|
+|__HighlightIndex__ (Int32)|-|
+|__Highlight__ (Vector4)|-|
+|__Shift__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|System.String||
-|__Color__|System.Numerics.Vector4||
-|__Position__|System.Numerics.Vector2||
-|__Size__|System.Single||
-|__LineHeight__|System.Single||
-|__VerticalAlign__|System.Int32||
-|__HorizontalAlign__|System.Int32||
-|__Spacing__|System.Single||
-|__FontPath__|System.String||
-|__Count__|System.Int32||
-|__Range__|System.Single||
-|__RangeOffset__|System.Single||
-|__StrokeRatio__|System.Single||
-|__Feather__|System.Single||
-|__HighlightIndex__|System.Int32||
-|__Highlight__|System.Numerics.Vector4||
-|__Shift__|System.Single||
 
 ___
 

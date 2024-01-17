@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__MipLevels__ (Int32)|-|
+|__Format__ (Format)|-|
+|__ResourceUsage__ (ResourceUsage)|-|
+|__BindFlags__ (BindFlags)|-|
+|__CpuAccessFlags__ (CpuAccessFlags)|-|
+|__ResourceOptionFlags__ (ResourceOptionFlags)|-|
+|__Size__ (Int3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutputTexture__|T3.Core.DataTypes.Texture3dWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Size__|SharpDX.Int3||
-|__MipLevels__|System.Int32||
-|__Format__|SharpDX.DXGI.Format||
-|__ResourceUsage__|SharpDX.Direct3D11.ResourceUsage||
-|__BindFlags__|SharpDX.Direct3D11.BindFlags||
-|__CpuAccessFlags__|SharpDX.Direct3D11.CpuAccessFlags||
-|__ResourceOptionFlags__|SharpDX.Direct3D11.ResourceOptionFlags||
 
 ___
 

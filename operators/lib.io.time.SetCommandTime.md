@@ -3,20 +3,20 @@ in [lib.io.time](lib)
 
 ___
 
-Overrides the animation time of a sub command graph.
+Overrides the animation time of a sub-command graph.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubTree__ (CommandRequired)|-|
+|__NewTime__ (SingleRelevant)|-|
+|__OffsetMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubTree__|T3.Core.DataTypes.Command|Required|
-|__NewTime__|System.Single|Relevant|
-|__OffsetMode__|System.Int32||
 
 ___
 

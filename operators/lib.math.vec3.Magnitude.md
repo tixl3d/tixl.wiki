@@ -3,7 +3,7 @@ in [lib.math.vec3](lib)
 
 ___
 
-Returns the length of a Vector3
+Returns the length of a Vector3.
 
 ___
 

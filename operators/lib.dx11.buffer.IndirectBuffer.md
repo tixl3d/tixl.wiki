@@ -7,15 +7,15 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Stride__ (Int32)|-|
+|__Count__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Buffer__|SharpDX.Direct3D11.Buffer|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Stride__|System.Int32||
-|__Count__|System.Int32||
 
 ___
 

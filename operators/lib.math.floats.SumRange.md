@@ -3,23 +3,22 @@ in [lib.math.floats](lib)
 
 ___
 
-Takes a <FloatList> and sums up the values of the given index range'  limits.
-This can be useful for Beat detection on an FFT-Analysys.
-
-Also see [SoundInput], [DetectBpm], [DampPeakDecay]
+Takes a <FloatList> and sums up the values of the given index range' limits.
+This can be useful for beat detection on an FFT analysis.
+Also see [SoundInput], [DetectBpm], [DampPeakDecay].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__LowerLimit__ (Int32)|-|
+|__UpperLimit__ (Int32)|-|
+|__Input__ (List`1)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__LowerLimit__|System.Int32||
-|__UpperLimit__|System.Int32||
-|__Input__|System.Collections.Generic.List`1[System.Single]||
 
 ___
 

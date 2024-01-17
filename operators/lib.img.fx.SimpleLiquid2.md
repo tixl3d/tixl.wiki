@@ -3,50 +3,44 @@ in [lib.img.fx](lib)
 
 ___
 
-This Simple Detailed Fluid effect is a port the of https://www.shadertoy.com/view/sl3Szs by Lomateron.
+This Simple Detailed Fluid effect is a port of 'https://www.shadertoy.com/view/sl3Szs' by Lomateron.
 
 Parameters:
 
 It yields very interesting results when combined with an FX Texture that can include the following channels:
-- RB → Velocity vectors (0.5 neutral)
-- G → Mass
-- A → Effect Amount 
+- RB -> Velocity vectors (0.5 is neutral)
+- G -> Mass
+- A -> Effect Amount
 
-Each of these channels can then multiplied with the ApplyFxTexture parameter.
+Each of these channels can be multiplied with the ApplyFxTexture parameter.
 
-.SpeedFactor is multiplied on each frame and can be used for adding friction (smaller than 1) or dynamic (largen than 1) to the system.
-.StabilizeFactor will lower too intense and amplify too low mass values.
-
-Iteration count will speed up the processing my app
-
-
-
-
-
+The SpeedFactor is applied on each frame and can be used for adding friction (values smaller than 1) or dynamism (values larger than 1) to the system.
+The StabilizeFactor will lower too intense and amplify too low mass values.
+The iteration count will speed up the processing of the application.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__TriggerReset__ (Boolean)|-|
+|__Gravity__ (Vector2)|-|
+|__BorderStrength__ (Single)|-|
+|__MassAttraction__ (Single)|-|
+|__ApplyFxTexture__ (Single)|-|
+|__FX_RG_Velocity__ (Single)|-|
+|__SpeedFactor__ (Single)|-|
+|__FX_B_AddRemoveMass__ (Single)|-|
+|__StabilizeFactor__ (Single)|-|
+|__ResetFillFactor__ (Single)|-|
+|__MouseClick_Force__ (Single)|-|
+|__OnClick_AddRemoveMass__ (Single)|-|
+|__FxTexture__ (Texture2D)|-|
+|__Iterations__ (Int32)|-|
 ## Outputs
-| Name            | Type                         |
-| --------------- | ---------------------------- |
-| __ColorBuffer__ | SharpDX.Direct3D11.Texture2D |
-## Parameters
-| Name                      | Type                         | Relevancy |
-| ------------------------- | ---------------------------- | --------- |
-| __TriggerReset__          | System.Boolean               |           |
-| __Gravity__               | System.Numerics.Vector2      |           |
-| __BorderStrength__        | System.Single                |           |
-| __MassAttraction__        | System.Single                |           |
-| __ApplyFxTexture__        | System.Single                |           |
-| __FX_RG_Velocity__        | System.Single                |           |
-| __FX_B_AddRemoveMass__    | System.Single                |           |
-| __SpeedFactor__           | System.Single                |           |
-| __StabilizeFactor__       | System.Single                |           |
-| __ResetFillFactor__       | System.Single                |           |
-| __MouseClick_Force__      | System.Single                |           |
-| __OnClick_AddRemoveMass__ | System.Single                |           |
-| __FxTexture__             | SharpDX.Direct3D11.Texture2D |           |
-| __Iterations__            | System.Int32                 |           |
+|Name|Type|
+|----|---|
+|__ColorBuffer__|SharpDX.Direct3D11.Texture2D|
 
 ___
 

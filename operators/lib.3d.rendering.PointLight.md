@@ -7,22 +7,22 @@ A point light with gizmo
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__Position__ (Vector3)|-|
+|__Intensity__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__Range__ (Single)|-|
+|__IsEnabled__ (Boolean)|-|
+|__ShowGizmo__ (GizmoVisibility)|-|
+|__GizmoSize__ (Single)|-|
+|__Decay__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__Position__|System.Numerics.Vector3||
-|__Intensity__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__Range__|System.Single||
-|__IsEnabled__|System.Boolean||
-|__ShowGizmo__|T3.Core.Operator.GizmoVisibility||
-|__GizmoSize__|System.Single||
-|__Decay__|System.Single||
 
 ___
 

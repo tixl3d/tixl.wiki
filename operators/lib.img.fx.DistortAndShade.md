@@ -7,19 +7,19 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ImageA__ (Texture2DRequired)|-|
+|__ImageB__ (Texture2DRequired)|-|
+|__ShadeColor__ (Vector4)|-|
+|__Displacement__ (Single)|-|
+|__Shading__ (Single)|-|
+|__Center__ (Vector2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ImageA__|SharpDX.Direct3D11.Texture2D|Required|
-|__ImageB__|SharpDX.Direct3D11.Texture2D|Required|
-|__ShadeColor__|System.Numerics.Vector4||
-|__Displacement__|System.Single||
-|__Shading__|System.Single||
-|__Center__|System.Numerics.Vector2||
 
 ___
 

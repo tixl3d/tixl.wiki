@@ -7,22 +7,22 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture__ (Texture2DRelevant)|-|
+|__Color__ (Vector4)|-|
+|__Width__ (Single)|-|
+|__Height__ (Single)|-|
+|__BlendMode__ (Int32)|-|
+|__EnableDepthTest__ (Boolean)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__Position__ (Vector2)|-|
+|__Filter__ (Filter)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Relevant|
-|__Color__|System.Numerics.Vector4||
-|__Width__|System.Single||
-|__Height__|System.Single||
-|__BlendMode__|System.Int32||
-|__EnableDepthTest__|System.Boolean||
-|__EnableDepthWrite__|System.Boolean||
-|__Position__|System.Numerics.Vector2||
-|__Filter__|SharpDX.Direct3D11.Filter||
 
 ___
 

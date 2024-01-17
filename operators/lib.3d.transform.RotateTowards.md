@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__AlternativeTarget__ (Vector3)|-|
+|__RotationOffset__ (Vector3)|-|
+|__LookTowards__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__AlternativeTarget__|System.Numerics.Vector3||
-|__RotationOffset__|System.Numerics.Vector3||
-|__LookTowards__|System.Int32||
 
 ___
 

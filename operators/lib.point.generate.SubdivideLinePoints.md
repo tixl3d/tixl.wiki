@@ -3,19 +3,19 @@ in [lib.point.generate](lib)
 
 ___
 
-Inserts additional points between line points
+Inserts additional points between line points.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Count__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Count__|System.Int32||
 
 ___
 

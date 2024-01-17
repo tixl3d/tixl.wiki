@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Folder__ (String)|-|
+|__Filter__ (String)|-|
+|__TriggerUpdate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Files__|System.Collections.Generic.List`1[System.String]|
 |__NumberOfFiles__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Folder__|System.String||
-|__Filter__|System.String||
-|__TriggerUpdate__|System.Boolean||
 
 ___
 

@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Seed__ (Int32)|-|
+|__Frequency__ (Single)|-|
+|__Octaves__ (Int32)|-|
+|__RangeMin__ (Single)|-|
+|__RangeMax__ (Single)|-|
+|__OverrideTime__ (SingleRequired)|-|
+|__Scale__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Seed__|System.Int32||
-|__Frequency__|System.Single||
-|__Octaves__|System.Int32||
-|__RangeMin__|System.Single||
-|__RangeMax__|System.Single||
-|__OverrideTime__|System.Single|Required|
-|__Scale__|System.Single||
 
 ___
 

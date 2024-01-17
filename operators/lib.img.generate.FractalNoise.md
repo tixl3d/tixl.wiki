@@ -3,35 +3,33 @@ in [lib.img.generate](lib)
 
 ___
 
-Generates an animated 2d perlin noise. 
+Generates animated 2D Perlin noise. 
 
-NOTE:  The legacy version is very expensive for higher resolution. and might not run in realtime in 1080p.
-
-The OpenSimplex is a faster implementation from https://www.shadertoy.com/view/ttdGR8
-
-
+NOTE: The legacy version is very resource-intensive at higher resolutions and might not run in real-time at 1080p.
+The OpenSimplex is a faster implementation from 'https://www.shadertoy.com/view/ttdGR8'.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__PixelShaderPath__ (String)|-|
+|__ColorA__ (Vector4)|-|
+|__ColorB__ (Vector4)|-|
+|__Offset__ (Vector2)|-|
+|__Stretch__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Phase__ (Single)|-|
+|__Bias__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__WarpOffset__ (Vector3)|-|
+|__Iterations__ (Int32)|-|
+|__Method__ (Int32)|-|
+|__GenerateMips__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__PixelShaderPath__|System.String||
-|__ColorA__|System.Numerics.Vector4||
-|__ColorB__|System.Numerics.Vector4||
-|__Offset__|System.Numerics.Vector2||
-|__Stretch__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Phase__|System.Single||
-|__Bias__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__WarpOffset__|System.Numerics.Vector3||
-|__Iterations__|System.Int32||
-|__Method__|System.Int32||
 
 ___
 

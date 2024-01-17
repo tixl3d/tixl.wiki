@@ -7,17 +7,17 @@ Set fog rendering properties for the sub tree.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (Command)|-|
+|__Distance__ (Single)|-|
+|__Bias__ (Single)|-|
+|__Color__ (Vector4)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command||
-|__Distance__|System.Single||
-|__Bias__|System.Single||
-|__Color__|System.Numerics.Vector4||
 
 ___
 

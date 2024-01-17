@@ -3,20 +3,20 @@ in [lib.math.floats](lib)
 
 ___
 
-Compares the current input value to the current damped value. If the input value is great, it is imediately used and no damping applied.
-If the input value is small it is decaying slowly, similar to the peak indicators of equalizer visualizations.
+Compares the current input value to the current damped value. If the input value is great, it is immediately used and no damping applied.
+If the input value is small, it is decaying slowly, similar to the peak indicators of equalizer visualizations.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__Decay__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__Decay__|System.Single||
 
 ___
 

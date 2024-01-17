@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Curve__ (Curve)|-|
+|__U__ (SingleRelevant)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
 |__CurveOutput__|T3.Core.DataTypes.Curve|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Curve__|T3.Core.DataTypes.Curve||
-|__U__|System.Single|Relevant|
 
 ___
 

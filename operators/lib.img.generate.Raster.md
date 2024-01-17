@@ -3,35 +3,33 @@ in [lib.img.generate](lib)
 
 ___
 
-Generates a wide range of different raster patterns.
-
-You can also connect input texture to drive vaious aspects of the pattern.
+Generates a wide range of different raster patterns. You can also connect an input texture to drive various aspects of the pattern.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Size__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__DotSize__ (Single)|-|
+|__LineWidth__ (Single)|-|
+|__LineRatio__ (Single)|-|
+|__RAffects_DotSize__ (Single)|-|
+|__GAffects_LineWidth__ (Single)|-|
+|__BAffects_LineRatio__ (Single)|-|
+|__MixOriginal__ (Single)|-|
+|__Feather__ (Single)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Size__|System.Numerics.Vector2||
-|__Offset__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Rotate__|System.Single||
-|__DotSize__|System.Single||
-|__LineWidth__|System.Single||
-|__LineRatio__|System.Single||
-|__RAffects_DotSize__|System.Single||
-|__GAffects_LineWidth__|System.Single||
-|__BAffects_LineRatio__|System.Single||
-|__MixOriginal__|System.Single||
-|__Feather__|System.Single||
-|__Resolution__|SharpDX.Size2||
 
 ___
 

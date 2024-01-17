@@ -9,29 +9,29 @@ Some background information: a standard technology for rendering is to use envir
 
 To compute this IBL map [SetEnvironment] needs a cube map texture. As of now you can load equirectangular HDR maps only in DDS format and convert them with a [TextureToCubemap]. We are working on making this more convenient. You can also use procedural image textures for this.
 
-NOTICE: For the background environment to have the correctly aligment, the camera must be set after the environment:
+NOTICE: For the background environment to have the correctly alignment, the camera must be set after the environment:
 
-[DrawMesh]→[SetMaterial]→[SetPointLight]→[SetEnvironment]→[SetCamera].
+[DrawMesh]->[SetMaterial]->[SetPointLight]->[SetEnvironment]->[SetCamera].
 
 Also see: [HowToDrawThings]
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubTree__ (CommandRequired)|-|
+|__CubeMap__ (Texture2DRequired)|-|
+|__UpdateLive__ (Boolean)|-|
+|__Exposure__ (Single)|-|
+|__RenderBackground__ (Boolean)|-|
+|__BackgroundBlur__ (Single)|-|
+|__BackgroundColor__ (Vector4)|-|
+|__BackgroundDistance__ (Single)|-|
 ## Outputs
-| Name       | Type                      |
-| ---------- | ------------------------- |
-| __Output__ | T3.Core.DataTypes.Command |
-## Parameters
-| Name                   | Type                         | Relevancy |
-| ---------------------- | ---------------------------- | --------- |
-| __SubTree__            | T3.Core.DataTypes.Command    | Required  |
-| __CubeMap__            | SharpDX.Direct3D11.Texture2D | Required  |
-| __UpdateLive__         | System.Boolean               |           |
-| __Exposure__           | System.Single                |           |
-| __RenderBackground__   | System.Boolean               |           |
-| __BackgroundBlur__     | System.Single                |           |
-| __BackgroundColor__    | System.Numerics.Vector4      |           |
-| __BackgroundDistance__ | System.Single                |           |
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.Command|
 
 ___
 

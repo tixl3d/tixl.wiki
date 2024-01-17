@@ -3,20 +3,20 @@ in [lib.string](lib)
 
 ___
 
-Looks for an characters or strings in within another string and returns are new string with the matches replaced.
+Looks for characters or strings within another string and returns a new string with the matches replaced.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__OriginalString__ (String)|-|
+|__SearchPattern__ (String)|-|
+|__Replace__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__OriginalString__|System.String||
-|__SearchPattern__|System.String||
-|__Replace__|System.String||
 
 ___
 

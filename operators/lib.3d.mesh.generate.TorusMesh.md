@@ -3,23 +3,26 @@ in [lib.3d.mesh.generate](lib)
 
 ___
 
-description missing
+Generates a torus mesh with the given size and tessellation.
+
+You can use [TransformMesh] to rotate or translate the geometry. 
+Please also check out the presets.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Radius__ (Single)|-|
+|__Thickness__ (Single)|-|
+|__Segments__ (Int2)|-|
+|__Spin__ (Vector2)|-|
+|__Fill__ (Vector2)|-|
+|__SmoothAngle__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Data__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Radius__|System.Single||
-|__Thickness__|System.Single||
-|__Segments__|SharpDX.Size2||
-|__Spin__|System.Numerics.Vector2||
-|__Fill__|System.Numerics.Vector2||
-|__SmoothAngle__|System.Single||
 
 ___
 

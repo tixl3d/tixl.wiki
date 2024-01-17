@@ -7,20 +7,20 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SpeedFactor__ (Single)|-|
+|__OverrideTime__ (Single)|-|
+|__Amplitude__ (Vector2)|-|
+|__AmplitudeScale__ (Single)|-|
+|__Period__ (Vector3)|-|
+|__Phase__ (Vector3)|-|
+|__Offset__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Numerics.Vector2|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SpeedFactor__|System.Single||
-|__OverrideTime__|System.Single||
-|__Amplitude__|System.Numerics.Vector2||
-|__AmplitudeScale__|System.Single||
-|__Period__|System.Numerics.Vector3||
-|__Phase__|System.Numerics.Vector3||
-|__Offset__|System.Numerics.Vector3||
 
 ___
 

@@ -3,19 +3,19 @@ in [lib.string.datetime](lib)
 
 ___
 
-Prints a formatted string counting down a duration or time to/since a fixed date
+Prints a formatted string counting down a duration or time to/since a fixed date.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__LaunchTime__ (String)|-|
+|__Format__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__LaunchTime__|System.String||
-|__Format__|System.String||
 
 ___
 

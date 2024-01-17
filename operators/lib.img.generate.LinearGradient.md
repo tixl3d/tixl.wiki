@@ -3,31 +3,31 @@ in [lib.img.generate](lib)
 
 ___
 
-Renders a linear color ramp defined by a gradient. Can be very useful in combination with [Steps].
+Renders a linear color ramp defined by a gradient. This can be very useful in combination with [Steps].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Gradient__ (Gradient)|-|
+|__Center__ (Vector2)|-|
+|__Rotation__ (Single)|-|
+|__Size__ (Single)|-|
+|__Offset__ (Single)|-|
+|__PingPong__ (Boolean)|-|
+|__Repeat__ (Boolean)|-|
+|__Bias__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__SizeMode__ (Int32)|-|
+|__OffsetMode__ (Int32)|-|
+|__GenerateMips__ (Boolean)|-|
+|__BlendMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Gradient__|T3.Core.DataTypes.Gradient||
-|__Center__|System.Numerics.Vector2||
-|__Rotation__|System.Single||
-|__Size__|System.Single||
-|__Offset__|System.Single||
-|__PingPong__|System.Boolean||
-|__Repeat__|System.Boolean||
-|__Bias__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__SizeMode__|System.Int32||
-|__OffsetMode__|System.Int32||
-|__GenerateMips__|System.Boolean||
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__BlendMode__|System.Int32||
 
 ___
 

@@ -3,39 +3,39 @@ in [lib.img.generate](lib)
 
 ___
 
-description missing
+Generates a procedural rings texture that can produce a wide variety of radial patterns. Please try the presets.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Highlight__ (Vector4)|-|
+|__Radius__ (Vector2)|-|
+|__Position__ (Vector2)|-|
+|__Count__ (Single)|-|
+|__Feather__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__Offset__ (Single)|-|
+|___Segments__ (Vector2)|-|
+|___Twist__ (Vector2)|-|
+|___Thickness__ (Vector2)|-|
+|___Ratio__ (Vector2)|-|
+|___FillRatio__ (Single)|-|
+|___HighlightRatio__ (Single)|-|
+|__HighlightSeed__ (Int32)|-|
+|__Distort__ (Single)|-|
+|__Constrast__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__Seed__ (Int32)|-|
+|__BlendMode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Highlight__|System.Numerics.Vector4||
-|__Radius__|System.Numerics.Vector2||
-|__Position__|System.Numerics.Vector2||
-|__Count__|System.Single||
-|__Feather__|System.Single||
-|__Rotate__|System.Single||
-|__Offset__|System.Single||
-|___Segments__|System.Numerics.Vector2||
-|___Twist__|System.Numerics.Vector2||
-|___Thickness__|System.Numerics.Vector2||
-|___Ratio__|System.Numerics.Vector2||
-|___FillRatio__|System.Single||
-|___HighlightRatio__|System.Single||
-|__HighlightSeed__|System.Int32||
-|__Distort__|System.Single||
-|__Constrast__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__Seed__|System.Int32||
-|__BlendMode__|System.Int32||
 
 ___
 

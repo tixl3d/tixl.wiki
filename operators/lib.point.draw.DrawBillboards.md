@@ -3,52 +3,52 @@ in [lib.point.draw](lib)
 
 ___
 
-Draws points and billboard or quads. This a operators is very flexible and allows for a large spectrum of effects.
+Draws points and billboards or quads. This operator is very flexible and allows for a wide spectrum of effects.
 
-Its parameters are grouped into different section for various aspects of variations.
-
+Its parameters are grouped into different sections for various aspects of variations.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Scale__ (Single)|-|
+|__Stretch__ (Vector2)|-|
+|__UseWForScale__ (Boolean)|-|
+|__UseExtend__ (Boolean)|-|
+|__Offset__ (Vector3)|-|
+|__Orientation__ (Int32)|-|
+|__RotateZ__ (Single)|-|
+|__RotationAxis__ (Vector3)|-|
+|__Randomize__ (Single)|-|
+|__RandomPhase__ (Single)|-|
+|__RandomPosition__ (Vector3)|-|
+|__RandomRotate__ (Single)|-|
+|__RandomScale__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__ColorVariationMode__ (Int32)|-|
+|__ColorVariations__ (Gradient)|-|
+|__UseRotationAsRgba__ (Boolean)|-|
+|__ScaleDistribution__ (Int32)|-|
+|__Scales__ (Curve)|-|
+|__SpreadLength__ (Single)|-|
+|__SpreadPhase__ (Single)|-|
+|__SpreadPingPong__ (Boolean)|-|
+|__SpreadRepeat__ (Boolean)|-|
+|__Texture___ (Texture2D)|-|
+|__AtlasMode__ (Int32)|-|
+|__AtlasSize__ (Int2)|-|
+|__FxTexture__ (Texture2D)|-|
+|__FxTextureMode__ (Int32)|-|
+|__FxTextureAmount__ (Vector4)|-|
+|__BlendMode__ (Int32)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__AlphaCut__ (Single)|-|
+|__GPoints__ (BufferWithViewsRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Scale__|System.Single||
-|__Stretch__|System.Numerics.Vector2||
-|__UseWForScale__|System.Boolean||
-|__Offset__|System.Numerics.Vector3||
-|__Orientation__|System.Int32||
-|__RotateZ__|System.Single||
-|__RotationAxis__|System.Numerics.Vector3||
-|__Randomize__|System.Single||
-|__RandomPhase__|System.Single||
-|__RandomPosition__|System.Numerics.Vector3||
-|__RandomRotate__|System.Single||
-|__RandomScale__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__ColorVariationMode__|System.Int32||
-|__ColorVariations__|T3.Core.DataTypes.Gradient||
-|__UseRotationAsRgba__|System.Boolean||
-|__ScaleDistribution__|System.Int32||
-|__Scales__|T3.Core.DataTypes.Curve||
-|__SpreadLength__|System.Single||
-|__SpreadPhase__|System.Single||
-|__SpreadPingPong__|System.Boolean||
-|__SpreadRepeat__|System.Boolean||
-|__Texture___|SharpDX.Direct3D11.Texture2D|Relevant|
-|__AtlasMode__|System.Int32||
-|__AtlasSize__|SharpDX.Size2||
-|__FxTexture__|SharpDX.Direct3D11.Texture2D||
-|__FxTextureMode__|System.Int32||
-|__FxTextureAmount__|System.Numerics.Vector4||
-|__BlendMode__|System.Int32||
-|__EnableDepthWrite__|System.Boolean||
-|__AlphaCut__|System.Single||
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
 
 ___
 

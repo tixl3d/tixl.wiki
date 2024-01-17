@@ -7,24 +7,24 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Position__ (Vector2)|-|
+|__PositionZ__ (Single)|-|
+|__ScaleMode__ (Int32)|-|
+|__Scale__ (Single)|-|
+|__Stretch__ (Vector2)|-|
+|__Rotation__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__BlendMode__ (Int32)|-|
+|__EnableDepthTest__ (Boolean)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__Texture__ (Texture2DRelevant)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Position__|System.Numerics.Vector2||
-|__PositionZ__|System.Single||
-|__ScaleMode__|System.Int32||
-|__Scale__|System.Single||
-|__Stretch__|System.Numerics.Vector2||
-|__Rotation__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__BlendMode__|System.Int32||
-|__EnableDepthTest__|System.Boolean||
-|__EnableDepthWrite__|System.Boolean||
-|__Texture__|SharpDX.Direct3D11.Texture2D|Relevant|
 
 ___
 

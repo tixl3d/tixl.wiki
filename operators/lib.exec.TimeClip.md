@@ -3,7 +3,9 @@ in [lib.exec](lib)
 
 ___
 
-description missing
+Enables the sub graph on the left side only with the playback time is within the timeclips region allowing you to cut from scene to scene.
+
+This allows you to edit sequences similar to non-linear editing applications with timeclips in the timeline.
 
 ___
 

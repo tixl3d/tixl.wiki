@@ -7,16 +7,16 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__EnableZTest__ (Boolean)|-|
+|__EnableZWrite__ (Boolean)|-|
+|__Comparison__ (Comparison)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__DepthState__|SharpDX.Direct3D11.DepthStencilState|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__EnableZTest__|System.Boolean||
-|__EnableZWrite__|System.Boolean||
-|__Comparison__|SharpDX.Direct3D11.Comparison||
 
 ___
 

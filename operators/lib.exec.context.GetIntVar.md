@@ -3,20 +3,20 @@ in [lib.exec.context](lib)
 
 ___
 
-Reads a variable from context
+Reads a variable from the context.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__VariableName__ (String)|-|
+|__FallbackValue__ (Int32)|-|
+|__LogUpdates__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Int32|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__VariableName__|System.String||
-|__FallbackValue__|System.Int32||
-|__LogUpdates__|System.Int32||
 
 ___
 

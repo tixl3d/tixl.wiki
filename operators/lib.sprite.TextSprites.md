@@ -19,25 +19,25 @@ Check the examples.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Text__ (String)|-|
+|__Filepath__ (String)|-|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
+|__Spacing__ (Single)|-|
+|__LineHeight__ (Single)|-|
+|__Position__ (Vector3)|-|
+|__VerticalAlign__ (Int32)|-|
+|__HorizontalAlign__ (Int32)|-|
+|__OffsetBaseLine__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__PointBuffer__|T3.Core.DataTypes.BufferWithViews|
 |__SpriteBuffer__|T3.Core.DataTypes.BufferWithViews|
 |__Texture__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Text__|System.String||
-|__Filepath__|System.String||
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
-|__Spacing__|System.Single||
-|__LineHeight__|System.Single||
-|__Position__|System.Numerics.Vector3||
-|__VerticalAlign__|System.Int32||
-|__HorizontalAlign__|System.Int32||
-|__OffsetBaseLine__|System.Single||
 
 ___
 

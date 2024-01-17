@@ -7,28 +7,29 @@ Draws PBR shaded instances of a mesh defined by the connected point buffer. It u
 
 Checkout the [HowToDrawThings] on how to set these up.
 
-Also checkout [DrawMesh].
+Also checkout [DrawMesh] and [RepeatMeshAtPoints].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GPoints__ (BufferWithViewsRequired)|-|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
+|__EnableZWrite__ (Boolean)|-|
+|__EnableZTest__ (Boolean)|-|
+|__BlendMode__ (Int32)|-|
+|__Mesh__ (MeshBuffersRequired)|-|
+|__CullMode__ (CullMode)|-|
+|__UseWForSize__ (Boolean)|-|
+|__AlphaCutOff__ (Single)|-|
+|__FillMode__ (Int32)|-|
+|__UseExtend__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
-|__EnableZWrite__|System.Boolean||
-|__EnableZTest__|System.Boolean||
-|__BlendMode__|System.Int32||
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__CullMode__|SharpDX.Direct3D11.CullMode||
-|__UseWForSize__|System.Boolean||
-|__AlphaCutOff__|System.Single||
-|__FillMode__|System.Int32||
 
 ___
 

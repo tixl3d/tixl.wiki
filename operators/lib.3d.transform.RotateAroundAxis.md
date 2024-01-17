@@ -7,16 +7,16 @@ Applies a rotation to the transform matrix.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Command__ (CommandRequired)|-|
+|__Angle__ (SingleRelevant)|-|
+|__Axis__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Command__|T3.Core.DataTypes.Command|Required|
-|__Angle__|System.Single|Relevant|
-|__Axis__|System.Numerics.Vector3||
 
 ___
 

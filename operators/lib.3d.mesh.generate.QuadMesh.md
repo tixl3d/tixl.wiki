@@ -3,25 +3,25 @@ in [lib.3d.mesh.generate](lib)
 
 ___
 
-Generates are tesselated mesh.
+Generates a tessellated mesh.
 
 Also known as: Plane, Quad
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Segments__ (Int2)|-|
+|__Stretch__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Pivot__ (Vector2)|-|
+|__Center__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Data__|T3.Core.DataTypes.MeshBuffers|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Segments__|SharpDX.Size2||
-|__Stretch__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Pivot__|System.Numerics.Vector2||
-|__Center__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
 
 ___
 

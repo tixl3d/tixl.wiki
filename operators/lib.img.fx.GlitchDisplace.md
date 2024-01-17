@@ -7,29 +7,29 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__Rows__ (Int32)|-|
+|__Columns__ (Int32)|-|
+|__Scatter__ (Vector2)|-|
+|__Stretch__ (Vector2)|-|
+|__ScatterStretch__ (Vector2)|-|
+|__Size__ (Single)|-|
+|__Offset__ (Vector2)|-|
+|__ScatterOffset__ (Vector2)|-|
+|__Colorize__ (Vector4)|-|
+|__ColorRatio__ (Single)|-|
+|__Seed__ (Int32)|-|
+|__OverridePoints__ (BufferWithViews)|-|
+|__Mode__ (Int32)|-|
+|__Threshold__ (Single)|-|
+|__Amount__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output2__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__Rows__|System.Int32||
-|__Columns__|System.Int32||
-|__Scatter__|System.Numerics.Vector2||
-|__Stretch__|System.Numerics.Vector2||
-|__ScatterStretch__|System.Numerics.Vector2||
-|__Size__|System.Single||
-|__Offset__|System.Numerics.Vector2||
-|__ScatterOffset__|System.Numerics.Vector2||
-|__Colorize__|System.Numerics.Vector4||
-|__ColorRatio__|System.Single||
-|__Seed__|System.Int32||
-|__OverridePoints__|T3.Core.DataTypes.BufferWithViews||
-|__Mode__|System.Int32||
-|__Threshold__|System.Single||
-|__Amount__|System.Single||
 
 ___
 

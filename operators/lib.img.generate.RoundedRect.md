@@ -7,27 +7,27 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2D)|-|
+|__Fill__ (Vector4)|-|
+|__Background__ (Vector4)|-|
+|__Center__ (Vector2)|-|
+|__Stretch__ (Vector2)|-|
+|__Scale__ (Single)|-|
+|__Rotate__ (Single)|-|
+|__Round__ (Single)|-|
+|__StrokeColor__ (Vector4)|-|
+|__Stroke__ (Single)|-|
+|__Feather__ (Single)|-|
+|__FeatherBias__ (Single)|-|
+|__Resolution__ (Int2)|-|
+|__GenerateMips__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D||
-|__Fill__|System.Numerics.Vector4||
-|__Background__|System.Numerics.Vector4||
-|__Center__|System.Numerics.Vector2||
-|__Stretch__|System.Numerics.Vector2||
-|__Scale__|System.Single||
-|__Rotate__|System.Single||
-|__Round__|System.Single||
-|__StrokeColor__|System.Numerics.Vector4||
-|__Stroke__|System.Single||
-|__Feather__|System.Single||
-|__FeatherBias__|System.Single||
-|__Resolution__|SharpDX.Size2||
-|__GenerateMips__|System.Boolean||
 
 ___
 

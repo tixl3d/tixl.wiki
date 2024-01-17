@@ -3,15 +3,14 @@ in [lib.img.generate](lib)
 
 ___
 
-Loads an image file as a Texture2d.
+Loads an image file as a Texture2D.
 
-Some notes: 
+Some notes:
+- Resources are cached, so accessing the same filename again will be much faster.
+- An ImageBuffer will forward its size so that image FX operators will produce buffers of identical sizes.
+- Mipmaps are created automatically.
 
-- Resources are cached, so that when you access that filename again, it will load much faster.
-- An ImageBuffer will forward their size so that image fx operators and will produce buffers of idential sizes.
-- Mipmaps will be created automatically.
-
-Most image types are supported, but only 8bit.
+Most image types are supported, but only in 8-bit.
 
 ___
 

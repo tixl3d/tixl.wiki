@@ -3,19 +3,19 @@ in [lib.math.floats](lib)
 
 ___
 
-Takes in a list of Vector2 and picks the y component of the pair where X is closest to LoopupValue
+Takes in a list of Vector2 and picks the y component of the pair where X is closest to LookupValue.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputValue__ (Single)|-|
+|__InputAndOutputPairs__ (Vector2Required)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputValue__|System.Single||
-|__InputAndOutputPairs__|System.Numerics.Vector2|Required|
 
 ___
 

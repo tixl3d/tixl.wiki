@@ -5,21 +5,23 @@ ___
 
 Plots a history curve of a value.
 
+This can be useful for debugging executables. While using the editor you might want to try [KeepFloatValues] or pinning a value operator to the output window.
+
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (SingleRequired)|-|
+|__Color__ (Vector4)|-|
+|__Label__ (String)|-|
+|__RangeMin__ (Single)|-|
+|__RangeMax__ (Single)|-|
+|__Reset__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single|Required|
-|__Color__|System.Numerics.Vector4||
-|__Label__|System.String||
-|__RangeMin__|System.Single||
-|__RangeMax__|System.Single||
-|__Reset__|System.Boolean||
 
 ___
 

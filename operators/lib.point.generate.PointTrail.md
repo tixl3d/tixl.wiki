@@ -3,22 +3,22 @@ in [lib.point.generate](lib)
 
 ___
 
-description missing
+Keeps previous copies of points in a cycling buffer that can be used to draw trails and other effects.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GPoints__ (BufferWithViewsRequired)|-|
+|__TrailLength__ (Int32)|-|
+|__IsEnabled__ (Boolean)|-|
+|__Reset__ (Boolean)|-|
+|__AddSeperatorThreshold__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__TrailLength__|System.Int32||
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__IsEnabled__|System.Boolean||
-|__Reset__|System.Boolean||
-|__AddSeperatorThreshold__|System.Single||
 
 ___
 

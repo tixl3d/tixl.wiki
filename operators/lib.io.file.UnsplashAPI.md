@@ -3,25 +3,25 @@ in [lib.io.file](lib)
 
 ___
 
-Fetch image urls from Unsplash API. Use [LoadImageFromUrl] to load the results.
+Fetch image URLs from Unsplash API. Use [LoadImageFromUrl] to load the results.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GetPhotoIndex__ (Int32)|-|
+|__ApiToken__ (String)|-|
+|__TriggerRequest__ (Boolean)|-|
+|__Search__ (String)|-|
+|__CollectionId__ (String)|-|
+|__MaxResultCount__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__PhotoUrl__|System.String|
 |__PhotoAuthor__|System.String|
 |__ResultList__|System.Collections.Generic.List`1[System.String]|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__GetPhotoIndex__|System.Int32||
-|__ApiToken__|System.String||
-|__TriggerRequest__|System.Boolean||
-|__Search__|System.String||
-|__CollectionId__|System.String||
-|__MaxResultCount__|System.Int32||
 
 ___
 

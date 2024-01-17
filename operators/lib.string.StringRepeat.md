@@ -7,15 +7,15 @@ Repeats a string multiple times.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Fragment__ (String)|-|
+|__Count__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Fragment__|System.String||
-|__Count__|System.Int32||
 
 ___
 

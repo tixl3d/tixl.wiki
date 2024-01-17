@@ -7,21 +7,21 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__DepthStencilView__ (DepthStencilView)|-|
+|__RenderTargetViews__ (RenderTargetView)|-|
+|__UnorderedAccessViews__ (UnorderedAccessView)|-|
+|__DepthStencilState__ (DepthStencilState)|-|
+|__DepthStencilReference__ (Int32)|-|
+|__BlendState__ (BlendState)|-|
+|__BlendFactor__ (Vector4)|-|
+|__BlendSampleMask__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__DepthStencilView__|SharpDX.Direct3D11.DepthStencilView||
-|__RenderTargetViews__|SharpDX.Direct3D11.RenderTargetView||
-|__UnorderedAccessViews__|SharpDX.Direct3D11.UnorderedAccessView||
-|__DepthStencilState__|SharpDX.Direct3D11.DepthStencilState||
-|__DepthStencilReference__|System.Int32||
-|__BlendState__|SharpDX.Direct3D11.BlendState||
-|__BlendFactor__|System.Numerics.Vector4||
-|__BlendSampleMask__|System.Int32||
 
 ___
 

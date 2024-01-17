@@ -7,24 +7,24 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Sequence__ (String)|-|
+|__SequenceIndex__ (Int32)|-|
+|__UpdateMode__ (Int32)|-|
+|__Rate__ (Single)|-|
+|__OutputMode__ (Int32)|-|
+|__MinValue__ (Single)|-|
+|__MaxValue__ (Single)|-|
+|__Bias__ (Single)|-|
+|__RecordValue__ (Single)|-|
+|__OverrideTime__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
 |__WasStep__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Sequence__|System.String||
-|__SequenceIndex__|System.Int32||
-|__UpdateMode__|System.Int32||
-|__Rate__|System.Single||
-|__OutputMode__|System.Int32||
-|__MinValue__|System.Single||
-|__MaxValue__|System.Single||
-|__Bias__|System.Single||
-|__RecordValue__|System.Single||
-|__OverrideTime__|System.Single||
 
 ___
 

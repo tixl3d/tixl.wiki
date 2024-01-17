@@ -7,19 +7,19 @@ Samples the incoming points into a set of spline points.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SampleCount__ (Int32)|-|
+|__PreSampleSteps__ (Int32)|-|
+|__UpVector__ (Vector3)|-|
+|__Curvature__ (Single)|-|
+|__Points__ (StructuredList)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 |__SampledPoints__|T3.Core.DataTypes.StructuredList|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SampleCount__|System.Int32||
-|__PreSampleSteps__|System.Int32||
-|__UpVector__|System.Numerics.Vector3||
-|__Curvature__|System.Single||
-|__Points__|T3.Core.DataTypes.StructuredList||
 
 ___
 

@@ -7,17 +7,17 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViews)|-|
+|__NearRange__ (Single)|-|
+|__FarRange__ (Single)|-|
+|__WForDistance__ (Curve)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews||
-|__NearRange__|System.Single||
-|__FarRange__|System.Single||
-|__WForDistance__|T3.Core.DataTypes.Curve||
 
 ___
 

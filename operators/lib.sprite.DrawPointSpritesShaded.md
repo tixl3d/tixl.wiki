@@ -7,22 +7,22 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__GPoints__ (BufferWithViewsRequired)|-|
+|__Sprites__ (BufferWithViewsRequired)|-|
+|__Texture__ (Texture2DRequired)|-|
+|__Color__ (Vector4)|-|
+|__Size__ (Single)|-|
+|__AlphaCutOff__ (Single)|-|
+|__EnableDepthWrite__ (Boolean)|-|
+|__BlendMod__ (Int32)|-|
+|__Culling__ (CullMode)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__GPoints__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Sprites__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Texture__|SharpDX.Direct3D11.Texture2D|Required|
-|__Color__|System.Numerics.Vector4||
-|__Size__|System.Single||
-|__AlphaCutOff__|System.Single||
-|__EnableDepthWrite__|System.Boolean||
-|__BlendMod__|System.Int32||
-|__Culling__|SharpDX.Direct3D11.CullMode||
 
 ___
 

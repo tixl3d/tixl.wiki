@@ -8,22 +8,22 @@ Provides a 3d position in world space that can but used to drive other component
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Position__ (Vector3)|-|
+|__Size__ (Single)|-|
+|__Thickness__ (Single)|-|
+|__Color__ (Vector4)|-|
+|__EnableDepthTest__ (Boolean)|-|
+|__Visibility__ (GizmoVisibility)|-|
+|__Label__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 |__Pos__|System.Numerics.Vector3|
 |__DistanceToCamera__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Position__|System.Numerics.Vector3||
-|__Size__|System.Single||
-|__Thickness__|System.Single||
-|__Color__|System.Numerics.Vector4||
-|__EnableDepthTest__|System.Boolean||
-|__Visibility__|T3.Core.Operator.GizmoVisibility||
-|__Label__|System.String||
 
 ___
 

@@ -3,22 +3,22 @@ in [lib.io.time.vj](lib)
 
 ___
 
-DANGER: Overriding the BPM-rate will interfere with your playback and animation speed. 
+DANGER: Overriding the BPM rate will interfere with your playback and animation speed. 
 
-Only use this operator, if you know what you're doing (e.g. in VJ-set context where the bpm-rate is provided by an external source like MIDI or OSC)
+Only use this operator if you know what you're doing (e.g., in VJ-set context where the BPM rate is provided by an external source like MIDI or OSC)
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__SubGraph__ (CommandRequired)|-|
+|__BpmRate__ (Single)|-|
+|__TriggerUpdate__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Commands__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__SubGraph__|T3.Core.DataTypes.Command|Required|
-|__BpmRate__|System.Single||
-|__TriggerUpdate__|System.Boolean||
 
 ___
 

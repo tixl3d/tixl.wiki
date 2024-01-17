@@ -7,6 +7,11 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Texture__ (Texture2DRequired)|-|
+|__ArrayIndex__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|

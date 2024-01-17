@@ -7,15 +7,15 @@ Switches between different point buffers.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (BufferWithViewsRequired)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|T3.Core.DataTypes.BufferWithViews||
-|__Index__|System.Int32||
 
 ___
 

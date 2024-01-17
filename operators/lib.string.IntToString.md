@@ -5,19 +5,19 @@ ___
 
 Converts an [IntValue] to a string.
 
-Tip: You can override the string formatting to something like... "{0:0} times" add prefexis or suffixes.
+Tip: You can override the string formatting to something like... "{0:0} times" add prefixes or suffixes.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Int32)|-|
+|__Format__ (String)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Int32||
-|__Format__|System.String||
 
 ___
 

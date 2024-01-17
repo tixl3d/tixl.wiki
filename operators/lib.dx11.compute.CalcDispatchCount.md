@@ -5,19 +5,19 @@ ___
 
 Uses the ThreadCount information from a compute shader to convert an element count into a thread group dispatch count.
 
-For 2D Textures also see [SizeToDispatchCount].
+For 2D Textures, also see [SizeToDispatchCount].
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__ThreadGroupSize__ (Int3Required)|-|
+|__Count__ (Int32Required)|-|
 ## Outputs
 |Name|Type|
 |----|---|
-|__DispatchCount__|SharpDX.Int3|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__ThreadGroupSize__|SharpDX.Int3||
-|__Count__|System.Int32||
+|__DispatchCount__|T3.Core.DataTypes.Vector.Int3|
 
 ___
 

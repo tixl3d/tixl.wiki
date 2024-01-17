@@ -7,30 +7,30 @@ Transform some points
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Translation__ (Vector3)|-|
+|__Rotation__ (Vector3)|-|
+|__Scale__ (Vector3)|-|
+|__UniformScale__ (Single)|-|
+|__UpdateRotation__ (Boolean)|-|
+|__ScaleW__ (Single)|-|
+|__OffsetW__ (Single)|-|
+|__Space__ (Int32)|-|
+|__WIsWeight__ (Boolean)|-|
+|__Start__ (Single)|-|
+|__LengthFactor__ (Single)|-|
+|__Take__ (Int32)|-|
+|__Skip__ (Int32)|-|
+|__Scatter__ (Single)|-|
+|__OnlyKeepTake__ (Boolean)|-|
+|__TestParam__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Points__|T3.Core.DataTypes.BufferWithViews|Required|
-|__Translation__|System.Numerics.Vector3||
-|__Rotation__|System.Numerics.Vector3||
-|__Scale__|System.Numerics.Vector3||
-|__UniformScale__|System.Single||
-|__UpdateRotation__|System.Boolean||
-|__ScaleW__|System.Single||
-|__OffsetW__|System.Single||
-|__Space__|System.Int32||
-|__WIsWeight__|System.Boolean||
-|__Start__|System.Single||
-|__LengthFactor__|System.Single||
-|__Take__|System.Int32||
-|__Skip__|System.Int32||
-|__Scatter__|System.Single||
-|__OnlyKeepTake__|System.Boolean||
-|__TestParam__|System.Single||
 
 ___
 

@@ -5,7 +5,6 @@ ___
 
 Returns the bass audio FFT buffer during soundtrack playback.
 
-
 ___
 
 ## Outputs

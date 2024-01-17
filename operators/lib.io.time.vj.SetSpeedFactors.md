@@ -24,19 +24,19 @@ To keep things flexible it supports Image and Commands types (but not crossing b
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Commands__ (CommandRequired)|-|
+|__Texture__ (Texture2D)|-|
+|__SpeedFactorA__ (Single)|-|
+|__SpeedFactorB__ (Single)|-|
+|__ApplyAs__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__OutputCommand__|T3.Core.DataTypes.Command|
 |__Output__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Commands__|T3.Core.DataTypes.Command|Required|
-|__Texture__|SharpDX.Direct3D11.Texture2D||
-|__SpeedFactorA__|System.Single||
-|__SpeedFactorB__|System.Single||
-|__ApplyAs__|System.Int32||
 
 ___
 

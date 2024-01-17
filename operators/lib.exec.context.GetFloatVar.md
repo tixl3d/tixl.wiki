@@ -3,24 +3,23 @@ in [lib.exec.context](lib)
 
 ___
 
-Fetches a float variable from the context. 
-Use [SetContextVariable] to set variable further up the graph.
+Fetches a float variable from the context.
+Use [SetContextVariable] to set the variable further up the graph.
 
 Important:
-
-If you're using this together with [Loop] don't forget to use f as normalized progress variable.
+If you're using this together with [Loop], don't forget to use 'f' as the normalized progress variable.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Variable__ (String)|-|
+|__FallbackDefault__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Variable__|System.String||
-|__FallbackDefault__|System.Single||
 
 ___
 

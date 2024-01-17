@@ -7,19 +7,19 @@ description missing
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__X__ (Single)|-|
+|__Y__ (Single)|-|
+|__Width__ (Single)|-|
+|__Height__ (Single)|-|
+|__MinDepth__ (Single)|-|
+|__MaxDepth__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|SharpDX.Mathematics.Interop.RawViewportF|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__X__|System.Single||
-|__Y__|System.Single||
-|__Width__|System.Single||
-|__Height__|System.Single||
-|__MinDepth__|System.Single||
-|__MaxDepth__|System.Single||
 
 ___
 

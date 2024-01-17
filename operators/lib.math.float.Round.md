@@ -3,20 +3,20 @@ in [lib.math.float](lib)
 
 ___
 
-Adanced version of rounding. See https://www.desmos.com/calculator/rojg8taxot for more additional details.
+Advanced version of rounding. See https://www.desmos.com/calculator/rojg8taxot for more additional details.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Value__ (Single)|-|
+|__StepsPerUnit__ (Single)|-|
+|__RoundRatio__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Single|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Value__|System.Single||
-|__StepsPerUnit__|System.Single||
-|__RoundRatio__|System.Single||
 
 ___
 

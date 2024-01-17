@@ -7,23 +7,23 @@ Draws a mesh without any shading.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Mesh__ (MeshBuffersRequired)|-|
+|__Color__ (Vector4)|-|
+|__BlendMode__ (Int32)|-|
+|__Culling__ (CullMode)|-|
+|__EnableZTest__ (Boolean)|-|
+|__EnableZWrite__ (Boolean)|-|
+|__Texture__ (Texture2DRelevant)|-|
+|__UseCubeMap__ (Boolean)|-|
+|__AlphaCutOff__ (Single)|-|
+|__BlurLevel__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Mesh__|T3.Core.DataTypes.MeshBuffers|Required|
-|__Color__|System.Numerics.Vector4||
-|__BlendMode__|System.Int32||
-|__Culling__|SharpDX.Direct3D11.CullMode||
-|__EnableZTest__|System.Boolean||
-|__EnableZWrite__|System.Boolean||
-|__Texture__|SharpDX.Direct3D11.Texture2D|Relevant|
-|__UseCubeMap__|System.Boolean||
-|__AlphaCutOff__|System.Single||
-|__BlurLevel__|System.Single||
 
 ___
 

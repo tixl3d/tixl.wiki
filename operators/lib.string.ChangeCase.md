@@ -7,15 +7,15 @@ Changes a case of string to upper or lower case.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__InputText__ (String)|-|
+|__Mode__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__InputText__|System.String||
-|__Mode__|System.Int32||
 
 ___
 

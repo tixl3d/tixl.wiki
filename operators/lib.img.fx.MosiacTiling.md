@@ -3,31 +3,31 @@ in [lib.img.fx](lib)
 
 ___
 
-This subdevides the incoming image into resursive tiles.
+This subdivides the incoming image into recursive tiles.
 
 Check out the presets for an overview.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Image__ (Texture2DRequired)|-|
+|__FxTextures__ (Texture2D)|-|
+|__Center__ (Vector2)|-|
+|__Stretch__ (Vector2)|-|
+|__Size__ (Single)|-|
+|__SubdivisionThreshold__ (Single)|-|
+|__Padding__ (Single)|-|
+|__Feather__ (Single)|-|
+|__GapColor__ (Vector4)|-|
+|__MixOriginal__ (Single)|-|
+|__MaxSubdivisions__ (Int32)|-|
+|__Randomize__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Image__|SharpDX.Direct3D11.Texture2D|Required|
-|__FxTextures__|SharpDX.Direct3D11.Texture2D||
-|__Center__|System.Numerics.Vector2||
-|__Stretch__|System.Numerics.Vector2||
-|__Size__|System.Single||
-|__SubdivisionThreshold__|System.Single||
-|__Padding__|System.Single||
-|__Feather__|System.Single||
-|__GapColor__|System.Numerics.Vector4||
-|__MixOriginal__|System.Single||
-|__MaxSubdivisions__|System.Int32||
-|__Randomize__|System.Single||
 
 ___
 

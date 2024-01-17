@@ -3,21 +3,19 @@ in [lib.math.bool](lib)
 
 ___
 
-Returns True if both inputs are true.
-
-Consider using [All] if you want to test more than two booleans for true.
+Returns True if both inputs are true. Consider using [All] if you want to test more than two booleans for true.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__A__ (Boolean)|-|
+|__B__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.Boolean|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__A__|System.Boolean||
-|__B__|System.Boolean||
 
 ___
 

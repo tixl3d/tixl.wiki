@@ -3,21 +3,19 @@ in [lib.img.use](lib)
 
 ___
 
-Picks one of the connected textures.
-
-Only the selected connection will be updated.
+Picks one of the connected textures. Only the selected connection will be updated.
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Input__ (Texture2DRequired)|-|
+|__Index__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Selected__|SharpDX.Direct3D11.Texture2D|
-## Parameters
-|Name|Type|Relevancy|
-|----|---|---|
-|__Input__|SharpDX.Direct3D11.Texture2D|Required|
-|__Index__|System.Int32||
 
 ___
 

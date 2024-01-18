@@ -1,26 +1,26 @@
 # Contributing to the Wiki
 
-On this page we collect best practices on how to improve Tooll's documentation on the wiki.
+This page details the best practices on how to improve Tooll's documentation on the wiki.
 
 ## Guidelines
 
 Wiki pages should follow the following guidelines:
 
-- Page names should start follow this convention: `dev.PascalScale.md` (Please don't use hyphons "-"). 
-- Before creating new pages please make sure a page covering similar topic doesn't already exist.
-- Please don't create pages describing Operators because these are automatically created.
-- Avoid html formatting `<br>` unless necessary.
+- Page names should start follow this convention: `dev.PascalScale.md` (Please don't use hyphens "-"). 
+- Before creating new pages, please make sure a page covering a similar topic doesn't already exist.
+- Please don't create pages describing operators (see Writing Operator Descriptors below).
+- Avoid html formatting such as `<br>` unless necessary.
 
 
 ## Use a proper editor
 
-Working on the github website is okay for quick fixes, but for better ease of use, you should download the wiki and use Visual Studio Code: It has an awesome inline editor that also allows linking between pages:
+Working on the github website is okay for quick fixes, but for better ease of use, you should download the wiki and use Visual Studio Code. It has an awesome inline editor that also allows linking between pages:
 
 ![Animation](https://user-images.githubusercontent.com/1732545/176954549-1fc8a6bf-4ce6-495a-9b41-e0f817f7e10a.gif)
 
 To do so:
 
-1. In wiki click icon under "Clone this wiki locally" 
+1. In the wiki, click the Copy icon under "Clone this wiki locally" 
 
 ![image](https://user-images.githubusercontent.com/1732545/176954809-434ba1a2-4952-4a10-a66e-665bac249b18.png)
 
@@ -38,52 +38,86 @@ To do so:
 
 
 
-## Best practices for Operator descriptions
+## Writing operator descriptions
+____
+The wiki pages for operators are auto-generated based on the operators' descriptions within Tooll3. That means that any contributions made directly to that section of the wiki will be overwritten on a regular basis. If you want to contribute operator descriptions, you'll need to [install the development environment](help.Installation) and write them in-application.
 
-- Be short an concise
-- 
+Currently, T3 only supports plaintext within operator descriptions. This means it should be kept as readable as possible without Markdown formatting, ie. use minimal *emphasis* or **bold** text, and avoid images.
+
+Throughout this guide, the [Time] operator will be used as an example.
 
 ### Summary statement
+____
+Start with a one-line summary.
+It should quickly convey the function of the operator, and nothing more.
+*Every library operator* should have a one-line summary, even the simplest ones.
 
-- Start with a very short summary
+Guidelines:
+- Keep it concise and to the point.
+- Avoid padding text with phrases like "This operator does..." or "A handy tool to..."
+- If an operator is an internal helper, begin the summary with "Internal helper."
+#### Example: the [Time] operator
+Returns the time elapsed since the beginning of playback.
 
-Take this example from [SetContextVariable]:
+### Synonyms
+____
+The next line underneath the summary should be the word `AKA:` followed by synonyms for the operator name - any other terms that users might search for when looking for this operator. This mitigates the need for bloated SEO-style descriptions.
 
-> Writes a float value to the context float variable dictionary.
+Guidelines:
+- Separate words with commas.
+- Use one-word synonyms only.
+#### Example: the [Time] operator
+AKA: clock, seconds, bars
 
-Avoid intro statements like...
->❌ This Operator does divide two ints
+### Further details
+____
+Operators that need a more in-depth explanation can have as many paragraphs as necessary in this section. These paragraphs should describe, in detail, how to use the operator. This explanation is not necessary for more simple operators.
 
->✔ Divides two integer values.
+Generally there's no need to explain the exact internal logic behind how an operator works. Most of that information is not necessary in knowing how to use the operator - and anyway, a curious individual could just open it up and look inside to find out!
+Some operators in T3 can behave erratically or unintuitively due to the way their internal logic works. In these cases, it might make sense to mention why this behavior occurs - but it would be much better to patch the operators to be more intuitive.
 
+Guidelines:
+- Avoid first- or second-person pronouns ("I like to do A", "This op works best if you do B").
+- Avoid subjective descriptions ("This op creates an interesting effect").
+- Include long-form descriptions of parameter functions here, rather than in the parameters' descriptions.
+- No need to refer to "The operator" or "The (function)".
+- Not everything can be explained through text! Sometimes examples or videos are necessary.
+#### Example: the [Time] operator
+Will pause when playback is stopped, unless the "LocalFxTimeInBars" mode is selected. 
 
->❌ This is the Operator that does ...
+### Parameter descriptions
+____
+Individual parameters can have their own descriptions. These are only necessary if the name of the parameter is insufficient to describe its function. Parameter descriptions should be kept short - more detailed explanations can go in the main operator description.
 
->❌ A nice ...
+Guidelines:
+- Keep descriptions concise and to the point.
+- Don't describe parameters that are self-evident ("Radius: sets the radius of the sphere").
+#### Example: the [Time] operator
+**Mode**: (no description needed)
+**SpeedFactor**: Rate at which time increases.
 
-✔ Give context if an operator is internal
-> An internal helper to .... 
+### Tips & advice
+____
+The Tips section at the bottom of the description is for more subjective content. Advice on optimization, interesting combinations to try, or other recommendations can be made here. Tips should be written in bullet-list format.
 
-- ⚠ Only add descriptions to operators you're absolutely sure you understand what it's doing. If in doubt ask @pixtur on discord. Always remember: An incorrect or misleading documentation is worse than no documentation.
-- 
+Guidelines:
+- Tips can (but don't have to) be phrased like instructions. This means second-person pronouns are fine.
+- First-person pronouns should still be avoided. Tips can generally be rephrased to remove them ("I like to set A to 3 and tweak B, it creates an interesting effect!" -> "Try setting A to 3 and tweaking B, it creates an interesting effect!")
+#### Example: the [Time] operator
+Tips:
+- If you want to restart the timer during playback, try the [Accumulator] operator.
 
-Only add details the are not obvious:
+### All together now!
+____
+Below is the full example description for the [Time] operator. (Note that parameter descriptions are not shown - they have their own section within the application.)
 
->❌ Radius sets the radius of the blob.
-
-
-### Formatting Operator descriptions
-
-Since the wiki-documentation is directly used inside Tooll, we have to restrict the formatting to make it as readable as possible without markdown formatting. (Although eventually we should add markdown formatting for this).
-
-An example for how the formatting should look like:
 ```
-Headline
--------
-Some description
+Returns the elapsed time since the beginning of playback.
 
-- line A
-- line B
+AKA: clock, seconds, bars
+
+Will pause when playback is stopped, unless the "LocalFxTimeInBars" mode is selected.
+
+Tips:
+- If you want to restart the timer during playback, try the [Accumulator] operator.
 ```
-
-Avoid images.

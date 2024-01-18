@@ -113,4 +113,6 @@ Will pause when playback is stopped, unless the "LocalFxTimeInBars" mode is sele
 
 Tips:
 - If you want to restart the timer during playback, try the [Modulo] operator.
+
+Note: [Time] uses LocalFxTimeInBars as default setting.. meaning IdleTime is shown when Timeline is Not playing
 ```

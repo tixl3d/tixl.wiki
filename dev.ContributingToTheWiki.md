@@ -39,7 +39,6 @@ To do so:
 
 
 ## Writing operator descriptions
-____
 The wiki pages for operators are auto-generated based on the operators' descriptions within Tooll3. That means that any contributions made directly to that section of the wiki will be overwritten on a regular basis. If you want to contribute operator descriptions, you'll need to [install the development environment](help.Installation) and write them in-application.
 
 Currently, T3 only supports plaintext within operator descriptions. This means it should be kept as readable as possible without Markdown formatting, ie. use minimal *emphasis* or **bold** text, and avoid images.
@@ -47,7 +46,6 @@ Currently, T3 only supports plaintext within operator descriptions. This means i
 Throughout this guide, the [Time] operator will be used as an example.
 
 ### Summary statement
-____
 Start with a one-line summary.
 It should quickly convey the function of the operator, and nothing more.
 *Every library operator* should have a one-line summary, even the simplest ones.
@@ -60,7 +58,6 @@ Guidelines:
 Returns the time elapsed since the beginning of playback.
 
 ### Synonyms
-____
 The next line underneath the summary should be the word `AKA:` followed by synonyms for the operator name - any other terms that users might search for when looking for this operator. This mitigates the need for bloated SEO-style descriptions.
 
 Guidelines:
@@ -70,7 +67,6 @@ Guidelines:
 AKA: clock, seconds, bars
 
 ### Further details
-____
 Operators that need a more in-depth explanation can have as many paragraphs as necessary in this section. These paragraphs should describe, in detail, how to use the operator. This explanation is not necessary for more simple operators.
 
 Generally there's no need to explain the exact internal logic behind how an operator works. Most of that information is not necessary in knowing how to use the operator - and anyway, a curious individual could just open it up and look inside to find out!
@@ -86,7 +82,6 @@ Guidelines:
 Will pause when playback is stopped, unless the "LocalFxTimeInBars" mode is selected. 
 
 ### Parameter descriptions
-____
 Individual parameters can have their own descriptions. These are only necessary if the name of the parameter is insufficient to describe its function. Parameter descriptions should be kept short - more detailed explanations can go in the main operator description.
 
 Guidelines:
@@ -97,7 +92,6 @@ Guidelines:
 **SpeedFactor**: Rate at which time increases.
 
 ### Tips & advice
-____
 The Tips section at the bottom of the description is for more subjective content. Advice on optimization, interesting combinations to try, or other recommendations can be made here. Tips should be written in bullet-list format.
 
 Guidelines:
@@ -108,7 +102,6 @@ Tips:
 - If you want to restart the timer during playback, try the [Accumulator] operator.
 
 ### All together now!
-____
 Below is the full example description for the [Time] operator. (Note that parameter descriptions are not shown - they have their own section within the application.)
 
 ```

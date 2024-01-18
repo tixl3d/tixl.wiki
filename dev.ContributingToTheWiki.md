@@ -112,5 +112,5 @@ AKA: clock, seconds, bars
 Will pause when playback is stopped, unless the "LocalFxTimeInBars" mode is selected.
 
 Tips:
-- If you want to restart the timer during playback, try the [Accumulator] operator.
+- If you want to restart the timer during playback, try the [Modulo] operator.
 ```

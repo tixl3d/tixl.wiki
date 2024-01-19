@@ -8,7 +8,7 @@ Wiki pages should follow the following guidelines:
 
 - Page names should start follow this convention: `dev.PascalScale.md` (Please don't use hyphens "-"). 
 - Before creating new pages, please make sure a page covering a similar topic doesn't already exist.
-- Please don't create pages describing operators (see Writing Operator Descriptors below).
+- Please don't create pages describing operators (see [Designing Operators](dev.OperatorConventions) for more info).
 - Avoid html formatting such as `<br>` unless necessary.
 
 

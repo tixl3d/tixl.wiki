@@ -1,6 +1,6 @@
 # Tooll3 
 
-Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](dev.ContributingToTheWiki) ).
+Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](dev.WikiConventions) ).
 
 ### User Guide
 
@@ -37,16 +37,24 @@ Advanced features
 - [Release Notes v3.4](ReleaseNotes.v3.4)
 
 ### Development
-- [DocumentationPush](dev.DocumentationPush)
-- [Contributing](dev.Contributing)
-- [ContributingToTheWiki](dev.ContributingToTheWiki)
 - [StandAloneBuilds](dev.StandAloneBuilds)
 - [UsingRenderDocs](dev.UsingRenderDoc)
 - [WorkingWithGit](dev.WorkingWithGit)
-- [CodingConventions](dev.CodingConventions)
 - [DebuggingPlayer](dev.DebuggingPlayer)
 
+### How to contribute
+
+- [Contributing](dev.Contributing)
+
+### Style guides
+
+- [CodingConventions](dev.CodingConventions)
+- [ContributingToTheWiki](dev.WikiConventions)
+- [OperatorConventions](dev.OperatorConventions)
+
 ### Discussions
+
+- [DocumentationPush](dev.DocumentationPush)
 - [UserTests.DeadMau5](UserTests.DeadMau5)
 
 ___ 

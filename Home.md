@@ -8,7 +8,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Installation](help.Installation)
 - [Introduction](help.Introduction)
 
-Getting started
+### Getting started
 
 - [Basic Concepts](help.Concepts)
 - [How Tooll Works](help.HowToollWorks)
@@ -21,8 +21,9 @@ Getting started
 - [Presets and Snapshots](help.PresetsAndSnapshots)
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
 - [Using backups](help.Backups)
+- [Realtime Rendering for Artists](help.RealtimeRendering)
 
-Advanced features
+### Advanced features
 
 - [Writing complex compute shaders](help.ShaderDevelopmentExample)
 - [Adding new fonts](help.AddingFonts)

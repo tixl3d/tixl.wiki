@@ -31,6 +31,8 @@ Avoid when:
 
 ## Cube Maps
 
+## Blend Modes
+
 ## The Render Pipeline
 
 ## Shaders

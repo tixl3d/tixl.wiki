@@ -27,15 +27,54 @@ Avoid when:
 
 ## Z-Buffer
 
+The Z-buffer, also known as the **depth buffer**, is a crucial concept in 3D rendering. 
+
+In simple terms, the Z-buffer stores information about the depth or distance of each pixel from the viewer's perspective in a 3D scene. The "Z" in Z-buffer stands for the "depth" axis in the 3D coordinate system, in TOOLL3 pointing away from the camera..
+
+Here's a breakdown of how the Z-buffer works:
+
+1. **Depth Information**: Each pixel in the Z-buffer stores a value representing its distance from the viewer along the Z-axis. The depth value is typically measured as a linear distance or as a value in a normalized range (e.g., between 0 and 1).
+2. When **rendering** a 3D scene, objects are drawn onto the screen one at a time. The Z-buffer is used to keep track of the depth of each pixel as objects are drawn.
+3. **Depth Testing**: Before drawing a pixel on the screen, the Z-buffer is consulted to check whether the new pixel is closer to the viewer than the existing pixel at that position. If the new pixel is closer, it is drawn, and its depth value is updated in the Z-buffer. If it's farther away, it is discarded.
+4. Hidden Surface Removal: The Z-buffer helps in automatically handling hidden surfaces, ensuring that only the closest visible surfaces are rendered. This process is known as depth buffering or z-buffering.
+
+In Tooll you enable depth buffer in  [RenderTarget]. it will then manage all the necessary internal steps. If enabled, you can enable DepthTest or DepthWrite with many draw operators like [DrawMesh] [DrawPoints], etc. Without a depth buffer (or depth testing) the last element draw will always be on top.
+
+Some advanced side notes: Depth-buffers are especially complicated in conjunction with MSAA because it will require the depth buffer to be copied in a second pass. 
+
 ## Texture Formats
 
+DirectX is provides an [overwhelming list of texture formats](https://learn.microsoft.com/en-us/windows/win32/api/dxgiformat/ne-dxgiformat-dxgi_format). 99% of the will only by relevant in fringe situations. But many operators provide a format dropdown with this list. There are three parts that are relevant for each format:
+
+1. The  **color channels** and their order (e.g. RGBA has for channels)
+2. The **resolution** of each channel (e.g. 8 bit  for 256 colors and 16 for 65536, 32bit for 4 billion)
+3. The **encoding of the value range**. This is a [complicated topic](https://learn.microsoft.com/en-us/windows/win32/api/dxgiformat/ne-dxgiformat-dxgi_format), but you should know that with float precision the resolution is higher in the lower ranges and gets sparse for very large numbers. These keyword might be relevant:
+   - FLOAT - the default used by Tooll3
+   - UNORM - the value range is limited to 0...1 
+
+When working with Tooll these formats might be relevant:
+
+- `R16G16B16A16_FLOAT` the default. Good compromise for HDR rendering.
+- `R32G32B32A32_FLOAT` in situations where high quality output is required.
+- `R8G8B8A8_UNorm` the default format when loading 8bit images.
+- `G8G8R8A8_UNorm` Look carefully! The G and R channels are swapped here. Sadly this format is used by many videos and can help to speed up [rendering videos](help.ExportVideos).
+
+
+You can see the current texture format in the output window:
+
+![Alt text](images/image.png)
+
+
 ## Cube Maps
+Todo
 
 ## Blend Modes
 
 ## The Render Pipeline
+Todo
 
 ## Shaders
+Todo
 
 ### HLSL (DirectX's Shader Language)
 
@@ -51,6 +90,10 @@ Avoid when:
 
 ## Mesh Rendering
 
+
+## Bias-Functions
+
+Todo
 ___
 
 ## DirectX Specific

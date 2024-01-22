@@ -105,20 +105,18 @@ Operators that need a more in-depth explanation can have as many paragraphs as n
 
 - Avoid first- or second-person pronouns ("~~I like to do A~~," "~~This op works best if you do B~~").
 - Avoid subjective descriptions ("This op creates an interesting effect").
-- Not everything can be explained through text! Use the link section to point out tutorial videos or other sources like [this video for working with time](https://www.youtube.com/watch?v=COd7gkJB0KQ&list=PLj-rnPROvbn2cfnUwuyb5gRj-juOYUC7T&index=22).
+- Not everything can be explained through text! Use the link section to point out tutorial videos or other sources, like [this video for working with time](https://www.youtube.com/watch?v=COd7gkJB0KQ&list=PLj-rnPROvbn2cfnUwuyb5gRj-juOYUC7T&index=22). Also be sure to add a link to the operator's example project, if one is available.
 
 ### Synonyms
 
-The next line underneath the summary should be the word `AKA:` followed by synonyms for the operator name - any other terms that users might search for when looking for this operator. This mitigates the need for bloated SEO-style descriptions.
+The next line underneath the description should be the word `AKA:` followed by synonyms for the operator name - any other terms that users might search for when looking for this operator. This mitigates the need for bloated SEO-style descriptions.
 
 - Separate words with commas.
 - Use one-word synonyms only.
 
 ### Tips & Advice
 
-The Tips section at the bottom of the description is for more subjective content. Advice on optimization, interesting combinations to try, or
-
- other recommendations can be made here. Tips should be written in bullet-list format.
+The Tips section at the bottom of the description is for more subjective content. Advice on optimization, interesting combinations to try, or other recommendations can be made here. Tips should be written in bullet-list format.
 
 - Tips can (but don't have to) be phrased like instructions. This means second-person pronouns are fine.
 - First-person pronouns should still be avoided. Tips can generally be rephrased to remove them ("I like to set A to 3 and tweak B; it creates an interesting effect!" -> "Try setting A to 3 and tweaking B; it creates an interesting effect!")

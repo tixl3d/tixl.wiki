@@ -1,8 +1,7 @@
 On this page we gather Operators and parameters that need clarification before proper documentation can be written.
 
 ### Operators that may need renaming
-[Invert] functions like a NOT gate, so could be renamed `Not` to be consistent with the other bool math operators.
-The existing [Not] operator functions like an XOR gate, and should be renamed `Xor`.
+
 
 ### Operators that need clarification
 

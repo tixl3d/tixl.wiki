@@ -93,7 +93,21 @@ Todo
 
 ## Bias-Functions
 
-Todo
+Many of Tooll’s operators have a Gain or a BiasAndGain parameter. This concept is incredibly powerful for procedural content, so we should cover it here. Both are so called "mapping function": they match an incoming value -- let's say a brightness -- to a new value. If the mapping function is a straight diagonal line, the function is neutral and has no effect. If it is curved up in the middle, the image gets brighter. Photoshop Curve adjustment is a good example of a mapping curve.
+
+_Bias_ and _Gain_ are two subsets of mapping curves that are defined for values between 0 and 1 (the so called normalized range). _Gain_ (sometimes called bias) pushes values towards the upper left corner or lower left corner resulting in brighter or darker images. 
+
+_Schlick bias_ is another special function that creates curves that look like an S. It increases or reduces contrast similar like you would do with adjustment curves in Photoshop.
+
+Tooll’s _GainAndBias_ combines both curves into a single function with two parameters. Here are some examples what you can do with that:
+
+- Adjust brightness and contrast of images
+- Define a smooth threshold where black jumps to white
+- Make animations smoother, snappier or with an ease in or easy out slope.
+- Adjust a uniform random distribution to allow changes to mostly occur at the center (e.g. most grains of sand have roughly the same size but some are very small and some are very large)
+
+It takes a while to get the hang of if. But once you get hooked, you will start to see mapping curves everywhere in nature and will never want to go back to a linear distribution.
+
 ___
 
 ## DirectX Specific

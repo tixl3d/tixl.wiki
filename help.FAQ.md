@@ -2,6 +2,10 @@ Please contribute and edit this page. ♥
 
 # General
 
+## I've followed the installation instructions, but Tool still won't start. What can i do?
+Installing Visual C++ Redistributable might help: [vc_redist.x64](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+(from https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
+
 ## What is the difference to Touch Designer?
 To be honest, I am not really familiar with TD. From what I have seen both applications use a Directed Acyclic Graph (just like Houdini, Maya, Grasshopper and countless other node based programs). Information flows from left to right and both rely heavily on visualizing texture outputs. What might set Tooll apart is its extensive use of key frame animations and time manipulation possibilities. It is also very very good for live coding with Shaders and C#. Also, since Tooll has its origins in the [Demoscene](https://en.wikipedia.org/wiki/Demoscene), it can export small size executables. 
 

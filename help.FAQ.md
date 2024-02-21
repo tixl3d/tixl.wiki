@@ -2,7 +2,7 @@ Please contribute and edit this page. ♥
 
 # General
 
-## I've followed the installation instructions, but Tool still won't start. What can i do?
+## I've followed the installation instructions, but Tooll still won't start. What can i do?
 Installing Visual C++ Redistributable might help: [vc_redist.x64](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 (from https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 

@@ -19,6 +19,7 @@ Getting started
 - [Presets and Snapshots](help.PresetsAndSnapshots)
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
 - [Using backups](help.Backups)
+- [Realtime Rendering for Artists](help.RealtimeRendering)
 
 Advanced features
 

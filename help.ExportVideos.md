@@ -21,7 +21,7 @@ You can use Tooll to render your project as a video or image sequence:
 ![Alt text](images/03-quality-preview.gif)
 
 
-## Optimizing Export Performance
+## Optimizing Export Performance **(_Since version 3.9.1, Tooll3 is taking care of this automatically_)** 
 
 Rendering a 5-minute project at 60fps will be roughly 20000 frames. With a naive export this will take several hours. Your CPU will spend most of this time converting pixels. But we can use DirectX and the graphics card to convert the texture into the correct format. This will reduce rendering by an order of magnitude:
 
@@ -56,43 +56,9 @@ Exporting images and textures in files is complicated because:
 - Frequently, Tooll's effects are audio-reactive, but exporting is not real-time.
 - Some of Tooll's operators are asynchronous: preferring rendering performance over precision, but when exporting, we want to enforce repeatability, so we have to wait until each operator (e.g., loading an image from the web or seeking a frame in a video) is completed.
 
-## Current Limitations
+## Exporting with Audio **(_Since version 3.9.1, Tooll3 can export video with Audio_)**
 
-### Exporting with Audio
-
-As of writing this, exporting audio with the video is not supported. A workaround for this is to use the open-source software ffmpeg to combine the rendered mp4 video-file with your audio:
-
-#### Installing ffmpeg
-
-Sadly, the authors of ffmpeg don't really care about usability, so the installation process looks scarier than necessary:
-
-1. Download the [latest version](https://github.com/BtbN/FFmpeg-Builds/releases)
-2. Extract the archive
-3. Press your Windows-Key to open the Windows Start menu and search for "Varia" and select "Edit the system environment variables" from the suggestions.
-4. Click the "Environment Variables..." button at the bottom
-5. Select "PATH" from the list and press "Edit".
-6. Click "New" then "Browse"
-7. Find your ffmpeg folder and select ffmeg.exe
-
-![Alt text](images/02-install-ffmpeg.gif)
-
-#### Merging Video Files
-
-After installing ffmpeg, you can open a terminal to combine videos:
-
-1. From the window start, search for "Com" and select the command prompt.
-2. Copy the soundtrack file to Tooll's `Render\` directory.
-3. Change to Tooll's Render directory:
-
-```
-cd c:\Users\pixtur\dev\tooll\t3\
-```
-
-4. Use this line to create a new file
-
-```
-ffmpeg -i output.mp4 -i soundtrack.mp3 -c:v copy -c:a aac result.mp4
-```
+It is still an experimental feature, please report if you have issues.
 
 ### Exporting Other Formats
 

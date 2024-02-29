@@ -4,7 +4,7 @@ There are many ways deal with text and render fonts. Internally Tooll already pr
 
 ## The editor
 
-Tooll's GUI is implemented with [Dear ImGui](https://github.com/ocornut/imgui) and uses a font called [Roboto](https://fonts.google.com/specimen/Roboto). The UI font is processed on every startup into a font atlas texture. You can check this texture by using "Window→ImGUI Demo / Customization / Fonts / Atlas Texture". So extending [support of other character ranges](https://github.com/ocornut/imgui/blob/master/docs/FONTS.md#using-custom-glyph-ranges) likes Chinese, Korean or Japanese should be straight forward. Please file a feature request issue if this is of relevance for you.
+Tooll's GUI is implemented with [Dear ImGui](https://github.com/ocornut/imgui) and uses a font called [Roboto](https://fonts.google.com/specimen/Roboto). The UI font is processed on every startup into a font atlas texture. You can check this texture by using "Window→ImGUI Demo / Customization / Fonts / Atlas Texture". So extending [support of other character ranges](https://github.com/ocornut/imgui/blob/master/docs/FONTS.md#using-custom-glyph-ranges) likes [Chinese](https://github.com/tooll3/t3/issues/264), Korean or Japanese should be possible and some people succeed with forks for that. Although the base-set for Chinese characters fits into a 16k atlas texture, there are some internal ImGui exceptions when trying to apply that list. More work is needed here.
 
 ## Rendering Texts
 

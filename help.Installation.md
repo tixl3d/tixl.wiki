@@ -47,14 +47,16 @@ changes with the community. If not, do the following:
 - In file explorer, right-click on the folder where you want to install T3 and select _Open git bash here_
 - Clone the repository:
 
-```ps
+```
 git clone git@github.com:tooll3/t3.git
 ```
 
 #### If you have a GitHub account
 
 - We recommend using ssh
-- Make sure you have an ssh-key installed correctly. GitHub has [excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on that topic.
+- Make sure you have an ssh-key installed correctly. GitHub has
+[excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+on this topic
 - With Fork you just clone the repository
 - If you're using the command-line:
 
@@ -69,12 +71,12 @@ good [desktop application](https://desktop.github.com/) for that matter.
 
 ### Resolve build dependencies
 
-Initialize dependencies and the default view layouts. If you cleaned your solution with Visual Studio,
-you might need to run the `install.bat` script again. 
+Initialize dependencies and the default view layouts. If you cleaned your solution with
+Visual Studio, you might need to run the `install.bat` script again. 
 
 This script should be run from its parent folder like so:
 
-```ps
+```
 cd .\Install
 .\install.bat
 ```
@@ -82,10 +84,10 @@ cd .\Install
 ## Building and starting
 
 1. Open `t3.sln`
-2. In the Solution Explorer, right click on **T3** to open the Properties panel.
-3. Under the section **Debug**, change the **Working  directory** for all build modes to `..`.
-This is important, because the Resources folder needs to be on the same logical level as the starting directory.
-If this doesn't match, you will experience errors such as "t3.ico not found".
+2. In the Solution Explorer, right click on **T3** to open the Properties panel
+3. Under the section **Debug**, change the **Working  directory** for all build modes to `..`
+  - This is important, because the Resources folder needs to be on the same logical level as the starting directory
+  - If this doesn't match, you will experience errors such as "`t3.ico not found`"
 3. Start the project in `Debug` or `Release` mode
 
 ## Setting the startup directory in Visual Studio:

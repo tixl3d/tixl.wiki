@@ -7,7 +7,7 @@
 
 # Installation
 
-- Download and install...
+- Download and install:
   - [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
   - [Microsoft Visual C++ redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 - You will also need the [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features):
@@ -25,17 +25,16 @@ environment and running it from an IDE like Visual Studio:
 
 ### Dependencies
 
-1. If you don't have a .NET IDE installed already, download and install
+If you don't have a .NET IDE installed already, download and install
 [Microsoft Visual Studio Community Edition](https://visualstudio.microsoft.com/downloads/) 
    
-In the installer, make sure to select the features...
-   1. .NET Desktop Application development
-   2. .NET 4.7.1  (on the right side)
-
-2. Download and install [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
-3. You might also want to download and install a git client, like [git-fork](https://git-fork.com/).
+- In the installer, make sure to select the features:
+  - .NET Desktop Application development
+  - .NET 4.7.1  (on the right side)
+- Download and install [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+- You might also want to download and install a git client, like [git-fork](https://git-fork.com/).
 Alternatively, you can install the bare bone git scm.
-4. You also need to install [Windows Graphics tools](Installation)
+- You also need to install [Windows Graphics tools](Installation)
 
 ### Cloning the repository
 
@@ -44,9 +43,9 @@ Alternatively, you can install the bare bone git scm.
 Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your
 changes with the community. If not, do the following:
 
-1. Make sure that you have git scm installed ([see above](Dependencies))
-2. In file explorer, right click on the folder you want T3 to install in and select **Open git bash here**
-3. Clone the repository:
+- Make sure that you have git scm installed ([see above](Dependencies))
+- In file explorer, right-click on the folder where you want to install T3 and select _Open git bash here_
+- Clone the repository:
 
 ```ps
 git clone git@github.com:tooll3/t3.git
@@ -54,23 +53,24 @@ git clone git@github.com:tooll3/t3.git
 
 #### If you have a GitHub account
 
-   1. If you have a GitHub account, we recommend using ssh. Make sure you have an ssh-key installed correctly.GitHub has [excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on that topic.
-   2. With Fork you just clone the repository
-   3. If you're using the command line:
+- We recommend using ssh
+- Make sure you have an ssh-key installed correctly. GitHub has [excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on that topic.
+- With Fork you just clone the repository
+- If you're using the command-line:
 
-      ```git clone 
-      git clone  git@github.com:tooll3/t3.git
-      ```
+```
+git clone  git@github.com:tooll3/t3.git
+```
 
 #### Github desktop
 
-If you have a Github account, but are uncomfortable with terminals, Github provides a pretty
+If you use a Github account, but are uncomfortable with terminals, Github provides a pretty
 good [desktop application](https://desktop.github.com/) for that matter.
 
 ### Resolve build dependencies
 
 Initialize dependencies and the default view layouts. If you cleaned your solution with Visual Studio,
-you might need to run the install.bat script again. 
+you might need to run the `install.bat` script again. 
 
 This script should be run from its parent folder like so:
 
@@ -107,7 +107,7 @@ https://github.com/tooll3/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
 
 ![image](https://user-images.githubusercontent.com/1732545/174491157-66b7b86b-6672-4bd8-b60e-764cd77dca8e.png)
 
-Solution: Make sure to run `Install/install.bat`.
+Solution: Make sure you ran `Install.bat`, [as described here](Resolve build dependencies).
 
 ## Can't create fonts texture
 

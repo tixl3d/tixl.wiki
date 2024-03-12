@@ -1,6 +1,7 @@
 # Setup and Installation
 
 ## System Requirements
+
 - Windows 10 or 11
 - DirectX 11.3 compatible graphics card (we recommend a GTX970 or later)
 
@@ -9,41 +10,45 @@
   - [.net 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.403-windows-x64-installer)
   - [Microsoft Visual C++ redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 - On Windows 10 you also need [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features):
-  - Open Window _Settings_ > _Apps_> _Apps & features/Optional features_.
-  - If _Graphics Tools_ is already listed under Installed features, then you're done. Otherwise, click Add a feature.
+  - Open Window _Settings_ > _System_ > _Optional features_.
+  - If _Graphics Tools_ is already listed under Installed features, then you're done. Otherwise, click _Add an optional feature_.
   - Search for and/or select _Graphics Tools_, and then click Install.
-- Download and unzip the [latest release](https://github.com/still-scene/t3/releases)
+- Download and unzip the [latest release](https://github.com/tooll3/t3/releases)
 - Start `StartT3.exe`
-
 
 # Installing with development environment
 
 For developing and debugging c# Operators we recommend setting up the development environment and running it from an IDE like Visual Studio:
 
-
 ### Dependencies
 
 1. We only test on Win10. But Win11 might work too.
-2. If you don't have a .net IDE installed already, download and install [Microsoft Visual Studio Community Edition](https://visualstudio.microsoft.com/downloads/) 
+2. If you don't have a .net IDE installed already, download and install
+[Microsoft Visual Studio Community Edition](https://visualstudio.microsoft.com/downloads/) 
    
 In the installer, make sure to select the features...
    1. .net Desktop Application development
    2. .net 4.7.1  (on the right side)
-4. Download and install [.net 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.403-windows-x64-installer)
+4. Download and install [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 3. You might also want to download and install a git client, like https://git-fork.com/ . Alternatively, you can install the bare bone git scm.
 4. You also need to install [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features)
 
 ### Cloning the repository
 
-#### If you don't have a GitHub account 
-Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your changes with the community. If not, do the following:
+#### If you don't have a GitHub account
+
+Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your
+changes with the community. If not, do the following:
 
 1. Make sure that you have git scm installed (see above)
 2. Right file explorer right click on the folder you want T3 to install in and select **Open git bash here**
 3. Clone:
-```git clone git@github.com:still-scene/t3.git```
-Note: As of 2021-11-05 we no longer use submodules, so you don't have to care about setting up those.
 
+```ps
+git clone git@github.com:tooll3/t3.git
+```
+
+Note: As of 2021-11-05 we no longer use submodules, so you don't have to care about setting up those.
 
 #### If you have a GitHub account
 
@@ -54,7 +59,7 @@ Note: As of 2021-11-05 we no longer use submodules, so you don't have to care ab
    3. If you're using the command line
 
       ```git clone 
-      git clone  git@github.com:still-scene/t3.git
+      git clone  git@github.com:tooll3/t3.git
       ```
 
 ### Completing the installation
@@ -72,19 +77,13 @@ cd .\Install
    2. In the Solution Explorer, right click on **T3** to open the Properties panel. Under the section **Debug**, change the **Working  directory** for all build modes to `..`. This is important, because the Resources folder needs to be on the same logical level as the starting directory. If this is not match, you will experience errors like "t3.ico" not found.
    3. Start the project in Debug or Release mode
 
-
-
-
-
-
-
 ## Setting the startup directory in Visual Studio:
 ![image](https://user-images.githubusercontent.com/1732545/174494539-39e09a80-89df-4ffd-8c5d-67f93fc249a1.png)
 
 ## Here is a Video showing the entire Visual Studio Install and Build process.. once you have sucessfully created a Tooll3 repo from Github ..
 
 
-https://github.com/still-scene/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
+https://github.com/tooll3/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
 
 
 

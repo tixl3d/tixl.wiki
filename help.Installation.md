@@ -34,7 +34,7 @@ If you don't have a .NET IDE installed already, download and install
 - Download and install [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 - You might also want to download and install a git client, like [git-fork](https://git-fork.com/).
 Alternatively, you can install the bare bone git scm.
-- You also need to install [Windows Graphics tools](Installation)
+- You also need to install [Windows Graphics tools](#Installation)
 
 ### Cloning the repository
 
@@ -43,7 +43,7 @@ Alternatively, you can install the bare bone git scm.
 Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your
 changes with the community. If not, do the following:
 
-- Make sure that you have git scm installed ([see above](Dependencies))
+- Make sure that you have git scm installed ([see above](#Dependencies))
 - In file explorer, right-click on the folder where you want to install T3 and select _Open git bash here_
 - Clone the repository:
 
@@ -107,7 +107,7 @@ https://github.com/tooll3/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
 
 ![image](https://user-images.githubusercontent.com/1732545/174491157-66b7b86b-6672-4bd8-b60e-764cd77dca8e.png)
 
-Solution: Make sure you ran `Install.bat`, [as described here](Resolve-build-dependencies).
+Solution: Make sure you ran `Install.bat`, [as described here](#Resolve-build-dependencies).
 
 ## Can't create fonts texture
 

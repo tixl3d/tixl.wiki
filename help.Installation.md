@@ -107,7 +107,7 @@ https://github.com/tooll3/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
 
 ![image](https://user-images.githubusercontent.com/1732545/174491157-66b7b86b-6672-4bd8-b60e-764cd77dca8e.png)
 
-Solution: Make sure you ran `Install.bat`, [as described here](Resolve build dependencies).
+Solution: Make sure you ran `Install.bat`, [as described here](Resolve-build-dependencies).
 
 ## Can't create fonts texture
 

@@ -25,23 +25,20 @@ environment and running it from an IDE like Visual Studio:
 
 ### Dependencies
 
-If you don't have a .NET IDE installed already, download and install
-[Microsoft Visual Studio Community Edition](https://visualstudio.microsoft.com/downloads/) 
+If you don't have a .NET IDE installed already, download and install [Microsoft Visual Studio Community Edition](https://visualstudio.microsoft.com/downloads/) 
    
 - In the installer, make sure to select the features:
   - .NET Desktop Application development
   - .NET 4.7.1  (on the right side)
 - Download and install [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
-- You might also want to download and install a git client, like [git-fork](https://git-fork.com/).
-Alternatively, you can install the bare bone git scm.
+- You might also want to download and install a git client, like [git-fork](https://git-fork.com/). Alternatively, you can install the bare bone git scm.
 - You also need to install [Windows Graphics tools](#Installation)
 
 ### Cloning the repository
 
 #### If you don't have a GitHub account
 
-Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your
-changes with the community. If not, do the following:
+Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your changes with the community. If not, do the following:
 
 - Make sure that you have git scm installed ([see above](#Dependencies))
 - In file explorer, right-click on the folder where you want to install T3 and select _Open git bash here_
@@ -54,9 +51,7 @@ git clone git@github.com:tooll3/t3.git
 #### If you have a GitHub account
 
 - We recommend using ssh
-- Make sure you have an ssh-key installed correctly. GitHub has
-[excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
-on this topic
+- Make sure you have an ssh-key installed correctly. GitHub has [excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on this topic
 - With Fork you just clone the repository
 - If you're using the command-line:
 
@@ -66,13 +61,11 @@ git clone  git@github.com:tooll3/t3.git
 
 #### Github desktop
 
-If you use a Github account, but are uncomfortable with terminals, Github provides a pretty
-good [desktop application](https://desktop.github.com/) for that matter.
+If you use a Github account, but are uncomfortable with terminals, Github provides a pretty good [desktop application](https://desktop.github.com/) for that matter.
 
 ### Resolve build dependencies
 
-Initialize dependencies and the default view layouts. If you cleaned your solution with
-Visual Studio, you might need to run the `install.bat` script again. 
+Initialize dependencies and the default view layouts. If you cleaned your solution with Visual Studio, you might need to run the `install.bat` script gain. 
 
 This script should be run from its parent folder like so:
 

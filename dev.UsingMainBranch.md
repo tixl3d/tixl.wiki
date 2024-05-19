@@ -32,6 +32,22 @@ You can list the installed versions by opening a command prompt (e.g. tapping WI
 dotnet --list-sdks
 ```
 
+```
+Microsoft Windows [Version 10.0.19045.4291]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\pixtur>dotnet --list-sdks
+5.0.302 [C:\Program Files\dotnet\sdk]
+6.0.302 [C:\Program Files\dotnet\sdk]
+6.0.401 [C:\Program Files\dotnet\sdk]
+8.0.200 [C:\Program Files\dotnet\sdk]
+8.0.201 [C:\Program Files\dotnet\sdk]
+8.0.300 [C:\Program Files\dotnet\sdk]
+
+```
+
+
+
 You can then compare this with the version named in `\t3\global.json`, which might look something like this:
 
 ```

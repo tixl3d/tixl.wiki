@@ -48,6 +48,7 @@ C:\Users\pixtur>dotnet --list-sdks
 
 
 
+
 You can then compare this with the version named in `\t3\global.json`, which might look something like this:
 
 ```
@@ -59,4 +60,19 @@ You can then compare this with the version named in `\t3\global.json`, which mig
   }
 }
 ```
+
+## Switch back from main to dev branch
+
+Switching between branches can be surprisingly difficult because there are hidden untracked and ignored files that will not show up in Fork's local changes list.
+
+The simplest solution for this is a clean clone into a new folder. (or keeping both branches in separate folders).
+
+Otherwise you'll have to...
+- Remove all folders called `obj` and `bin` (use Total Commander or other file managers)  
+- In Fork enable "Show ignore files" with the icon in the right corner of the _Unstaged Files_ panel
+- Rider -> Build -> Clean Solution
+- run `Install/install.bat` script
+- Rider -> Tools -> Nuget -> Restore Package
+- Build solution release to initialize Player.exe
+- Build debug solution
 

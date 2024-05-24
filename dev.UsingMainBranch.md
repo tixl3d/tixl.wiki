@@ -76,3 +76,28 @@ Otherwise you'll have to...
 - Build solution release to initialize Player.exe
 - Build debug solution
 
+
+## Additional information
+
+### Project Layout
+Basically every project has the following subdirectories:
+
+- Project/dependencies -> native dependencies, mostly unused
+- Project/Resources - that project's resources of course, referenced via:
+   
+(in shaders it might need to be `\projectname/relativepath"
+- Project/bin and Project/obj - .NET build directories, you can probably ignore these1
+- Project/anything else is all folders relative to the project's `RootNamespace`
+
+### Resource Paths
+There are a few ways to use resources in T3 now. File paths work exactly the same in both typical operator slots and shader `#include` statements.
+
+- relative path (recommended) -> `myShaders/pretty.hlsl`
+- "absolute" path `/projectname/myShaders/pretty.hlsl`
+    - recommended to resolve file conflicts between projects with resources of the same name
+    - safest by default
+- ABSOLUTE path `C:/Users/etc/pretty.hlsl`
+    - should be avoided, as you lose the benefits of project portability and certain file-related conveniences may not be supported
+
+## Shaders
+It is recommended to use VSCode's [HlslTools](https://github.com/tgjones/HlslTools) extension. We have a json-generation system that directly complies with HlslTools to give you accurate syntax highlighting with our unique resource directory layout. Please let us know if this also works with Visual Studio's HlslTools extension if you have tried it!

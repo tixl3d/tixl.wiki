@@ -102,3 +102,9 @@ Using resources from other packages will create dependencies on those packages i
 With relative pathing, you run the risk of running into file conflicts. This is why, by default, the file path type-in uses the fully qualified relative path as referenced above (e.g. `/lib/shaders/point.hlsl`, as opposed to `shaders/point.hlsl`).
 
 As best-practice, fully-relative file paths in the latter fashion should be reserved for resources within your own project, though for convenience this is not required.
+
+### Backwards Compatibility
+Absolute file paths still work (without resource updating), as do file references in the old style, such as `Resources/user/pixtur/shaders/myCoolShader.hlsl`. This will be removed in a future version of Tooll. Internally, the necessary conversion is done via a specific function in the `ResourceManager` class in a non-destructive way. 
+
+### Loading Resources From Code
+In your Operator script, there is a base class method: `        protected bool TryGetFilePath(string relativePath, out string absolutePath, bool isFolder = false)` Use this method to resolve any paths written into your slot - you can do whatever you like with the resolved file path (though writing to the file is STRONGLY discouraged and will cause problems)

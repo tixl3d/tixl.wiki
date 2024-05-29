@@ -83,3 +83,22 @@ There are a few ways to use resources in T3 now. File paths work exactly the sam
 
 ## Shaders
 It is recommended to use VSCode's [HlslTools](https://github.com/tgjones/HlslTools) extension. We have a json-generation system that directly complies with HlslTools to give you accurate syntax highlighting with our unique resource directory layout. Please let us know if this also works with Visual Studio's HlslTools extension if you have tried it!
+
+## Resource Paths In Depth
+Internally, the application works primarily in relative paths. These paths differ substantially to how resources worked before in the following ways:
+
+- Paths are now relative to your project, not the t3 application directory
+- It is no longer required (in fact, it is discouraged) to prefix relative paths with the term "Resources". This will still work for the sake of backwards compatibility, but this is only temporary
+- Resources are now scoped (more on this later), which means your projects eill only have access to resourcrs it is permitted to.
+
+### Resource Scopes
+Internally, resource paths are resolved on an instance-by-instance basis. By default, any given operator can have access to resources of the package it belongs to, and those of any of its parents' packages.
+
+An operator can also access the resources of any package you have installed - be it your projects, a (future) nuget package, or built-in t3 packages, provided those packages have enabled Resource Sharing when they were created. Shaders are an exception to this rule - they are always shared.
+
+Using resources from other packages will create dependencies on those packages in a future release.
+
+### File Conflicts
+With relative pathing, you run the risk of running into file conflicts. This is why, by default, the file path type-in uses the fully qualified relative path as referenced above (e.g. `/lib/shaders/point.hlsl`, as opposed to `shaders/point.hlsl`).
+
+As best-practice, fully-relative file paths in the latter fashion should be reserved for resources within your own project, though for convenience this is not required.

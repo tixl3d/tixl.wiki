@@ -104,7 +104,41 @@ With relative pathing, you run the risk of running into file conflicts. This is 
 As best-practice, fully-relative file paths in the latter fashion should be reserved for resources within your own project, though for convenience this is not required.
 
 ### Backwards Compatibility
-Absolute file paths still work (without resource updating), as do file references in the old style, such as `Resources/user/pixtur/shaders/myCoolShader.hlsl`. This will be removed in a future version of Tooll. Internally, the necessary conversion is done via a specific function in the `ResourceManager` class in a non-destructive way. 
+Old-style file references, such as `Resources/user/pixtur/shaders/myCoolShader.hlsl`, still work for the sake of updating old projects. This will be removed in a future version of Tooll. Internally, the necessary conversion is done via a specific function in the `ResourceManager` class in a non-destructive way. Wherever possible, it is recommended to update these references to the new path style.
 
 ### Loading Resources From Code
-In your Operator script, there is a base class method: `        protected bool TryGetFilePath(string relativePath, out string absolutePath, bool isFolder = false)` Use this method to resolve any paths written into your slot - you can do whatever you like with the resolved file path (though writing to the file is STRONGLY discouraged and will cause problems)
+In your Operator script, there is a base class method: 
+```C#
+protected bool TryGetFilePath(string relativePath, out string absolutePath, bool isFolder = false);
+```
+Use this method to resolve any paths written into your slot - you can do whatever you like with the resolved file path (though writing to the file is STRONGLY discouraged and will cause problems).
+
+As an example:
+```C#
+internal class MyOperator : Instance<MyOperator>
+{
+    [Input(Guid = "C4E0FC8B-E017-4186-80AD-78A007ED1EF5")]
+    public readonly InputSlot<string> Path = new();
+    
+    public MyOperator()
+    {
+        Path.UpdateAction = UpdatePath;
+    }
+    
+    private void UpdatePath(EvaluationContext context)
+    {
+        if (!path.IsDirty)
+            return;
+        
+        var path = Path.GetValue(context);
+        
+        if(!TryGetFilePath(path, out var absolutePath))
+        {
+            Log.Error($"File not found: {path}", this);
+            return;
+        }
+        
+        var fileText = File.ReadAllText(absolutePath);
+    }
+}
+```

@@ -107,7 +107,8 @@ As best-practice, fully-relative file paths in the latter fashion should be rese
 Old-style file references, such as `Resources/user/pixtur/shaders/myCoolShader.hlsl`, still work for the sake of updating old projects. This will be removed in a future version of Tooll. Internally, the necessary conversion is done via a specific function in the `ResourceManager` class in a non-destructive way. Wherever possible, it is recommended to update these references to the new path style.
 
 ### Loading Resources From Code
-In your Operator script, there is a base class method: 
+In your Operator script, there is a base class method:
+
 ```C#
 protected bool TryGetFilePath(string relativePath, out string absolutePath, bool isFolder = false);
 ```

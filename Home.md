@@ -23,6 +23,9 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Using backups](help.Backups)
 - [Realtime Rendering for Artists](help.RealtimeRendering)
 
+### I/O
+- [Sending and receiving OSC](help.OSC)
+
 ### Advanced features
 
 - [Writing complex compute shaders](help.ShaderDevelopmentExample)

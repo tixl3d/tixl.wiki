@@ -67,29 +67,21 @@ If you use a Github account, but are uncomfortable with terminals, Github provid
 
 Initialize dependencies and the default view layouts. If you cleaned your solution with Visual Studio, you might need to run the `install.bat` script gain. 
 
-This script should be run from its parent folder like so:
-
-```
-cd .\Install
-.\install.bat
-```
+Go to the Install folder and run install.bat 
+it will prompt you with a question, file or folder, choose folder. 
 
 ## Building and starting
 
 1. Open `t3.sln`
-2. In the Solution Explorer, right click on **T3** to open the Properties panel
-3. Under the section **Debug**, change the **Working  directory** for all build modes to `..`
-  - This is important, because the Resources folder needs to be on the same logical level as the starting directory
-  - If this doesn't match, you will experience errors such as "`t3.ico not found`"
+2. In the Solution Explorer right click on Player and select Publish
+3. Click on the Publish button
+4. Build the solution
 3. Start the project in `Debug` or `Release` mode
 
-## Setting the startup directory in Visual Studio:
 
-![image](https://user-images.githubusercontent.com/1732545/174494539-39e09a80-89df-4ffd-8c5d-67f93fc249a1.png)
+## Here is a Video showing the entire Visual Studio Install and Build process.
 
-## Here is a Video showing the entire Visual Studio Install and Build process.. once you have successfully created a Tooll3 repo from Github
-
-https://github.com/tooll3/t3/assets/1504019/2163e280-9754-4857-9b73-283517a79dee
+https://github.com/tooll3/t3/assets/3755089/670fe461-e5bc-4974-a59c-40c2946814cd
 
 ## Setting the startup directory in Rider:
 

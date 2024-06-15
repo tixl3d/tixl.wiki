@@ -71,5 +71,11 @@ We can do the following steps in Tooll:
 /dirt/play, "id", "1", "cps", 0.5208333f, "cycle", 1588.8f, "delta", 0.384f, "n", 2f, "orbit", 0, "s", "test2"
 ```
 
+Like many other applications, Super Collider encodes data into a list of key/value pairs. In the example message above, you might notice how every second attribute is a string ("id", "cps", "cycle", etc.). To make it more convenient to work with OSC messages in that format, you can enable [OscInput]'s UseKeyValuePairs parameter which will give you a result like this:
+
+![image](https://github.com/tooll3/t3/assets/1732545/8087d688-43a9-4e4c-8ebb-4a8453308095)
+
+
+
 That's great because we can use the "cycles" attribute to drive the Tooll time via [SetCommandTime].
 

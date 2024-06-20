@@ -18,6 +18,12 @@
 - Download and unzip the [latest release](https://github.com/tooll3/t3/releases)
 - Start `StartT3.exe`
 
+- If you are using a laptop, make sure that Tooll is running on the dedicated GPU (Nvidia or AMD), otherwise you may see slow performance or crashes. 
+  - In Windows 11 this is in Settings -> System -> Display -> Graphics. 
+  - Go to "Add an app" -> "Browse" navigate to your Tooll3 installation folder and select "T3Editor.exe". 
+  - In the "Options" for the entry select "High performance". 
+  - In earlier versions of Windows you can set it in the driver utility for your GPU.
+
 # Installing with development environment
 
 For developing and debugging C# Operators we recommend setting up the development

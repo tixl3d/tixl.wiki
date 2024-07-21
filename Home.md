@@ -22,6 +22,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
 - [Using backups](help.Backups)
 - [Realtime Rendering for Artists](help.RealtimeRendering)
+- [Install on Linux](help.InstallLinux)
 
 ### I/O
 - [Sending and receiving OSC](help.OSC)

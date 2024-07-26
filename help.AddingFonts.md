@@ -15,7 +15,7 @@ For MSDF to work, you have to generate an Atlas-texture together with a descript
 The software for generating new fonts is a free and open source and works for all True Type fonts and character ranges. Once you installed the software generating the atlas texture takes less than a minute.
 
 
-# Converting fonts to MSDF
+# Converting fonts to MSDF 
 
 1. Install converter
     1. Install [Node](https://nodejs.org/en/download/) and the “necessary tools” coming with its installer (this might take several minutes)
@@ -59,4 +59,18 @@ msdf-bmfont --reuse -i eascii.txt -m 1024,1024 -s 80 -r 4 -p 4 -t msdf -o <YourF
 - Optimize size and radius parameters to nicely fill a single atlas file.
 - Copy the `.fnt` and `.png` to `T3/Resources/fonts/` folder.
 - Select `.fnt` file for [Text] operator.
+
+# Converting fonts to MSDF by using [MSDFtron](https://github.com/newemka/MSDFtron)
+(a user interface for the precedent workflow) 
+
+![image](https://github.com/user-attachments/assets/3bd9adbe-4836-435e-94a2-2dd4fbadfa8b)
+
+1. Download and unpack MSDFtron [https://github.com/newemka/MSDFtron](https://github.com/newemka/MSDFtron)
+2. Run msdftron.exe 
+3. Select a font file
+4. Click the convert button (MSDFtron default settings should work in most cases). 
+5. Check the generated `.png` file (make sure it didn't generate more than one `.png`). 
+6. Adjust MSDFtron parameters (try to reduce empty space). 
+7. Place the `.png` and `.fnt` files in **your** Resources folder `Resources\user\YourUserName\fonts\`.
+8. Select your brand new `.fnt` file for [Text] operator.
 

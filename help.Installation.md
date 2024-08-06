@@ -2,14 +2,7 @@
 # Installation
 Click the download button for your operating system:
 
-<p float="left">
-<a href="https://github.com/tooll3/t3/releases"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-win.png" width="200" /></a>
-<a href="https://github.com/tooll3/t3/wiki/help.InstallLinux"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-linux.png" width="200" /></a>
-<br/>Linux is not officially supported (yet), but users have had success with it
-<br/>
-<!--<img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-mac.png" width="200" />
-<br/>Mac is currently unsupported, but is on our roadmap -->
-</p>
+Linux is not officially supported (yet), but some users have had success with it](https://github.com/tooll3/t3/wiki/help.InstallLinux)
 
 ## System Requirements
 

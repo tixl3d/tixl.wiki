@@ -7,8 +7,8 @@ Click the download button for your operating system:
 <a href="https://github.com/tooll3/t3/wiki/help.InstallLinux"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-linux.png" width="200" /></a>
 <br/>Linux is not officially supported (yet), but users have had success with it
 <br/>
-<img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-mac.png" width="200" />
-<br/>Mac is currently unsupported, but is on our roadmap
+<!--<img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-mac.png" width="200" />
+<br/>Mac is currently unsupported, but is on our roadmap -->
 </p>
 
 ## System Requirements

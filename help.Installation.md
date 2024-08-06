@@ -2,7 +2,7 @@
 # Installation
 Click the download button for your operating system:
 
-Linux is not officially supported (yet), but some users have had success with it](https://github.com/tooll3/t3/wiki/help.InstallLinux)
+Linux is not officially supported (yet), but some users have [had success with it](https://github.com/tooll3/t3/wiki/help.InstallLinux)
 
 ## System Requirements
 

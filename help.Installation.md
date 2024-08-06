@@ -4,8 +4,9 @@ Click the download button for your operating system:
 
 <p float="left">
   <a href="https://github.com/tooll3/t3/wiki/help.InstallLinux"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-linux.png" width="200" /></a>
-  <a href="https://github.com/tooll3/t3/releases"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-win.png" width="200" /></a>
 
+  <a href="https://github.com/tooll3/t3/releases"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-win.png" width="200" /></a>
+<br/>
 <img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-mac.png" width="200" />
 Mac is currently unsupported, but is on our roadmap
 </p>

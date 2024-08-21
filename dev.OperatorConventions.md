@@ -32,7 +32,7 @@ Please consider the following table:
 | Width            | For lines                  |                                   |
 | Size             | For points                 |                                   |
 | -                |                            |                                   |
-| EnableDepthText  |                            | ~~EnableZTest~~                   |
+| EnableDepthTest  |                            | ~~EnableZTest~~                   |
 | EnableDepthWrite |                            |                                   |
 | BlendMode        |                            |                                   |
 | WrapMode         |                            | ~~Wrapping~~, ~~TextureMode~~     |

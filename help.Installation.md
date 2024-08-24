@@ -13,6 +13,7 @@ Linux is not officially supported (yet), but some users have [had success with i
 
 - Download and install:
   - [.NET 6.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+   - Here is a direct link: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.425-windows-x64-installer
   - [Microsoft Visual C++ redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 - You will also need the [Windows Graphics tools](https://docs.microsoft.com/en-us/windows/uwp/gaming/use-the-directx-runtime-and-visual-studio-graphics-diagnostic-features):
   - Open Window _Settings_ > _System_ > _Optional features_.

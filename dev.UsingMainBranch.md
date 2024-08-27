@@ -74,7 +74,7 @@ Basically every project has the following subdirectories:
 ### Resource Paths
 There are a few ways to use resources in T3 now. File paths work exactly the same in both typical operator slots and shader `#include` statements.
 
-- relative path (recommended) -> `myShaders/pretty.hlsl`
+- relative path (not recommended - support will likely be removed) -> `myShaders/pretty.hlsl`
 - "absolute" path `/projectname/myShaders/pretty.hlsl`
     - recommended to resolve file conflicts between projects with resources of the same name
     - safest by default

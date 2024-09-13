@@ -1,0 +1,2 @@
+- [Time] should not have mode "in seconds" if it has a second output "TimeInSeconds". This is confusing and misleading.
+- [BiasAndGain] should be changed.

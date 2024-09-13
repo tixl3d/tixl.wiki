@@ -47,6 +47,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [WorkingWithGit](dev.WorkingWithGit)
 - [DebuggingPlayer](dev.DebuggingPlayer)
 - [UsingMainBranch](dev.UsingMainBranch)
+- [ContextVariables](dev.ContextVariables)
 
 ### How to contribute
 

@@ -24,13 +24,13 @@ Please consider the following table:
 | Translate        | For modifiers              | ~~Translation~~                   |
 | Center           | For effects and volumes    |                                   |
 | Rotate           |                            | ~~Rotation~~                      |
-| Stretch          | For vec3                   | ~~Scale~~, ~~Scaling~~            |
-| Scale            | (additional) scale factor  | ~~UniformScale~~, ~~ScaleFactor~~ |
+| Scale            | For vec3                   | ~~Stretch~~, ~~Scaling~~          |
+| UniformScale     | (additional) scale factor  | ~~Scale~~, ~~ScaleFactor~~        |
 | Pivot            |                            |                                   |
 | -                |                            |                                   |
 | Color            |                            |                                   |
 | Width            | For lines                  |                                   |
-| Size             | For points                 |                                   |
+| Size             | For points + On Creation   |                                   |
 | -                |                            |                                   |
 | EnableDepthTest  |                            | ~~EnableZTest~~                   |
 | EnableDepthWrite |                            |                                   |

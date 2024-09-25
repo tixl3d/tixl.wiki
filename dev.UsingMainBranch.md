@@ -143,3 +143,29 @@ internal class MyOperator : Instance<MyOperator>
     }
 }
 ```
+
+# More Questions:
+
+## There are user-settings?
+- The local `userSettings.json` are be no longer used.
+- The new path is `c:\Users\<USERNAME>\AppData\Roaming\T3\Editor\userSettings.json`
+
+
+
+# Test cases
+
+## duplicate symbol.
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -15,5 +15,6 @@ https://github.com/tooll3/t3/blob/240c3309e47f24414cc96369480c77cd0aca4805/Edito
 Many classes have a reference to ParameterWindow to check if this is open / exist.
 This property show be somewhere else, maybe at T3UI or ProjectSession
 
+### Fix gradientPresets not used
 
 ### Fix UserSettings.OperatorViewSettings not used

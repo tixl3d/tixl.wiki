@@ -9,3 +9,8 @@ https://github.com/tooll3/t3/blob/240c3309e47f24414cc96369480c77cd0aca4805/Edito
 
 ### Layout handling with multiple user projects needs clarification
 
+
+## Potential refactoring
+### Avoid ParameterWindow references
+Many classes have a reference to ParameterWindow to check if this is open / exist.
+This property show be somewhere else, maybe at T3UI or ProjectSession

@@ -23,6 +23,7 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Using backups](help.Backups)
 - [Realtime Rendering for Artists](help.RealtimeRendering)
 - [Install on Linux](help.InstallLinux)
+- [Install on Linux](help.InstallMacOS)
 
 ### I/O
 - [Sending and receiving OSC](help.OSC)

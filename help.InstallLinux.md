@@ -53,3 +53,10 @@ launch button and click ‘Add Desktop Entry’.
 
 ![image](https://github.com/user-attachments/assets/bedcbc2a-7db3-48ac-8c46-439768df3ae8)
 ![image](https://github.com/user-attachments/assets/716dae2f-113e-4d27-9b76-e042b48b9ea3)
+
+# Troubleshooting
+### Tooll3 launches but crashes when a shader operator is selected
+Install d3dcompiler_46.dll from the Dependencies list:
+
+![image](https://github.com/user-attachments/assets/8a0186f3-f506-403f-add8-edccadba7f55)
+

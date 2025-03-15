@@ -1,9 +1,74 @@
 ## Background
 We are working on MacOS support, but this is a major task that requires multiple drastic refactoring efforts. We have already made large strides in separating Windows dependencies from the .NET architecture. However, moving from DirectX to Vulkan and supporting abstraction layers for Metal will be another significant undertaking.
 
-## Running with Wine
-Until this is complete, you can already use abstraction layers to run Tooll3 on MacOS! You can use bottles.
+## Running with Kegworks
 
-This [Discord thread](https://discord.com/channels/823853172619083816/1282739770753286309)discusses the details:
+Kegworks is a convenient open source tool to run Wine on Mac OS X. [Please follow the installation instructions on the Kegworks repository](https://github.com/Kegworks-App/Kegworks?tab=readme-ov-file#kegworks), which in turn requires either [MacPorts](https://www.macports.org/install.php) or [Homebrew](https://brew.sh/).
 
-![image](https://github.com/user-attachments/assets/6c1e8e5e-c9bf-4e8c-a776-f9be8d3b612c)
+### Kegworks setup
+
+First, setup Kegworks Winery:
+
+- install a new engine by pressing the plus icon below the list, selecting the engine and pressing 'Download and install' (`v23.7.1` and `v24.0.7` seem to be working well at the time of writing)
+- install the wrapper by pressing 'Update Wrapper'
+
+<img width="516" alt="Screenshot 2025-03-15 at 13 26 53" src="https://github.com/user-attachments/assets/fa1280c2-90f5-475d-80dd-55c8f600ac6b" />
+
+<img width="431" alt="image" src="https://github.com/user-attachments/assets/5625716c-2975-4c62-af1c-911d9d77fd92" />
+
+
+### Setting up the Kegworks Wrapper
+
+- click the 'Create new blank wrapper' button
+- name the application (for example: Tooll3)
+  - this will hang the window for a while. It may take a few minutes while the window is unresponsive.
+  - yhe wrapper app will be placed in your userprofile: `~/Applications/Kegworks/Tooll3.app`, `/Users/[name]/Applications/Kegworks/Tooll3.app`
+  - once finished, you will see a dialog confirming the creation and you can open it
+- you now are required to install some wintricks, by clicking the Winetricks button:
+  - `dlls/d3dcompiler_43`
+  - `dlls/d3dcompiler_47`
+  - `dlls/dotnetdesktop6`
+  - `fonts/corefonts`
+
+<img width="410" alt="image" src="https://github.com/user-attachments/assets/2ab6496d-c644-42c3-ae32-603160e52706" />
+
+<img width="410" alt="image" src="https://github.com/user-attachments/assets/260df6d0-8b70-4a2f-9da0-20fa4ccc2a53" />
+
+<img width="842" alt="image" src="https://github.com/user-attachments/assets/75e1c7ae-706b-4254-9594-b4b8335a9dac" />
+
+### Installing Tooll3
+
+- Download and unzip the current stable Tooll3 release (v3.9.3 at the time of writing): https://github.com/tooll3/t3/releases/
+- Go to the Application folder (`~/Applications/Kegworks/`, `/Users/[name]/Applications/Kegworks/Tooll3.app`)
+- Right-click (control click) the app and select the `show package contents` option
+- Drag and drop the unpacked Tooll3 folder into `Contents/drive_c/`
+
+<img width="939" alt="image" src="https://github.com/user-attachments/assets/f34c7219-6517-4666-a5e7-f4aed6cc5c5e" />
+
+![out](https://github.com/user-attachments/assets/bce41f3e-3922-4b40-ae5d-22f21bafd3d9)
+
+### Finishing the Wrapper configuration
+
+- Open your created `Tooll3.app` again
+- Click on advanced
+- Set the executable by pressing the "Browse" button to `"C:\Tooll-v3.9.3\StartT3.exe"` by navigating to the pasted folder
+- Set `Direct3D to Metal translation layer` option
+- (optionally change the [logo](https://tooll.io/images/T3-logo.png))
+- click on 'Test Run'
+
+Tooll3 should now start successfully on your Mac. If you run into any issues, feel free to reach out by creating a [new issue in this repository](https://github.com/tooll3/t3/issues/new/choose).
+
+<img width="797" alt="image" src="https://github.com/user-attachments/assets/c3613ca5-8868-4171-8282-1f6d09bc644a" />
+ 
+### Optional: Allow Retina rendering
+
+- Open the advanced settings of the wrapper
+- Go into the 'Tools' tab
+- Click the 'Registry Editor' button
+- Open `HKEY_CURRENT_USER\Software\Wine\Mac Driver`
+- Right-Click in the main pane `New > String Value`
+- Name the key `RetinaMode` and the value `Y` **(capitalization is important)**
+
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/936c8c32-ae61-422c-a546-3052ebb3cd0e" />
+
+![image](https://github.com/user-attachments/assets/9aea310e-e62d-4f88-ac1c-0ec424b2ef31)

@@ -1,6 +1,6 @@
 ## Building a stand alone version
 
-NOTE: This process changed with [this commit](https://github.com/tooll3/t3/commit/01ee927906d9d767c57eddf30119ee6ec4e08045)
+NOTE: This process changed with [this commit](https://github.com/tooll3/t3/commit/c3c6ee30adf61bcaa192214221ea7ebcf2e50e43)
 
 
 ### Building a stand alone player...

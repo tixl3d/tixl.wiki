@@ -10,6 +10,28 @@ Switching from dev to main-branch might come with some hickups.
 
 ## Pitfalls
 
+When starting, loading fails with warnings like this:
+```
+Debug: Initialize User Interface...
+Error: Could not find assembly at "C:\Users\pixtur\dev\tooll\t3-main\Operators\LibEditor\bin\Debug\1.0.0\net9.0-windows\Lib.Editor.dll"
+Error: Could not find assembly at "C:\Users\pixtur\dev\tooll\t3-main\Operators\user\pixtur\bin\Debug\1.0.0\net9.0-windows\user.pixtur.dll"
+...
+```
+
+When facing this you might try:
+- restarting your IDE (e.g. Rider)
+- Removing all bin/ and obj/ folder
+- Restore Nuget-Packages
+- Rebuild Solution
+- Restart Editor
+
+
+
+
+
+
+
+
 when trying to build you get the following build warning:
 
 ```

@@ -37,12 +37,15 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 
 ### Updates and new Features
 
+- [Welcome to Tixl](update.NewProjectName)
 - [New Points with Colors](update.BetterPoints)
 - [Namespace folders](update.NamespaceFolders)
 - [Release Notes v3.5](ReleaseNotes.v3.5)
 - [Release Notes v3.4](ReleaseNotes.v3.4)
 
 ### Development
+- [Developing Custom OPerators](dev.DevelopingOperators)
+
 - [StandAloneBuilds](dev.StandAloneBuilds)
 - [UsingRenderDocs](dev.UsingRenderDoc)
 - [WorkingWithGit](dev.WorkingWithGit)

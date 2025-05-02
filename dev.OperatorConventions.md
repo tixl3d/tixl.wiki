@@ -17,32 +17,36 @@ Although words like "Scale," "Stretch," and "Size" may sound interchangeable, th
 
 Please consider the following table:
 
-| Name             | Comment                    | Avoid                             |
-| ---------------- | -------------------------- | --------------------------------- |
-| Subgraph         |                            | ~~Command~~                       |
-| Position         | For generators             |                                   |
-| Translate        | For modifiers              | ~~Translation~~                   |
-| Center           | For effects and volumes    |                                   |
-| Rotate           |                            | ~~Rotation~~                      |
-| Scale            | For vec3                   | ~~Stretch~~, ~~Scaling~~          |
-| UniformScale     | (additional) scale factor  | ~~Scale~~, ~~ScaleFactor~~        |
-| Pivot            |                            |                                   |
-| -                |                            |                                   |
-| Color            |                            |                                   |
-| Width            | For lines                  |                                   |
-| Size             | For points + On Creation   |                                   |
-| -                |                            |                                   |
-| EnableDepthTest  |                            | ~~EnableZTest~~                   |
-| EnableDepthWrite |                            |                                   |
-| BlendMode        |                            |                                   |
-| WrapMode         |                            | ~~Wrapping~~, ~~TextureMode~~     |
-| FilePath         |                            | ~~Path~~                          |
-| Seed             | For integer values         | ~~RandomSeed~~                    |
-| Phase            | For continuous seed values |                                   |
+| Name             | Comment                    | Avoid                         |
+| ---------------- | -------------------------- | ----------------------------- |
+| Subgraph         |                            | ~~Command~~                   |
+| Position         | For generators             |                               |
+| Translate        | For modifiers              | ~~Translation~~               |
+| Center           | For effects and volumes    |                               |
+| Rotate           |                            | ~~Rotation~~                  |
+| Scale            | For vec3                   | ~~Stretch~~, ~~Scaling~~      |
+| UniformScale     | (additional) scale factor  | ~~Scale~~, ~~ScaleFactor~~    |
+| Pivot            |                            |                               |
+| -                |                            |                               |
+| Color            |                            |                               |
+| Width            | For lines                  |                               |
+| Size             | For points + On Creation   |                               |
+| -                |                            |                               |
+| EnableDepthTest  |                            | ~~EnableZTest~~               |
+| EnableDepthWrite |                            |                               |
+| BlendMode        |                            |                               |
+| WrapMode         |                            | ~~Wrapping~~, ~~TextureMode~~ |
+| FilePath         |                            | ~~Path~~                      |
+| Seed             | For integer values         | ~~RandomSeed~~                |
+| Phase            | For continuous seed values |                               |
 
 ### Ordering Parameters
 
 Obviously, each operator will have different needs for parameters. Some will be essential, and some will be additional details. Nevertheless, it's useful to consider the ordering shown above if in doubt: e.g., Position > Rotate > Stretch > Scale.
+
+
+
+
 
 ### Grouping Parameters
 

@@ -24,8 +24,10 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 - [Realtime Rendering for Artists](help.RealtimeRendering)
 - [Install on Linux](help.InstallLinux)
 - [Install on MacOS](help.InstallMacOS)
+- [Reporting Issues and Feedback](help.ReportBugs)
 
 ### I/O
+
 - [Sending and receiving OSC](help.OSC)
 
 ### Advanced features

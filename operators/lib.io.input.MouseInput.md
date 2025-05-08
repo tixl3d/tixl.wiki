@@ -1,18 +1,24 @@
 #  __MouseInput__
-in [lib.io.input](lib)
+in [Lib.io.input](lib)
 
 ___
 
-description missing
+Allows the real-time manipulation of any values using the mouse / trackpad
+
+If the mouse pointer is moved over the output window, the values of the X and Y axes of the mouse movements are evaluated and can control any functions. The left mouse button can also be evaluated as a boolean.
+
+Useful combinations: [Vec2ToVec3] [Vector2Components] [BoolToFloat] [Transform] [TransformMesh]
+
+Also see: [KeyboardInput] [MidiInput]
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__DoUpdate__ (Boolean)|-|
-|__OutputMode__ (Int32)|-|
-|__Scale__ (Single)|-|
+|__DoUpdate__ (Boolean)|Allows forcing permanent updating|
+|__OutputMode__ (Int32)|Defines the method in which the pointer position is to be evaluated.|
+|__Scale__ (Single)|Multiplies / amplifies the output values|
 ## Outputs
 |Name|Type|
 |----|---|

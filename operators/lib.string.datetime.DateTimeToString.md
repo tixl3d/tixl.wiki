@@ -1,16 +1,16 @@
 #  __DateTimeToString__
-in [lib.string.datetime](lib)
+in [Lib.string.datetime](lib)
 
 ___
 
-description missing
+Uses [NowAsDateTime] output to convert it into a string
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Value__ (DateTimeRequired)|-|
+|__Value__ (DateTimeRequired)|Input for a 'DateTime' paramenter<BR/><BR/>For example by [NowAsDateTime] operator|
 |__Format__ (String)|-|
 ## Outputs
 |Name|Type|

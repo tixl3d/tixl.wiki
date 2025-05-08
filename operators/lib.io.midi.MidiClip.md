@@ -1,9 +1,9 @@
 #  __MidiClip__
-in [lib.io.midi](lib)
+in [Lib.io.midi](lib)
 
 ___
 
-description missing
+
 
 ___
 

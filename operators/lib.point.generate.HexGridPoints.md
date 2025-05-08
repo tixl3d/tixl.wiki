@@ -1,9 +1,9 @@
 #  __HexGridPoints__
-in [lib.point.generate](lib)
+in [Lib.point.generate](lib)
 
 ___
 
-description missing
+
 
 ___
 

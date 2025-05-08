@@ -1,11 +1,12 @@
 #  __SimNoiseOffset__
-in [lib.point.sim](lib)
+in [Lib.point.sim](lib)
 
 ___
 
 Adds Perlin curl noise to a point buffer. 
 
 Note: Different from [AddNoise], this effect modifies the original buffer and is therefore not deterministic.
+Also see [TurbulenceForce]
 
 ___
 
@@ -13,14 +14,14 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__GPoints__ (BufferWithViewsRequired)|-|
-|__Amount__ (Single)|-|
-|__Frequency__ (Single)|-|
-|__Phase__ (Single)|-|
-|__Variation__ (Single)|-|
-|__AmountDistribution__ (Vector3)|-|
-|__RotLookupDistance__ (Single)|-|
-|__UseCurlNoise__ (Boolean)|-|
-|__IsEnabled__ (Boolean)|-|
+|__Amount__ (Single)|Defines the total intensity of the random movements.|
+|__Frequency__ (Single)|Defines the frequency, i.e. how fast the points move.|
+|__Phase__ (Single)|Defines the phase of the noise and can be animated with a [Value], e.g. using [Time].|
+|__Variation__ (Single)|Adds more variance and detail to the noise.|
+|__AmountDistribution__ (Vector3)|Multiplier for the individual axes to amplify / attenuate the noise in certain directions.|
+|__RotLookupDistance__ (Single)|Defines the rotation lookup distance|
+|__UseCurlNoise__ (Boolean)|Switches back and forth between different noise variants|
+|__IsEnabled__ (Boolean)|Toggles the effect on / off|
 ## Outputs
 |Name|Type|
 |----|---|

@@ -1,5 +1,5 @@
 #  __SimPointMeshCollisions__
-in [lib.point.sim.experimental](lib)
+in [Lib.point.sim.experimental](lib)
 
 ___
 

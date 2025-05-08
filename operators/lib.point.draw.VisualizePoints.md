@@ -1,5 +1,5 @@
 #  __VisualizePoints__
-in [lib.point.draw](lib)
+in [Lib.point.draw](lib)
 
 ___
 
@@ -23,7 +23,7 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Points__ (BufferWithViews)|-|
+|__Points__ (BufferWithViewsRequired)|-|
 |__Visibility__ (GizmoVisibility)|-|
 |__ShowCenterPoints__ (Boolean)|-|
 |__ShowAxis__ (Boolean)|-|

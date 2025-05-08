@@ -1,5 +1,5 @@
 #  __DrawPoints__
-in [lib.point.draw](lib)
+in [Lib.point.draw](lib)
 
 ___
 
@@ -16,22 +16,26 @@ Although drawing points is fast, drawing very large points can lead to high fill
 Some notes regarding the size: For historic reasons we apply a 1/10 factor on the size: A point with W=1 will have a radius of 0.01 world units. So a scale of 5 draws a point with a 1 unit diameter.
 
 
-Also see: [HowToDrawThings], [HowToUsePoints]
+Also see: [HowToDrawThings], [HowToUsePoints], [DrawLines], [DrawRibbons].
+For a Operator with more Options see [DrawBillboards].
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__GPoints__ (BufferWithViewsRequired)|-|
-|__Color__ (Vector4)|-|
-|__Size__ (Single)|-|
-|__Texture___ (Texture2D)|-|
-|__EnableZWrite__ (Boolean)|-|
-|__EnableZTest__ (Boolean)|-|
-|__BlendMode__ (Int32)|-|
-|__FadeNearest__ (Single)|-|
-|__UseWForSize__ (Boolean)|-|
+|__GPoints__ (BufferWithViewsRequired)|Input for Points|
+|__PointSize__ (Single)|Defines the size of the Points|
+|__ScaleFactor__ (Int32)|-|
+|__UsePointsScale__ (Boolean)|-|
+|__Color__ (Vector4)|Defines the color of the Points.<BR/>If a Texture is used this color will be multiplied.|
+|__BlendMode__ (Int32)|Defines the Blendmode.|
+|__AlphaCutOff__ (Single)|-|
+|__FadeNearest__ (Single)|Points closer to the camera Fade out.|
+|__EnableZWrite__ (Boolean)|Defines whether Points cover themselves or are covered by or covers other 3D elements.|
+|__EnableZTest__ (Boolean)|Defines whether Points cover themselves or are covered by or covers other 3D elements.|
+|__Texture___ (Texture2D)|Input for a Texturemap|
+|__UseWForSize__ (Boolean)|Defines whether the "W" value of the Gpoints used has an influence on the size of the rendered Points|
 ## Outputs
 |Name|Type|
 |----|---|

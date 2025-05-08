@@ -1,5 +1,5 @@
 #  __MidiOutput__
-in [lib.io.midi](lib)
+in [Lib.io.midi](lib)
 
 ___
 
@@ -16,6 +16,7 @@ ___
 |__ChannelNumber__ (Int32)|-|
 |__NoteOrController__ (Int32)|-|
 |__Velocity__ (Single)|-|
+|__Velocity127__ (Int32)|-|
 |__DurationInSecs__ (Single)|-|
 ## Outputs
 |Name|Type|

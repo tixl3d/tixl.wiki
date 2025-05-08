@@ -1,5 +1,5 @@
 #  __DrawMeshAtPoints2__
-in [lib.point.draw](lib)
+in [Lib.point.draw](lib)
 
 ___
 
@@ -26,7 +26,6 @@ ___
 |__Color__ (Vector4)|-|
 |__ColorVariationMode__ (Int32)|-|
 |__ColorVariations__ (Gradient)|-|
-|__UseRotationAsRgba__ (Boolean)|-|
 |__ScaleDistribution__ (Int32)|-|
 |__Scales__ (Curve)|-|
 |__SpreadLength__ (Single)|-|
@@ -39,7 +38,6 @@ ___
 |__FxTexture__ (Texture2D)|-|
 |__FxTextureMode__ (Int32)|-|
 |__FxTextureAmount__ (Vector4)|-|
-|__BlendMode__ (Int32)|-|
 |__EnableDepthWrite__ (Boolean)|-|
 |__AlphaCut__ (Single)|-|
 |__GPoints__ (BufferWithViewsRequired)|-|

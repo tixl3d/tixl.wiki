@@ -1,9 +1,9 @@
 #  __SamplePointsByCameraDistance__
-in [lib.point.modify](lib)
+in [Lib.point.modify](lib)
 
 ___
 
-description missing
+
 
 ___
 

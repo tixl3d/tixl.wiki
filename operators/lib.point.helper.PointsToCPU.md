@@ -1,5 +1,5 @@
 #  __PointsToCPU__
-in [lib.point.helper](lib)
+in [Lib.point.helper](lib)
 
 ___
 

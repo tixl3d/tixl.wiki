@@ -1,5 +1,5 @@
 #  __GridPoints__
-in [lib.point.generate](lib)
+in [Lib.point.generate](lib)
 
 ___
 
@@ -17,16 +17,19 @@ ___
 |__CountX__ (Int32)|-|
 |__CountY__ (Int32)|-|
 |__CountZ__ (Int32)|-|
+|__SizeMode__ (Int32)|-|
 |__Size__ (Vector3)|-|
 |__Scale__ (Single)|-|
 |__Center__ (Vector3)|-|
-|__W__ (Single)|-|
+|__Pivot__ (Vector3)|-|
+|__Tiling__ (Int32)|-|
+|__PointScale__ (Single)|-|
+|__F1__ (Single)|-|
+|__F2__ (Single)|-|
+|__Color__ (Vector4)|-|
 |__OrientationAxis__ (Vector3)|-|
 |__OrientationAngle__ (Single)|-|
-|__Pivot__ (Vector3)|-|
-|__SizeMode__ (Int32)|-|
-|__Tiling__ (Int32)|-|
-|__Color__ (Vector4)|-|
+|__W__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|

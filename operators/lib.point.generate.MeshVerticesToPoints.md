@@ -1,18 +1,27 @@
 #  __MeshVerticesToPoints__
-in [lib.point.generate](lib)
+in [Lib.point.generate](lib)
 
 ___
 
-A helper method to analyze meshes.
+Creates a point at each vertex of the connected mesh.
+Intended as a helper method to analyze meshes.
+
+Useful combinations [LoadObj], [DrawPoints] and grouped with [DrawMesh] with Fillmode set to 'Wireframe' (similar to [VisualizeMesh])
+
+Similar Operators:
+To create a point at each face center of the connected mesh [MeshFacesPoints] can be used.
+To get evenly distributed points on a mesh [PointsOnMesh] can be used.
+
+ 
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__W__ (Single)|-|
-|__Mesh__ (MeshBuffersRequired)|-|
-|__OffsetByTBN__ (Vector3)|-|
+|__Mesh__ (MeshBuffersRequired)|Mesh Input via [LoadObj]|
+|__W__ (Single)|Defines W / the size of the points.|
+|__OffsetByTBN__ (Vector3)|Moves the points along one of the axes of the normal|
 ## Outputs
 |Name|Type|
 |----|---|

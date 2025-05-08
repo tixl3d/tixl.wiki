@@ -1,5 +1,5 @@
 #  __SetPointAttributes__
-in [lib.point.modify](lib)
+in [Lib.point.modify](lib)
 
 ___
 

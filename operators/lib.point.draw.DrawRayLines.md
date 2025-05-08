@@ -1,5 +1,5 @@
 #  __DrawRayLines__
-in [lib.point.draw](lib)
+in [Lib.point.draw](lib)
 
 ___
 

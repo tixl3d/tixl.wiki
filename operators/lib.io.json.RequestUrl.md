@@ -1,17 +1,23 @@
 #  __RequestUrl__
-in [lib.io.json](lib)
+in [Lib.io.json](lib)
 
 ___
 
-description missing
+Loads a URL and outputs the source text as a string.
+
+Hint: The string contains what you see when you open the URL with a browser and select 'View Page Source'
+
+Useful combinations: [PickStringPart]
+
+Also see [LoadImageFromUrl] [GetAttributeFromJsonString]
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Url__ (String)|-|
-|__TriggerRequest__ (Boolean)|-|
+|__Url__ (String)|Defines the URL which should be contacted<BR/>e.g. https://cataas.com/cat|
+|__TriggerRequest__ (Boolean)|triggers a refresh of the defined URL to update the result|
 ## Outputs
 |Name|Type|
 |----|---|

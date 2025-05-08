@@ -1,9 +1,9 @@
 #  __StringLength__
-in [lib.string.list](lib)
+in [Lib.string.list](lib)
 
 ___
 
-description missing
+Counts the characters in a string and outputs the amount as a float
 
 ___
 

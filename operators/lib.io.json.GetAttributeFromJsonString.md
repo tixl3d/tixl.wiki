@@ -1,18 +1,22 @@
 #  __GetAttributeFromJsonString__
-in [lib.io.json](lib)
+in [Lib.io.json](lib)
 
 ___
 
-description missing
+Loads a Json string from a URL and outputs the defined part as a string.
+
+Simpler alternative [RequestUrl]
+
+Also see [LoadImageFromUrl] [WriteToFile] [ReadFile] [PickStringPart] [FilesInFolder]
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__JsonString__ (String)|-|
-|__ColumnName__ (String)|-|
-|__RowIndex__ (Int32)|-|
+|__JsonString__ (String)|Defines the URL / path to the json string|
+|__ColumnName__ (String)|Defines the column from which the string should be output|
+|__RowIndex__ (Int32)|Defines the row index (starting with 0) from which the string should be output|
 ## Outputs
 |Name|Type|
 |----|---|

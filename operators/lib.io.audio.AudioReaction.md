@@ -1,5 +1,5 @@
 #  __AudioReaction__
-in [lib.io.audio](lib)
+in [Lib.io.audio](lib)
 
 ___
 
@@ -10,6 +10,7 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
+|__Amplitude__ (Single)|-|
 |__InputBand__ (Int32)|-|
 |__WindowCenter__ (Single)|-|
 |__WindowEdge__ (Single)|-|
@@ -17,7 +18,6 @@ ___
 |__Threshold__ (Single)|-|
 |__MinTimeBetweenHits__ (Single)|-|
 |__Output__ (Int32)|-|
-|__Amplitude__ (Single)|-|
 |__Bias__ (Single)|-|
 |__Reset__ (Boolean)|-|
 ## Outputs

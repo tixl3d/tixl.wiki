@@ -1,9 +1,9 @@
 #  __TimeToString__
-in [lib.string.datetime](lib)
+in [Lib.string.datetime](lib)
 
 ___
 
-description missing
+Converts [Time] float output and similar to a string
 
 ___
 

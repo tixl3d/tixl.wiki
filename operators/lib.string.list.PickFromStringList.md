@@ -1,17 +1,17 @@
 #  __PickFromStringList__
-in [lib.string.list](lib)
+in [Lib.string.list](lib)
 
 ___
 
-description missing
+Can switch between different strings if the 'Fragments' output of a [SplitString] operator is used as an input
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Input__ (List`1Required)|-|
-|__Index__ (Int32Relevant)|-|
+|__Input__ (List`1Required)|Input for [SplitString]|
+|__Index__ (Int32Relevant)|Index that controls which part of a string is used|
 ## Outputs
 |Name|Type|
 |----|---|

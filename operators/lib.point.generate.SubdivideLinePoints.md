@@ -1,5 +1,5 @@
 #  __SubdivideLinePoints__
-in [lib.point.generate](lib)
+in [Lib.point.generate](lib)
 
 ___
 

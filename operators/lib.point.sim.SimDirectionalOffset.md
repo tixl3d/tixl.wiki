@@ -1,9 +1,9 @@
 #  __SimDirectionalOffset__
-in [lib.point.sim](lib)
+in [Lib.point.sim](lib)
 
 ___
 
-description missing
+
 
 ___
 

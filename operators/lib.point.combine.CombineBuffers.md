@@ -1,5 +1,5 @@
 #  __CombineBuffers__
-in [lib.point.combine](lib)
+in [Lib.point.combine](lib)
 
 ___
 

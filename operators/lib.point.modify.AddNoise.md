@@ -1,9 +1,11 @@
 #  __AddNoise__
-in [lib.point.modify](lib)
+in [Lib.point.modify](lib)
 
 ___
 
-description missing
+Creates a new buffer by resampling the connected points. This can be useful for increasing resolution or smoothing out hard edges.
+
+Also see [SimNoiseOffset] and [TurbulenceForce]
 
 ___
 
@@ -11,14 +13,15 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Points__ (BufferWithViewsRequired)|-|
-|__Amount__ (Single)|-|
-|__Frequency__ (Single)|-|
-|__Phase__ (Single)|-|
-|__Variation__ (Single)|-|
-|__AmountDistribution__ (Vector3)|-|
-|__RotationLookupDistance__ (Single)|-|
-|__UseWAsWeight__ (Single)|-|
-|__NoiseOffset__ (Vector3)|-|
+|__Strength__ (Single)|Defines the total intensity of the random movements.|
+|__StrengthFactor__ (Int32)|-|
+|__Frequency__ (Single)|Defines the frequency, i.e. how fast the points move.|
+|__Phase__ (Single)|Defines the phase of the noise and can be animated with a [Value], e.g. using [Time].|
+|__Variation__ (Single)|Adds more variance and detail to the noise.|
+|__AmountDistribution__ (Vector3)|Multiplier for the individual axes to amplify / attenuate the noise in certain directions.|
+|__RotationLookupDistance__ (Single)|Defines the rotation lookup distance|
+|__NoiseOffset__ (Vector3)|Shifts the noise per axis.|
+|__UseWAsWeight__ (Single)|Defines whether particles are more or less affected by noise depending on the W value.|
 ## Outputs
 |Name|Type|
 |----|---|

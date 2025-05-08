@@ -1,5 +1,5 @@
 #  __WrapPoints__
-in [lib.point.transform](lib)
+in [Lib.point.transform](lib)
 
 ___
 

@@ -1,5 +1,5 @@
 #  __RepeatAtGPoints__
-in [lib.point.generate](lib)
+in [Lib.point.generate](lib)
 
 ___
 
@@ -14,12 +14,16 @@ ___
 |----|-----------|
 |__GTargets__ (BufferWithViewsRequired)|-|
 |__GPoints__ (BufferWithViewsRequired)|-|
-|__ApplyTargetOrientation__ (Boolean)|-|
+|__CombineMode__ (Int32)|-|
+|__Scale__ (Single)|-|
+|__ScaleFactor__ (Int32)|-|
+|__SetF1To__ (Int32)|-|
+|__SetF2To__ (Int32)|-|
+|__ApplyPointScale__ (Boolean)|-|
+|__ApplyOrientation__ (Boolean)|-|
+|__AddSeparators__ (Boolean)|-|
 |__ApplyTargetScaleW__ (Boolean)|-|
 |__MultiplyTargetW__ (Boolean)|-|
-|__Scale__ (Single)|-|
-|__ConnectLines__ (Int32)|-|
-|__AddSeparators__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|

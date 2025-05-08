@@ -1,5 +1,5 @@
 #  __DrawPointsShaded__
-in [lib.point.draw](lib)
+in [Lib.point.draw](lib)
 
 ___
 
@@ -13,8 +13,10 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__GPoints__ (BufferWithViewsRequired)|-|
+|__PointSize__ (Single)|-|
+|__ScaleFactor__ (Int32)|-|
+|__UsePointScale__ (Boolean)|-|
 |__Color__ (Vector4)|-|
-|__Size__ (Single)|-|
 |__EnableZWrite__ (Boolean)|-|
 |__EnableZTest__ (Boolean)|-|
 |__BlendMode__ (Int32)|-|

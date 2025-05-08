@@ -1,5 +1,5 @@
 #  __RadialPoints__
-in [lib.point.generate](lib)
+in [Lib.point.generate](lib)
 
 ___
 
@@ -7,27 +7,29 @@ A versatile generator of circular point sets that can create a variety of circle
 
 Try the presets to get an overview.
 
-The CloseCircleLine option is only required when drawing lines. It will add an overlapping point and a separator, so the number of corners will be Count - 2.
-
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Count__ (Int32)|-|
-|__Radius__ (Single)|-|
-|__RadiusOffset__ (Single)|-|
-|__Center__ (Vector3)|-|
-|__Offset__ (Vector3)|-|
-|__StartAngle__ (Single)|-|
-|__Cycles__ (Single)|-|
-|__CloseCircleLine__ (Boolean)|-|
+|__Count__ (Int32)|Amount of points generated between the first and last point|
+|__Radius__ (Single)|Radius of radial|
+|__OffsetRadius__ (Single)|This value defines how far the radius of the last point deviates from the radius of the first point.<BR/><BR/>Especially helpful if Cycles are increased|
+|__Center__ (Vector3)|Moves the points:<BR/><BR/>X (-left / +right), <BR/>Y (-down / + up), <BR/>Z (-forward/+backwards)|
 |__Axis__ (Vector3)|-|
-|__W__ (Single)|-|
-|__WOffset__ (Single)|-|
+|__OffsetCenter__ (Vector3)|Moves the position of the last point in relation to the first point:<BR/><BR/>X (-left / +right), <BR/>Y (-down / + up),<BR/>Z (-forward/+backward)<BR/>|
+|__StartAngle__ (Single)|-|
+|__Rotations__ (Single)|-|
+|__GainAndBias__ (Vector2)|-|
+|__CloseCircleLine__ (Boolean)|When drawing the radial points as a close line, two additional points have to be appended: One at the start position and one as separator.<BR/><BR/>It will add an overlapping point and a separator, so the number of corners will be Count - 2.|
+|__Scale__ (Vector2)|-|
+|__F1__ (Vector2)|-|
+|__F2__ (Vector2)|-|
 |__OrientationAxis__ (Vector3)|-|
 |__OrientationAngle__ (Single)|-|
-|__BiasAndGain__ (Vector2)|-|
+|__W__ (Single)|-|
+|__PointScale__ (Vector3)|-|
+|__WOffset__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|

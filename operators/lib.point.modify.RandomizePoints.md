@@ -1,5 +1,5 @@
 #  __RandomizePoints__
-in [lib.point.modify](lib)
+in [Lib.point.modify](lib)
 
 ___
 
@@ -13,15 +13,16 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Points__ (BufferWithViewsRequired)|-|
-|__Amount__ (Single)|-|
+|__Strength__ (Single)|-|
+|__StrengthFactor__ (Int32)|-|
 |__Position__ (Vector3)|-|
 |__Rotation__ (Vector3)|-|
-|__W__ (Single)|-|
-|__Color__ (Vector4)|-|
-|__Extend__ (Vector3)|-|
-|__RandomSeed__ (Single)|-|
-|__BiasAndGain__ (Vector2)|-|
-|__UseSelection__ (Single)|-|
+|__F1__ (Single)|-|
+|__F2__ (Single)|-|
+|__ColorHSB__ (Vector4)|-|
+|__Stretch__ (Vector3)|-|
+|__RandomPhase__ (Single)|-|
+|__GainAndBias__ (Vector2)|-|
 |__OffsetMode__ (Int32)|-|
 |__Space__ (Int32)|-|
 |__Interpolation__ (Int32)|-|

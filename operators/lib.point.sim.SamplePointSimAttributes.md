@@ -1,5 +1,5 @@
 #  __SamplePointSimAttributes__
-in [lib.point.sim](lib)
+in [Lib.point.sim](lib)
 
 ___
 

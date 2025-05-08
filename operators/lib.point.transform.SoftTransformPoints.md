@@ -1,5 +1,5 @@
 #  __SoftTransformPoints__
-in [lib.point.transform](lib)
+in [Lib.point.transform](lib)
 
 ___
 
@@ -14,7 +14,8 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Points__ (BufferWithViews)|-|
+|__Points__ (BufferWithViewsRequired)|-|
+|__Amount__ (Single)|-|
 |__Translate__ (Vector3)|-|
 |__Dither__ (Single)|-|
 |__Stretch__ (Vector3)|-|
@@ -30,6 +31,8 @@ ___
 |__Bias__ (Single)|-|
 |__UseWAsWeight__ (Boolean)|-|
 |__Visibility__ (GizmoVisibility)|-|
+|__GainAndBias__ (Vector2)|-|
+|__StrengthFactor__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|

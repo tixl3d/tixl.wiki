@@ -1,5 +1,5 @@
 #  __SplitString__
-in [lib.string.list](lib)
+in [Lib.string.list](lib)
 
 ___
 

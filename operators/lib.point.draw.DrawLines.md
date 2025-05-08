@@ -1,5 +1,5 @@
 #  __DrawLines__
-in [lib.point.draw](lib)
+in [Lib.point.draw](lib)
 
 ___
 
@@ -19,19 +19,21 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__GPoints__ (BufferWithViewsRequired)|-|
-|__Color__ (Vector4)|-|
-|__Size__ (Single)|-|
+|__GPoints__ (BufferWithViewsRequired)|Input for GPoints|
+|__Color__ (Vector4)|Defines the color of the Lines.<BR/>If a Texture is used this color will be multiplied.|
+|__LineWidth__ (Single)|Defines the width|
+|__WidthFactor__ (Int32)|-|
 |__ShrinkWithDistance__ (Single)|-|
+|__EnableZTest__ (Boolean)|Defines whether Lines cover themselves or are covered by or cover other 3D elements.|
+|__Texture___ (Texture2D)|Texture Input.|
+|__BlendMod__ (Int32)|Selects the Blendmode|
+|__EnableZWrite__ (Boolean)|Defines whether Lines cover themselves or are covered by or cover other 3D elements.|
 |__TransitionProgress__ (Single)|-|
-|__UseWForWidth__ (Single)|-|
-|__UseWAsTexCoordV__ (Boolean)|-|
-|__Texture___ (Texture2D)|-|
-|__EnableTest__ (Boolean)|-|
-|__EnableDepthWrite__ (Boolean)|-|
-|__BlendMod__ (Int32)|-|
-|__UvScale__ (Single)|-|
-|__AddressU__ (TextureAddressMode)|-|
+|__WrapMode__ (TextureAddressMode)|Defines how the texture behaves when repeated.<BR/><BR/>Wrap: The texture repeats itself continuously<BR/>Mirror: The texture is mirrored and repeats infinitely.<BR/>Clamp: The texture is cut off at the edge<BR/>Border: Unclear<BR/>MirrOnce: The texture is mirrored once, then cut off|
+|__UvScale__ (Single)|Uniformly scales the mapping of the used texture|
+|__UvScaleFX__ (Int32)|-|
+|__UseWForWidth__ (Single)|Defines whether the "W"-Value of the Gpoints used has an influence on the size of the rendered Points|
+|__UseWAsTexCoordV__ (Boolean)|Defines whether the W value of the GPoints used is used to influence the mapping of the texture.|
 ## Outputs
 |Name|Type|
 |----|---|

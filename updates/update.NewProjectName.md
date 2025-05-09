@@ -1,4 +1,4 @@
-# Tooll3 became TiXL
+# Tooll3 became ~~Tooll3~~ TiXL
 
 As of the beginning for May 2025 Tooll3 changed its name to TiXL. This article discribes the reasoning behind this discission and what this means for you.
 
@@ -16,6 +16,8 @@ We renamed the name of the primary project directory:
 
 
 Although must links will be forwarded (including wiki, issues, and repositories) you should updated your origin-settings:
+
+![anim](https://github.com/user-attachments/assets/17d72a95-1139-48fe-b924-3f95c5a36cc1)
 
 
 ## Reasoning

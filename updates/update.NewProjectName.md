@@ -1,4 +1,4 @@
-# Tooll3 became ~~Tooll3~~ TiXL
+# Tooll3 became TiXL
 
 As of the beginning for May 2025 Tooll3 changed its name to TiXL. This article discribes the reasoning behind this discission and what this means for you.
 

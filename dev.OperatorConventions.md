@@ -1,6 +1,6 @@
 # Designing Operators
 
-Operators are the central building blocks of Tooll. [Creating them](help.CreatingNewOps.md) is fast, flexible, and a lot of fun. If you're only working on your own projects, that's all you need to know. But when you want to share your work with other users, it's helpful to consider some conventions for naming and documenting. These conventions will make it easier and more intuitive to use and understand them.
+Operators are the central building blocks of TiXL. [Creating them](help.CreatingNewOps.md) is fast, flexible, and a lot of fun. If you're only working on your own projects, that's all you need to know. But when you want to share your work with other users, it's helpful to consider some conventions for naming and documenting. These conventions will make it easier and more intuitive to use and understand them.
 
 ## Naming Operators
 
@@ -13,7 +13,7 @@ Parameter names should follow these guidelines:
 - Avoid underlines, unless for grouping related parameter names.
 - Keep them as short as possible (ideally less than 12 characters, max. 20).
 
-Although words like "Scale," "Stretch," and "Size" may sound interchangeable, they have very explicit meanings in the context of Tooll. For consistency, use verbs if possible (e.g., "Translate" instead of ~~Translation~~).
+Although words like "Scale," "Stretch," and "Size" may sound interchangeable, they have very explicit meanings in the context of TiXL. For consistency, use verbs if possible (e.g., "Translate" instead of ~~Translation~~).
 
 Please consider the following table:
 
@@ -57,7 +57,7 @@ Use parameter groups or padding to structure the list of parameters. You can wat
 
 # Documenting Operators
 
-The wiki pages for operators are auto-generated based on the operators' descriptions within Tooll3. That means any contributions made directly to that section of the wiki will be overwritten regularly. If you want to contribute operator descriptions, you'll need to [install the development environment](help.Installation) and write them in-application.
+The wiki pages for operators are auto-generated based on the operators' descriptions within TiXL. That means any contributions made directly to that section of the wiki will be overwritten regularly. If you want to contribute operator descriptions, you'll need to [install the development environment](help.Installation) and write them in-application.
 
 Currently, T3 only supports plaintext within operator descriptions. This means it should be kept as readable as possible without Markdown formatting, i.e., use minimal *emphasis* or **bold** text and avoid images.
 
@@ -70,7 +70,7 @@ Consider the following description of the [Time](operators/lib.io.time.Time) ope
 > Returns the current time from the "context".
 >
 > In most situations, this will be the playback time in bars (not seconds!) as a number. But this could also be overridden by [SetCommandTime], [TimeClip], during beat tapping, or during rendering an image sequence.
-> Like many music applications, Tooll uses bars to represent time. This allows easily syncing animations to varying soundtracks or BPM rates. At 120 Beats per Minute, 1 bar is equivalent to 2 seconds.
+> Like many music applications, TiXL uses bars to represent time. This allows easily syncing animations to varying soundtracks or BPM rates. At 120 Beats per Minute, 1 bar is equivalent to 2 seconds.
 >
 > Tips:
 > - Add a [Modulo] or other math operators to repeat a time range.

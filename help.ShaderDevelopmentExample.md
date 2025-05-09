@@ -1,8 +1,8 @@
-# Building an Image Mosaic Effect with Tooll3
+# Building an Image Mosaic Effect with TiXL
 
-In this article, we will build an effect that uses a large set of images to reconstruct a reference image. This challenge was proposed by *Changes* on Tooll's [challenge channel](https://discord.gg/wgqtmxqV5v) after seeing [this tutorial for TouchDesigner](https://www.youtube.com/watch?v=BtUkUp0JtI4&t=262s). He was also kind enough to provide a set of 1001 images.
+In this article, we will build an effect that uses a large set of images to reconstruct a reference image. This challenge was proposed by *Changes* on TiXL's [challenge channel](https://discord.gg/wgqtmxqV5v) after seeing [this tutorial for TouchDesigner](https://www.youtube.com/watch?v=BtUkUp0JtI4&t=262s). He was also kind enough to provide a set of 1001 images.
 
-I thought that this task is a great example of a more complex shader setup in Tooll and wanted to give it a try. To make it slightly more interesting, I didn't watch the original video to see what I would come up with.
+I thought that this task is a great example of a more complex shader setup in TiXL and wanted to give it a try. To make it slightly more interesting, I didn't watch the original video to see what I would come up with.
 
 This tutorial nicely covers the technical details of both ComputeShader and Vertex and PixelShader development with T3 
 
@@ -14,7 +14,7 @@ At first glance, this effect seems very related to the [AsciRender] and the [Dra
 ![Alt text](images-mosaic-effect/image-31.png)
 
 
-For the former, Tooll sorts the characters in a texture atlas by brightness and then maps the brightness of the target image to a position in the sorted index list. This works well for luminosity, but for reconstructing the color of the reference image, we will need another dimension.
+For the former, TiXL sorts the characters in a texture atlas by brightness and then maps the brightness of the target image to a position in the sorted index list. This works well for luminosity, but for reconstructing the color of the reference image, we will need another dimension.
 
 The [DrawBillBoards] effect can use an optional reference fx-texture parameter to color its sprites. If we initialize and use an atlas-texture with all our images, we come surprisingly close to "faking it". However, every sprite permanently uses one of the source images, which is definitely not what we want.
 
@@ -51,7 +51,7 @@ Here's what we have to do:
 5. Write a billboard draw effect that uses a reference image, the lookup table, and the texture atlas to draw quads using the best matching texture.
 6. Find a method to initialize the image set and lookup table only once.
 
-We recommend to open the [ImageMosaicExample] in Tooll and follow along. It contains many comments and annotations explaining what's happening. If you want to learn even more, you can try to open Tooll with [RenderDoc](UsingRenderDoc) to explore the state of the graphic card in further detail.
+We recommend to open the [ImageMosaicExample] in TiXL and follow along. It contains many comments and annotations explaining what's happening. If you want to learn even more, you can try to open TiXL with [RenderDoc](UsingRenderDoc) to explore the state of the graphic card in further detail.
 
 We've grouped the final effect into 3 operators to separate and clarify the different stages:
 
@@ -415,6 +415,6 @@ When computing the color distance in the OKLch space we get a much better distri
 
 # Summary
 
-Phew. That was a lot to digest! But you made it! This article described all the details you need to write your own advanced multi-pass shader effects. Because all of the Tooll3 operators are directly derived from the DirectX11-API this can also be a great segway into learning and understanding in detail how your graphics card works and maybe apply this knowledge to other domains like game engines and direct development with other graphics API.
+Phew. That was a lot to digest! But you made it! This article described all the details you need to write your own advanced multi-pass shader effects. Because all of the TiXL operators are directly derived from the DirectX11-API this can also be a great segway into learning and understanding in detail how your graphics card works and maybe apply this knowledge to other domains like game engines and direct development with other graphics API.
 
 As always if you have any questions, don't hesitate to join us on [Discord](https://discord.gg/wgqtmxqV5v). We're a nice bunch and a love to learn together.

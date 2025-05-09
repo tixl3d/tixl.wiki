@@ -1,6 +1,6 @@
 # Presets and Snapshots
 
-Working with Presets and Snapshots is one of the best features in Tooll. You can find them in the "Variations" window which should be open in most of the default layouts.
+Working with Presets and Snapshots is one of the best features in TiXL. You can find them in the "Variations" window which should be open in most of the default layouts.
 
 Variations come in two flavours: Presets and Snapshots. Internally they are using the same method jointly called "Variation"
 
@@ -28,7 +28,7 @@ Additional interaction for APC-Mini are:
 The Variation window provides some very powerful options to explore presets:
 
 ### Live Thumbnails
-By default Tooll3 will generate live thumbnails for your currently pinned output. This means, that even the presets for the currently selected operator are not the final output, you can see how that preset would affect the final output further down the stream:
+By default TiXL will generate live thumbnails for your currently pinned output. This means, that even the presets for the currently selected operator are not the final output, you can see how that preset would affect the final output further down the stream:
 
 ![preset-preview](https://user-images.githubusercontent.com/1732545/232548921-d204da36-67af-4f3f-b2ee-ab8af5dc7625.gif)
 

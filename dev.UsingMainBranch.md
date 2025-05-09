@@ -126,7 +126,7 @@ With relative pathing, you run the risk of running into file conflicts. This is 
 As best-practice, fully-relative file paths in the latter fashion should be reserved for resources within your own project, though for convenience this is not required.
 
 ### Backwards Compatibility
-Old-style file references, such as `Resources/user/pixtur/shaders/myCoolShader.hlsl`, still work for the sake of updating old projects. This will be removed in a future version of Tooll. Internally, the necessary conversion is done via a specific function in the `ResourceManager` class in a non-destructive way. Wherever possible, it is recommended to update these references to the new path style.
+Old-style file references, such as `Resources/user/pixtur/shaders/myCoolShader.hlsl`, still work for the sake of updating old projects. This will be removed in a future version of TiXL. Internally, the necessary conversion is done via a specific function in the `ResourceManager` class in a non-destructive way. Wherever possible, it is recommended to update these references to the new path style.
 
 ### Loading Resources From Code
 In your Operator script, there is a base class method:

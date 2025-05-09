@@ -1,6 +1,6 @@
 ## Building a stand alone version
 
-NOTE: This process changed with [this commit](https://github.com/tooll3/t3/commit/c3c6ee30adf61bcaa192214221ea7ebcf2e50e43)
+NOTE: This process changed with [this commit](https://github.com/tixl3d/tixl/commit/c3c6ee30adf61bcaa192214221ea7ebcf2e50e43)
 
 
 ### Building a stand alone player...
@@ -10,13 +10,13 @@ NOTE: This process changed with [this commit](https://github.com/tooll3/t3/commi
 1. Rebuild the solution
 1. Switch configuration to "PlayerWithDeps" and build
 
-![image](https://github.com/tooll3/t3/assets/1732545/27ac4b63-38f2-4b6d-a428-b03eeed53f3c)
+![image](https://github.com/tixl3d/tixl/assets/1732545/27ac4b63-38f2-4b6d-a428-b03eeed53f3c)
 
 This will generate a packaged build with all .net dependencies in `Player\bin\Release\net6.0-windows\`. Although this player executable is large, it no longer requires additional installation of .net depedencies.
 
 An exporter executable project can the look like this:
 
-![image](https://github.com/tooll3/t3/assets/1732545/080e1e7a-0770-4726-a06a-e927587a250c)
+![image](https://github.com/tixl3d/tixl/assets/1732545/080e1e7a-0770-4726-a06a-e927587a250c)
 
 1. Restore the home-canvas with the default canvas
 1. Run `build-stand-alone.bat` → A stand alone version is created in `..\T3-Stand-alone`

@@ -2,7 +2,7 @@
 
 ## Background
 
-Over the last couple of years, Tooll's Point structure has become a fundamental building block among many compute shaders. For performance reasons, we decided early on to limit its content to the following attributes:
+Over the last couple of years, TiXL's Point structure has become a fundamental building block among many compute shaders. For performance reasons, we decided early on to limit its content to the following attributes:
 
 ```
 Vec3 Position

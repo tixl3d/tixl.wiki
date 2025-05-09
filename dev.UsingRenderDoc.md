@@ -14,7 +14,7 @@ After installation, ...
 
 ![image](https://user-images.githubusercontent.com/1732545/175099629-9d0a4a5c-10b3-4204-90ee-3f5832ce15f4.png)
 
-Press [Launch]. Tooll should start in its window. Notice the RenderDoc overlay in the top left corner: 
+Press [Launch]. TiXL should start in its window. Notice the RenderDoc overlay in the top left corner: 
 
 ![image](https://user-images.githubusercontent.com/1732545/175099839-83d0c078-d3b0-42c3-ba05-1f72cf9ffced.png)
 

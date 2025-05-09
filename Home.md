@@ -1,6 +1,6 @@
-# Tooll3 
+# TiXL 
 
-Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the guidelines](dev.WikiConventions) ).
+Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the guidelines](dev.WikiConventions) ).
 
 ### User Guide
 
@@ -11,13 +11,13 @@ Welcome to the Tooll3 wiki! Feel free to edit and contribute (after reading [the
 ### Getting started
 
 - [Basic Concepts](help.Concepts)
-- [How Tooll Works](help.HowToollWorks)
+- [How TiXL Works](help.HowTixlWorks)
 - [Keyboard shortcuts](help.KeyboardShortcuts)
 - [Video tutorials](help.VideoTutorials)
 - [Rendering Videos](help.ExportVideos)
 - [Exporting to Executable](help.ExportExecutables)
 - [Creating new Operators](help.CreatingNewOps)
-- [Tooll for live performances](help.LivePerformances)
+- [TiXL for live performances](help.LivePerformances)
 - [Presets and Snapshots](help.PresetsAndSnapshots)
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
 - [Using backups](help.Backups)

@@ -22,13 +22,13 @@ We can’t stress this enough: it’s important to invest a bit of time when rep
 
 Before reporting, please also:
 
-* [Search all issues](https://github.com/tooll3/t3/issues?q=is%3Aissue%20) to see if someone else already reported something similar.
-* [Install the newest release](https://github.com/tooll3/t3/releases) to check if the problem still exists.
+* [Search all issues](https://github.com/tixl3d/tixl/issues?q=is%3Aissue%20) to see if someone else already reported something similar.
+* [Install the newest release](https://github.com/tixl3d/tixl/releases) to check if the problem still exists.
 
 
 ## Where to Report
 
-Ideally, [create a new GitHub issue](https://github.com/tooll3/t3/issues/new/choose) and paste all your information there. We monitor the list and respond to all reports.
+Ideally, [create a new GitHub issue](https://github.com/tixl3d/tixl/issues/new/choose) and paste all your information there. We monitor the list and respond to all reports.
 
 For minor issues — or if you're unsure whether *“it's just you”* — you can also ask in the **#questions-and-feedback** channel on [Discord](https://discord.gg/uC4hRRdp). Friendly people there will help you out.
 
@@ -42,4 +42,4 @@ We're interested in all kinds of feedback and suggestions, such as:
 * “This new operator would enable *xyz*.”
 * “I frequently use *xyz* in software *xyz* and think it could be added to TiXL.”
 
-As usual, the **#questions-and-feedback** channel on [Discord](https://discord.gg/uC4hRRdp) is a good starting point. But you should also consider submitting a [feature request on GitHub](https://github.com/tooll3/t3/issues/new/choose).
+As usual, the **#questions-and-feedback** channel on [Discord](https://discord.gg/uC4hRRdp) is a good starting point. But you should also consider submitting a [feature request on GitHub](https://github.com/tixl3d/tixl/issues/new/choose).

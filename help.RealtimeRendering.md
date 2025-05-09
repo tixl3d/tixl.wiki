@@ -38,7 +38,7 @@ Here's a breakdown of how the Z-buffer works:
 3. **Depth Testing**: Before drawing a pixel on the screen, the Z-buffer is consulted to check whether the new pixel is closer to the viewer than the existing pixel at that position. If the new pixel is closer, it is drawn, and its depth value is updated in the Z-buffer. If it's farther away, it is discarded.
 4. Hidden Surface Removal: The Z-buffer helps in automatically handling hidden surfaces, ensuring that only the closest visible surfaces are rendered. This process is known as depth buffering or z-buffering.
 
-In Tooll you enable depth buffer in  [RenderTarget]. it will then manage all the necessary internal steps. If enabled, you can enable DepthTest or DepthWrite with many draw operators like [DrawMesh] [DrawPoints], etc. Without a depth buffer (or depth testing) the last element draw will always be on top.
+In TiXL you enable depth buffer in  [RenderTarget]. it will then manage all the necessary internal steps. If enabled, you can enable DepthTest or DepthWrite with many draw operators like [DrawMesh] [DrawPoints], etc. Without a depth buffer (or depth testing) the last element draw will always be on top.
 
 Some advanced side notes: Depth-buffers are especially complicated in conjunction with MSAA because it will require the depth buffer to be copied in a second pass. 
 
@@ -49,10 +49,10 @@ DirectX is provides an [overwhelming list of texture formats](https://learn.micr
 1. The  **color channels** and their order (e.g. RGBA has for channels)
 2. The **resolution** of each channel (e.g. 8 bit  for 256 colors and 16 for 65536, 32bit for 4 billion)
 3. The **encoding of the value range**. This is a [complicated topic](https://learn.microsoft.com/en-us/windows/win32/api/dxgiformat/ne-dxgiformat-dxgi_format), but you should know that with float precision the resolution is higher in the lower ranges and gets sparse for very large numbers. These keyword might be relevant:
-   - FLOAT - the default used by Tooll3
+   - FLOAT - the default used by TiXL
    - UNORM - the value range is limited to 0...1 
 
-When working with Tooll these formats might be relevant:
+When working with TiXL these formats might be relevant:
 
 - `R16G16B16A16_FLOAT` the default. Good compromise for HDR rendering.
 - `R32G32B32A32_FLOAT` in situations where high quality output is required.
@@ -93,13 +93,13 @@ Todo
 
 ## Bias-Functions
 
-Many of Tooll’s operators have a Gain or a BiasAndGain parameter. This concept is incredibly powerful for procedural content, so we should cover it here. Both are so called "mapping function": they match an incoming value -- let's say a brightness -- to a new value. If the mapping function is a straight diagonal line, the function is neutral and has no effect. If it is curved up in the middle, the image gets brighter. Photoshop Curve adjustment is a good example of a mapping curve.
+Many of TiXL’s operators have a Gain or a BiasAndGain parameter. This concept is incredibly powerful for procedural content, so we should cover it here. Both are so called "mapping function": they match an incoming value -- let's say a brightness -- to a new value. If the mapping function is a straight diagonal line, the function is neutral and has no effect. If it is curved up in the middle, the image gets brighter. Photoshop Curve adjustment is a good example of a mapping curve.
 
 _Bias_ and _Gain_ are two subsets of mapping curves that are defined for values between 0 and 1 (the so called normalized range). _Gain_ (sometimes called bias) pushes values towards the upper left corner or lower left corner resulting in brighter or darker images. 
 
 _Schlick bias_ is another special function that creates curves that look like an S. It increases or reduces contrast similar like you would do with adjustment curves in Photoshop.
 
-Tooll’s _GainAndBias_ combines both curves into a single function with two parameters. Here are some examples what you can do with that:
+TiXL’s _GainAndBias_ combines both curves into a single function with two parameters. Here are some examples what you can do with that:
 
 - Adjust brightness and contrast of images
 - Define a smooth threshold where black jumps to white
@@ -120,7 +120,7 @@ The following are advanced DirectX specific concepts, that are called different 
 
 ___
 
-## Tooll3 Specific Concepts
+## TiXL Specific Concepts
 
 ### Graph Rendering (Directed Acyclic Graphs)
 

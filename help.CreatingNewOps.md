@@ -1,6 +1,6 @@
 # Creating New Operators
 
-Most of the time, creating new [Operators](help.Concepts#working-with-operators) will not be required to build content with Tooll. However, eventually, you might want to create your own operators to build your own effects or structure and reuse your content building blocks.
+Most of the time, creating new [Operators](help.Concepts#working-with-operators) will not be required to build content with TiXL. However, eventually, you might want to create your own operators to build your own effects or structure and reuse your content building blocks.
 
 There are three options to create new operators:
 
@@ -44,6 +44,6 @@ private enum MyOptions {
         public readonly InputSlot<int> ParameterWithOptions = new();
 ```
 
-You don't need an IDE to compile these. Just edit the CS file while Tooll is running. But be careful not to modify the GUID of the input. Tooll will notice that the file has been changed and automatically recompile on the fly.
+You don't need an IDE to compile these. Just edit the CS file while TiXL is running. But be careful not to modify the GUID of the input. TiXL will notice that the file has been changed and automatically recompile on the fly.
 
-In the long run, it would be nice to have a UI inside Tooll to do this.
+In the long run, it would be nice to have a UI inside TiXL to do this.

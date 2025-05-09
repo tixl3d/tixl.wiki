@@ -14,7 +14,7 @@ We're frequently posting tutorials and updates on our [YouTube channel](https://
 
 The [Tip Of The Day](https://www.youtube.com/playlist?list=PLj-rnPROvbn2cfnUwuyb5gRj-juOYUC7T) playlist is great start to learn more.
 
-[Tooll3 Tutorials playlist](https://www.youtube.com/playlist?list=PLj-rnPROvbn3LigXGRSDvmLtgTwmNHcQs)
+[TiXL Tutorials playlist](https://www.youtube.com/playlist?list=PLj-rnPROvbn3LigXGRSDvmLtgTwmNHcQs)
 
 
 ## Operators

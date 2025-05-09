@@ -10,7 +10,7 @@ We'll describe here how to setup the most popular C# related official extensions
 
 ## Pull t3 code
 
-- In VSCode dashboard, clone this Github repository (`Clone Git Repo...` > `clone from Github` > lookup `tooll3/t3`)
+- In VSCode dashboard, clone this Github repository (`Clone Git Repo...` > `clone from Github` > lookup `tixl3d/tixl`)
 - choose a destination folder, cloning the repo will take a few seconds/minutes, click "Open" when prompted.
 - (vscode will likely prompt you about trust you have for the authors, your move)
 - Run the install script: Open a shell (Ctrl+backtick), hit `cd Install`, and then `.\install.bat`

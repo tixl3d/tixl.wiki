@@ -6,10 +6,10 @@ Despite the summer holidays we pushed the project forward, focusing on stability
 
 ### Operator/Types/ folders is structured by namespaces
 
-This makes it much easier to migrate between versions. From now on you can copy "your namespace" to the new Tooll release to transfer all your projects. This is also the basis for automatic migration features planned for with v3.5. 
+This makes it much easier to migrate between versions. From now on you can copy "your namespace" to the new TiXL release to transfer all your projects. This is also the basis for automatic migration features planned for with v3.5. 
 
 ### Copying Older projects to new T3 version 
-You may copy your old files from Operators\Types\user\yournamespace to the same directory in the new version of Tooll3 once your namespace is created there..  
+You may copy your old files from Operators\Types\user\yournamespace to the same directory in the new version of TiXL once your namespace is created there..  
 
 ### Render Sequence and Video
 We can finally render content, Video and Still images with arbitrary frame rates and higher resolutions!.
@@ -23,7 +23,7 @@ We've added "HowTo..." playgrounds for animation, operator types, points image e
 ![r3 4-scale-ui](https://user-images.githubusercontent.com/1732545/192639068-9a49f794-5a99-40e0-82f3-6fd8af6a5ec7.gif)
 
 ### Your personal workspace
-Tooll now asks for your username at startup and automatically sorts it in new operator types,  Add → User → yournamespace is where you will find all your Types created in Tooll, they will also of course show up when you press TAB and begin entering the name of your custom made operators. 
+TiXL now asks for your username at startup and automatically sorts it in new operator types,  Add → User → yournamespace is where you will find all your Types created in TiXL, they will also of course show up when you press TAB and begin entering the name of your custom made operators. 
 
 ### Welcome
 The new HomeCanvas operator welcomes users with a short introduction and a list of interactive starter "HowTo's".
@@ -32,7 +32,7 @@ The new HomeCanvas operator welcomes users with a short introduction and a list 
 The Color picker now has a cleaner layout and supports hex values.
 
 ### Improved value ladder
-Users can now use a value ladder, to quickly manipulate parameters in the parameter window anywhere they find them in Tooll.
+Users can now use a value ladder, to quickly manipulate parameters in the parameter window anywhere they find them in TiXL.
 
 ### Better Gradients
 Gradient interpolation can now be set with a context menu and gradient presets can be stored in user settings.
@@ -59,7 +59,7 @@ Operator descriptions in the parameter window are now searched by the quick crea
 - Many compute shader buffers are now only rebuilt when required.
 
 ## Stability
-- As always we're committed to making Tooll more stable and user friendly. We've fixed countless crashes, bugs, inconsistencies and documentation.
+- As always we're committed to making TiXL more stable and user friendly. We've fixed countless crashes, bugs, inconsistencies and documentation.
 
 ## Project documentation
 As more and more people are joining the project we're refining our documentation on the [wiki pages](https://github.com/still-scene/t3/wiki). Yes, there is a long way to go (we could definitely use some help on that front) but we're making progress. We're also working hard on sorting and prioritizing bugs and feature-requests into the [Roadmap](https://github.com/orgs/still-scene/projects/1/views/2). Check it out, if you are curious about what we have planned for the next release. And don't hesitate to submit feature requests or join the discussion on [Discord](https://discord.gg/YmSyQdeH3S).
@@ -136,7 +136,7 @@ Make sure to press "A" to replace ALL when the prompt is shown in your console
 
 ![image](https://user-images.githubusercontent.com/1504019/195339363-a2407287-be76-4e74-8623-553a62d652e4.png)
 
-- Use "StartT3.exe" to run Tooll3.
+- Use "StartT3.exe" to run TiXL.
 
 ![image](https://user-images.githubusercontent.com/1504019/194387391-07731137-cddd-455d-abbd-9ad3b13aaddf.png)
 

@@ -20,8 +20,8 @@ Run dotnetcoredesktop6 from the Dependencies list, or download manually from
 ![image](https://github.com/user-attachments/assets/67e197dd-2044-4a0c-98ba-205b5ee873cb)
 
 
-## 4. Download Tooll3
-[Download Tooll3](https://github.com/tooll3/t3/releases)
+## 4. Download TiXL
+[Download TiXL](https://github.com/tixl3d/tixl/releases)
 Download the .zip file and extract it into a VERY specific directory... it needs to go inside the
 wine prefix. So, open Bottles and using the 3 dots at the top next to the shutdown icon and
 select 'Browse Files' which will open up a file browser at the prefix (C Drive) location. I saved
@@ -40,7 +40,7 @@ startT3.exe file. You may need to show hidden files to find `.var` in your home 
 
 OR
 
-[Download Tooll3](https://github.com/tooll3/t3/releases)
+[Download TiXL](https://github.com/tixl3d/tixl/releases)
 
 
 ## 5(a). Run startT3.exe with the wine file browser.
@@ -55,7 +55,7 @@ launch button and click ‘Add Desktop Entry’.
 ![image](https://github.com/user-attachments/assets/716dae2f-113e-4d27-9b76-e042b48b9ea3)
 
 # Troubleshooting
-### Tooll3 launches but crashes when a shader operator is selected
+### TiXL launches but crashes when a shader operator is selected
 Install d3dcompiler_46.dll from the Dependencies list:
 
 ![image](https://github.com/user-attachments/assets/8a0186f3-f506-403f-add8-edccadba7f55)

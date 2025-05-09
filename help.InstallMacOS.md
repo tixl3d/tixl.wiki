@@ -38,7 +38,7 @@ First, setup Kegworks Winery:
 
 ### Installing Tooll3
 
-- Download and unzip the current stable Tooll3 release (v3.9.3 at the time of writing): https://github.com/tooll3/t3/releases/
+- Download and unzip the current stable Tooll3 release (v3.9.3 at the time of writing): https://github.com/tixl3d/tixl/releases/
 - Go to the Application folder (`~/Applications/Kegworks/`, `/Users/[name]/Applications/Kegworks/Tooll3.app`)
 - Right-click (control click) the app and select the `show package contents` option
 - Drag and drop the unpacked Tooll3 folder into `Contents/drive_c/`
@@ -51,12 +51,12 @@ First, setup Kegworks Winery:
 
 - Open your created `Tooll3.app` again
 - Click on advanced
-- Set the executable by pressing the "Browse" button to `"C:\Tooll-v3.9.3\StartT3.exe"` by navigating to the pasted folder
+- Set the executable by pressing the "Browse" button to `"C:\TiXL-v3.9.3\StartT3.exe"` by navigating to the pasted folder
 - Set `Direct3D to Metal translation layer` option
 - (optionally change the [logo](https://tooll.io/images/T3-logo.png))
 - click on 'Test Run'
 
-Tooll3 should now start successfully on your Mac. If you run into any issues, feel free to reach out by creating a [new issue in this repository](https://github.com/tooll3/t3/issues/new/choose).
+Tooll3 should now start successfully on your Mac. If you run into any issues, feel free to reach out by creating a [new issue in this repository](https://github.com/tixl3d/tixl/issues/new/choose).
 
 <img width="797" alt="image" src="https://github.com/user-attachments/assets/c3613ca5-8868-4171-8282-1f6d09bc644a" />
  

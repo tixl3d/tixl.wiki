@@ -5,10 +5,10 @@
 ----
 
 _This section is a WIP._
-# Tooll3 - Basic Concepts
+# TiXL - Basic Concepts
 
 ## Working with Operators
-_Operators_ are the central building blocks of everything within Tooll. 
+_Operators_ are the central building blocks of everything within TiXL. 
 
 Depending on the context we sometimes call _Operators_...
 - "Symbols" - if we're referring to the thing they're describing
@@ -51,7 +51,7 @@ You will find the definition of all Symbols in the folder `Types/Operators/`. No
 
 ### Namespaces
 
-Each operator has a _Namespace_. This attribute is important because it defines where the Operator will be stored withing Tooll3's operator database and is used for grouping Symbols within the Operator tree that you seen under AppMenu → Add. 
+Each operator has a _Namespace_. This attribute is important because it defines where the Operator will be stored withing TiXL's operator database and is used for grouping Symbols within the Operator tree that you seen under AppMenu → Add. 
 
 <img src= "https://user-images.githubusercontent.com/56783893/176657583-df678f2d-3ca7-419d-b3a4-8abb3812a7d8.png" width="30%">
 
@@ -63,13 +63,13 @@ Please follow the following guidelines:
 - levels must not contain spaces or special characters
 - You can use an underscore "_" prefix to flag namespaces as internal (I.e. not relevant to other users.)
 
-We recommend the following naming convention for your projects: `user.johnDoe.project1`. This will make it easy to find your projects and migrate them between Tooll-installations. You can edit the namespace when creating new Operator symbols or in the [Parameter-Window](T3UserInterface#parameter-window)
+We recommend the following naming convention for your projects: `user.johnDoe.project1`. This will make it easy to find your projects and migrate them between TiXL-installations. You can edit the namespace when creating new Operator symbols or in the [Parameter-Window](T3UserInterface#parameter-window)
 
 <img src= "https://user-images.githubusercontent.com/56783893/176657103-56ba1b2b-d7ce-4663-ad6a-587e57159c46.png" width="50%">
 
 We recommend following this guideline
 - `lib.*` - core operators that can and should be reused by other projects.
-- `examples.` - tested examples that show how to use operators. Tooll automatically uses the Symbol-name to link Operators to examples. Thus [Blob] will automatically show a link to [BlobExample] that you can study.
+- `examples.` - tested examples that show how to use operators. TiXL automatically uses the Symbol-name to link Operators to examples. Thus [Blob] will automatically show a link to [BlobExample] that you can study.
 
 <img src="https://user-images.githubusercontent.com/1732545/174810498-72b0defe-506b-4190-a578-b80fc394ca33.gif" width="25%">
 
@@ -77,7 +77,7 @@ We recommend following this guideline
 We highly recommend adding a short description to any Operator-Symbols you create. If available, this inline documentation will display wherever possible, and also make it easier to search for Operators by synonyms.
 
 ### GUIDs
-You might have notices that Tooll works a lot with numbers like these: `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so-called random unique identifiers. Tooll uses these identifiers extensively for referencing between objects. This allows us to rename symbols or their parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
+You might have notices that TiXL works a lot with numbers like these: `723cd13e-0ca0-4995-a80b-a3b616400997`. These numbers are so-called random unique identifiers. TiXL uses these identifiers extensively for referencing between objects. This allows us to rename symbols or their parameters without breaking anything! You can read more about GUIDs on [Wikipedia](https://en.wikipedia.org/wiki/Universally_unique_identifier).
 
 ------
 
@@ -85,7 +85,7 @@ You might have notices that Tooll works a lot with numbers like these: `723cd13e
 
 ## Performance 
 
-Tooll uses realtime rendering, and a library called [Dear ImGui](https://github.com/ocornut/imgui) to render its user interface. The refresh rate of the user interface is directly synchronized with that of the Output window - this means that more performance-intensive scenes, where a single frame takes longer than 16ms to render, will cause Tooll's interface to become less responsive. Be aware of this before experimenting with rendering millions of points!
+TiXL uses realtime rendering, and a library called [Dear ImGui](https://github.com/ocornut/imgui) to render its user interface. The refresh rate of the user interface is directly synchronized with that of the Output window - this means that more performance-intensive scenes, where a single frame takes longer than 16ms to render, will cause TiXL's interface to become less responsive. Be aware of this before experimenting with rendering millions of points!
 
 See also:
 
@@ -95,7 +95,7 @@ See also:
 
 ## File structure
 
-Tooll's directory structure is a work in process, and is likely to change in the future. Here is a list of the current relevant directories and their purpose.
+TiXL's directory structure is a work in process, and is likely to change in the future. Here is a list of the current relevant directories and their purpose.
 
 - `Operators/` - 
   - `Types/` - The database of all defined Operators
@@ -103,7 +103,7 @@ Tooll's directory structure is a work in process, and is likely to change in the
 - `Resources/` - Contains all resources used by tool. It should follow the structure defined by operator [namespaces](#namespaces).
     - `lib/` - resources like shaders
     - `common/` - some common resources that can be used in by all projects.
-    - `fonts/` - fonts used by Tooll. (See also: [Adding new fonts](help.AddingFonts))
+    - `fonts/` - fonts used by TiXL. (See also: [Adding new fonts](help.AddingFonts))
     - `user/` 
       `<yourname>/` 
         `<yourproject1>/` - You should store project-related resources like images here.
@@ -124,8 +124,8 @@ Tooll's directory structure is a work in process, and is likely to change in the
 The following directories are only relevant for developers:
 
 - `.git/` - contains the source code version control (only for devs)
-- `Core/` - project for Tooll's core data storage features
-- `T3/` - project for Tooll Editor UI.
+- `Core/` - project for TiXL's core data storage features
+- `T3/` - project for TiXL Editor UI.
 - `Player/` - a project that builds the standalone exectable player.
 - `DdsImport/` - a project that builds a helper to load images in the DDS format
 - `CoreTests/` - 
@@ -136,5 +136,5 @@ The following are temporary folders and can be ignored:
 - `t3.wiki/` - a local copy of the documentation
 - `.idea/` - settings for the Rider IDE
 - `.vs/` - settings for the VisualStudio IDE
-- `packages/` - a cache for .net packages that are required to build Tooll
+- `packages/` - a cache for .net packages that are required to build TiXL
 - `Debug/` - 

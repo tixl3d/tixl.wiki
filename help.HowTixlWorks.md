@@ -1,10 +1,10 @@
-# How Tooll 3 works
+# How TiXL works
 
-## How Tooll generates Content
+## How TiXL generates Content
 
-For complex projects it will be helpful to understand how Tooll generates content. 
+For complex projects it will be helpful to understand how TiXL generates content. 
 
-Tooll uses a technology called [Directed Acyclic Graphs](https://en.wikipedia.org/wiki/Directed_acyclic_graph). That sound more complicated than it actually is. So let’s break that down: A “graph” is a system of Nodes (in our case Operators) linked by connections. This graph is being evaluated in the direction starting from the output. That’s why it’s called “directed”. “Acyclic"  is just a fancy term that means this graph must not have cycles.
+TiXL uses a technology called [Directed Acyclic Graphs](https://en.wikipedia.org/wiki/Directed_acyclic_graph). That sound more complicated than it actually is. So let’s break that down: A “graph” is a system of Nodes (in our case Operators) linked by connections. This graph is being evaluated in the direction starting from the output. That’s why it’s called “directed”. “Acyclic"  is just a fancy term that means this graph must not have cycles.
 
 Let’s take an example: let’s assume you have an [RandomCamera] pinned to the output window. To generate the output we first gather all information required for this task: What is the current output resolution? What is the current Playtime? What is the current viewer camera perspective, etc. All this information is being added to an object called “Render Context” (click the link for more details on this).
 Then every operator is being “evaluated” (I.e. updated) with this context. Let’s assume our [RandomCamera] should show a [Layer2d]. The camera first replaces the default camera perspective with its random view, and then evaluates the [Layer2d] instance with this new context. Each an every other connected operator does the same thing always in the same well defined order: first all children required for the first input. Then all children for next etc.
@@ -15,7 +15,7 @@ Each output can store its current value and has a property called a “Dirty” 
 
 Of course this just introduces another problem: if nothing is dirty nothing gets updated: to solve this we add a third concept called _Cache invalidation_: on the beginning of each frame we collect all things that should be updated: this means everything animated, every connected to the playtime or other inputs like sensors or MidiControllers. If any of those get dirty it “invalidates” (set the Dirty-Flag)  all Operators depending on it, all the way to the [Layer2d] and the [RandomCamera].
 
-Tooll’s graph view visualizes some of this: updated Operators are opaque. Not required or cached ones are fading out. 
+TiXL’s graph view visualizes some of this: updated Operators are opaque. Not required or cached ones are fading out. 
 
 This sounds terribly complex, but in practice this works flawlessly for graphs with thousands of operators.
 
@@ -28,9 +28,9 @@ If you ever need to define an output that gets automatically invalidated (maybe 
 
 
 ## Understanding how Resolution is working
-In the last chapter we discussed how Tooll updates animated inputs or inputs driven by time.
+In the last chapter we discussed how TiXL updates animated inputs or inputs driven by time.
 
-Let’s quickly describe how Tooll deals with resolution. We are looking for a flexible solution that can seamlessly switch between different resolutions like 1080p and 4K, but also supports different aspect ratios like 16:9 or 4:3 without stretching pixels or fonts, and finally can apply image effects to loaded images of arbitrary size and aspect ratio.
+Let’s quickly describe how TiXL deals with resolution. We are looking for a flexible solution that can seamlessly switch between different resolutions like 1080p and 4K, but also supports different aspect ratios like 16:9 or 4:3 without stretching pixels or fonts, and finally can apply image effects to loaded images of arbitrary size and aspect ratio.
 
 To do this we distinguish between 3 different resolution types:
 - _Explicit resolutions_ are between 1 and 16384 pixels in width and height (That’s the maximum texture dimension of most graphic cards). Most of the time you don’t have to deal with power of two sizes. Whenever you enter an explicit resolution into a resolution parameter the resulting output will have that size.

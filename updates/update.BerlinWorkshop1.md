@@ -1,4 +1,4 @@
-## Tooll3 Berlin Workshop #1
+## TiXL Berlin Workshop #1
 Sunday, Dec, 10th  11am
 
 We're organizing a hands on workshop in Berlin. 

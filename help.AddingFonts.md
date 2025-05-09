@@ -1,14 +1,14 @@
 # Background information:
 
-There are many ways deal with text and render fonts. Internally Tooll already processes texts with UTF8. But these strings have to be visible in the Tooll Editor UI and eventually be rendered by Tooll with operators likes [lib.3d.Text]. 
+There are many ways deal with text and render fonts. Internally TiXL already processes texts with UTF8. But these strings have to be visible in the TiXL Editor UI and eventually be rendered by TiXL with operators likes [lib.3d.Text]. 
 
 ## The editor
 
-Tooll's GUI is implemented with [Dear ImGui](https://github.com/ocornut/imgui) and uses a font called [Roboto](https://fonts.google.com/specimen/Roboto). The UI font is processed on every startup into a font atlas texture. You can check this texture by using "Window→ImGUI Demo / Customization / Fonts / Atlas Texture". So extending [support of other character ranges](https://github.com/ocornut/imgui/blob/master/docs/FONTS.md#using-custom-glyph-ranges) likes [Chinese](https://github.com/tooll3/t3/issues/264), Korean or Japanese should be possible and some people succeed with forks for that. Although the base-set for Chinese characters fits into a 16k atlas texture, there are some internal ImGui exceptions when trying to apply that list. More work is needed here.
+TiXL's GUI is implemented with [Dear ImGui](https://github.com/ocornut/imgui) and uses a font called [Roboto](https://fonts.google.com/specimen/Roboto). The UI font is processed on every startup into a font atlas texture. You can check this texture by using "Window→ImGUI Demo / Customization / Fonts / Atlas Texture". So extending [support of other character ranges](https://github.com/ocornut/imgui/blob/master/docs/FONTS.md#using-custom-glyph-ranges) likes [Chinese](https://github.com/tixl3d/tixl/issues/264), Korean or Japanese should be possible and some people succeed with forks for that. Although the base-set for Chinese characters fits into a 16k atlas texture, there are some internal ImGui exceptions when trying to apply that list. More work is needed here.
 
 ## Rendering Texts
 
-There are many technical methods for rendering characters in a 3d application. Tooll primarily uses a method called [Multi-Channel Signed Distance Field](https://github.com/Chlumsky/msdfgen#readme) (MSDF). It combines the benefits of sharp corners and edges at very larges sizes (1000px and more) with relatively small atlas textures size and good rendering performance. It main disadvantage is the lack of support of colors fonts (like emojis).
+There are many technical methods for rendering characters in a 3d application. TiXL primarily uses a method called [Multi-Channel Signed Distance Field](https://github.com/Chlumsky/msdfgen#readme) (MSDF). It combines the benefits of sharp corners and edges at very larges sizes (1000px and more) with relatively small atlas textures size and good rendering performance. It main disadvantage is the lack of support of colors fonts (like emojis).
 
 For MSDF to work, you have to generate an Atlas-texture together with a description file that defines where each of your character is within the texture. This description file uses an [established format](https://www.angelcode.com/products/bmfont/doc/file_format.html) and also includes information for kerning (but sadly not advanced typography like ligatures).
 
@@ -51,7 +51,7 @@ Download and adjust the following bat:
 :: -p 10 padding → I recommend 10 for 2048
 ::
 :: Replace the <YourFontName> with the ttf filename
-:: After conversion only copy .fnt and .png to your Tooll3-Resources folder
+:: After conversion only copy .fnt and .png to your TiXL-Resources folder
 
 msdf-bmfont --reuse -i eascii.txt -m 1024,1024 -s 80 -r 4 -p 4 -t msdf -o <YourFontName>.png <YourFontName>.ttf
 ```

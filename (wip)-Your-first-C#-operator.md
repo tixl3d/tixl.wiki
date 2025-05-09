@@ -1,9 +1,9 @@
 # Foreword
 
-Tooll is a _great_ platform to prototype your code, but it can be confusing at first how the link is made with the C# environment at work behind it.
-There's no SDK, or complex plugin-based approach around here : Tooll _is_ your whole SDK.
+TiXL is a _great_ platform to prototype your code, but it can be confusing at first how the link is made with the C# environment at work behind it.
+There's no SDK, or complex plugin-based approach around here : TiXL _is_ your whole SDK.
 
-You'll need some basic experience in both Tooll and C# in order to follow on this article.
+You'll need some basic experience in both TiXL and C# in order to follow on this article.
 
 # Your new operator
 
@@ -37,14 +37,14 @@ Open the `the_name_you_just_picked.cs` your IDE.
         private void Update(EvaluationContext context)
         {
             var inString = InputText.GetValue(context);
-            overdone.Value = inString.Replace("Tooll", "Tooolll");
+            overdone.Value = inString.Replace("TiXL", "Tooolll");
         }
 ```
 
 # pictures
-![Screenshot 2024-02-14 192915](https://github.com/tooll3/t3/assets/12843753/e9dc7d5e-d67d-47a8-8909-6cc4b13ab0a5)
-![Screenshot 2024-02-14 193241](https://github.com/tooll3/t3/assets/12843753/a276b253-4078-4620-b7ed-1b45d2a65b74)
-![Screenshot 2024-02-14 193651](https://github.com/tooll3/t3/assets/12843753/bc89a202-6538-4729-bd61-d444ad97b888)
-![Screenshot 2024-02-14 194407](https://github.com/tooll3/t3/assets/12843753/09a90205-69f2-4abc-b681-f523536801b9)
+![Screenshot 2024-02-14 192915](https://github.com/tixl3d/tixl/assets/12843753/e9dc7d5e-d67d-47a8-8909-6cc4b13ab0a5)
+![Screenshot 2024-02-14 193241](https://github.com/tixl3d/tixl/assets/12843753/a276b253-4078-4620-b7ed-1b45d2a65b74)
+![Screenshot 2024-02-14 193651](https://github.com/tixl3d/tixl/assets/12843753/bc89a202-6538-4729-bd61-d444ad97b888)
+![Screenshot 2024-02-14 194407](https://github.com/tixl3d/tixl/assets/12843753/09a90205-69f2-4abc-b681-f523536801b9)
 
 

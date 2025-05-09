@@ -1,8 +1,8 @@
-This is the breaking change. If you already created content with Tooll (no matter if with the Stand Alone Version v3.3 or with and IDE on the dev branch), this is important.
+This is the breaking change. If you already created content with TiXL (no matter if with the Stand Alone Version v3.3 or with and IDE on the dev branch), this is important.
 
 ## What changed?
 
-We changed how Tooll saves Operators from a flat list into a Directory structure that is derived from the Operator's namespace. They are still stored in `Operator/Types/` but instead of a flat list like...
+We changed how TiXL saves Operators from a flat list into a Directory structure that is derived from the Operator's namespace. They are still stored in `Operator/Types/` but instead of a flat list like...
 
 ```
 __ImageQuadEmitterOBSOLETE.cs
@@ -54,7 +54,7 @@ Operator/
 
 ## Background
 
-This feature is massive refactoring touching many aspects of Tooll's core. When you're starting Tooll with this new feature and click on **File → Save All** all Operators will automatically be moved according to their namespaces. This will fail if...
+This feature is massive refactoring touching many aspects of TiXL's core. When you're starting TiXL with this new feature and click on **File → Save All** all Operators will automatically be moved according to their namespaces. This will fail if...
 
 - the source filename does not match the Symbol class name (e.g. `Int3FromInt.cs` vs `Int3FromInts`)
 - the namespace is empty or contain invalid characters.

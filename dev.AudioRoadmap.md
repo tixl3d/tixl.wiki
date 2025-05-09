@@ -1,10 +1,10 @@
 ## Discussing future Audio Pipeline
 
-This is currently just a place to store some thoughts about the long-term future of Audio in Tooll. Nothing mentioned here is a promise, and everything is subject to change (and probably will change).
+This is currently just a place to store some thoughts about the long-term future of Audio in TiXL. Nothing mentioned here is a promise, and everything is subject to change (and probably will change).
 
-It may rely heavily on a Channel-like workflow, similar to Touch Designer, currently in ideation phase for future Tooll development. At the very least, it should be compatible so you can crunch your audio into all kinds of bits and bytes to drive visuals and whatnot.
+It may rely heavily on a Channel-like workflow, similar to Touch Designer, currently in ideation phase for future TiXL development. At the very least, it should be compatible so you can crunch your audio into all kinds of bits and bytes to drive visuals and whatnot.
 
-Ultimately, it would be great if Tooll were able to handle most audio output/manipulation that a typical DAW would, sans recording. That means playing back live audio and multiple audio clips simultaneously, routing audio through busses for effects processing, running FFTs on arbitrary audio streams, etc, to drive different visuals of Tooll. With this, the possibilities for VJ-ing, live performance, composition, and playful iteration can be greatly expanded.
+Ultimately, it would be great if TiXL were able to handle most audio output/manipulation that a typical DAW would, sans recording. That means playing back live audio and multiple audio clips simultaneously, routing audio through busses for effects processing, running FFTs on arbitrary audio streams, etc, to drive different visuals of TiXL. With this, the possibilities for VJ-ing, live performance, composition, and playful iteration can be greatly expanded.
 
 Integrating VST/CLAP effects would be a real game changer here.
 
@@ -17,7 +17,7 @@ For the backend, NAudio and BASS may already have everything we need to make thi
 
 # `AudioEngine`
 
-After mentally working through some of the pros and cons of following certain Tooll workflow standards, I am currently preferring a static `AudioEngine` class that manages the project's audio playback - meaning it can reference instances of [AudioClip] and [AudioSource] and trigger an "Update" function such that all audio output will execute according to the project's desired sample rate.
+After mentally working through some of the pros and cons of following certain TiXL workflow standards, I am currently preferring a static `AudioEngine` class that manages the project's audio playback - meaning it can reference instances of [AudioClip] and [AudioSource] and trigger an "Update" function such that all audio output will execute according to the project's desired sample rate.
 
 This class will do nothing but play audio along with the timeline (or consistently for [AudioSource]) - aka provide samples to its [AudioClip] and [AudioSource] instances. It will not *output* audio by itself - not without an [AudioOutput] operator. This allows audio to be used for more than just sound :)
 
@@ -36,7 +36,7 @@ For [AudioClip] and [AudioSource], this class should be aware of whether or not 
 # `SampleBuffer`
 This would be the class used for audio sampling, to be pooled and re-used as new samples are received from our audio streams. It would simply be a wrapper class for an array of samples of length `bufferSize`. We should target 32-bit floating point audio by default to simplify development, but should strive to maintain interoperability with 24-bit once we get our sea legs. It would be a good idea to use .Net 7's generic math by default.
 
-`SampleBuffer`s should also be interoperable with Tooll's future `Channel` system. Since each audio channel will have a dedicated `SampleBuffer`, this should be relatively straightforward, and could provide an extremely thorough testing ground for the stability and efficiency of the `Channel` workflow.
+`SampleBuffer`s should also be interoperable with TiXL's future `Channel` system. Since each audio channel will have a dedicated `SampleBuffer`, this should be relatively straightforward, and could provide an extremely thorough testing ground for the stability and efficiency of the `Channel` workflow.
 
 ## `SampleBufferGroup`
 It may be worth having a wrapper class for `SampleBuffer`s to support arbitrary numbers of channels, for simpler interop with different kinds of audio and `Channel` workflows.
@@ -56,11 +56,11 @@ Here's what might be a [helpful guide](https://github.com/CBGonzalez/SIMDIntro) 
 SIMD seems to be unavailable for things compiled by Roslyn, just for things compiled by RyuJIT. Idk what the project uses for its non-operator compilation, but we may want to see if we can compile `Core` and `Editor` with RyuJIT (if it's not the default already) and call those functions from operators and still reap the benefits of SIMD instructions
 
 # Library approach
-Much of this may sound like it warrants reinventing the wheel, however BASS and NAudio, both of which are currently referenced in the Tooll project, are well-respected libraries for doing everything we're talking about here. Where we can offload work to these libraries, we probably should, and we should investigate opportunities for that. We need to research what kinds of inputs and outputs these libraries give us for audio streams, and whether we can use those outputs with little enough overhead or GC pressure to still enable our Tooll tom-foolery
+Much of this may sound like it warrants reinventing the wheel, however BASS and NAudio, both of which are currently referenced in the TiXL project, are well-respected libraries for doing everything we're talking about here. Where we can offload work to these libraries, we probably should, and we should investigate opportunities for that. We need to research what kinds of inputs and outputs these libraries give us for audio streams, and whether we can use those outputs with little enough overhead or GC pressure to still enable our TiXL tom-foolery
 
 # Operators (Realtime)
 
-I propose the following operators for realtime audio work - meaning these will be updated by the `AudioEngine`, independently of Tooll's typical [Command] or `DirtyFlag`-oriented approach. Not to say they won't have `DirtyFlag`s - it's just that if any non-audio op requests its output, it will almost certainly always be dirty.
+I propose the following operators for realtime audio work - meaning these will be updated by the `AudioEngine`, independently of TiXL's typical [Command] or `DirtyFlag`-oriented approach. Not to say they won't have `DirtyFlag`s - it's just that if any non-audio op requests its output, it will almost certainly always be dirty.
 
 I also think that [AudioSource] and [AudioClip] should still not even bother updating its outputs unless they're requested - they can be marked dirty with each sample from the `AudioEngine`, but only copy its contents to its output when Update() is called.
 
@@ -101,7 +101,7 @@ It may be worth considering this operator as functioning similarly to [RenderTar
 
 # Operators (lazily evaluated)
 
-These operators will be totally divorced from the `AudioEngine` class (with the *potential* exception of [AudioFile]). They will be evaluated in the same way as every other operator in Tooll - evaluated as needed. If they are placed in a place that has an [AudioOutput] upstream, they will of course run in lockstep with the `AudioEngine`.
+These operators will be totally divorced from the `AudioEngine` class (with the *potential* exception of [AudioFile]). They will be evaluated in the same way as every other operator in TiXL - evaluated as needed. If they are placed in a place that has an [AudioOutput] upstream, they will of course run in lockstep with the `AudioEngine`.
 
 ## Bus
 This is where the magic happens. This operator provides a convenient place to merge different audio streams together to make your audio pipeline more manageable, more efficient, or reroute specific sounds, devices, or channels to achieve specific visual or auditory effects. It's very dumb, though I'm probably underestimating the engineering required to properly mix different sample streams together. In *theory*, it would just output the sum of its inputs (via FFT), but further research is required. This may be one of those things BASS or NAudio needs to help with if it proves to be too complicated.
@@ -147,7 +147,7 @@ This allows you to perform FFT operations on an audio stream, much like how the 
 
 
 # Channel workflow inside the audio playback loop
-Our future Tooll `Channel` workflow should be interoperable with everything in here, allowing for absolutely heinous operations on raw audio data. These operations would become much more demanding if they are downstream to an [AudioOutput], but could be great fun to play with for surprising audio effects (someone could even make a compressor or delay) or an important tool to shape audio output to drive visuals.
+Our future TiXL `Channel` workflow should be interoperable with everything in here, allowing for absolutely heinous operations on raw audio data. These operations would become much more demanding if they are downstream to an [AudioOutput], but could be great fun to play with for surprising audio effects (someone could even make a compressor or delay) or an important tool to shape audio output to drive visuals.
 
 # Audio Clip Playback Speed control
 I would want speed control to be controlled though the typical [TimeClip] interface, though I don't know much about how that works and how well that would play with the way we sample audio. Could be worth doing though.

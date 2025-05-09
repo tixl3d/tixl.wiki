@@ -2,7 +2,7 @@ A loose collection of notes related to improving the architecture and code of th
 
 ## Open Questions:
 ### Backup currently not implemented?
-https://github.com/tooll3/t3/blob/240c3309e47f24414cc96369480c77cd0aca4805/Editor/Gui/T3UI.cs#L363
+https://github.com/tixl3d/tixl/blob/240c3309e47f24414cc96369480c77cd0aca4805/Editor/Gui/T3UI.cs#L363
 
 ## Issues
 ### Multiple output windows not working

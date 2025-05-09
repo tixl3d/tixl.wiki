@@ -1,14 +1,14 @@
-# Using Tooll3 for Live Performances
+# Using TiXL for Live Performances
 
-In live performance situations, Tooll3 stands out for its real-time rendering effects and excellent support for MIDI, OSC, and audio inputs. It has been battle-proven in many performances and live VJ sets and is well-suited for both controlled, rehearsed art performances and free on-the-fly coding and patching.
+In live performance situations, TiXL stands out for its real-time rendering effects and excellent support for MIDI, OSC, and audio inputs. It has been battle-proven in many performances and live VJ sets and is well-suited for both controlled, rehearsed art performances and free on-the-fly coding and patching.
 
-Tooll3 has been developed to take VJing from "rehashing canned video snippets" to crafting and designing visuals on the fly. This article will guide you through setting up and getting started with Tooll3.
+TiXL has been developed to take VJing from "rehashing canned video snippets" to crafting and designing visuals on the fly. This article will guide you through setting up and getting started with TiXL.
 
 
 
 ## Inputs
 
-Tooll3 supports many input channels that you can use to control or sync your visuals, including:
+TiXL supports many input channels that you can use to control or sync your visuals, including:
 
 - MIDI input for controlling parameters, launching scenes, blending presets and snapshots, and syncing time code to MIDI clock
 - SpaceMouse for flying around in 3D scenes with smooth motions
@@ -19,10 +19,10 @@ Tooll3 supports many input channels that you can use to control or sync your vis
 
 ## Outputs
 
-Currently, Tooll3 can only handle one additional fullscreen display output. This means you have the following options:
+Currently, TiXL can only handle one additional fullscreen display output. This means you have the following options:
 
 - Duplicate the display and use the output in the background (this is great for live patching) and sharing with the audience what you're doing.
-- Extend to two displays and use the primary notebook screen for controlling Tooll3 and the secondary display as fullscreen output connected via HDMI, USB-C, or DisplayPort.
+- Extend to two displays and use the primary notebook screen for controlling TiXL and the secondary display as fullscreen output connected via HDMI, USB-C, or DisplayPort.
 - Use various other tricks to output and split video signals (like HDMI mixers, splitters, Spout output, etc.).
 
 ## Overview
@@ -33,10 +33,10 @@ Here are the steps for starting a simple setup for live patching:
 1. Connect the second display.
 1. Press Windows-Key+P and switch to extend.
 1. Use Display Settings advanced and make sure the connected display is running with 1920x1080x60fps. Other resolutions are okay, but a different framerate can impact performance.
-1. Start Tooll3 (either as Stand-Alone or via IDE). For performance reasons, I prefer Release mode when starting from IDE.
+1. Start TiXL (either as Stand-Alone or via IDE). For performance reasons, I prefer Release mode when starting from IDE.
 1. If you already have a project, open it by double-clicking. Otherwise, create a new project by selecting "New → Empty Project" (giving it a meaningful title won't hurt). Then, double-click your new project to open it.
-1. Enable "Window → 2nd Render Window." This will open a second Tooll3 window that mirrors the operator pinned to the output panel. If the two windows are swapped (i.e. the main window is shown on your projector), activate "Windows → Settings → User Interface → Fullscreen Window Swap."
-1. For performance reasons, the output result will only be rendered once and used for both the output panel of Tooll3's main window and the render output window. For that reason, you need to adjust the resolution of your output and switch the resolution selector in the output panel toolbar from "Fill" to "1080p".
+1. Enable "Window → 2nd Render Window." This will open a second TiXL window that mirrors the operator pinned to the output panel. If the two windows are swapped (i.e. the main window is shown on your projector), activate "Windows → Settings → User Interface → Fullscreen Window Swap."
+1. For performance reasons, the output result will only be rendered once and used for both the output panel of TiXL's main window and the render output window. For that reason, you need to adjust the resolution of your output and switch the resolution selector in the output panel toolbar from "Fill" to "1080p".
 1. If not already, switch to full-screen mode (View → Fullscreen).
 1. Create an operator with a texture output, e.g. [RyojiPattern2].
 1. Pin that operator to the output either using the pin icon in the output panel toolbar or by pressing "P" on your keyboard.
@@ -60,7 +60,7 @@ To adjust the audio input and playback settings for your project, follow the ste
     - Connecting a [TriggerAnimation] to the .WasHit output of the [AudioReaction].
     - Checking out the [HowToAnimatedThings] tutorial for more ideas.
 
-All these settings will be saved with your project, meaning that the next time you open it with Tooll, everything should be as you left it.
+All these settings will be saved with your project, meaning that the next time you open it with TiXL, everything should be as you left it.
 
 ## Connecting and using MIDI Controllers
 
@@ -78,20 +78,20 @@ This tutorial also showcases some of the live performance features:
 
 ### Syncing using MIDI Clock
 
-You can use [LinkToMidiTime] to control the playback time using a MIDI clock. The setup might look like this. It works great because Tooll’s internal time unit is the bar, so you can use operators like [AnimValue] synced out of the box. Here is an example of how this could look:
+You can use [LinkToMidiTime] to control the playback time using a MIDI clock. The setup might look like this. It works great because TiXL’s internal time unit is the bar, so you can use operators like [AnimValue] synced out of the box. Here is an example of how this could look:
 ![image](https://user-images.githubusercontent.com/1732545/236685098-b918e12f-71ad-4440-bd02-d9cdcc914e0e.png)
 
 You can use a virtual MIDI device like [LoopBe1](https://www.nerds.de/en/loopbe1.html) to forward the MIDI events.
 
 ## Advanced Steps
 
-In addition to the basic setups described above, Tooll3 offers many advanced features that can help you create complex, sophisticated live performance setups. Here are a few examples:
+In addition to the basic setups described above, TiXL offers many advanced features that can help you create complex, sophisticated live performance setups. Here are a few examples:
 
 - Snapshots: With snapshots, you can save and recall the state of your project at any time, allowing you to quickly switch between different setups during a performance. This can be especially useful if you have multiple songs or pieces with different instrumentation, tempo, and effects.
-- Midi Controllers: By using external midi controllers, you can interact with your project in real-time, adding an extra layer of expressiveness and control. Tooll3 is compatible with most midi controllers on the market, including the popular Novation Launchpad and Akai APC series.
-- Time Features: Tooll3's time features include the ability to sync to external midi clocks, set the BPM of your project, and create time-based animations and effects. This can be useful for synchronizing your visuals with other elements of your performance, such as lighting or pyrotechnics.
+- Midi Controllers: By using external midi controllers, you can interact with your project in real-time, adding an extra layer of expressiveness and control. TiXL is compatible with most midi controllers on the market, including the popular Novation Launchpad and Akai APC series.
+- Time Features: TiXL's time features include the ability to sync to external midi clocks, set the BPM of your project, and create time-based animations and effects. This can be useful for synchronizing your visuals with other elements of your performance, such as lighting or pyrotechnics.
 
-For example, in a recent project, we used a combination of snapshots, midi controllers, and time features to create a complex live performance setup for a music festival. Our setup included multiple layers of visuals, synced to both Ableton Live and we used Tooll3's time-based operators to create dynamic animations that changed with the tempo of the music.
+For example, in a recent project, we used a combination of snapshots, midi controllers, and time features to create a complex live performance setup for a music festival. Our setup included multiple layers of visuals, synced to both Ableton Live and we used TiXL's time-based operators to create dynamic animations that changed with the tempo of the music.
 
 For [WAKE ](https://wake-audiovisual.com/)our setup looks like this:
 ![image](https://user-images.githubusercontent.com/1732545/236685444-b8eebc17-f8a6-4048-8e98-aaebb8774f3d.png)
@@ -103,13 +103,13 @@ On windows we use Tobias Erichsen’s [rtpMidi ](https://www.tobias-erichsen.de/
 
 ## Future Features
 
-Tooll3 is constantly evolving, with new features and capabilities being added all the time. Some of the upcoming features on our roadmap include:
+TiXL is constantly evolving, with new features and capabilities being added all the time. Some of the upcoming features on our roadmap include:
 
-Improved Video Playback: We are working on improving the video playback capabilities of Tooll3, with support for high-performance codecs like HAP and NotchLC.
+Improved Video Playback: We are working on improving the video playback capabilities of TiXL, with support for high-performance codecs like HAP and NotchLC.
 
-Sensor Integration: We are exploring ways to integrate more sensors into Tooll3, including the Kinect Azure and other depth cameras.
+Sensor Integration: We are exploring ways to integrate more sensors into TiXL, including the Kinect Azure and other depth cameras.
 
-Multiple Display Outputs: We are working on improving Tooll3's support for multiple display outputs, so you can control multiple screens or projectors from a single machine.
+Multiple Display Outputs: We are working on improving TiXL's support for multiple display outputs, so you can control multiple screens or projectors from a single machine.
 
 Projection Mapping: We are developing new tools for projection mapping, allowing you to create dynamic, immersive visual experiences on any surface.
 
@@ -117,7 +117,7 @@ Multi-Client Rendering: We are working on a new feature that will allow you to d
 
 ## Conclusion
 
-Tooll3 is a powerful tool for creating live visual performances, with a wide range of features and capabilities that can help you bring your ideas to life. Whether you're a musician, a VJ, or an artist, Tooll3 offers a flexible, customizable platform for creating stunning visual experiences. With its intuitive interface and powerful tools, Tooll3 makes it easy to create everything from simple visualizations to complex, multi-layered performances. So why not give it a try and see what you can create?
+TiXL is a powerful tool for creating live visual performances, with a wide range of features and capabilities that can help you bring your ideas to life. Whether you're a musician, a VJ, or an artist, TiXL offers a flexible, customizable platform for creating stunning visual experiences. With its intuitive interface and powerful tools, TiXL makes it easy to create everything from simple visualizations to complex, multi-layered performances. So why not give it a try and see what you can create?
 
 As always, if you have any questions, ideas or suggestions, [join us on Discord](https://discord.com/invite/YmSyQdeH3S) and let us know.
 

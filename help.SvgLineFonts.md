@@ -28,7 +28,7 @@ _SvgFont_ is the goto file format for defining single line fonts. It's a well de
 3. Make sure that these frames have a background fill color so we can derive glyph boundaries.
 4. Group all glyph frames and mark for export to SVG.
 5. Export SVG intermediate file with Id attributes enabled.
-6. In Tooll3.6 use the Convert SvgFont from the Utilities Windows
+6. In TiXL.6 use the Convert SvgFont from the Utilities Windows
 
 Sadly this process does not:
 - Correctly transfer font information like baselines

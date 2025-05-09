@@ -1,6 +1,6 @@
-# A quick introduction to Tooll3
+# A quick introduction to TiXL
 
-Tooll3 is a new software for motion graphics, live visuals or creative coding. It's fun, it's easy and -- the best part -- it's totally free. We're developing this not for profit, but because we love motion graphics.
+TiXL is a new software for motion graphics, live visuals or creative coding. It's fun, it's easy and -- the best part -- it's totally free. We're developing this not for profit, but because we love motion graphics.
 
 You can also follow the video tutorial:
 
@@ -9,13 +9,13 @@ You can also follow the video tutorial:
 
 ## Download
 
-Download the latest version from: https://github.com/tooll3/t3/releases
+Download the latest version from: https://github.com/tixl3d/tixl/releases
 
-For this tutorial we're using 3.5. Unzip the archive and run StartT3. Currently Tooll is only working on Windows, but the Team is already working on a port to Mac and Linux.
+For this tutorial we're using 3.5. Unzip the archive and run StartT3. Currently TiXL is only working on Windows, but the Team is already working on a port to Mac and Linux.
 
-After startup, Tooll will display a dialog asking for our nickname to structure our projects. Using my Windows username here is just fine.
+After startup, TiXL will display a dialog asking for our nickname to structure our projects. Using my Windows username here is just fine.
 
-It then creates my "home canvas" with helpful comments and example operators. If it's your first time with Tooll, you'll definitely want to check out the tutorials. They guide you through interactive lessons and provide a comprehensive overview.
+It then creates my "home canvas" with helpful comments and example operators. If it's your first time with TiXL, you'll definitely want to check out the tutorials. They guide you through interactive lessons and provide a comprehensive overview.
 
 However, in our case, we aim to build something from scratch, so let's disregard all that and utilize "Project" "New" to generate a new project.
 
@@ -59,7 +59,7 @@ You can click on the parameter name to reset it.
 
 The Ryoji-Operator also has some color parameters. You can click on the color field to bring up the color picker. It's looks and works similar like other applications. But is as a couple of hidden tricks: 
 
-1. You can hold ctrl to enable HDR editing and pick colors brighter than one. By default Tooll uses hdr colors which looks great with glow and color grading.
+1. You can hold ctrl to enable HDR editing and pick colors brighter than one. By default TiXL uses hdr colors which looks great with glow and color grading.
 2. You can hold the alt key to pick colors from the screen.
  
 There is one more trick when working with colors: You can drag a color switch and drag up or down to adjust its opacity -- or when dragging with the right mouse button -- its brightness.
@@ -67,7 +67,7 @@ There is one more trick when working with colors: You can drag a color switch an
 Below the parameters many operators list a short description on how to use them, and sometimes a small example. Just with the symbol-library you can drag these examples onto the canvas and study them. 
 
 ## Presets
-Many of Tooll's operators are surprisingly versatile. To help you understand their possibilities or to allow to quickly access frequent configurations, you can use the preset window. 
+Many of TiXL's operators are surprisingly versatile. To help you understand their possibilities or to allow to quickly access frequent configurations, you can use the preset window. 
 
 Just hover over presets to for a preview. Then click to a apply. 
 Click the plus icon to create you own presets.
@@ -75,11 +75,11 @@ Click the plus icon to create you own presets.
 You can also hold the alt key to blend into one presets, between two presets, or between three if non are selected.
 
 ## Graph window
-Tooll's true power comes from combining operators into graphs, and we do this on the graph canvas. Let's add more operators to our scene: In the symbol library, open the image.fx section. Then, with [RyojiPattern] selected, click on the [Glow] operator to connect it. However, it might not appear in the output window until it's pinned.
+TiXL's true power comes from combining operators into graphs, and we do this on the graph canvas. Let's add more operators to our scene: In the symbol library, open the image.fx section. Then, with [RyojiPattern] selected, click on the [Glow] operator to connect it. However, it might not appear in the output window until it's pinned.
 
 Nice! Also, notice how the preset thumbnails are rendered on the fly to give you a preview of how the final result will look. You can adjust this behavior using the preset window context menu.
 
-So far, we've only been working with images, but Tooll is actually a 3D rendering engine. Let's add some more operators:
+So far, we've only been working with images, but TiXL is actually a 3D rendering engine. Let's add some more operators:
 
 1. Select the Glow operator and press Tab; this will open the symbol browser. Once you're familiar with some of the ops, it's a very fast option to find operators.
 2. With the symbol browser open, type "D" "M" "U" to search for "DrawMeshUnlit" and press Enter.
@@ -107,10 +107,10 @@ You might have noticed that the Torus is now rendered with the default camera. T
 1. Once again, click on the output of the [DrawMesh] to open the Symbol browser. Alternatively, you can also select that op and press Tab on your keyboard.
 2. From the suggestions, pick [OrbitCamera].
 
-As you can see, working with Tooll's graph can be a lot of fun. You can play around with other suggested operators and explore their presets. Or you can check out the HowTo's on the home canvas to find more ideas.
+As you can see, working with TiXL's graph can be a lot of fun. You can play around with other suggested operators and explore their presets. Or you can check out the HowTo's on the home canvas to find more ideas.
 
 ## Animation
-Let's delve into another strength of Tooll3: Animation.
+Let's delve into another strength of TiXL: Animation.
 
 There are numerous methods for animating in T3, including keyframes, MIDI controllers, audio reactions, sensors, and many more. Depending on your project, you'll likely mix whatever gets the job done quickly and is the most flexible.
 
@@ -118,7 +118,7 @@ Let's begin by adding a soundtrack to our project:
 
 1. Open the playback settings with the gear icon.
 2. Add a soundtrack file to our project. By convention, we should copy this to the Resources folder that was created with our project.
-3. Shortly after adding the MP3, Tooll will display a visualization of the track, which is awesome for syncing.
+3. Shortly after adding the MP3, TiXL will display a visualization of the track, which is awesome for syncing.
 4. We should also set up the correct BPM rate for our project. Although we could display the time in frames or seconds, internally T3 uses bars as a time unit. That's awesome because you can adjust the BPM rate later or even while playing, and everything will stay in sync.
 
 Let's quickly add some keyframes to the camera distance and the color:
@@ -168,7 +168,7 @@ If you have a second display attached, you could also enable the "2nd render vie
 
 We can toggle the UI elements with Shift-ESC to enable showing the timeline. Now we can tap in the beats with the sync button and finally resync the start of the measure with a right-click. You can refine the syncing and rate by resyncing a couple of measures later.
 
-Remember, Tooll's time is based on the BPM rate. That means from now on, all AnimValues are synced to the new track! Let's sync the camera's orbit to every measure. Obviously, you can have many [AnimValues] connected to all kinds of parameters.
+Remember, TiXL's time is based on the BPM rate. That means from now on, all AnimValues are synced to the new track! Let's sync the camera's orbit to every measure. Obviously, you can have many [AnimValues] connected to all kinds of parameters.
 
 Another cool feature useful for live performances is to control parameters with a MIDI controller. To control a parameter by MIDI, just click on the parameter input and select [MIDI Input]. It will pick the first active controller. As usual, there are plenty of options to control smoothing, output range, and other settings.
 
@@ -179,11 +179,11 @@ A neat trick is that it also has a "Was Hit" output. We can feed this into anoth
 
 ## Summary
 
-As you can see, playing with Tooll can be awesome, and its user interface brings you right into the flow state.
+As you can see, playing with TiXL can be awesome, and its user interface brings you right into the flow state.
 
-In this video, we only scratched the surface of what's possible with Tooll. No time to talk about post-processing, color grading, procedural geometry, particles, video sequence rendering, or exporting your executables. And not to mention its incredible workflow of shader and C# development with hot code reloading.
+In this video, we only scratched the surface of what's possible with TiXL. No time to talk about post-processing, color grading, procedural geometry, particles, video sequence rendering, or exporting your executables. And not to mention its incredible workflow of shader and C# development with hot code reloading.
 
-Whether you're a visual artist, a VJ, or a hardcore developer, Tooll offers the right UX for your level. You should give it a try and join us on Discord if you have any questions or suggestions.
+Whether you're a visual artist, a VJ, or a hardcore developer, TiXL offers the right UX for your level. You should give it a try and join us on Discord if you have any questions or suggestions.
 
 Thanks for watching and hit the subscribe button, if you want to keep updated on Tutorials and new Releases.
 

@@ -1,6 +1,6 @@
 # Contributing to the Wiki
 
-This page details the best practices on how to improve Tooll's documentation on the wiki.
+This page details the best practices on how to improve TiXL's documentation on the wiki.
 
 ## Guidelines
 

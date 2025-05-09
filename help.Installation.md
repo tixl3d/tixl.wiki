@@ -2,7 +2,7 @@
 # Installation
 Click the download button for your operating system:
 
-Linux is not officially supported (yet), but some users have [had success with it](https://github.com/tooll3/t3/wiki/help.InstallLinux)
+Linux is not officially supported (yet), but some users have [had success with it](https://github.com/tixl3d/tixl/wiki/help.InstallLinux)
 
 ## System Requirements
 
@@ -20,12 +20,12 @@ Linux is not officially supported (yet), but some users have [had success with i
   - If _Graphics Tools_ is already listed under Installed features, then you're done.
   - Otherwise, click _Add an optional feature_.
   - Search and select _Graphics Tools_, and click Install.
-- Download and unzip the [latest release](https://github.com/tooll3/t3/releases)
+- Download and unzip the [latest release](https://github.com/tixl3d/tixl/releases)
 - Start `StartT3.exe`
 
-- If you are using a laptop, make sure that Tooll is running on the dedicated GPU (Nvidia or AMD), otherwise you may see slow performance or crashes. 
+- If you are using a laptop, make sure that TiXL is running on the dedicated GPU (Nvidia or AMD), otherwise you may see slow performance or crashes. 
   - In Windows 11 this is in Settings -> System -> Display -> Graphics. 
-  - Go to "Add an app" -> "Browse" navigate to your Tooll3 installation folder and select "T3Editor.exe". 
+  - Go to "Add an app" -> "Browse" navigate to your TiXL installation folder and select "T3Editor.exe". 
   - In the "Options" for the entry select "High performance". 
   - In earlier versions of Windows you can set it in the driver utility for your GPU.
 
@@ -56,7 +56,7 @@ Ideally, it would be better to sign-up. It's free and only takes a minute or so.
 - Clone the repository:
 
 ```
-git clone git@github.com:tooll3/t3.git
+git clone git@github.com:tixl3d/tixl.git
 ```
 
 #### If you have a GitHub account
@@ -67,7 +67,7 @@ git clone git@github.com:tooll3/t3.git
 - If you're using the command-line:
 
 ```
-git clone  git@github.com:tooll3/t3.git
+git clone  git@github.com:tixl3d/tixl.git
 ```
 
 #### Github desktop
@@ -92,7 +92,7 @@ it will prompt you with a question, file or folder, choose folder.
 
 ## Here is a Video showing the entire Visual Studio Install and Build process.
 
-https://github.com/tooll3/t3/assets/3755089/670fe461-e5bc-4974-a59c-40c2946814cd
+https://github.com/tixl3d/tixl/assets/3755089/670fe461-e5bc-4974-a59c-40c2946814cd
 
 ## Setting the startup directory in Rider:
 

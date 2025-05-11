@@ -25,6 +25,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Install on Linux](help.InstallLinux)
 - [Install on MacOS](help.InstallMacOS)
 - [Reporting Issues and Feedback](help.ReportBugs)
+- [From Tooll3 to TiXL](help.TixlChanges)
 
 ### I/O
 
@@ -46,13 +47,11 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Release Notes v3.4](ReleaseNotes.v3.4)
 
 ### Development
-- [Developing Custom OPerators](dev.DevelopingOperators)
-
-- [StandAloneBuilds](dev.StandAloneBuilds)
-- [UsingRenderDocs](dev.UsingRenderDoc)
-- [WorkingWithGit](dev.WorkingWithGit)
-- [DebuggingPlayer](dev.DebuggingPlayer)
-- [UsingMainBranch](dev.UsingMainBranch)
+- [TiXL vs Tooll3](dev.TixlVsTooll3) - an overview for developers
+- [Developing Custom Operators](dev.DevelopingOperators)
+- [Using RenderDoc](dev.UsingRenderDoc)
+- [Working With Git](dev.WorkingWithGit)
+- [Debugging Player](dev.DebuggingPlayer)
 - [ContextVariables](dev.ContextVariables)
 - [ProposedBreakingChangesForMain](dev.ProposedBreakingChangesForMain)
 

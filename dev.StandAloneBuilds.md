@@ -1,9 +1,9 @@
-## Building a stand alone version
+## (Obsolete) Building a stand Tooll3 alone version
 
-NOTE: This process changed with [this commit](https://github.com/tixl3d/tixl/commit/c3c6ee30adf61bcaa192214221ea7ebcf2e50e43)
+> ⚠ This page is outdated. Please see [the new dev guide](dev.TixlVsTooll3).
 
 
-### Building a stand alone player...
+### Tooll3 / Building a stand alone player...
 
 1. If not already run `Install\install.bat`  to make sure bass.dll is copied to release build folders.
 1. In your IDE switch to release mode
@@ -68,13 +68,6 @@ The important section is `Could not load type 'Operators.Utils.BmFontDescription
 
 We can add this and rebuild the standalone.
  
-
-
-
-
-
-
-
 
 ## Background
 

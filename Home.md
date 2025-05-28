@@ -34,6 +34,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 ### Advanced features
 
 - [Writing complex compute shaders](help.ShaderDevelopmentExample)
+- [Converting Raymaching functions](help.ConvertSDFs)
 - [Adding new fonts](help.AddingFonts)
 - [Creating and using Single line SvgFonts](help.SvgLineFonts)
 - [List of Operators](lib) (WIP)

@@ -1,6 +1,6 @@
-Operators that would be great to have:
+Operators that would be great to have: Eventually, these should be converted into GitHub issues with a help wanted tag.
 
-[LightVisibilities]
+## [LightVisibilities]
 - Returns a list of floats that indicate the visibility ratio of all lights defined for the current evaluation context. For this, it would have a reference to the last depth buffer, use the current ObjectToClipSpace matrix to convert the light position into screen position, and somehow fetch the relevant depth information for those positions.
 
 The implementation could be done in several ways: A first naive approach could reuse the implementation of the [PickImageColor] operator. This should be good enough for testing but has some drawbacks:
@@ -14,7 +14,7 @@ Another possible implementation could be to convert PointLight positions into a 
 The result of both implementations should be a list of floats that can directly be connected to either DefineLensFlares or [DrawLensFlares].
 
 
-# [ValueList]
+## [ValueList]
 When this operator is selected, the parameter window should present an interactive list view (similar to that of StructuredList) that allows the simple manipulation of a value list:
 - add, insert, delete, rearrange. As far as I can see, the `List<float>` type is already correctly serialized in `Model.TypeRegistration.cs`. This means that as soon as we have the UI, we can already use this feature in production. 
 Some use case for which this feature would be great: A workaround for a simple sequencer animation.
@@ -22,9 +22,7 @@ Some use case for which this feature would be great: A workaround for a simple s
 
 Side note: An interesting UI gimmick could be to add the option to switch between different view modes: a list mode being the default, but also a swatches mode, that would look like a color swatch list and would provide a means to adjust the values but dragging or clicking (toggling between 0 and 1). This would almost work like a sequencer and be a very playful edit method.
 
-# [ColorList]
+## [ColorList]
 Similar to the value list, this would provide a custom UI for defining and manipulating a list of colors. It would be a powerful alternative to using gradients because it would be more controlled.
 
-Additional Ideas: may we could provide a list view that allows to additionally define labels for these colors. However, this would require some way of storing those labels.
-
-
+Additional Ideas: we could provide a list view that allows us to additionally define labels for these colors. However, this would require some way of storing those labels.

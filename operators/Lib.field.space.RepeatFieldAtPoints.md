@@ -3,18 +3,28 @@ in [Lib.field.space](lib)
 
 ___
 
-This operator is extreme slow especially when used with [RayMarching].
-Max point count is interally clamped to 50 avoid GPU stalls. 
+Repeats the incoming field at the connected points.
+Warning: This operator is extremely slow especially when used with [RayMarchField].
+Therefore the maximum point count is currently clamped at 50 to avoid GPU stalls.
+
+It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+
+Similar nodes: [RepeatWithMirror], [PolarRepeat].
+
+It needs an incoming field like [BoxSDF], [ChainLinkSDF], [FractalSDF] as an input for the field.
+And it needs a [Point], [Radialpoints], [SpherePoints] or simlar to define where the field is to be repeated.
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__InputField__ (ShaderGraphNodeRequired)|-|
-|__Points__ (BufferWithViewsRequired)|-|
-|__K__ (Single)|-|
-|__CombineMethod__ (Int32)|-|
+|__InputField__ (ShaderGraphNodeRequired)|SDF input|
+|__Points__ (BufferWithViewsRequired)|Points input|
+|__K__ (Single)|Value that changes the transitions between the field objects depending on the Combine Method|
+|__CombineMethod__ (Int32)|Defines if and how the repeated field objects behave when they intersect|
 ## Outputs
 |Name|Type|
 |----|---|

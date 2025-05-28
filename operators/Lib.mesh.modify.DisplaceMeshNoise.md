@@ -13,8 +13,8 @@ ___
 |__InputMesh__ (MeshBuffersRequired)|-|
 |__Amount__ (Single)|-|
 |__Frequency__ (Single)|-|
-|__Phase__ (Single)|-|
 |__Variation__ (Single)|-|
+|__Phase__ (Single)|-|
 |__AmountDistribution__ (Vector3)|-|
 |__RotationLookupDistance__ (Single)|-|
 |__UseWAsWeight__ (Single)|-|

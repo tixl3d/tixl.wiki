@@ -12,6 +12,8 @@ Try:
 - dragging the parameter color swatches vertically with the left and right mouse button to quickly adjust brightness and alpha.
 - adding a [WaveForm2] operator to visualize the image properties.
 
+Operator with more options that also allows objects far away from the camera to be colored differently than close objects: [ColorGradeDepth]
+
 Also consider using [AdjustColors].
 
 ___

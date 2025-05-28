@@ -4,6 +4,7 @@ in [Lib.image.analyze](lib)
 ___
 
 Visualizes the image brightness distribution of an image.
+See also [CompareImages] [WaveForm]
 
 ___
 
@@ -12,10 +13,10 @@ ___
 |----|-----------|
 |__Texture2d__ (Texture2DRequired)|-|
 |__Center__ (Vector2)|-|
-|__Width__ (Single)|-|
 |__Rotation__ (Single)|-|
-|__ShowOriginal__ (Single)|-|
+|__Width__ (Single)|-|
 |__Range__ (Vector2)|-|
+|__ShowOriginal__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|

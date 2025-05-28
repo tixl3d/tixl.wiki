@@ -3,15 +3,20 @@ in [Lib.image.use](lib)
 
 ___
 
+Automatically replaces a non-loadable texture with a predefined backup. 
+For example to define a backup if a [LoadImageFromUrl] cannot be reached due to a lack of Internet.
 
+Needs a [LoadImage].
+
+Useful combinations: [UnsplashAPI]
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__TextureA__ (Texture2DRequired)|-|
-|__Fallback__ (Texture2DRequired)|-|
+|__TextureA__ (Texture2DRequired)|Main Texture input|
+|__Fallback__ (Texture2DRequired)|Input for Backup / Fallback texture|
 ## Outputs
 |Name|Type|
 |----|---|

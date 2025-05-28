@@ -23,11 +23,11 @@ ___
 |__TextureBlend__ (Single)|-|
 |__ColorA__ (Vector4)|-|
 |__ColorB__ (Vector4)|-|
-|__Offset__ (Vector2)|-|
-|__Stretch__ (Vector2)|-|
 |__Scale__ (Single)|-|
-|__Randomness__ (Single)|-|
+|__Stretch__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
 |__Phase__ (Single)|-|
+|__Randomness__ (Single)|-|
 |__Clamping__ (Vector2)|-|
 |__GainAndBias__ (Vector2)|-|
 |__Method__ (Int32)|-|

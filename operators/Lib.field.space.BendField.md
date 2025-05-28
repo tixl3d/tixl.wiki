@@ -3,8 +3,16 @@ in [Lib.field.space](lib)
 
 ___
 
-Blends the input field along the given axis.
-This works best for small source volumes within unit range.
+Bends / curves the incoming field along the given axis.
+This works best for small source volumes within a limited unit range.
+It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+
+Similar nodes: [ReflectField], [RepeatWithMirror], [TwistField].
+
+It needs an incoming field like [BoxSDF], [ChainLinkSDF], [FractalSDF] as an input.
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
 
 ___
 
@@ -12,7 +20,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__InputField__ (ShaderGraphNode)|-|
-|__Axis__ (Int32)|-|
+|__Axis__ (Int32)|Defines the axis along which the field is bent<BR/>(If changing this value has no effect, any other value must be changed to bring the change into effect)|
 |__Amount__ (Single)|-|
 ## Outputs
 |Name|Type|

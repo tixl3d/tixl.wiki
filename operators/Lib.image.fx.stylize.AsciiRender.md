@@ -18,16 +18,16 @@ ___
 |__ImageA__ (Texture2DRequired)|-|
 |__Fill__ (Vector4)|-|
 |__Background__ (Vector4)|-|
+|__MixInColors__ (Single)|-|
+|__ScaleFactor__ (Single)|-|
 |__Offset__ (Vector2)|-|
 |__FontCharSize__ (Int2)|-|
-|__ScaleFactor__ (Single)|-|
-|__Resolution__ (Int2)|-|
+|__GainAndBias__ (Vector2)|-|
+|__Randomize__ (Single)|-|
 |__FontFilePath__ (String)|-|
 |__FilterCharacters__ (String)|-|
-|__MixInColors__ (Single)|-|
-|__Randomize__ (Single)|-|
 |__GenerateMips__ (Boolean)|-|
-|__GainAndBias__ (Vector2)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|

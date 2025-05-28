@@ -3,7 +3,13 @@ in [Lib.field.generate.sdf](lib)
 
 ___
 
-Generates a MandelBox SDF. 
+Generates a procedural MandelBox field which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
+It can be modified with [BendField] , [TransformField] , [PolarRepeat] and more.
+
+Similar nodes: [BoxSDF], [CapsuleLineSDF], [FractalSDF].
 
 ___
 

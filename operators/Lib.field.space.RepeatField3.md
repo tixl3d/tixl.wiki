@@ -3,7 +3,16 @@ in [Lib.field.space](lib)
 
 ___
 
-Repeats a field along 3 axis
+Infinitely repeats the incoming field in every direction.
+Similar node: [RepeatFieldLimit]
+It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+
+Other nodes: [RepeatWithMirror], [PolarRepeat], [TwistField].
+
+It needs an incoming field like [BoxSDF], [ChainLinkSDF], [FractalSDF] as an input.
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
 
 ___
 

@@ -3,16 +3,18 @@ in [Lib.render.analyze](lib)
 
 ___
 
+Measures the time in milliseconds that the GPU (graphics card) needs to render the current image.
 
+Similar to the Performance display top left next to the menu in TiXLs UI.
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Command__ (Command)|-|
-|__Enabled__ (Boolean)|-|
-|__LogToConsole__ (Boolean)|-|
+|__Command__ (Command)|scene input to be measured|
+|__Enabled__ (Boolean)|activates the measuring|
+|__LogToConsole__ (Boolean)|If activated, all measurement results are displayed in the console.|
 ## Outputs
 |Name|Type|
 |----|---|

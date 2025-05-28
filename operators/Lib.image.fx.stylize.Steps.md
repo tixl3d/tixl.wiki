@@ -13,17 +13,17 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Image__ (Texture2DRequired)|-|
-|__Resolution__ (Int2)|-|
 |__Count__ (Single)|-|
 |__Bias__ (Single)|-|
 |__Offset__ (Single)|-|
-|__SmoothRadius__ (Single)|-|
 |__Highlight__ (Vector4)|-|
 |__HighlightIndex__ (Int32)|-|
 |__Ramp__ (Gradient)|-|
 |__Edge__ (Gradient)|-|
-|__Repeat__ (Boolean)|-|
+|__SmoothRadius__ (Single)|-|
 |__UseSuperSampling__ (Boolean)|-|
+|__Repeat__ (Boolean)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|

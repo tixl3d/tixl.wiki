@@ -16,13 +16,13 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Image__ (Texture2D)|-|
-|__Scale__ (Single)|-|
-|__Center__ (Vector2)|-|
 |__Offset__ (Vector2)|-|
 |__Angle__ (Single)|-|
 |__Steps__ (Int32)|-|
-|__ShadeSteps__ (Single)|-|
 |__Rotate__ (Single)|-|
+|__Scale__ (Single)|-|
+|__Center__ (Vector2)|-|
+|__ShadeSteps__ (Single)|-|
 |__ShadeFolds__ (Single)|-|
 |__Resolution__ (Int2)|-|
 ## Outputs

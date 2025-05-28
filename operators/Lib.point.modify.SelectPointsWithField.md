@@ -3,7 +3,10 @@ in [Lib.point.modify](lib)
 
 ___
 
-
+Allows to select and add values to points in 3D space via SDF Objects / Fields.
+Similar to [SelectPoints].
+Needs any SDF such as [BoxSDF], [ChainLinkSDF], [FractalSDF] as an Input to select the points.
+And any form of points such as: [GridPoints], [RadialPoints], [SpherePoints], [PointsOnMesh] etc.
 
 ___
 

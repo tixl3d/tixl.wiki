@@ -7,6 +7,8 @@ Adds Fog to the incoming scene.
 
 ProTip: If large meshes (for example a "quadmesh" as a ground plane) are not properly obscured by the fog, one possible reason could be that the tessellation is not high enough.
 
+Useful combinations [ColorGradeDepth]. An Operator that allows objects far away from the camera to be colored differently than close objects.
+
 Also see [SetEnvironment] and [DepthBufferAsGrayScale]
 
 ___

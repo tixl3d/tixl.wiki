@@ -7,6 +7,10 @@ A versatile generator of circular point sets that can create a variety of circle
 
 Try the presets to get an overview.
 
+Needs a [DrawPoints], [DrawLines] or [DrawMeshAtPoints] or similar in order to become visible.
+
+Similar: [GridPoints], [SpherePoints], [PointsOnMesh]
+
 ___
 
 ## Input Parameters

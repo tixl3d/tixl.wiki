@@ -7,6 +7,8 @@ Generates a sphere with evenly distributed points on its surface.
 
 Needs a [DrawPoints], [DrawLines] or [DrawMeshAtPoints] or similar in order to become visible.
 
+Similar: [GridPoints], [RadialPoints], [PointsOnMesh]
+
 ___
 
 ## Input Parameters

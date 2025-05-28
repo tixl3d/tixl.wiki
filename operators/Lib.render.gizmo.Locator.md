@@ -22,7 +22,6 @@ ___
 |__Thickness__ (Single)|Defines the thickness of the visible Locator|
 |__Color__ (Vector4)|Defines the color of the Locator|
 |__Label__ (String)|Text field to give the locator a name that can be seen in the viewport|
-|__EnableDepthTest__ (Boolean)|Toggles whether the locator writes to the Z-buffer. Can be helpful if the locator is not visible.|
 |__Visibility__ (GizmoVisibility)|Defines the settings that control the visibility of the locator<BR/><BR/>Off = Locator always invisible<BR/>On = Locator always visible<BR/>IfSelected = Locator becomes visible when selected in the 'Graph' Window<BR/>Inherit = Locator is visible when 'Toggle Gizmos and Floor Grid' is activated<BR/>|
 ## Outputs
 |Name|Type|

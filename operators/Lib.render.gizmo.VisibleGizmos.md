@@ -12,8 +12,8 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Visibility__ (GizmoVisibilityRequired)|-|
 |__Commands__ (CommandRequired)|-|
+|__Visibility__ (GizmoVisibilityRequired)|-|
 ## Outputs
 |Name|Type|
 |----|---|

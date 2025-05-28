@@ -16,18 +16,17 @@ ___
 |----|-----------|
 |__Command__ (CommandRequired)|-|
 |__Displacement__ (Single)|-|
-|__DisplaceOffset__ (Single)|-|
-|__SampleDistance__ (Single)|-|
 |__BlurRadius__ (Single)|-|
+|__SampleDistance__ (Single)|-|
 |__Twist__ (Single)|-|
 |__Zoom__ (Single)|-|
 |__Rotate__ (Single)|-|
 |__Offset__ (Vector2)|-|
+|__DisplaceOffset__ (Single)|-|
 |__ShiftHue__ (Single)|-|
 |__ShiftSaturation__ (Single)|-|
 |__ShiftBrightness__ (Single)|-|
 |__AmplifyEdges__ (Single)|-|
-|__Reset__ (Boolean)|-|
 |__LuminosityRange__ (Vector2)|-|
 |__ChromaRange__ (Vector2)|-|
 |__RangeClamping__ (Single)|-|
@@ -35,6 +34,7 @@ ___
 |__TwirlNoiseScale__ (Single)|-|
 |__TwirlNoiseSpeed__ (Single)|-|
 |__AddBlurred__ (Single)|-|
+|__Reset__ (Boolean)|-|
 |__IsEnabled__ (Boolean)|-|
 ## Outputs
 |Name|Type|

@@ -5,6 +5,8 @@ ___
 
 Applies a polar coordinate transformation that converts between circular and rectangular coordinates. In other words, it wraps and unwraps round images.
 
+Also see [Equirectangle], [ConvertEquirectangle]
+
 ___
 
 ## Input Parameters

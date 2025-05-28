@@ -5,6 +5,8 @@ ___
 
 Adjusts various color properties of the incoming image and adds a slight vignette.
 
+Operator with more options that also allows objects far away from the camera to be colored differently than close objects: [ColorGradeDepth]
+
 Also consider using [ColorGrade].
 
 ___
@@ -14,14 +16,14 @@ ___
 |----|-----------|
 |__Texture2d__ (Texture2DRequired)|-|
 |__Colorize__ (Vector4)|-|
-|__Exposure__ (Single)|-|
-|__Contrast__ (Single)|-|
 |__Saturation__ (Single)|-|
-|__OrangeTeal__ (Single)|-|
-|__PreventClamping__ (Vector2)|-|
-|__Brightness__ (Single)|-|
 |__Hue__ (Single)|-|
+|__Contrast__ (Single)|-|
+|__Exposure__ (Single)|-|
+|__Brightness__ (Single)|-|
+|__PreventClamping__ (Vector2)|-|
 |__Vignette__ (Single)|-|
+|__OrangeTeal__ (Single)|-|
 |__Background__ (Vector4)|-|
 ## Outputs
 |Name|Type|

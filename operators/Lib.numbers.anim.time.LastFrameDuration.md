@@ -5,7 +5,7 @@ ___
 
 Measures how long it took to render the last frame in miliseconds
 
-Info: Since Vertical Synchronization is activated by default in TiXL, this value is usually limited by the refresh rate of the monitor.
+Info: Since Vertical Synchronization is activated by default in Tooll, this value is usually limited by the refresh rate of the monitor.
 The same value is also displayed at the top of the UI and visualized by a small bar.
 Additional information is displayed by hovering.
 A left click switches between VSync on / off
@@ -13,9 +13,9 @@ A left click switches between VSync on / off
 ___
 
 ## Outputs
-| Name         | Type          |
-| ------------ | ------------- |
-| __Duration__ | System.Single |
+|Name|Type|
+|----|---|
+|__Duration__|System.Single|
 
 ___
 

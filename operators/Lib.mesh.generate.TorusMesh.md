@@ -14,18 +14,18 @@ To import static 3D meshes from other programs refer to [LoadObj].
 ___
 
 ## Input Parameters
-| Name (Relevancy & Type)  | Description                                                                                     |
-| ------------------------ | ----------------------------------------------------------------------------------------------- |
-| __Radius__ (Single)      | Ring size.                                                                                      |
-| __Thickness__ (Single)   | Ring thickness.                                                                                 |
-| __Segments__ (Int2)      | Controls the tesselation.<BR/>1. Along the Radius.<BR/>2. Along the Thickness.                  |
-| __Spin__ (Vector2)       | Slides the geometry.<BR/>1. Along the Radius.<BR/>2. Around the Thickness.                      |
-| __Fill__ (Vector2)       | Cuts and compresses / slides the geometry.<BR/>X. Along the Radius.<BR/>Y. Along the Thickness. |
-| __SmoothAngle__ (Single) | Defines at what angle two adjacent faces share a smoothing group.                               |
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Radius__ (Single)|Ring size.|
+|__Thickness__ (Single)|Ring thickness.|
+|__Segments__ (Int2)|Controls the tesselation.<BR/>1. Along the Radius.<BR/>2. Along the Thickness.|
+|__Spin__ (Vector2)|Slides the geometry.<BR/>1. Along the Radius.<BR/>2. Around the Thickness.|
+|__Fill__ (Vector2)|Cuts and compresses / slides the geometry.<BR/>X. Along the Radius.<BR/>Y. Along the Thickness.|
+|__SmoothAngle__ (Single)|Defines at what angle two adjacent faces share a smoothing group.|
 ## Outputs
-| Name     | Type                          |
-| -------- | ----------------------------- |
-| __Data__ | T3.Core.DataTypes.MeshBuffers |
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 
 ___
 

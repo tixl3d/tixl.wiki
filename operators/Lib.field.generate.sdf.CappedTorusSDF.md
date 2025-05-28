@@ -3,17 +3,27 @@ in [Lib.field.generate.sdf](lib)
 
 ___
 
-Generates an SDF of a semi closed torus.
+Generates a procedural torus field with which can be capped (with rounded edges).
+It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+Also known as Cube SDF.
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
+It can be modified with [BendField] , [TransformField] , [PolarRepeat] and more.
+
+Similar nodes: [BoxSDF], [ChainLinkSDF], [FractalSDF].
+
+To use a Mesh made of polygons refer to [TorusMesh].
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Center__ (Vector3)|-|
-|__Size__ (Single)|-|
-|__RadiusA__ (Single)|-|
-|__RadiusB__ (Single)|-|
+|__Center__ (Vector3)|Transforms the center of the object|
+|__Fill__ (Single)|Defines which part of the torus is capped.<BR/>0.930 = the torus is completely capped<BR/>3.218 = the torus is uncapped|
+|__Radius__ (Single)|Defines the size of the ring|
+|__Thickness__ (Single)|Defines the thickness of the ring|
 ## Outputs
 |Name|Type|
 |----|---|

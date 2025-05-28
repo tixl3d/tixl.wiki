@@ -3,17 +3,24 @@ in [Lib.field.generate.sdf](lib)
 
 ___
 
-Genates an SDF between to points.
+Generates a procedural capsule field by connecting two points.
+It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
+It can be modified with [BendField] , [TransformField] , [PolarRepeat] and more.
+
+Similar nodes: [CapsuleSDF], [ChainLinkSDF], [FractalSDF].
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Center__ (Vector3)|-|
-|__A__ (Vector3)|-|
-|__B__ (Vector3)|-|
-|__Radius__ (Single)|-|
+|__Center__ (Vector3)|Transforms the center of the object|
+|__StartingPoint__ (Vector3)|Transforms the center of the starting point|
+|__EndPoint__ (Vector3)|Transforms the center of the end point|
+|__Thickness__ (Single)|Defines the thickness of the capsule|
 ## Outputs
 |Name|Type|
 |----|---|

@@ -3,7 +3,8 @@ in [Lib.numbers.floats.process](lib)
 
 ___
 
-
+Converts a list of values into pixels of a texture in real time.
+See the example how this can be used to create audio reactive visualizers with [PlaybackFFT] and [LinearSamplePointAttributes]
 
 ___
 

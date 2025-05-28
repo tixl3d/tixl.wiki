@@ -3,7 +3,8 @@ in [Lib.field.generate.texture](lib)
 
 ___
 
-
+Uses TiXL's Raymarching integration to generate a procedural raster 3D Texture that can be mapped onto meshes via [DrawMesh].
+Connects into the 'FragmentField' input of [DrawMesh].
 
 ___
 

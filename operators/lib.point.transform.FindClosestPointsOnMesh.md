@@ -3,7 +3,15 @@ in [Lib.point.transform](lib)
 
 ___
 
+Combines points and a mesh and finds the nearest neighbors between points and mesh.
+Useful to visualize 'scan effect's and allows the display of complex details.
 
+The example shows the necessary structure.
+
+Needs Points such as [GridPoints], [SpherePoints] etc.
+Needs a mesh such as [LoadObj], [TorusMesh] etc.
+
+Becomes visible with [DrawPoints] and [DrawLines] or similar.
 
 ___
 

@@ -17,15 +17,15 @@ ___
 |----|-----------|
 |__ColorA__ (Vector4)|-|
 |__ColorB__ (Vector4)|-|
-|__Direction__ (Vector2)|-|
-|__Offset__ (Vector2)|-|
-|__Stretch__ (Vector2)|-|
+|__GainAndBias__ (Vector2)|-|
 |__Scale__ (Single)|-|
-|__Sharpen__ (Single)|-|
+|__Stretch__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
+|__Direction__ (Vector2)|-|
 |__Phase__ (Single)|-|
+|__Sharpen__ (Single)|-|
 |__Rate__ (Single)|-|
 |__Method__ (Int32)|-|
-|__GainAndBias__ (Vector2)|-|
 |__Resolution__ (Int2)|-|
 |__GenerateMips__ (Boolean)|-|
 ## Outputs

@@ -19,17 +19,17 @@ To generate meshes procedurally with many adjustment options see [CubeMesh], [Cy
 ___
 
 ## Input Parameters
-| Name (Relevancy & Type)     | Description                                         |
-| --------------------------- | --------------------------------------------------- |
-| __Path__ (String)           | Use "..." to select a Wavefront .obj file to import |
-| __UseGPUCaching__ (Boolean) | toggle GPU Caching                                  |
-| __ClearGPUCache__ (Boolean) | enable and disable to clear gpu cache               |
-| __SortVertices__ (Int32)    | check to sort vertices                              |
-| __ScaleFactor__ (Single)    | Uniformly scales the loaded mesh                    |
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Path__ (String)|Use "..." to select a Wavefront .obj file to import|
+|__UseGPUCaching__ (Boolean)|toggle GPU Caching|
+|__ClearGPUCache__ (Boolean)|enable and disable to clear gpu cache|
+|__SortVertices__ (Int32)|check to sort vertices|
+|__ScaleFactor__ (Single)|Uniformly scales the loaded mesh|
 ## Outputs
-| Name     | Type                          |
-| -------- | ----------------------------- |
-| __Data__ | T3.Core.DataTypes.MeshBuffers |
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 
 ___
 

@@ -15,15 +15,16 @@ ___
 |__ColorA__ (Vector4)|-|
 |__ColorB__ (Vector4)|-|
 |__GainAndBias__ (Vector2)|-|
-|__Offset__ (Vector2)|-|
-|__Stretch__ (Vector2)|-|
 |__Scale__ (Single)|-|
+|__Stretch__ (Vector2)|-|
+|__Offset__ (Vector2)|-|
 |__RandomPhase__ (Single)|-|
 |__Iterations__ (Int32)|-|
 |__WarpXY__ (Vector2)|-|
 |__WarpZ__ (Single)|-|
 |__Resolution__ (Int2)|-|
 |__GenerateMips__ (Boolean)|-|
+|__OutputFormat__ (Format)|-|
 ## Outputs
 |Name|Type|
 |----|---|

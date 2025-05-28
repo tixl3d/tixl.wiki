@@ -13,8 +13,8 @@ ___
 |__Path__ (String)|-|
 |__TimeInSecs__ (Single)|-|
 |__Volume__ (Single)|-|
-|__IsPlaying__ (Boolean)|-|
 |__IsLooping__ (Boolean)|-|
+|__IsPlaying__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|

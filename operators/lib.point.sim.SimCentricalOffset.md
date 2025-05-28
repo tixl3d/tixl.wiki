@@ -10,7 +10,7 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__GPoints__ (BufferWithViews)|-|
+|__GPoints__ (BufferWithViews)|Point input|
 |__Center__ (Vector3)|-|
 |__MaxAcceleration__ (Single)|-|
 |__Amount__ (Single)|-|

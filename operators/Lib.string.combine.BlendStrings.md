@@ -12,7 +12,7 @@ ___
 |----|-----------|
 |__InputTextA__ (StringRelevant)|-|
 |__InputTextB__ (StringRelevant)|-|
-|__Blend__ (Single)|-|
+|__Blend__ (Single)|BlendSettings|
 |__BlendSpread__ (Single)|-|
 |__Scramble__ (Single)|-|
 |__ScrambleSeed__ (Int32)|-|

@@ -19,16 +19,16 @@ For a more visual approach see [TimeClip].
 ___
 
 ## Input Parameters
-| Name (Relevancy & Type)            | Description                                                                                                                                                                                                                                         |
-| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| __Commands__ (CommandRequired)     | Scene Input                                                                                                                                                                                                                                         |
-| __Index__ (Int32)                  | Selects which connection is active starting from 0.<BR/>-1 deactivates all incoming scenes.<BR/>-2 activates all incoming scenes.<BR/><BR/>Note that the index is wrapped: If you have two inputs connected, an index of 2 will route to the first. |
-| __OptimizeInvalidation__ (Boolean) | If enabled TiXL will only invalidate the active connection. This can significantly improve performance for very complex scenes with thousands of Ops.<BR/>This feature is experimental and might have unexpected side effects.                      |
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Commands__ (CommandRequired)|Scene Input|
+|__Index__ (Int32)|Selects which connection is active starting from 0.<BR/>-1 deactivates all incoming scenes.<BR/>-2 activates all incoming scenes.<BR/><BR/>Note that the index is wrapped: If you have two inputs connected, an index of 2 will route to the first.|
+|__OptimizeInvalidation__ (Boolean)|If enabled Tooll will only invalidate the active connection. This can significantly improve performance for very complex scenes with thousands of Ops.<BR/>This feature is experimental and might have unexpected side effects.|
 ## Outputs
-| Name       | Type                      |
-| ---------- | ------------------------- |
-| __Output__ | T3.Core.DataTypes.Command |
-| __Count__  | System.Int32              |
+|Name|Type|
+|----|---|
+|__Output__|T3.Core.DataTypes.Command|
+|__Count__|System.Int32|
 
 ___
 

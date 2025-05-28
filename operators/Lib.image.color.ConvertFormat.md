@@ -17,8 +17,8 @@ ___
 |__Texture2d__ (Texture2DRequired)|-|
 |__Format__ (Format)|-|
 |__GenerateMipMaps__ (Boolean)|-|
-|__Enable__ (Boolean)|-|
 |__ScaleFactor__ (Single)|-|
+|__Enable__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|

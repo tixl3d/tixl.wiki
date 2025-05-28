@@ -5,6 +5,8 @@ ___
 
 Renders the input scene as an image with depth with equirectangular mapping (for 360/VR/fuldome video)
 
+Also see [PolarCoordinates], [ConvertEquirectangle]
+
 ___
 
 ## Input Parameters

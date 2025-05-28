@@ -3,7 +3,17 @@ in [Lib.field.space](lib)
 
 ___
 
-Repeats the domain along selected axis.
+Infinitely mirrors and repeats the incoming field along the defined axis.
+Similar node: [RepeatFieldLimit], [RepeatField3]
+
+It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+
+Other nodes: [RepeatWithMirror], [PolarRepeat], [TwistField].
+
+It needs an incoming field like [BoxSDF], [ChainLinkSDF], [FractalSDF] as an input.
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
 
 ___
 
@@ -11,8 +21,8 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__InputField__ (ShaderGraphNode)|-|
-|__Axis__ (Int32)|-|
-|__Size__ (Single)|-|
+|__Axis__ (Int32)|Defines along which axis the field is to be repeated|
+|__Size__ (Single)|Defines the size of the gaps between the repetition|
 ## Outputs
 |Name|Type|
 |----|---|

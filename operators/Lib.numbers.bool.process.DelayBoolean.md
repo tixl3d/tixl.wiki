@@ -10,8 +10,8 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Trigger__ (BooleanRequired)|-|
-|__FrameCount__ (Int32)|-|
+|__Trigger__ (BooleanRequired)|Boolean input|
+|__FrameCount__ (Int32)|defines by how many frames the change of the bool is delayed|
 ## Outputs
 |Name|Type|
 |----|---|

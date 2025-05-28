@@ -17,22 +17,22 @@ ___
 |__Image__ (Texture2D)|-|
 |__Background__ (Vector4)|-|
 |__Foreground__ (Vector4)|-|
+|__MixOriginal__ (Single)|-|
+|__Contrast__ (Single)|-|
+|__ForgroundRatio__ (Single)|-|
 |__Highlight__ (Vector4)|-|
+|__HighlightProbability__ (Single)|-|
+|__HighlightSeed__ (Int32)|-|
 |__Splits__ (Vector2)|-|
 |__SplitB__ (Vector2)|-|
 |__SplitC__ (Vector2)|-|
 |__SplitProbability__ (Vector2)|-|
 |__ScrollSpeed__ (Vector2)|-|
 |__ScrollProbability__ (Vector2)|-|
-|__Padding__ (Vector2)|-|
-|__Contrast__ (Single)|-|
-|__Seed__ (Single)|-|
-|__ForgroundRatio__ (Single)|-|
-|__HighlightProbability__ (Single)|-|
-|__MixOriginal__ (Single)|-|
 |__ScrollOffset__ (Single)|-|
+|__Padding__ (Vector2)|-|
+|__Seed__ (Single)|-|
 |__Resolution__ (Int2)|-|
-|__HighlightSeed__ (Int32)|-|
 ## Outputs
 |Name|Type|
 |----|---|

@@ -3,7 +3,8 @@ in [Lib.image.analyze](lib)
 
 ___
 
-
+Analyzes the brightness of a 2d input and outputs the brightness as a float value.
+In order to function, this op must be integrated into the active rendering tree.
 
 ___
 

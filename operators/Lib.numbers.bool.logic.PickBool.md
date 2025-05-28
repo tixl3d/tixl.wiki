@@ -3,15 +3,15 @@ in [Lib.numbers.bool.logic](lib)
 
 ___
 
-
+Picks a bool from the connected inputs.
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__BoolValues__ (BooleanRequired)|-|
-|__Index__ (Int32)|-|
+|__BoolValues__ (BooleanRequired)|Bool input|
+|__Index__ (Int32)|Selects which of the connected bools is used as an output|
 ## Outputs
 |Name|Type|
 |----|---|

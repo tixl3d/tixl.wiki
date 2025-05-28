@@ -3,7 +3,7 @@ in [Lib.point.modify](lib)
 
 ___
 
-
+Changes point attributes with a built in noise function.
 
 ___
 

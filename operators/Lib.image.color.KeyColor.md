@@ -4,6 +4,9 @@ in [Lib.image.color](lib)
 ___
 
 A simple color keyer.
+This can be used to select a color / range of colors in a 2d image / rendering / video to replace it with something else. For example with a different color of turn it transparent.
+This can be used for Bluescreen / Greensceen footage.
+Useful combinations: [LoadImage], [PlayVideo], [PlayVideoClip]
 
 ___
 
@@ -12,14 +15,14 @@ ___
 |----|-----------|
 |__Texture2d__ (Texture2DRequired)|-|
 |__Key__ (Vector4)|-|
-|__Background__ (Vector4)|-|
 |__Exposure__ (Single)|-|
 |__WeightHue__ (Single)|-|
 |__WeightSaturation__ (Single)|-|
 |__WeightBrightness__ (Single)|-|
 |__Amplify__ (Single)|-|
-|__Return__ (Int32)|-|
 |__Choke__ (Single)|-|
+|__Return__ (Int32)|-|
+|__Background__ (Vector4)|-|
 ## Outputs
 |Name|Type|
 |----|---|

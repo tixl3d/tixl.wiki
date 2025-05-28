@@ -16,18 +16,18 @@ To import static 3D meshes from other programs refer to [LoadObj].
 ___
 
 ## Input Parameters
-| Name (Relevancy & Type) | Description                                |
-| ----------------------- | ------------------------------------------ |
-| __Segments__ (Int32)    | Controls the tesselation.                  |
-| __Radius__ (Single)     | Defines the Radius<BR/>                    |
-| __Stretch__ (Vector2)   | Scales the Mesh<BR/>X: Width<BR/>Y: Height |
-| __Center__ (Vector3)    | Transforms the position of the pivot       |
-| __Rotation__ (Vector3)  | Rotates the Mesh                           |
-| __TextureMode__ (Int32) | Select different UV Methods                |
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Segments__ (Int32)|Controls the tesselation.|
+|__Radius__ (Single)|Defines the Radius<BR/>|
+|__Stretch__ (Vector2)|Scales the Mesh<BR/>X: Width<BR/>Y: Height|
+|__Center__ (Vector3)|Transforms the position of the pivot|
+|__Rotation__ (Vector3)|Rotates the Mesh|
+|__TextureMode__ (Int32)|Select different UV Methods|
 ## Outputs
-| Name     | Type                          |
-| -------- | ----------------------------- |
-| __Data__ | T3.Core.DataTypes.MeshBuffers |
+|Name|Type|
+|----|---|
+|__Data__|T3.Core.DataTypes.MeshBuffers|
 
 ___
 

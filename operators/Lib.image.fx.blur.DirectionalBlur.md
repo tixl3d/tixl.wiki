@@ -20,14 +20,14 @@ ___
 |__Size__ (Single)|-|
 |__Samples__ (Single)|-|
 |__Angle__ (Single)|-|
+|__FxTextures__ (Texture2D)|-|
 |__FxAngleFactor__ (Single)|-|
 |__FxSizeFactor__ (Single)|-|
-|__Resolution__ (Int2)|-|
-|__Wrap__ (TextureAddressMode)|-|
-|__FxTextures__ (Texture2D)|-|
 |__RefinementPass__ (Boolean)|-|
 |__RefinementSamples__ (Int32)|-|
 |__RefineSizeFactor__ (Single)|-|
+|__Wrap__ (TextureAddressMode)|-|
+|__Resolution__ (Int2)|-|
 ## Outputs
 |Name|Type|
 |----|---|

@@ -3,6 +3,10 @@ in [Lib.particle.force](lib)
 
 ___
 
+Allows the use of a signed distance field as a force to manipulate a particle system.
+
+Works as an input for [ParticleSystem].
+Needs an SDF like [CylinderSDF], [SphereSDF] in order to work.
 
 
 ___

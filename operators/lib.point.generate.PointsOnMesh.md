@@ -11,6 +11,7 @@ Similar Operators:
 To create a point at each vertex of the connected mesh [MeshVerticesToPoints] can be used.
 To create a point at each face of the connected mesh [MeshFacesPoints] can be used.
 
+Similar: [GridPoints], [RadialPoints], [SpherePoints],
 
 ___
 

@@ -3,17 +3,24 @@ in [Lib.field.generate.sdf](lib)
 
 ___
 
-Geneates an SDF for a chain link.
+Generates a procedural chain link field which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+Can be used with [RepeatFieldLimit] to generate a chain.
+
+For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
+
+It can be modified with [BendField] , [TransformField] , [PolarRepeat] and more.
+
+Similar nodes: [BoxSDF], [CapsuleLineSDF], [FractalSDF].
 
 ___
 
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Center__ (Vector3)|-|
-|__Length__ (Single)|-|
-|__RadiusA__ (Single)|-|
-|__RadiusB__ (Single)|-|
+|__Center__ (Vector3)|Transforms the center of the object|
+|__Length__ (Single)|Defines the length|
+|__Size__ (Single)|Defines the radius / size|
+|__Thickness__ (Single)|Defines the thickness|
 ## Outputs
 |Name|Type|
 |----|---|

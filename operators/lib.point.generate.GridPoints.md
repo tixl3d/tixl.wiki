@@ -9,6 +9,10 @@ Tips:
 - Set any of the counts to 1 to create a plane of points.
 - Switch the SizeMode to set if the scaling refers to the padding between the points or the size of the volume.
 
+Needs a [DrawPoints], [DrawLines] or [DrawMeshAtPoints] or similar in order to become visible.
+
+Similar: [RadialPoints], [SpherePoints], [PointsOnMesh]
+
 ___
 
 ## Input Parameters

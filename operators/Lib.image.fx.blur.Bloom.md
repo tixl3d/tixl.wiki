@@ -22,7 +22,7 @@ ___
 |__GainAndBias__ (Vector2)|This can be used to shape the distribution of the blur kernels<BR/><BR/>Lower curves focus on the core, higher curves on the blurred parts.<BR/><BR/>Many settings cause artifacts, but when used suptely  can be very useful for crafting a look.|
 |__MaxLevels__ (Int32)|The number of blur levels applied. The maximum is 12 (which should be enough for most resolutions).<BR/><BR/>In most scenarious you wouldn't adjust this, but in edges scenarios, it might help to optimize performance of craft special looks.|
 |__Blur__ (Single)|Offsets the blur amount. This might be useful to craft looks (e.g. to limit the glow spread).<BR/><BR/>But it will cause noticable artifacts.|
-|__Clamp__ (Boolean)|Clamp the blur kernels before combining. <BR/>This will give a slightly different not. It will _NOT_ clamp the results. Use [ToneMap] for that.|
+|__Clamp__ (Boolean)|Clamp the blur kernels before combining. <BR/>This will give a slightly different look. It will _NOT_ clamp the results. Use [ToneMap] for that.|
 ## Outputs
 |Name|Type|
 |----|---|

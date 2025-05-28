@@ -13,6 +13,7 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
+|__Amount__ (Single)|-|
 |__VolumeShape__ (Int32)|-|
 |__VolumeCenter__ (Vector3)|-|
 |__VolumeRotate__ (Vector3)|-|

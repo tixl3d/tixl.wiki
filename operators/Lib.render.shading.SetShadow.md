@@ -14,8 +14,8 @@ ___
 |__Command__ (Command)|-|
 |__LightPosition__ (Vector3)|-|
 |__LightTarget__ (Vector3)|-|
-|__DepthRange__ (Vector2)|-|
 |__Resolution__ (Int32)|-|
+|__DepthRange__ (Vector2)|-|
 |__ShowDebug__ (Boolean)|-|
 ## Outputs
 |Name|Type|

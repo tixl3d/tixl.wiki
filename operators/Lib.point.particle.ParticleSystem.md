@@ -15,6 +15,7 @@ ___
 |__EmitPoints__ (BufferWithViewsRequired)|Input for GPoints|
 |__Emit__ (Boolean)|Enables emitting of the connected emit points. <BR/><BR/>Tip: For simulations of a fixed number of emitted points, you can set the MaxPointCount to -1 and use [Once] or [Trigger] to only trigger an initial emit burst.|
 |__Reset__ (Boolean)|Clears all emitted points.<BR/><BR/>Tip: You can connect [HasTimeChanged] the clean up on rewind or looping. |
+|__Update__ (Boolean)|-|
 |__MaxParticleCount__ (Int32)|The length of the cycle buffer holding the simulated particles. Depending of the number of emitted particles it defines the maximum possible particle lifetime.<BR/><BR/>If set to -1 it will use the count of emit points.|
 |__InitialVelocity__ (Single)|An initial velocity that is set for emitted particles along their z-axis.|
 |__RadiusFromW__ (Single)|Some of the forces uses the partcile radius for collision calcuation. The radius is set on emit time by the emit point W attribute and the RadiusFromW factor.<BR/>For consistency we aligned that factor with the default point size for [DrawPoints] which renders points with a radius of 1/100 units..|

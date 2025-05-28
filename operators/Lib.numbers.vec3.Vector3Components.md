@@ -3,7 +3,9 @@ in [Lib.numbers.vec3](lib)
 
 ___
 
+Converts a Vector3 into three individual values
 
+Oppositve of [Vector3]
 
 ___
 

@@ -18,11 +18,11 @@ ___
 |__Fill__ (Vector4)|-|
 |__FillB__ (Vector4)|-|
 |__Background__ (Vector4)|-|
+|__Feather__ (Single)|-|
 |__Size__ (Vector2)|-|
 |__Offset__ (Vector2)|-|
 |__Scale__ (Single)|-|
 |__Rotate__ (Single)|-|
-|__Feather__ (Single)|-|
 |__RotateShapes__ (Single)|-|
 |__ShapeSize__ (Single)|-|
 |__BarWidth__ (Single)|-|

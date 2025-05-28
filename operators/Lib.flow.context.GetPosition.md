@@ -7,6 +7,11 @@ Gets the current position, rotation, and scale in the world so it can be applied
 
 ___
 
+## Input Parameters
+|Name (Relevancy & Type)|Description|
+|----|-----------|
+|__Space__ (Int32)|-|
+|__PositionOffset__ (Vector3)|-|
 ## Outputs
 |Name|Type|
 |----|---|

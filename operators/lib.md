@@ -4,38 +4,43 @@
 - Lib.field.adjust [__SDFToColor__](Lib.field.adjust.SDFToColor)  -- Remaps an SDF function distance to colors or values.
 - Lib.field.adjust [__SetSDFMaterial__](Lib.field.adjust.SetSDFMaterial)  -- Injects a Color provider into the shader graph. 
 ## Lib.field.analyze
-- Lib.field.analyze [__VisualizeFiedlDistance__](Lib.field.analyze.VisualizeFiedlDistance)  -- Visualizes the distance a field by drawing a plane with contour lines.
+- Lib.field.analyze [__VisualizeFieldDistance__](Lib.field.analyze.VisualizeFieldDistance)  -- Visualizes the distance a field by drawing a plane with contour lines.
 ## Lib.field.combine
+- Lib.field.combine [__CombineFieldColor__](Lib.field.combine.CombineFieldColor)  -- 
 - Lib.field.combine [__CombineSDF__](Lib.field.combine.CombineSDF)  -- Combines two or more connected fields with the provided blend method.
 - Lib.field.combine [__StairCombineSDF__](Lib.field.combine.StairCombineSDF)  -- A set of sdf combine operations that will turn intersections into stairs or bumps.
 ## Lib.field.generate
 - Lib.field.generate [__SubDivPattern3d__](Lib.field.generate.SubDivPattern3d)  -- Generates a 3d pattern similar to [SubDivisionStretch].
 ## Lib.field.generate.sdf
-- Lib.field.generate.sdf [__BoxSDF__](Lib.field.generate.sdf.BoxSDF)  -- Generates a rounded box SDF.
-- Lib.field.generate.sdf [__CappedTorusSDF__](Lib.field.generate.sdf.CappedTorusSDF)  -- Generates an SDF of a semi closed torus.
-- Lib.field.generate.sdf [__CapsuleLineSDF__](Lib.field.generate.sdf.CapsuleLineSDF)  -- Genates an SDF between to points.
-- Lib.field.generate.sdf [__ChainLinkSDF__](Lib.field.generate.sdf.ChainLinkSDF)  -- Geneates an SDF for a chain link.
-- Lib.field.generate.sdf [__CylinderSDF__](Lib.field.generate.sdf.CylinderSDF)  -- Generates a rounded cylinder SDF.
-- Lib.field.generate.sdf [__FractalSDF__](Lib.field.generate.sdf.FractalSDF)  -- Generates a MandelBox SDF. 
+- Lib.field.generate.sdf [__BoxSDF__](Lib.field.generate.sdf.BoxSDF)  -- Generates a procedural cylinder field with rounded edges which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+- Lib.field.generate.sdf [__CappedTorusSDF__](Lib.field.generate.sdf.CappedTorusSDF)  -- Generates a procedural torus field with which can be capped (with rounded edges).
+- Lib.field.generate.sdf [__CapsuleLineSDF__](Lib.field.generate.sdf.CapsuleLineSDF)  -- Generates a procedural capsule field by connecting two points.
+- Lib.field.generate.sdf [__ChainLinkSDF__](Lib.field.generate.sdf.ChainLinkSDF)  -- Generates a procedural chain link field which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+- Lib.field.generate.sdf [__CityFactalSdf2__](Lib.field.generate.sdf.CityFactalSdf2)  -- A port of a shader toy scene by XOR.
+- Lib.field.generate.sdf [__CustomSDF__](Lib.field.generate.sdf.CustomSDF)  -- 
+- Lib.field.generate.sdf [__CylinderSDF__](Lib.field.generate.sdf.CylinderSDF)  -- Generates a procedural cylinder field with rounded edges which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+- Lib.field.generate.sdf [__FractalSDF__](Lib.field.generate.sdf.FractalSDF)  -- Generates a procedural MandelBox field which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+- Lib.field.generate.sdf [__PlaneSDF__](Lib.field.generate.sdf.PlaneSDF)  -- 
 - Lib.field.generate.sdf [__PrismSDF__](Lib.field.generate.sdf.PrismSDF)  -- Generates a prism SDF (I.e. a n-sided cylinder).
-- Lib.field.generate.sdf [__SphereSDF__](Lib.field.generate.sdf.SphereSDF)  -- Adds a sphere to the field.
-- Lib.field.generate.sdf [__TorusSDF__](Lib.field.generate.sdf.TorusSDF)  -- Generates a donut shape SDF.
+- Lib.field.generate.sdf [__SphereSDF__](Lib.field.generate.sdf.SphereSDF)  -- Generates a procedural sphere field which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
+- Lib.field.generate.sdf [__TorusSDF__](Lib.field.generate.sdf.TorusSDF)  -- Generates a procedural torus field which can be rendered with [RaymarchField] and visualized with [VisualizeFieldDistance].
 - Lib.field.generate.sdf [__TriangularPrismField__](Lib.field.generate.sdf.TriangularPrismField)  -- Obsolete version. Please use [PrismoSDF].
 ## Lib.field.generate.texture
-- Lib.field.generate.texture [__Raster3dField__](Lib.field.generate.texture.Raster3dField)  -- 
+- Lib.field.generate.texture [__Raster3dField__](Lib.field.generate.texture.Raster3dField)  -- Uses TiXL's Raymarching integration to generate a procedural raster 3D Texture that can be mapped onto meshes via [DrawMesh].
 ## Lib.field.render
 - Lib.field.render [__RaymarchField__](Lib.field.render.RaymarchField)  -- Renders the connected shader graph SDF.
 - Lib.field.render [__Render2dField__](Lib.field.render.Render2dField)  -- Renders a 2d color field into a texture.
 ## Lib.field.space
-- Lib.field.space [__BendField__](Lib.field.space.BendField)  -- Blends the input field along the given axis.
-- Lib.field.space [__PolarRepeat__](Lib.field.space.PolarRepeat)  -- 
-- Lib.field.space [__ReflectField__](Lib.field.space.ReflectField)  -- Reflect space at a plane
-- Lib.field.space [__RepeatField3__](Lib.field.space.RepeatField3)  -- Repeats a field along 3 axis
-- Lib.field.space [__RepeatFieldAtPoints__](Lib.field.space.RepeatFieldAtPoints)  -- This operator is extreme slow especially when used with [RayMarching].
-- Lib.field.space [__RepeatFieldLimit__](Lib.field.space.RepeatFieldLimit)  -- 
-- Lib.field.space [__RepeatWithMirror__](Lib.field.space.RepeatWithMirror)  -- Repeats the domain along selected axis.
-- Lib.field.space [__TransformField__](Lib.field.space.TransformField)  -- 
-- Lib.field.space [__Translate__](Lib.field.space.Translate)  -- 
+- Lib.field.space [__BendField__](Lib.field.space.BendField)  -- Bends / curves the incoming field along the given axis.
+- Lib.field.space [__PolarRepeat__](Lib.field.space.PolarRepeat)  -- Mirrors and rotates the incoming field in the desired number around a central axis.
+- Lib.field.space [__ReflectField__](Lib.field.space.ReflectField)  -- Folds / kinks / reflects the incoming field through a plane.
+- Lib.field.space [__RepeatField3__](Lib.field.space.RepeatField3)  -- Infinitely repeats the incoming field in every direction.
+- Lib.field.space [__RepeatFieldAtPoints__](Lib.field.space.RepeatFieldAtPoints)  -- Repeats the incoming field at the connected points.
+- Lib.field.space [__RepeatFieldLimit__](Lib.field.space.RepeatFieldLimit)  -- Repeats the incoming field in the defined direction.
+- Lib.field.space [__RepeatWithMirror__](Lib.field.space.RepeatWithMirror)  -- Infinitely mirrors and repeats the incoming field along the defined axis.
+- Lib.field.space [__TransformField__](Lib.field.space.TransformField)  -- Transforms, rotates and scales the incoming field in 3D space.
+- Lib.field.space [__Translate__](Lib.field.space.Translate)  -- Transforms the position of the field in 3D space.
+- Lib.field.space [__TwistField__](Lib.field.space.TwistField)  -- Twists the input field along the given axis.
 ## Lib.flow
 - Lib.flow [__BlendScenes__](Lib.flow.BlendScenes)  -- Uses a float index to alpha blend between draw scenes.
 - Lib.flow [__ExecRepeatedly__](Lib.flow.ExecRepeatedly)  -- Controls how frequently the sub graph is being executed. 
@@ -47,7 +52,7 @@
 - Lib.flow [__Once__](Lib.flow.Once)  -- Briefly indicates whether the incoming Boolean value has changed.
 - Lib.flow [__ResetSubtreeTrigger__](Lib.flow.ResetSubtreeTrigger)  -- 
 - Lib.flow [__Switch__](Lib.flow.Switch)  -- Switches between connected graphs. Can be used to "cut" between scenes.
-- Lib.flow [__TimeClip__](Lib.flow.TimeClip)  -- Creates a time clip bar within the timeline similar to a program for editing films.
+- Lib.flow [__TimeClip__](Lib.flow.TimeClip)  -- Creates a time clip bar within the DopeView of the Timeline, similar to how Video editing apps show clips.
 ## Lib.flow.context
 - Lib.flow.context [__ExecuteRawBufferUpdate__](Lib.flow.context.ExecuteRawBufferUpdate)  -- 
 - Lib.flow.context [__GetFloatVar__](Lib.flow.context.GetFloatVar)  -- Fetches a float variable from the context.
@@ -59,8 +64,8 @@
 - Lib.flow.context [__SetIntVariable__](Lib.flow.context.SetIntVariable)  -- Sets or overwrites an int variable that can be retrieved by [GetIntVar] further down (left in) the graph.
 - Lib.flow.context [__SetMatrixVar__](Lib.flow.context.SetMatrixVar)  -- Stores a matrix as an array of vector4 on the evaluation context.
 ## Lib.image.analyze
-- Lib.image.analyze [__CompareImages__](Lib.image.analyze.CompareImages)  -- A simple helper to verify an image effect before and after. It shows...
-- Lib.image.analyze [__GetImageBrightness__](Lib.image.analyze.GetImageBrightness)  -- 
+- Lib.image.analyze [__CompareImages__](Lib.image.analyze.CompareImages)  -- A simple helper to verify an image effect before and after. It shows both images divided by a movable border which also acts as a comparison monitor.
+- Lib.image.analyze [__GetImageBrightness__](Lib.image.analyze.GetImageBrightness)  -- Analyzes the brightness of a 2d input and outputs the brightness as a float value.
 - Lib.image.analyze [__ImageLevels__](Lib.image.analyze.ImageLevels)  -- Visualizes the image brightness distribution of an image.
 - Lib.image.analyze [__OpticalFlow__](Lib.image.analyze.OpticalFlow)  -- Implements an optical flow effect that generates a motion vector field, which can be used to drive particle effects. The effect requires successive image frames as input, which can be generated by using [KeepPreviousFrame]. The motion vectors are stored in the red and green channels of the result. The blue channel is used for the magnitude of the detected motion. Parameters: OutputMethod: Switch between grayscale (neutral values: R 0.5, G 0.5, B 0) or signed (with ranges from -1 to 1). Amount: Controls the magnitude of the detected motion. Lod: Specifies which MipMap level of the input textures should be sampled. This results in a blurring of the effect. ClampRange: Can be used to clamp and normalize the results, preventing values from becoming too small or excessively large. The shader implements the Lucas-Kanade flow algorithm: https://en.wikipedia.org/wiki/Lucas%E2%80%93Kanade_method It builds upon a previous shader implementation by mds2 on Shadertoy: https://www.shadertoy.com/view/XlBcRV Also check the example.
 - Lib.image.analyze [__WaveForm__](Lib.image.analyze.WaveForm)  -- Visualizes the color and intensity distribution within an image by overlaying a Waveform and a Vectorscope.
@@ -81,9 +86,9 @@
 - Lib.image.fx.blur [__DirectionalBlur__](Lib.image.fx.blur.DirectionalBlur)  -- Blurs the incoming image along a directional angle.
 - Lib.image.fx.blur [__Sharpen__](Lib.image.fx.blur.Sharpen)  -- Sharpens the incoming image.
 ## Lib.image.fx.distort
-- Lib.image.fx.distort [__BubbleZoom__](Lib.image.fx.distort.BubbleZoom)  -- An image effect that enlarges the inner circular region with a smooth edge. Other terms for this would be 'Bulge', 'Blob distort', 'Fish Eye zoom'.
+- Lib.image.fx.distort [__BubbleZoom__](Lib.image.fx.distort.BubbleZoom)  -- An image effect that enlarges the inner circular region with a smooth edge. Other terms for this would be 'Bulge', 'Blob distort', 'Fish Eye zoom', 'Magnifying glass'
 - Lib.image.fx.distort [__ChromaticDistortion__](Lib.image.fx.distort.ChromaticDistortion)  -- Simulates an imaging error of optical camera lenses that manifests itself as blurring or discoloration at the outer edges.
-- Lib.image.fx.distort [__Displace__](Lib.image.fx.distort.Displace)  -- Uses two images to distort (create a bevel / emboss effect) that can look like textured glass
+- Lib.image.fx.distort [__Displace__](Lib.image.fx.distort.Displace)  -- 
 - Lib.image.fx.distort [__DistortAndShade__](Lib.image.fx.distort.DistortAndShade)  -- Uses two images to distort (create a bevel / emboss effect) that can look like textured glass
 - Lib.image.fx.distort [__EdgeRepeat__](Lib.image.fx.distort.EdgeRepeat)  -- Repeats (stretches) pixels of the input image along a line.
 - Lib.image.fx.distort [__KochKaleidoskope__](Lib.image.fx.distort.KochKaleidoskope)  -- This effect is based on Koch snowflake fractal curve.
@@ -112,6 +117,7 @@
 - Lib.image.fx.stylize [__LightRaysFx__](Lib.image.fx.stylize.LightRaysFx)  -- Based on "Simpler God Rays" by akufishi
 - Lib.image.fx.stylize [__MosiacTiling__](Lib.image.fx.stylize.MosiacTiling)  -- Subdivides the incoming image into recursive tiles. 
 - Lib.image.fx.stylize [__Pixelate__](Lib.image.fx.stylize.Pixelate)  -- TilesAmount parameter works only if Divisor = 0, if Divisor is greater than 0 it will divide the resolution of your image and try to keep the tiles close to a square shape.
+- Lib.image.fx.stylize [__ScreenCloseUp__](Lib.image.fx.stylize.ScreenCloseUp)  -- Uses the incoming 2D image and puts it on a virtual LCD / screen in a 3D scene that looks as if it is being filmed by a real camera (including depth of field etc)
 - Lib.image.fx.stylize [__Steps__](Lib.image.fx.stylize.Steps)  -- A versatile effect that uses the value of the input image to draw 'steps'. These can be shaded and animated.
 - Lib.image.fx.stylize [__VoronoiCells__](Lib.image.fx.stylize.VoronoiCells)  -- Creates a Voronoi cell pattern based on an incoming image.
 ## Lib.image.generate
@@ -122,14 +128,14 @@
 - Lib.image.generate.basic [__CheckerBoard__](Lib.image.generate.basic.CheckerBoard)  -- Generates a modular chessboard pattern
 - Lib.image.generate.basic [__LinearGradient__](Lib.image.generate.basic.LinearGradient)  -- Renders a linear color ramp defined by a gradient. This can be very useful in combination with [Steps].
 - Lib.image.generate.basic [__NGon__](Lib.image.generate.basic.NGon)  -- Renders a polygon shape similar to [Blob] or [RoundedRect].
-- Lib.image.generate.basic [__NGonGradient__](Lib.image.generate.basic.NGonGradient)  -- 
+- Lib.image.generate.basic [__NGonGradient__](Lib.image.generate.basic.NGonGradient)  -- Renders a polygon shape similar to [NGon], [Blob] or [RoundedRect].
 - Lib.image.generate.basic [__RadialGradient__](Lib.image.generate.basic.RadialGradient)  -- Generates an image with a radial gradient.
 - Lib.image.generate.basic [__RenderTarget__](Lib.image.generate.basic.RenderTarget)  -- The primary method of rendering 3D data into a 2D image texture. You will need this for all post-processing image effects and many other applications.
 - Lib.image.generate.basic [__RoundedRect__](Lib.image.generate.basic.RoundedRect)  -- Generates a rounded rectangle.
 ## Lib.image.generate.fractal
 - Lib.image.generate.fractal [__MandelbrotFractal__](Lib.image.generate.fractal.MandelbrotFractal)  -- 
 ## Lib.image.generate.load
-- Lib.image.generate.load [__ImageSequenceClip__](Lib.image.generate.load.ImageSequenceClip)  -- Loads an image sequence from a folder.
+- Lib.image.generate.load [__ImageSequenceClip__](Lib.image.generate.load.ImageSequenceClip)  -- Loads an image sequence from a folder and adds it as a time clip bar within the DopeView of the Timeline, similar to how Video editing apps show clips.
 - Lib.image.generate.load [__LoadImage__](Lib.image.generate.load.LoadImage)  -- Loads an image file as a Texture2D.
 - Lib.image.generate.load [__LoadImageFromUrl__](Lib.image.generate.load.LoadImageFromUrl)  -- Loads an image file with the specified URL. This process does not use caching.
 ## Lib.image.generate.misc
@@ -171,7 +177,7 @@
 - Lib.image.use [__PickTexture__](Lib.image.use.PickTexture)  -- Picks one of the connected textures. Only the selected connection will be updated.
 - Lib.image.use [__RenderWithMotionBlur__](Lib.image.use.RenderWithMotionBlur)  -- This will render multiple instances of the incoming op each pass with slightly offset local time. 
 - Lib.image.use [__SwapTextures__](Lib.image.use.SwapTextures)  -- A helper that swaps texture buffers. This can be useful for implementing buffer buffering in compute shader effects.
-- Lib.image.use [__UseFallbackTexture__](Lib.image.use.UseFallbackTexture)  -- 
+- Lib.image.use [__UseFallbackTexture__](Lib.image.use.UseFallbackTexture)  -- Automatically replaces a non-loadable texture with a predefined backup. 
 - Lib.image.use [__UseTextureReference__](Lib.image.use.UseTextureReference)  -- Used a reference to a [RenderTarget] to implement feedback effects.
 ## Lib.io.audio
 - Lib.io.audio [__AudioReaction__](Lib.io.audio.AudioReaction)  -- Creates audio reaction from audio inputs.
@@ -182,13 +188,14 @@
 ## Lib.io.input
 - Lib.io.input [__Gamepad__](Lib.io.input.Gamepad)  -- # Gamepad input using XInput. It supports up to four gamepads. 
 - Lib.io.input [__KeyboardInput__](Lib.io.input.KeyboardInput)  -- Allows the real-time manipulation of any value using a key on the keyboard.
+- Lib.io.input [__KeyboardInputAsInt__](Lib.io.input.KeyboardInputAsInt)  -- Returns integer values from 0 to 9 for pressed numeric keys.
 - Lib.io.input [__MouseInput__](Lib.io.input.MouseInput)  -- Allows the real-time manipulation of any values using the mouse / trackpad
 ## Lib.io.json
 - Lib.io.json [__GetAttributeFromJsonString__](Lib.io.json.GetAttributeFromJsonString)  -- Loads a Json string from a URL and outputs the defined part as a string.
 - Lib.io.json [__RequestUrl__](Lib.io.json.RequestUrl)  -- Loads a URL and outputs the source text as a string.
 ## Lib.io.midi
 - Lib.io.midi [__LinkToMidiTime__](Lib.io.midi.LinkToMidiTime)  -- This helper uses MIDI time clock events to drive the playback time. This can be useful for live performances when you want to sync visuals to a clock provided by a DAW like Ableton or Traktor. Tip: When connecting the SyncTrigger parameter to a [MidiInput] and [HasValueIncreased], be sure to disable damping on the MidiInput.
-- Lib.io.midi [__MidiClip__](Lib.io.midi.MidiClip)  -- 
+- Lib.io.midi [__MidiClip__](Lib.io.midi.MidiClip)  -- Creates a time clip bar within the DopeView of the Timeline, similar to how Video editing apps show clips.
 - Lib.io.midi [__MidiControlOutput__](Lib.io.midi.MidiControlOutput)  -- Send 7 bit ControlChange or Channel Pressure events to the selected device. The value is given either as an integer value between 0 and 127 or as a normalized float value between 0.0 and 1.0.
 - Lib.io.midi [__MidiInput__](Lib.io.midi.MidiInput)  -- Provides input from connected MIDI devices. By default, the MIDI range from 0 to 127 is mapped to an output range from 0 to 1, which can be adjusted with the parameters. 
 - Lib.io.midi [__MidiNoteOutput__](Lib.io.midi.MidiNoteOutput)  -- Send Midi notes to the selected device on the given channel. The velocity is provided either as an integer between 0 and 127 or as a normalized float value between 0.0 and 1.0
@@ -200,9 +207,14 @@
 - Lib.io.osc [__OscInput__](Lib.io.osc.OscInput)  -- Receives OSC input from a connected server. 
 - Lib.io.osc [__OscOutput__](Lib.io.osc.OscOutput)  -- Send out OSC signals to a receiver.
 ## Lib.io.video
+- Lib.io.video [__NdiInput__](Lib.io.video.NdiInput)  -- NDI live video input
+- Lib.io.video [__NdiOutput__](Lib.io.video.NdiOutput)  -- NDI live video output. R8G8B8A8_UNorm texture format  or R8G8B8A8_Typeless is required for output. You can adjust the render format by using a ConvertFormat op or [RenderTarget] like in this example: [TorusMesh]->[DrawMesh]->[RenderTarget]->[SpoutOutput].
 - Lib.io.video [__PlayAudioClip__](Lib.io.video.PlayAudioClip)  -- This a work around to playback audio clips without syncing.
 - Lib.io.video [__PlayVideo__](Lib.io.video.PlayVideo)  -- Uses Windows Media Foundation to play a video file. To ensure seek precision while editing, it enforces seeking if timeline playback is paused. If timeline playback is running, it will only seek if the video playback drift exceeds the resync threshold. If this threshold is too small, playback will stutter. If it's excessively large, syncing might be off.
 - Lib.io.video [__PlayVideoClip__](Lib.io.video.PlayVideoClip)  -- Implementation to load and play Videofiles with similar options like a [TimeClip]
+- Lib.io.video [__ScreenCapture__](Lib.io.video.ScreenCapture)  -- Loads and renders the content of the entire screen, similar to screen capturing software like OBS (Open Broadcaster Software).
+- Lib.io.video [__SpoutInput__](Lib.io.video.SpoutInput)  -- Spout live video input
+- Lib.io.video [__SpoutOutput__](Lib.io.video.SpoutOutput)  -- Spout live video output. We recommend using the R8G8B8A8_UNorm texture format for output. You can adjust the render format by using a [RenderTarget] like in this example: [TorusMesh]->[DrawMesh]->[RenderTarget]->[SpoutOutput].
 ## Lib.mesh.draw
 - Lib.mesh.draw [__DrawMesh__](Lib.mesh.draw.DrawMesh)  -- Uses PBR rendering to draw incoming geometry and meshnodes according to the desired settings.
 - Lib.mesh.draw [__DrawMeshAtPoints__](Lib.mesh.draw.DrawMeshAtPoints)  -- Draws PBR shaded instances of a mesh defined by the connected point buffer. It uses the current settings for material, point lights, fog and environment. It can use the point's W attribute to control the size of the instances.
@@ -251,7 +263,7 @@
 - Lib.numbers.anim.animators [__TriggerAnim__](Lib.numbers.anim.animators.TriggerAnim)  -- Generate interactive animation values than can be triggered with a boolean value.
 ## Lib.numbers.anim.time
 - Lib.numbers.anim.time [__AbletonLinkSync__](Lib.numbers.anim.time.AbletonLinkSync)  -- An experimental implementation of the AbletonLink synchronization.
-- Lib.numbers.anim.time [__ClipTime__](Lib.numbers.anim.time.ClipTime)  -- 
+- Lib.numbers.anim.time [__ClipTime__](Lib.numbers.anim.time.ClipTime)  -- Returns the current time in Bars.
 - Lib.numbers.anim.time [__ConvertTime__](Lib.numbers.anim.time.ConvertTime)  -- Converts time between seconds and bars.
 - Lib.numbers.anim.time [__DateTimeInSecs__](Lib.numbers.anim.time.DateTimeInSecs)  -- Returns the seconds since 1970.
 - Lib.numbers.anim.time [__GetFrameSpeedFactor__](Lib.numbers.anim.time.GetFrameSpeedFactor)  -- This is set when rendering updates not at 60fps. This can happen for...
@@ -283,7 +295,7 @@
 - Lib.numbers.bool.logic [__FlipFlop__](Lib.numbers.bool.logic.FlipFlop)  -- Holds the "activated" state of a boolean. Also check [DelayTrigger].
 - Lib.numbers.bool.logic [__HasBooleanChanged__](Lib.numbers.bool.logic.HasBooleanChanged)  -- Returns true if the connected input changed, either from False to True or vice versa. This can be useful to detect the moment of the mouse click or mouse release.
 - Lib.numbers.bool.logic [__Not__](Lib.numbers.bool.logic.Not)  -- Creates and / or inverts a single Boolean value
-- Lib.numbers.bool.logic [__PickBool__](Lib.numbers.bool.logic.PickBool)  -- 
+- Lib.numbers.bool.logic [__PickBool__](Lib.numbers.bool.logic.PickBool)  -- Picks a bool from the connected inputs.
 - Lib.numbers.bool.logic [__ToggleBoolean__](Lib.numbers.bool.logic.ToggleBoolean)  -- When triggered toggles from true to false and back.
 - Lib.numbers.bool.logic [__Trigger__](Lib.numbers.bool.logic.Trigger)  -- Returns a boolean that gets reset to false on the next frame.
 - Lib.numbers.bool.logic [__WasTrigger__](Lib.numbers.bool.logic.WasTrigger)  -- Returns true if one of the trigger variables have been set.
@@ -378,7 +390,7 @@
 - Lib.numbers.floats.process [__KeepFloatValues__](Lib.numbers.floats.process.KeepFloatValues)  -- Builds a list of float values (e.g., a Cycle buffer) but collects float values at the beginning of the list.
 - Lib.numbers.floats.process [__SmoothValues__](Lib.numbers.floats.process.SmoothValues)  -- Smooths a list of values by applying a smoothing window.
 - Lib.numbers.floats.process [__SumRange__](Lib.numbers.floats.process.SumRange)  -- Takes a <FloatList> and sums up the values of the given index range' limits.
-- Lib.numbers.floats.process [__ValuesToTexture__](Lib.numbers.floats.process.ValuesToTexture)  -- 
+- Lib.numbers.floats.process [__ValuesToTexture__](Lib.numbers.floats.process.ValuesToTexture)  -- Converts a list of values into pixels of a texture in real time.
 ## Lib.numbers.int.basic
 - Lib.numbers.int.basic [__AddInts__](Lib.numbers.int.basic.AddInts)  -- Adds two integers
 - Lib.numbers.int.basic [__IntAdd__](Lib.numbers.int.basic.IntAdd)  -- Adds two integers
@@ -416,13 +428,13 @@
 - Lib.numbers.vec2 [__DampVec2__](Lib.numbers.vec2.DampVec2)  -- Smooths the incoming Vector2.
 - Lib.numbers.vec2 [__GridPosition__](Lib.numbers.vec2.GridPosition)  -- Converts an index to a grid raster position and sizes that can be used to draw a [Layer2d].
 - Lib.numbers.vec2 [__HasVec2Changed__](Lib.numbers.vec2.HasVec2Changed)  -- Checks if the change of the incoming vector exceeded the given threshold.
-- Lib.numbers.vec2 [__Int2ToVector2__](Lib.numbers.vec2.Int2ToVector2)  -- 
+- Lib.numbers.vec2 [__Int2ToVector2__](Lib.numbers.vec2.Int2ToVector2)  -- Converts an [Int2] into a [Vector2]
 - Lib.numbers.vec2 [__PerlinNoise2__](Lib.numbers.vec2.PerlinNoise2)  -- Generates a continuously and randomly changing value in the predefined range based on Perlin Noise / Gradient Noise.
 - Lib.numbers.vec2 [__PickVector2__](Lib.numbers.vec2.PickVector2)  -- Selects one Vector2 of many, like a switch.
 - Lib.numbers.vec2 [__RemapVec2__](Lib.numbers.vec2.RemapVec2)  -- Remaps in incoming Vec2 from one value range to another. This can be useful for conforming vectors to a range for inverting components.
-- Lib.numbers.vec2 [__ScaleVector2__](Lib.numbers.vec2.ScaleVector2)  -- 
+- Lib.numbers.vec2 [__ScaleVector2__](Lib.numbers.vec2.ScaleVector2)  -- Multiplies two incoming [Vector2]'s with each other
 - Lib.numbers.vec2 [__Vec2ToVec3__](Lib.numbers.vec2.Vec2ToVec3)  -- Converts a vec2 and a single to a vec3
-- Lib.numbers.vec2 [__Vector2Components__](Lib.numbers.vec2.Vector2Components)  -- 
+- Lib.numbers.vec2 [__Vector2Components__](Lib.numbers.vec2.Vector2Components)  -- Converts a Vector2 into two individual values
 ## Lib.numbers.vec2.process
 - Lib.numbers.vec2.process [__EaseVec2__](Lib.numbers.vec2.process.EaseVec2)  -- [Ease] [SpringVec2] [DampVec2]
 - Lib.numbers.vec2.process [__SpringVec2__](Lib.numbers.vec2.process.SpringVec2)  -- This is the vector 2 version of [Spring] 
@@ -442,17 +454,17 @@
 - Lib.numbers.vec3 [__ScaleVector3__](Lib.numbers.vec3.ScaleVector3)  -- Defines a value that is multiplied onto the incoming Vec3
 - Lib.numbers.vec3 [__SubVec3__](Lib.numbers.vec3.SubVec3)  -- Subtracts two vectors
 - Lib.numbers.vec3 [__Vec3Distance__](Lib.numbers.vec3.Vec3Distance)  -- Computes the distance between two vectors. (I.e. substract two positions)
-- Lib.numbers.vec3 [__Vector3Components__](Lib.numbers.vec3.Vector3Components)  -- 
-- Lib.numbers.vec3 [__Vector3Gizmo__](Lib.numbers.vec3.Vector3Gizmo)  -- 
+- Lib.numbers.vec3 [__Vector3Components__](Lib.numbers.vec3.Vector3Components)  -- Converts a Vector3 into three individual values
+- Lib.numbers.vec3 [__Vector3Gizmo__](Lib.numbers.vec3.Vector3Gizmo)  -- Creates a 3D Gizmo in the Output View (if gizmos are toggled on) and sends out the position data as a [Vector3].
 ## Lib.numbers.vec3.process
 - Lib.numbers.vec3.process [__EaseVec3__](Lib.numbers.vec3.process.EaseVec3)  -- [Ease] [SpringVec3] [DampVec3]
 - Lib.numbers.vec3.process [__SpringVec3__](Lib.numbers.vec3.process.SpringVec3)  -- This is the vector 3 version of [Spring] 
 ## Lib.numbers.vec4
 - Lib.numbers.vec4 [__PickColor__](Lib.numbers.vec4.PickColor)  -- Selects and switches between any of the connected colors
 - Lib.numbers.vec4 [__RgbaToColor__](Lib.numbers.vec4.RgbaToColor)  -- Creates a Color from 4 values (RGBA)
-- Lib.numbers.vec4 [__Vector4Components__](Lib.numbers.vec4.Vector4Components)  -- 
+- Lib.numbers.vec4 [__Vector4Components__](Lib.numbers.vec4.Vector4Components)  -- Converts a Vector4 (or RGBA Color) into three individual values.
 ## Lib.particle.force
-- Lib.particle.force [__FieldVolumeForce__](Lib.particle.force.FieldVolumeForce)  -- 
+- Lib.particle.force [__FieldVolumeForce__](Lib.particle.force.FieldVolumeForce)  -- Allows the use of a signed distance field as a force to manipulate a particle system.
 ## Lib.point.combine
 - Lib.point.combine [__BlendPoints__](Lib.point.combine.BlendPoints)  -- Creates different transitions between two different point setups
 - Lib.point.combine [__CombineBuffers__](Lib.point.combine.CombineBuffers)  -- Combines multiple buffers of the same type (like points).
@@ -480,7 +492,7 @@
 - Lib.point.generate [__CommonPointSets__](Lib.point.generate.CommonPointSets)  -- Provides a set of useful point lists that can be used to draw shapes or lines.
 - Lib.point.generate [__DoyleSpiralPoints2__](Lib.point.generate.DoyleSpiralPoints2)  -- Generate a set of points that with decreasing to sizes that can be used to draw a Doyle spiral:
 - Lib.point.generate [__GridPoints__](Lib.point.generate.GridPoints)  -- Creates a buffer of GPU points distributed on a rectangular or hexagonal grid.
-- Lib.point.generate [__HexGridPoints__](Lib.point.generate.HexGridPoints)  -- 
+- Lib.point.generate [__HexGridPoints__](Lib.point.generate.HexGridPoints)  -- Creates a buffer of GPU points distributed on a hexagonal grid.
 - Lib.point.generate [__LinePoints__](Lib.point.generate.LinePoints)  -- Define points from a source position to a direction.
 - Lib.point.generate [__MeshVerticesToPoints__](Lib.point.generate.MeshVerticesToPoints)  -- Creates a point at each vertex of the connected mesh.
 - Lib.point.generate [__PointsOnImage__](Lib.point.generate.PointsOnImage)  -- Uses the image brightness to emit points.
@@ -507,14 +519,14 @@
 - Lib.point.modify [__FilterPoints__](Lib.point.modify.FilterPoints)  -- Selects (i.e., picks) points based on the given criteria.
 - Lib.point.modify [__LinearSamplePointAttributes__](Lib.point.modify.LinearSamplePointAttributes)  -- A variation of [SamplePointAttributes] that uses the point index instead of texture mapping.
 - Lib.point.modify [__MapPointAttributes__](Lib.point.modify.MapPointAttributes)  -- Sets the points attribute and color from input attributes. This can be very powerful to remap point attributes.
-- Lib.point.modify [__PointAttributeFromNoise__](Lib.point.modify.PointAttributeFromNoise)  -- 
+- Lib.point.modify [__PointAttributeFromNoise__](Lib.point.modify.PointAttributeFromNoise)  -- Changes point attributes with a built in noise function.
 - Lib.point.modify [__RandomizePoints__](Lib.point.modify.RandomizePoints)  -- Smoothly randomizes various point attributes. It's an extremely versatile operator that provides a various options of applying the random modifications and can be smoothly animated.
 - Lib.point.modify [__ResampleLinePoints__](Lib.point.modify.ResampleLinePoints)  -- 
 - Lib.point.modify [__SamplePointAttributes_v1__](Lib.point.modify.SamplePointAttributes_v1)  -- Samples point attributes from the RGB channels of the connected operator.
 - Lib.point.modify [__SamplePointColorAttributes__](Lib.point.modify.SamplePointColorAttributes)  -- Use a texture to color the points. Same as [SamplePointAttributes] but for colors only
-- Lib.point.modify [__SamplePointsByCameraDistance__](Lib.point.modify.SamplePointsByCameraDistance)  -- 
+- Lib.point.modify [__SamplePointsByCameraDistance__](Lib.point.modify.SamplePointsByCameraDistance)  -- Changes the W value / F value of existing points based on their distance to the active camera.
 - Lib.point.modify [__SelectPoints__](Lib.point.modify.SelectPoints)  -- Simulates a selection of points by setting the W attribute.
-- Lib.point.modify [__SelectPointsWithField__](Lib.point.modify.SelectPointsWithField)  -- 
+- Lib.point.modify [__SelectPointsWithField__](Lib.point.modify.SelectPointsWithField)  -- Allows to select and add values to points in 3D space via SDF Objects / Fields.
 - Lib.point.modify [__SetAttributesWithPointFields__](Lib.point.modify.SetAttributesWithPointFields)  -- Sets various attributes points from the distance of a 2nd (small) set of points.
 - Lib.point.modify [__SetPointAttributes__](Lib.point.modify.SetPointAttributes)  -- Sets various attributes of points
 - Lib.point.modify [__TransformWithImage__](Lib.point.modify.TransformWithImage)  -- Allows to modify various point attributes from an image.
@@ -537,9 +549,9 @@
 - Lib.point.sim [__PointSimulation__](Lib.point.sim.PointSimulation)  -- Creates a simulation buffer for applying simulation-like force fields, curl noise, or flocking simulation. 
 - Lib.point.sim [__SamplePointSimAttributes__](Lib.point.sim.SamplePointSimAttributes)  -- Affects a point simulation by sampling a 2D texture.
 - Lib.point.sim [__SimCentricalOffset__](Lib.point.sim.SimCentricalOffset)  -- Applies a directed force to points (acceleration stored in W). Use [SimForwardMovement] to move them as agents.
-- Lib.point.sim [__SimDirectionalOffset__](Lib.point.sim.SimDirectionalOffset)  -- 
+- Lib.point.sim [__SimDirectionalOffset__](Lib.point.sim.SimDirectionalOffset)  -- Linearly offsets the incoming points along the defines axis.
 - Lib.point.sim [__SimDisplacePoints2d__](Lib.point.sim.SimDisplacePoints2d)  -- Applies a displacement to the currently point position.
-- Lib.point.sim [__SimForceOffset__](Lib.point.sim.SimForceOffset)  -- 
+- Lib.point.sim [__SimForceOffset__](Lib.point.sim.SimForceOffset)  -- Creates a gizmo with a spherical force that can be used to affect points
 - Lib.point.sim [__SimNoiseOffset__](Lib.point.sim.SimNoiseOffset)  -- Adds Perlin curl noise to a point buffer. 
 ## Lib.point.sim.experimental
 - Lib.point.sim.experimental [__ApplyRandomWalk__](Lib.point.sim.experimental.ApplyRandomWalk)  -- Applies random steps to the position and rotation of points.
@@ -549,7 +561,7 @@
 - Lib.point.sim.experimental [__SimPointMeshCollisions__](Lib.point.sim.experimental.SimPointMeshCollisions)  -- Simulates collisions with meshes.
 ## Lib.point.transform
 - Lib.point.transform [__BoundPoints__](Lib.point.transform.BoundPoints)  -- Contraints points within a boundary volume
-- Lib.point.transform [__FindClosestPointsOnMesh__](Lib.point.transform.FindClosestPointsOnMesh)  -- 
+- Lib.point.transform [__FindClosestPointsOnMesh__](Lib.point.transform.FindClosestPointsOnMesh)  -- Combines points and a mesh and finds the nearest neighbors between points and mesh.
 - Lib.point.transform [__MovePointsToCurveSpace__](Lib.point.transform.MovePointsToCurveSpace)  -- An advanced op that transforms points into a curved space defined by another set of points.
 - Lib.point.transform [__OrientPoints__](Lib.point.transform.OrientPoints)  -- Orients the rotation of points so that Z points towards a center.
 - Lib.point.transform [__PolarTransformPoints__](Lib.point.transform.PolarTransformPoints)  -- Reprojects points from a rectangular space to a radial coordinate system.
@@ -562,7 +574,8 @@
 - Lib.point.transform [__WrapPointPosition__](Lib.point.transform.WrapPointPosition)  -- Can be used to wrap positions around a cubic volume, e.g., around the current camera position.
 - Lib.point.transform [__WrapPoints__](Lib.point.transform.WrapPoints)  -- Wraps points within a boundary volume.
 ## Lib.render.analyze
-- Lib.render.analyze [__GpuMeasure__](Lib.render.analyze.GpuMeasure)  -- 
+- Lib.render.analyze [__GetScreenPos__](Lib.render.analyze.GetScreenPos)  -- Returns the given position in screen space coordinates.
+- Lib.render.analyze [__GpuMeasure__](Lib.render.analyze.GpuMeasure)  -- Measures the time in milliseconds that the GPU (graphics card) needs to render the current image.
 ## Lib.render.basic
 - Lib.render.basic [__DrawScreenQuad__](Lib.render.basic.DrawScreenQuad)  -- Renders a rectangle that is locked to the cameraview and automatically adjusts to the right image aspect ratio.
 - Lib.render.basic [__DustParticles__](Lib.render.basic.DustParticles)  -- Creates a volume around the camera in which points that behave like dust or snow are spawned and repeated / wrapped infinitely.
@@ -627,7 +640,7 @@
 - Lib.render.transform [__SpreadLayout__](Lib.render.transform.SpreadLayout)  -- Spatially distributes the incoming graph elements.
 - Lib.render.transform [__Transform__](Lib.render.transform.Transform)  -- Moves, Scales and Rotates the sub graph. 
 ## Lib.render.utils
-- Lib.render.utils [__ConvertEquirectangle__](Lib.render.utils.ConvertEquirectangle)  -- 
+- Lib.render.utils [__ConvertEquirectangle__](Lib.render.utils.ConvertEquirectangle)  -- Transforms a 360° image that was captured using a mirror ball or a panorama camera via equirectangular mapping so that it can be projected onto a cube without being distorted.
 - Lib.render.utils [__DrawAsSplitView__](Lib.render.utils.DrawAsSplitView)  -- Renders the connected draw commands as vertical ViewRect slices with optional labels.
 - Lib.render.utils [__RepeatWithMotionBlur__](Lib.render.utils.RepeatWithMotionBlur)  -- Repeats the connected subgraph with offset local time.
 - Lib.render.utils [__RequestedResolution__](Lib.render.utils.RequestedResolution)  -- Has the function of extracting the resolution from an operator that is initialized later (for example a [Rendertarget]) in order to use it at an earlier point in the node tree.

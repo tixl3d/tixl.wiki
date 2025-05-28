@@ -5,6 +5,8 @@ ___
 
 A advanced color grade that uses a depth buffer based gradient look for additional effects.
 
+Useful combinations: [SetFog]
+
 ___
 
 ## Input Parameters

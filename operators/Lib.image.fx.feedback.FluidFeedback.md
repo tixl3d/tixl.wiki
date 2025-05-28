@@ -18,14 +18,14 @@ ___
 |__Displacement__ (Single)|-|
 |__Shade__ (Single)|-|
 |__BlurRadius__ (Single)|-|
+|__SampleDistance__ (Single)|-|
 |__Twist__ (Single)|-|
 |__Zoom__ (Single)|-|
 |__Rotate__ (Single)|-|
-|__SampleDistance__ (Single)|-|
 |__Offset__ (Vector2)|-|
 |__DisplaceOffset__ (Single)|-|
-|__IsEnabled__ (Boolean)|-|
 |__Reset__ (Boolean)|-|
+|__IsEnabled__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|

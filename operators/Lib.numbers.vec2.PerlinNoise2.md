@@ -19,6 +19,7 @@ ___
 |__Frequency__ (Single)|Defines the frequency. A high frequency generates more variation per time unit.|
 |__Octaves__ (Int32)|Defines the number of octaves or the level of detail and variation of the noise over time.|
 |__AmplitudeXY__ (Vector2)|Multiplier for the intensity of the highest and lowest value split for each value|
+|__Offset__ (Vector2)|-|
 |__Amplitude__ (Single)|Multiplier for the intensity of the highest and lowest value.|
 |__RangeMin__ (Vector2)|Defines the lowest value of the noise.|
 |__RangeMax__ (Vector2)|Defines the highest value of the noise.|

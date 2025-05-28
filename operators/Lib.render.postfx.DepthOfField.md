@@ -26,7 +26,6 @@ ___
 |Name|Type|
 |----|---|
 |__TextureOut__|T3.Core.DataTypes.Texture2D|
-|__Depth__|T3.Core.DataTypes.Texture2D|
 
 ___
 

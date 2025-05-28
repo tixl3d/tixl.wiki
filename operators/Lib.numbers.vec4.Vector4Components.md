@@ -3,7 +3,9 @@ in [Lib.numbers.vec4](lib)
 
 ___
 
+Converts a Vector4 (or RGBA Color) into three individual values.
 
+Oppositve of [RgbaToColor]
 
 ___
 

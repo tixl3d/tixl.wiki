@@ -14,12 +14,12 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
+|__Scene__ (Command)|-|
+|__InputImage__ (Texture2D)|-|
+|__Filename__ (String)|-|
 |__StrokeSize__ (Single)|-|
 |__StrokeColor__ (Vector4)|-|
 |__Background__ (Vector4)|-|
-|__Filename__ (String)|-|
-|__Scene__ (Command)|-|
-|__InputImage__ (Texture2D)|-|
 |__ShowOnionSkin__ (Boolean)|-|
 |__OverridePageIndex__ (Int32)|-|
 |__Resolution__ (Int2)|-|

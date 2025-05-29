@@ -43,13 +43,13 @@ return 0;
 ``` 
 
 
-## So lets conver the code:
+## So lets convert the code:
 
 ```glsl
 // Original
 
-  float de( vec3 p0 ){                     // the original function needs to go way
-    vec4 p = vec4(p0, 1.);                 // this adds a variable p, interferring with our parameter p
+  float de( vec3 p0 ){                     // the original function needs to go away
+    vec4 p = vec4(p0, 1.);                 // this adds a variable p, interfering with our parameter p
     for(int i = 0; i < 8; i++){            // stays
       p.xyz = mod(p.xyz-1.,2.)-1.;         // stays (but some taste magic numbers, that could be replaced with A B C)
       p*=1.4/dot(p.xyz,p.xyz);             // more magic numbers
@@ -101,6 +101,7 @@ return ( length(p2.xz / p2.w) * A);   // A: 0.25
 
 ## Adding a preset
 Creating presets is even cooler, because it allows you to keep the original code and blend between paramters.
+(BTW. You may need to move your camera further away to see the fractal correctly)
 
 ![alt text](help.ConvertSDFs/anim-1.gif)
 

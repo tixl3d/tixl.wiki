@@ -1,3 +1,5 @@
+The following instructions are for earlier releases of TiXL. If using 4.0, see [these instructions](#tixl-v40)
+
 ## 1. Install Wine
 PlayOnLinux, Bottles, Q4Wine, Lutris, any Wine application should do.
 This guide follows a Bottles installation using Flatpak - on distributions that do not come with
@@ -53,6 +55,20 @@ launch button and click ‘Add Desktop Entry’.
 
 ![image](https://github.com/user-attachments/assets/bedcbc2a-7db3-48ac-8c46-439768df3ae8)
 ![image](https://github.com/user-attachments/assets/716dae2f-113e-4d27-9b76-e042b48b9ea3)
+
+# TiXL v4.0
+
+1. Install [Bottles](https://usebottles.com/) - either via Flatpak or your distro's package manager.
+2. Start a new Wine prefix using the 'Gaming' preset - at time of writing, the default runner is `soda-9.0-1`.
+3. Go to Options > Dependencies and install `powershell_core` 
+4. Download the [TiXL installer](https://github.com/tixl3d/tixl/releases); that's the .exe under "Assets".
+5. Place the installer in an accessible location under your Wine prefix:
+    - In Bottles, click the three dots next to the power icon in the toolbar, then "Browse Files..." - you'll probably want to pin/bookmark this directory in your file explorer for ease of access. That's your prefix's C: drive.
+    - I saved mine in `$WINE_PREFIX/drive_c/users/Public/Desktop`, for example.
+6. In Bottles, click "Run Executable..." and run the TiXL installer; this should also install the .NET 9 SDK.
+7. Once it's done installing, you can either allow it to launch TiXL automatically or run the executable via Bottles. Unless you changed the default install location, it'll be in `$WINE_PREFIX/drive_c/TiXL`.
+8. If all is well, add the program executable as a shortcut, then click the three dots next to its program entry and select "Add Desktop Entry". TiXL should now show up amongst your usual apps :rocket: 
+ 
 
 # Troubleshooting
 ### TiXL launches but crashes when a shader operator is selected

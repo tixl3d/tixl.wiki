@@ -18,6 +18,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Exporting to Executable](help.ExportExecutables)
 - [Creating new Operators](help.CreatingNewOps)
 - [TiXL for live performances](help.LivePerformances)
+- [Controlling stage lights via ArtNet / DMX](help.ArtnetAndDMX)
 - [Presets and Snapshots](help.PresetsAndSnapshots)
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
 - [Using backups](help.Backups)

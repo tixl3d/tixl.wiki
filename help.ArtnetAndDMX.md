@@ -2,7 +2,7 @@
 
 ## Preface
 
-Based on the support from @banidu, @nr4, @messy, and @yoda, we implemented and tested how to control lights with TiXL. This allows you to combine visuals with tightly synchronized and controlled stage light effects.
+Based on the support from @banidu, @nr4, @messy, and @yoda, we implemented and tested how to control lights with TiXL v4.0.3. This allows you to combine visuals with tightly synchronized and controlled stage light effects.
 
 ## What You Need to Know About ArtNet and DMX
 
@@ -75,6 +75,51 @@ To set this up precisely, e.g. so that a group of spotlight will follow a point 
 5. Apply effects to the points.
 6. **Combine** effect points with reference points.
 7. Enable `WithReferencePoints` in **PointsToArtnetLight**.
+
+
+## Hardware considerations
+
+I made good experiences with the following setup:
+
+```
+Notebook --> (Switch) --> ArtnetDMXConverter ==> Light ==> Light ==> ...
+```
+
+The [Showtec NET-2/3 Pocket ArtnetDMX converter](https://www.thomann.de/de/showtec_net_2_3_pocket.htm) (~200 Euro) worked out of the box: 
+- Connect to power
+- Setup your local subnet masks (e.g. to 255.255.255.0)
+- Assign an IP address with the devices menu: e.g. 10.10.0.100
+- Connect your computer to an Ethernet cable.
+- Assign an IP address in the same subnet (e.g. 10.10.0.1)
+- Connect to the Showtec (use an switch, if necessary)
+
+Before this I spent a lot of time experimenting with [Enttec](https://www.thomann.de/de/enttec_open_dmx_usb_interface_bundle.htm). But it required installing additional drivers and I couldn't get it to work consistently. Some people mentioned that using an Raspberry PI as an USB-interface might also work.
+
+So far I tested with roughly 30 lamps in 2 universes (moving heads, bars, disco-ball motors and washers). Everything was working surprisingly stable. And yes -- synced light effects are great fun.
+
+___
+
+## Ideas for Future Features
+
+The current implementation is a solid proof-of-concept that already enables many use cases. However, to create a decent light show, additional features are needed because...
+
+1. Handling separate point buffers for different fixture types is awkward, inefficient, and—most importantly—inconvenient. The definition and placement of point lights into a single buffer should be separated from fixture type mapping.
+2. Various effects require sophisticated selection and filtering mechanisms for use cases like: "select all spots of a certain type on the left center stage and apply an effect."
+3. Re-entering fixture mapping definitions multiple times is cumbersome (although presets or copy-pasting parameters offer workarounds).
+
+After brainstorming with several light artists, the following features are envisioned:
+
+* A new `DataTable` type to hold and edit generic data, similar to an Excel spreadsheet. This would allow creating templates for fixture definitions (essentially all parameters of `PointsToArtnetLight`) that can be reused. The table would support CSV export/import, opening the door to converting existing GDTF specs.
+* The `DataTable` could also be used to define mappings for `PointIndex`, `FixtureDefinitionId`, `UniverseIndex`, and `UniverseChannelIndex`.
+* A second data table could generate index-list buffers to filter points into subsets for selective effects.
+* A new \[PointList] type should be defined that can be serialized. This would support better editing, such as multi-selection, group transformations, and setting parameters for multiple selected points at once.
+
+The best part: none of these features are specific to stage lighting. Each one would be extremely useful for a wide range of scenarios—from UV editing to defining output regions for projection mapping. They align perfectly with TiXL’s current feature set and can be introduced as extensions (i.e., without breaking changes or regressions).
+
+This still won't turn TiXL into a full-fledged stage lighting software, but it will allow for a very fast and flexible workflow.
+
+
+
 
 ## Additional Resources
 

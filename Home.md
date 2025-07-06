@@ -2,29 +2,35 @@
 
 Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the guidelines](dev.WikiConventions) ).
 
-### User Guide
+## User Guide
 
 - [FAQ](help.FAQ)
 - [Installation](help.Installation)
+- [Install on Linux](help.InstallLinux)
+- [Install on MacOS](help.InstallMacOS)
 - [Introduction](help.Introduction)
 
 ### Getting started
-
 - [Basic Concepts](help.Concepts)
-- [How TiXL Works](help.HowTixlWorks)
-- [Keyboard shortcuts](help.KeyboardShortcuts)
 - [Video tutorials](help.VideoTutorials)
+- [How TiXL Works](help.HowTixlWorks)
+
+### User Interface
+
+- [Using the Timeline](help.ui.TimeLine)
 - [Rendering Videos](help.ExportVideos)
+- [Keyboard shortcuts](help.KeyboardShortcuts)
+- [Presets and Snapshots](help.PresetsAndSnapshots)
+- [TiXL for live performances](help.LivePerformances)
+- [Using backups](help.Backups)
+
+### More details
+
 - [Exporting to Executable](help.ExportExecutables)
 - [Creating new Operators](help.CreatingNewOps)
-- [TiXL for live performances](help.LivePerformances)
 - [Controlling stage lights via ArtNet / DMX](help.ArtnetAndDMX)
-- [Presets and Snapshots](help.PresetsAndSnapshots)
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
-- [Using backups](help.Backups)
 - [Realtime Rendering for Artists](help.RealtimeRendering)
-- [Install on Linux](help.InstallLinux)
-- [Install on MacOS](help.InstallMacOS)
 - [Reporting Issues and Feedback](help.ReportBugs)
 - [From Tooll3 to TiXL](help.TixlChanges)
 

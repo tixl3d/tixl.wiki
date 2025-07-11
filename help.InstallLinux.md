@@ -71,7 +71,7 @@ launch button and click ‘Add Desktop Entry’.
  
 
 # Troubleshooting
-### TiXL launches but crashes when a shader operator is selected
+### TiXL launches but crashes or fail to compile shader when a shader operator is selected
 Install d3dcompiler_46.dll from the Dependencies list:
 
 ![image](https://github.com/user-attachments/assets/8a0186f3-f506-403f-add8-edccadba7f55)

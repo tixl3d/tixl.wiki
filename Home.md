@@ -57,6 +57,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 ### Development
 - [TiXL vs Tooll3](dev.TixlVsTooll3) - an overview for developers
 - [Developing Custom Operators](dev.DevelopingOperators)
+- [Integration Tests](dev.IntegrationTests)
 - [Using RenderDoc](dev.UsingRenderDoc)
 - [Working With Git](dev.WorkingWithGit)
 - [Debugging Player](dev.DebuggingPlayer)

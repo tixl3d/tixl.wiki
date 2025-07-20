@@ -21,6 +21,7 @@ Linux is not officially supported (yet), but some users have [had success with i
   - Otherwise, click _Add an optional feature_.
   - Search and select _Graphics Tools_, and click Install.
 - Download and unzip the [latest release](https://github.com/tixl3d/tixl/releases)
+ **DO NOT UNZIP into Program Files**, Tooll3 needs to be able to write in its directory.
 - Start `StartT3.exe`
 
 - If you are using a laptop, make sure that TiXL is running on the dedicated GPU (Nvidia or AMD), otherwise you may see slow performance or crashes. 

@@ -8,7 +8,7 @@ Eventually these should either be resolved quickly or converted to issues
 - [x] Remove local demo from [AllTests]
 - [x] Fix screenshots
 - [x] Clarify time without vsync behavior
-- [ ] Update dependency dlls
+- [x] Update dependency dlls
 - [ ] Change target path to `Program Files`
 - [ ] Rename VideoDeviceInput -> [WebCam] or [VideoCapture]
 - [ ] Move .tixl/test to `AppData` to allow installing to `Program Files`

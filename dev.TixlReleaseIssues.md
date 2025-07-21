@@ -7,7 +7,7 @@ Eventually these should either be resolved quickly or converted to issues
 - [ ] Export player needs testing
 - [x] Remove local demo from [AllTests]
 - [x] Fix screenshots
-- [ ] Clarify time without vsync behavior
+- [x] Clarify time without vsync behavior
 - [ ] Update dependency dlls
 - [ ] Change target path to `Program Files`
 - [ ] Rename VideoDeviceInput -> [WebCam] or [VideoCapture]

@@ -12,4 +12,7 @@ Eventually these should either be resolved quickly or converted to issues
 - [ ] Change target path to `Program Files`
 - [ ] Rename DeviceInput -> [WebCam]
 - [ ] Move .tixl/test to `AppData` to allow installing to `Program Files`
+- [ ] Move the whole content of .tixl to 'AppData' 
+<img width="223" height="244" alt="image" src="https://github.com/user-attachments/assets/b1958021-5e53-4aa3-9e91-84f9f25275a7" />
+
 

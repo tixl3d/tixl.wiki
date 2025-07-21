@@ -11,5 +11,5 @@ Eventually these should either be resolved quickly or converted to issues
 - [ ] Update dependency dlls
 - [ ] Change target path to `Program Files`
 - [ ] Rename DeviceInput -> [WebCam]
-
+- [ ] Move .tixl/test to `AppData` to allow installing to `Program Files`
 

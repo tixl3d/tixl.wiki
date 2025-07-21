@@ -6,7 +6,7 @@ Eventually these should either be resolved quickly or converted to issues
 
 - [ ] Export player needs testing
 - [x] Remove local demo from [AllTests]
-- [ ] Fix screenshots
+- [x] Fix screenshots
 - [ ] Clarify time without vsync behavior
 - [ ] Update dependency dlls
 - [ ] Change target path to `Program Files`

@@ -97,6 +97,14 @@ Before this I spent a lot of time experimenting with [Enttec](https://www.thoman
 
 So far I tested with roughly 30 lamps in 2 universes (moving heads, bars, disco-ball motors and washers). Everything was working surprisingly stable. And yes -- synced light effects are great fun.
 
+## Testing ArtNet Locally
+TiXL does not currently support outputting DMX signal via USB without the use of ArtNet. However, a similar effect can be achieved using an [ArtNet to DMX Script](https://github.com/nt2ds/ArtNetDMX) which works with all FTDI converters. You can also use a program like [QLC+](https://www.qlcplus.org/) and accept your TiXL ArtNet output as a QLC+ input, and then pipe that to a different device (for example a USB to DMX adapter).
+This can also be useful if you want to test your lights with TiXL before setting them up in a more permanent position.
+
+Please note that ArtNet does not play nicely with localhost (127.0.0.1). If you are running ArtNet entirely locally, you will still want to set your Local IP Address in the ArtnetOutput operator to your actual local IP address, eg 192.168.X.X.
+
+One other thing to consider is that you may need to configure your lights into "DMX mode" and set an appropriate channel size in order for them to work properly. Improperly configured channel sizes can lead to a lot of chaos. It may also help to have an ArtNet monitoring tool, which QLC+ is capable of. Also consider [The ArtNetominator](https://www.lightjams.com/artnetominator).
+
 ___
 
 ## Ideas for Future Features
@@ -117,8 +125,6 @@ After brainstorming with several light artists, the following features are envis
 The best part: none of these features are specific to stage lighting. Each one would be extremely useful for a wide range of scenarios—from UV editing to defining output regions for projection mapping. They align perfectly with TiXL’s current feature set and can be introduced as extensions (i.e., without breaking changes or regressions).
 
 This still won't turn TiXL into a full-fledged stage lighting software, but it will allow for a very fast and flexible workflow.
-
-
 
 
 ## Additional Resources

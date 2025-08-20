@@ -38,13 +38,11 @@ Please consider the following table:
 | WrapMode         |                            | ~~Wrapping~~, ~~TextureMode~~ |
 | FilePath         |                            | ~~Path~~                      |
 | Seed             | For integer values         | ~~RandomSeed~~                |
-| Phase            | For continuous seed values |                               |
+| RandomPhase      | For continuous seed values |                               |
 
 ### Ordering Parameters
 
 Obviously, each operator will have different needs for parameters. Some will be essential, and some will be additional details. Nevertheless, it's useful to consider the ordering shown above if in doubt: e.g., Position > Rotate > Stretch > Scale.
-
-
 
 
 
@@ -54,6 +52,13 @@ Use parameter groups or padding to structure the list of parameters. You can wat
 - Right-click on a parameter name and choose -> _Parameter Settings_
 - Then check _Insert Padding_ or _Insert Group_.
 - Appending "..." (three dots) will close this group by default. Only choose this for parameters that are not essential and might confuse users.
+
+## Formatting Parameters
+
+- If you use string with FilePath usage, you **need** to set File filters for the file dropdown to work correctly.
+- For Vec2 parameters consider using a Vec2 widget like GainAndBias or ValueRange
+- Use the settings icon in the top right corner to select between presets for Scale, Rotation etc. This will apply consistent scale parameters and suffixes.
+
 
 # Documenting Operators
 

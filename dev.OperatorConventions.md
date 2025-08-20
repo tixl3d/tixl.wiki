@@ -2,7 +2,27 @@
 
 Operators are the central building blocks of TiXL. [Creating them](help.CreatingNewOps.md) is fast, flexible, and a lot of fun. If you're only working on your own projects, that's all you need to know. But when you want to share your work with other users, it's helpful to consider some conventions for naming and documenting. These conventions will make it easier and more intuitive to use and understand them.
 
-## Naming Operators
+## Checklist
+
+To make the new operator as useful as possible to other members of the community, you should consider the following checklist
+
+- [x] short but descriptive **title**
+- [x] short **description** 
+- [x] additional description with..
+  - [x] help and hints
+  - [x] if applicable synonyms (`Also know as: Donut`)
+  - [x] References to to other relevant operators (`Also see: [Torus]`)
+- [x] good parameters
+  - [x] correct order
+  - [x] meaningful default values
+  - [x] paddings or groups
+  - [x] short documentation
+- [x] 3 or more presets if possible
+- [x] And short descriptive example op titled [YourNewOp**Example**]. (The Example suffix will automatically link to op)
+- [x] Tags like "Experimental", 
+
+
+
 
 ## Naming Parameters
 

@@ -8,6 +8,10 @@ However, if you move on to more advanced topics like generating resources on the
 
 ---
 
+## Contribution checklist
+
+Also check the [Operator Conventions](dev.OperatorConventions) for a checklist before contributing ops. 
+
 ## How Disposing Works
 
 Some resources cannot be cleaned up by the .NET garbage collector alone. Examples include:

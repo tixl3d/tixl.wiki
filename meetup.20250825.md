@@ -1,4 +1,4 @@
-# Meet-Up 2025-08-25 (5h)
+# Meet-Up 2025-08-25 -- Timeline, PBR-rendering, particles, field and the future of output configurations (5h)
 
 In this 5 hour long monster session we covered an insane amount of topics and features and built a lot of examples from scratch to explain how operators and parameters work in detail.
 

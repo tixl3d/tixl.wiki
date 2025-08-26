@@ -54,6 +54,17 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Release Notes v3.5](ReleaseNotes.v3.5)
 - [Release Notes v3.4](ReleaseNotes.v3.4)
 
+----
+
+## Community / Updates
+
+### Meet-Up Notes
+
+- [2025-05-25 Timeline, PBR-rendering, particles, field and the future of output configurations](meetup.20250825)
+
+
+----
+
 ### Development
 - [TiXL vs Tooll3](dev.TixlVsTooll3) - an overview for developers
 - [Developing Custom Operators](dev.DevelopingOperators)

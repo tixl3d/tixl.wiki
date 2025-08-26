@@ -1,10 +1,12 @@
 # Meet-Up 2025-08-25 (5h)
 
-
-
-
 In this 5 hour long monster session we covered an insane amount of topics and features and built a lot of examples from scratch to explain how operators and parameters work in detail.
+
+[![Introduction](https://img.youtube.com/vi/LLpl6QEL7bo/maxresdefault.jpg)](https://www.youtube.com/watch?v=LLpl6QEL7bo)
+
 Reference: 💬🗯️Chat   💡Tip  📘Op reference    🌟Highlight    🆕Feature  🛠️Updates    🧠📊Background
+
+## Topics / Time-codes
 
 - [💬 Intro / Welcome – 0:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=0s)  
 - [✨ Show casing the new “Ashborn” Making of video – 2:06](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=126s)  

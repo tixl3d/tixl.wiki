@@ -60,7 +60,8 @@ Reference: 💬🗯️Chat   💡Tip  📘Op reference    🌟Highlight    🆕F
 - [📘 PointTrail – 3:08:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=11280s)  
 - [💬 Line transitions and SVG – 3:13:30](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=12030s)  
 - [💬💬💬 Discussing TiXL output handling for projection mapping and complex projects – 3:20:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=12000s)  
-- [💬 TiXL UI font rendering / ImGUI – 4:23:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=15780s)  
+- [💬 TiXL UI font rendering / ImGUI – 4:23:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=15780s)
+  * mentions SpoutOutput being picky with ColorFormat, addressed in #752
 - [💬 Caching of operator updates – 4:36:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=16560s)  
 - [💬 JonBaker operator – 4:42:00](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=16920s)  
 - [⚠️ Operator style guide / Contributions – 4:44:30](https://www.youtube.com/watch?v=LLpl6QEL7bo&t=17070s)  

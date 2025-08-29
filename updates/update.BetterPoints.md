@@ -28,15 +28,17 @@ After lengthy consideration, I finally embarked on changing the point structure 
 
 The new Point and Particle structures look like this:
 
+Hint: with v4.0.1 we renamed W and Selected to FX1 And FX2
+
 ```hlsl
 struct Point
 {
     float3 Position;
-    float W;
+    float FX1;
     float4 Rotation;
     float4 Color;
-    float3 Extend;
-    float Selected;
+    float3 Scale;
+    float FX2;
 };
 
 struct Particle
@@ -48,6 +50,22 @@ struct Particle
     float3 Velocity;
     float BirthTime;
 }
+```
+
+
+Hint: with v3.9.3 this was: 
+
+```hlsl
+struct Point
+{
+    float3 Position;
+    float W;
+    float4 Rotation;
+    float4 Color;
+    float3 Extend;
+    float Selected;
+};
+
 ```
 
 Both structures share the same memory layout. However, in particle simulation, the meaning of `Extend` and `Selected` changes. In upcoming versions, `Extend` could define bounding box regions for scaled Mesh instancing or other effects.

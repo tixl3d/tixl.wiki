@@ -1,6 +1,6 @@
-# Important Changes from Tooll3 to Tixl 4
+# Moving from Tooll3 to TiXL (v4)
 
-Tixl is almost a complete rewrite, so many features now work fundamentally differently than in Tooll3. This page walks you through the most important changes:
+TiXL is almost a complete rewrite, so many features now work fundamentally differently than in Tooll3. This page walks you through the most important changes:
 
 * Project Handling
 * User Settings
@@ -10,7 +10,7 @@ Tixl is almost a complete rewrite, so many features now work fundamentally diffe
 
 In Tooll3, your user data and operators were intermixed with the editor files. This made upgrading the editor a real headache, because you had to migrate your projects into the new version.
 
-With Tixl, this has changed completely: your projects are now gathered in a dedicated **project folder**. By default, this is your Documents folder, e.g.:
+With TiXL , this has changed completely: your projects are now gathered in a dedicated **project folder**. By default, this is your Documents folder, e.g.:
 
 ```
 C:/Users/YourName/Documents/TiXL/
@@ -58,5 +58,19 @@ As of v4.0.2, TiXL’s file browser is still a proof-of-concept. A more advanced
 When clicking a filepath field in a parameter, TiXL will list all available resources, grouped by project. You can search by filename or path to filter the list:
 
 ![alt text](images/file-path-picking.gif)
+
+## Migrating projects
+
+We're a still working on a proper import and migration utility (we have some early proof-of-concept but actions like this need thorough testing).
+
+In the meantime you can copy and paste graphs directly from Tooll3 to TiXL. We worked hard to transfer all library operators and their parameters without breaking changes. However there are a couple of caveats where we decided that changing some parameters or defaults are justified:
+
+
+### Point's "W" attribute
+
+- if you have been building scenes with Tooll you'll have come across the W attribute in points that was used for many magical operations like scaling or affecting effects. This [changed with v3.9.3](update.BetterPoints) were we introduced a new Point structure that not only supports Colors but also a scale attribute. In collaboration with @ScreenDream we further optimized this structure to only use the Scale vector to scaling and leave Fx1 and Fx2 (sometimes referred to F1 / F2) for arbitrary effects.
+
+This has multiple implications that you will need to adjust when converting your graphs to TiXL:
+- Operators like [DrawPoints], [RepeatPointsAtPoints], [RepeatMeshAtPoints], etc. no longer automatically applies W (now Fx1) as a scale factor. You need to set the `.ScaleFactor` to Fx1 in these cases.
 
 

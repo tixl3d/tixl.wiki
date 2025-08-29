@@ -25,9 +25,17 @@ First, setup Kegworks Winery:
   - yhe wrapper app will be placed in your userprofile: `~/Applications/Kegworks/Tooll3.app`, `/Users/[name]/Applications/Kegworks/Tooll3.app`
   - once finished, you will see a dialog confirming the creation and you can open it
 - you now are required to install some wintricks, by clicking the Winetricks button:
+
+TiXL:
   - `dlls/d3dcompiler_43`
   - `dlls/d3dcompiler_47`
-  - `dlls/dotnetdesktop6`
+  - `dlls/dotnetdesktop9` ⚠
+  - `fonts/corefonts`
+
+Tooll3:
+  - `dlls/d3dcompiler_43`
+  - `dlls/d3dcompiler_47`
+  - `dlls/dotnetdesktop6` ⚠
   - `fonts/corefonts`
 
 <img width="410" alt="image" src="https://github.com/user-attachments/assets/2ab6496d-c644-42c3-ae32-603160e52706" />

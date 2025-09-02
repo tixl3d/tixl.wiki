@@ -67,6 +67,53 @@ Tooll3:
 Tooll3 should now start successfully on your Mac. If you run into any issues, feel free to reach out by creating a [new issue in this repository](https://github.com/tixl3d/tixl/issues/new/choose).
 
 <img width="797" alt="image" src="https://github.com/user-attachments/assets/c3613ca5-8868-4171-8282-1f6d09bc644a" />
+
+
+### Installing TiXL
+- Download latest release exe from https://github.com/tixl3d/tixl/releases
+- Find your TiXL container in the `/Applications/Sikarugir/` folder and 
+- Double click TiXL
+
+<img width="919" height="439" alt="image" src="https://github.com/user-attachments/assets/81d7a26a-c854-4aad-b41d-c18370c30918" />
+
+- In Configuration run click Install Software.
+- Select _Choose Setup Executable_ ...
+
+<img width="619" height="364" alt="image" src="https://github.com/user-attachments/assets/843952ec-90e6-402f-b542-4a36ad3fd6f7" />
+
+- Select your downloaded release (probably in Downloads):
+
+<img width="801" height="449" alt="image" src="https://github.com/user-attachments/assets/51d21c2a-9434-4c5f-8ce9-01b32570b030" />
+
+The TiXL installer will magically appear:
+
+<img width="228" height="162" alt="image" src="https://github.com/user-attachments/assets/ded77742-022a-4dfd-bd97-9f49e2fab85e" />
+
+<img width="599" height="460" alt="image" src="https://github.com/user-attachments/assets/655e7213-bc6c-428f-94fe-ac39c04a52bf" />
+
+
+Do _not_ change the target folder and click _Next_:
+
+<img width="602" height="465" alt="image" src="https://github.com/user-attachments/assets/681ff474-72aa-48ae-8040-e200aaff2266" />
+
+
+This will install:
+
+<img width="602" height="464" alt="image" src="https://github.com/user-attachments/assets/3bd386e6-a0f8-4c0e-9f99-0cd3ef53439a" />
+
+If .net9 has already been installed, it will ask to repair. In this case, click _Close_ and confirm with _Yes_:
+
+<img width="658" height="494" alt="image" src="https://github.com/user-attachments/assets/e1f8606b-5b37-4673-812e-a6bb951b0650" />
+<img width="665" height="487" alt="image" src="https://github.com/user-attachments/assets/2d4e43e3-f9bc-4d01-a739-992990e04fd7" />
+
+
+Finally click _Finish_ with the Launch checkbox enabled:
+
+<img width="600" height="463" alt="image" src="https://github.com/user-attachments/assets/ccc93d84-0da7-47d3-b59b-4c605ffc8dc8" />
+
+
+
+
  
 ### Optional: Allow Retina rendering
 

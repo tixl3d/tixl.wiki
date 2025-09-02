@@ -112,7 +112,16 @@ Finally click _Finish_ with the Launch checkbox enabled:
 <img width="600" height="463" alt="image" src="https://github.com/user-attachments/assets/ccc93d84-0da7-47d3-b59b-4c605ffc8dc8" />
 
 
+Change the windows app path by clicking _Browse_:
 
+<img width="691" height="368" alt="image" src="https://github.com/user-attachments/assets/5e7f2a2c-02b0-4bfb-9c74-7af912f96f85" />
+
+Select TiXL:
+
+<img width="1049" height="562" alt="image" src="https://github.com/user-attachments/assets/f181b4f8-804e-47fa-86a8-8c3e7594b1e1" />
+
+
+Start with _Test Run_.
 
  
 ### Optional: Allow Retina rendering

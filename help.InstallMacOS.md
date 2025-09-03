@@ -1,13 +1,13 @@
 ## Background
 We are working on MacOS support, but this is a major task that requires multiple drastic refactoring efforts. We have already made large strides in separating Windows dependencies from the .NET architecture. However, moving from DirectX to Vulkan and supporting abstraction layers for Metal will be another significant undertaking.
 
-## Running with Kegworks
+## Running with ~~Kegworks~~ Sikarugir
 
-Kegworks is a convenient open source tool to run Wine on Mac OS X. [Please follow the installation instructions on the Kegworks repository](https://github.com/Kegworks-App/Kegworks?tab=readme-ov-file#kegworks), which in turn requires either [MacPorts](https://www.macports.org/install.php) or [Homebrew](https://brew.sh/).
+Sikarugir (which was formerly called "Kegworks", but was forced to rename because of that name was trademarked) is a convenient open source tool to run Wine on Mac OS X. [Please follow the installation instructions on the Sikarugir repository](https://github.com/Sikarugir-App/Sikarugir), which in turn requires either [MacPorts](https://www.macports.org/install.php) or [Homebrew](https://brew.sh/).
 
-### Kegworks setup
+### Sikarugir setup
 
-First, setup Kegworks Winery:
+First, setup Sikarugir / Winery:
 
 - install a new engine by pressing the plus icon below the list, selecting the engine and pressing 'Download and install' (`v23.7.1` and `v24.0.7` seem to be working well at the time of writing)
 - install the wrapper by pressing 'Update Wrapper'
@@ -17,12 +17,12 @@ First, setup Kegworks Winery:
 <img width="431" alt="image" src="https://github.com/user-attachments/assets/5625716c-2975-4c62-af1c-911d9d77fd92" />
 
 
-### Setting up the Kegworks Wrapper
+### Setting up the Sikarugir Wrapper
 
 - click the 'Create new blank wrapper' button
 - name the application (for example: Tooll3)
   - this will hang the window for a while. It may take a few minutes while the window is unresponsive.
-  - yhe wrapper app will be placed in your userprofile: `~/Applications/Kegworks/Tooll3.app`, `/Users/[name]/Applications/Kegworks/Tooll3.app`
+  - yhe wrapper app will be placed in your userprofile: `~/Applications/Sikarugir/Tooll3.app`, `/Users/[name]/Applications/Sikarugir/Tooll3.app`
   - once finished, you will see a dialog confirming the creation and you can open it
 - you now are required to install some wintricks, by clicking the Winetricks button:
 
@@ -47,7 +47,7 @@ Tooll3:
 ### Installing Tooll3
 
 - Download and unzip the current stable Tooll3 release (v3.9.3 at the time of writing): https://github.com/tixl3d/tixl/releases/
-- Go to the Application folder (`~/Applications/Kegworks/`, `/Users/[name]/Applications/Kegworks/Tooll3.app`)
+- Go to the Application folder (`~/Applications/Sikarugir/`, `/Users/[name]/Applications/Sikarugir/Tooll3.app`)
 - Right-click (control click) the app and select the `show package contents` option
 - Drag and drop the unpacked Tooll3 folder into `Contents/drive_c/`
 

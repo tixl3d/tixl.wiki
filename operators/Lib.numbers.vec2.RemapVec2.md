@@ -3,7 +3,7 @@ in [Lib.numbers.vec2](lib)
 
 ___
 
-Remaps in incoming Vec2 from one value range to another. This can be useful for conforming vectors to a range for inverting components.
+Remaps an incoming Vec2 from one value range to another. This can be useful for conforming vectors to a range or for inverting components.
 
 
 ___
@@ -23,7 +23,5 @@ ___
 |__Result__|System.Numerics.Vector2|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

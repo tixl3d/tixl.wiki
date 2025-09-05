@@ -3,7 +3,7 @@ in [Lib.numbers.floats.process](lib)
 
 ___
 
-Takes a <FloatList> and sums up the values of the given index range' limits.
+Takes a <FloatList> and sums up the values of the given index range limits.
 This can be useful for beat detection on an FFT analysis.
 Also see [SoundInput], [DetectBpm], [DampPeakDecay].
 
@@ -21,7 +21,5 @@ ___
 |__Selected__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

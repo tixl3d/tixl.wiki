@@ -16,7 +16,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Command__ (Command)|-|
-|__Position__ (Vector3)|Changes the position of the PointLight:<BR/><BR/>X (-left / +right), <BR/>Y (-down / + up), <BR/>Z (-forward/+backwards)|
+|__Position__ (Vector3)|Changes the position of the PointLight:<BR/><BR/>X (-left / +right), <BR/>Y (-down / +up), <BR/>Z (-forward / +backwards)|
 |__Intensity__ (Single)|Increases or decreases the intensity of the light in relation to its decay.<BR/>|
 |__Color__ (Vector4)|Sets the color of the light.|
 |__IsEnabled__ (Boolean)|Turns the PointLight On / Off|
@@ -30,7 +30,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

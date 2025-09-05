@@ -3,9 +3,9 @@ in [Lib.render.gizmo](lib)
 
 ___
 
-Can be used to add a visible transform gizmo and its position in a scene (only visible if 'Toggle Gizmos and Floor Grid' are enabled in the Output window).
+Can be used to add a visible transform gizmo and its position in a scene (only visible if 'Toggle Gizmos and Floor Grid' is enabled in the Output window).
 
-The 'Pos' output can be linked to the 'Translation' input of any operator synchronize (link) their position.
+The 'Pos' output can be linked to the 'Translation' input of any operator to synchronize (link) their position.
 (e.g. a [PointLight] with any mesh or geometry via [Transform] and the [GodRays] effect).
 
 The 'Distance to Camera' output allows using the locator as a visible target for [DepthOfField].
@@ -31,7 +31,5 @@ ___
 |__DistanceToCamera__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

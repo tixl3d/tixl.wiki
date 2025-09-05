@@ -3,7 +3,7 @@ in [Lib.image.generate.pattern](lib)
 
 ___
 
-Creates an image for a optical illusion.
+Creates an image for an optical illusion.
 
 Originally programmed for [WorksForEverybody]
 
@@ -19,7 +19,7 @@ ___
 |__Background__ (Vector4)|Defines the background color|
 |__Stretch__ (Vector2)|Stretches the pattern on the x and y axis|
 |__Offset__ (Vector2)|Transforms the pattern on the x and y axis|
-|__Scale__ (Single)|Uniformly scales the Pattern|
+|__Scale__ (Single)|Uniformly scales the pattern|
 |__Rotate__ (Single)|Rotates the pattern|
 |__Feather__ (Single)|Smoothes the edges|
 |__BarWidth__ (Single)|Defines the thickness of the center bars|
@@ -38,7 +38,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

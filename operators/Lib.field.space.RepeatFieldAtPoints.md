@@ -12,7 +12,7 @@ It can be rendered with [RaymarchField] and visualized with [VisualizeFieldDista
 Similar nodes: [RepeatWithMirror], [PolarRepeat].
 
 It needs an incoming field like [BoxSDF], [ChainLinkSDF], [FractalSDF] as an input for the field.
-And it needs a [Point], [Radialpoints], [SpherePoints] or simlar to define where the field is to be repeated.
+And it needs a [Point], [Radialpoints], [SpherePoints] or similar to define where the field is to be repeated.
 
 For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
 
@@ -31,7 +31,5 @@ ___
 |__Result__|T3.Core.DataTypes.ShaderGraphNode|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

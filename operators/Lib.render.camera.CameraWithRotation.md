@@ -21,8 +21,8 @@ ___
 |__PositionOffset__ (Vector3)|-|
 |__AlsoOffsetTarget__ (Boolean)|-|
 |__RotationOffset__ (Vector3)|-|
-|__ViewportShift__ (Vector2)|-|
-|__NearFarClip__ (Vector2)|-|
+|__LensShift__ (Vector2)|-|
+|__ClipPlanes__ (Vector2)|-|
 |__AspectRatio__ (Single)|-|
 |__Up__ (Vector3)|-|
 ## Outputs
@@ -32,7 +32,5 @@ ___
 |__Reference__|System.Object|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

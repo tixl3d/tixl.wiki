@@ -3,7 +3,7 @@ in [Lib.numbers.float.basic](lib)
 
 ___
 
-Allows to connect any amount of floats whose sum is output
+Allows connecting any amount of floats whose sum is output
 
 Also see [Add]
 
@@ -15,7 +15,5 @@ ___
 |__Result__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

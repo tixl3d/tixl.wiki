@@ -17,7 +17,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Value__ (Single)|-|
-|__Threshold__ (Single)|Threshold value for the height of the peak from which it is recognized as a peak (e.g. to be able to filter out noise)|
+|__Threshold__ (Single)|Threshold value for the height of the peak from which it is recognized as a peak (e.g., to be able to filter out noise)|
 |__MinTimeBetweenPeaks__ (Single)|Defines the minimum amount of time that must have passed before a peak can be registered again|
 ## Outputs
 |Name|Type|
@@ -28,7 +28,5 @@ ___
 |__MovingSum__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

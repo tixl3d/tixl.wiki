@@ -11,9 +11,9 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__SubGraph__ (Command)|-|
+|__FloatValue__ (Single)|-|
 |__VariableName__ (String)|-|
-|__Value__ (Single)|-|
+|__SubGraph__ (Command)|-|
 |__ClearAfterExecution__ (Boolean)|-|
 ## Outputs
 |Name|Type|
@@ -21,7 +21,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

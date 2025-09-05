@@ -8,7 +8,7 @@ Also known as: Donut SDF
 
 For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToRaymarchField].
 
-It can be modified with [BendField] , [TransformField] , [PolarRepeat] and more.
+It can be modified with [BendField], [TransformField], [PolarRepeat], and more.
 
 Similar nodes: [BoxSDF], [ChainLinkSDF], [FractalSDF].
 
@@ -20,7 +20,8 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Center__ (Vector3)|Transforms the center of the object|
-|__Size__ (Vector2)|Defines the size and thickness of the Torus<BR/>X = ring size<BR/>Y = ring thickness|
+|__Radius__ (Single)|Defines the main radius of the Torus|
+|__Thickness__ (Single)|Defines the thickness of the Torus|
 |__Axis__ (Int32)|Defines the axis along which the field is aligned|
 ## Outputs
 |Name|Type|
@@ -28,7 +29,5 @@ ___
 |__Result__|T3.Core.DataTypes.ShaderGraphNode|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

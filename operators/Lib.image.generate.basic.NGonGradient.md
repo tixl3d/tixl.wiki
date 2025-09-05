@@ -25,16 +25,14 @@ ___
 |__PingPong__ (Boolean)|Mirrors the gradient inward|
 |__Repeat__ (Boolean)|Repeats the Gradient outward|
 |__BiasAndGain__ (Vector2)|Bias and gain to control the gradient|
-|__BlendMode__ (Int32)|Blend mode between the generated blob graphic and the backgrund image, if one is provided.|
+|__BlendMode__ (Int32)|Blend mode between the generated blob graphic and the background image, if one is provided.|
 |__Resolution__ (Int2)|Output resolution in pixels. Set to 0 for dynamic resolution.|
-|__Image__ (Texture2D)|An optional background image. If connected allows to apply different BlendingModes.|
+|__Image__ (Texture2D)|An optional background image. If connected, allows applying different BlendingModes.|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

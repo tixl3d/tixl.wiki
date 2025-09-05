@@ -5,7 +5,7 @@ ___
 
 Generates a continuously and randomly changing value in the predefined range based on Perlin Noise / Gradient Noise.
 
-Useful to create random looking animations e.g. flickering light, wind, fire, camshake, changing colors etc.
+Useful to create random-looking animations e.g. flickering light, wind, fire, camshake, changing colors etc.
 
 This creates PerlinNoise in 2 dimensions. See [PerlinNoise] and [PerlinNoise3] for Operators with less / more dimensions
 
@@ -31,7 +31,5 @@ ___
 |__Result__|System.Numerics.Vector2|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

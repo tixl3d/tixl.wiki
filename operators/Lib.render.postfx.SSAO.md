@@ -5,7 +5,7 @@ ___
 
 Adds a Screen Space Ambient Occlusion (SSAO) effect to a 3D rendered scene.
 
-With this effect, a shading layer can be added in estimates how much a point or surface in the scene is exposed to ambient light.
+With this effect, a shading layer can be added that estimates how much a point or surface in the scene is exposed to ambient light.
 
 ___
 
@@ -30,7 +30,5 @@ ___
 |__DepthBuffer2__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

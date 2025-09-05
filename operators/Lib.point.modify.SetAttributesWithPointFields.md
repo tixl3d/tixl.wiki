@@ -3,7 +3,7 @@ in [Lib.point.modify](lib)
 
 ___
 
-Sets various attributes points from the distance of a 2nd (small) set of points.
+Sets various attribute points from the distance of a 2nd (small) set of points.
 
 ___
 
@@ -26,14 +26,12 @@ ___
 |__WCurveAffectsWeight__ (Boolean)|-|
 |__WCurve__ (Curve)|-|
 |__Points__ (BufferWithViewsRequired)|-|
-|__FieldPoints__ (BufferWithViewsRequired)|Controls the modification field. Not that count is clamped to 10.|
+|__FieldPoints__ (BufferWithViewsRequired)|Controls the modification field. Note that count is clamped to 10.|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

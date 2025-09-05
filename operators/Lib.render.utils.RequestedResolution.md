@@ -7,7 +7,7 @@ Has the function of extracting the resolution from an operator that is initializ
 
 To do this, you can connect the 'Resolution' input of a render target to the output of the 'RequestResolution'. The requested resolution can now be extracted and used again.
 
-also see [SetRequestedResolution]
+Also see [SetRequestedResolution]
 
 ___
 
@@ -20,7 +20,5 @@ ___
 |__AspectRatio__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

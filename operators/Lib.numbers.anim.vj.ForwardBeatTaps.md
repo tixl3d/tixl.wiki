@@ -3,8 +3,9 @@ in [Lib.numbers.anim.vj](lib)
 
 ___
 
-A helper op that forwards beat tapping to T3 interfaces. 
+A helper op that forwards beat tapping to TiXL interfaces. 
 This can be useful for tapping BPM rate with a MIDI controller.
+[MidiInput] [Trigger] [Gamepad]
 
 
 ___
@@ -22,7 +23,5 @@ ___
 |__Result__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

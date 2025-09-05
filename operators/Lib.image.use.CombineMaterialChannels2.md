@@ -5,7 +5,7 @@ ___
 
 Combines roughness, metallic, and ambient occlusion texture maps into a single texture for [SetMaterial].
 
-If no normalmap is available [NormalMap] can be used to generate one.
+If no normal map is available [NormalMap] can be used to generate one.
 
 Newer version: [CombineMaterialChannels2]
 
@@ -31,7 +31,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

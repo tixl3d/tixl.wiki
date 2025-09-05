@@ -5,7 +5,7 @@ ___
 
 Draw the connected SceneSetup.
 
-You can use [LoadGltfScene] to load an scene.
+You can use [LoadGltfScene] to load a scene.
 
 ___
 
@@ -14,8 +14,8 @@ ___
 |----|-----------|
 |__Scene__ (SceneSetupRequired)|Scene Input from [LoadGltfScene]-Op|
 |__Color__ (Vector4)|Defines the color and alpha with which the loaded scene is colored / changed.|
-|__UseSceneMaterials__ (Boolean)|If enabled Tooll uses the materials from the SceneSetup. <BR/>If disabled these materials are ignore and the the material define by [SetMaterial] in the context will be used.|
-|__UseMaterialId__ (String)|If Scene material are disabled you can select a context material defined with [DefineMaterials].|
+|__UseSceneMaterials__ (Boolean)|If enabled Tool uses the materials from the SceneSetup. <BR/>If disabled these materials are ignored and the material defined by [SetMaterial] in the context will be used.|
+|__UseMaterialId__ (String)|If Scene materials are disabled you can select a context material defined with [DefineMaterials].|
 |__BlendMode__ (Int32)|Defines how the scene / geometry / materials are rendered.|
 |__FillMode__ (Int32)|Defines whether the surfaces are rendered normally or as wireframe (with colors of the materials).|
 |__Culling__ (CullMode)|Defines the transparency of the surfaces.<BR/>None: All surfaces are "bothsided" or always visible from all sides<BR/>Front: The normals are flipped (frontside is transparent / backside visible)<BR/>Back: Default (Frontside is visible / backside is invisible)|
@@ -30,7 +30,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

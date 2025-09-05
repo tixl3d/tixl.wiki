@@ -3,7 +3,7 @@ in [Lib.numbers.bool.logic](lib)
 
 ___
 
-Returns true if one of the trigger variables have been set.
+Returns true if one of the trigger variables has been set.
 
 ___
 
@@ -18,7 +18,5 @@ ___
 |__WasTriggered__|System.Boolean|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

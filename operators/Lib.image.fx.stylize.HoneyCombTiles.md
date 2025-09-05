@@ -19,7 +19,7 @@ ___
 |__Center__ (Vector2)|Shifts the position of the Tiles without affecting the incoming image|
 |__Rotation__ (Single)|Rotates the pattern without rotating the incoming image|
 |__Divisions__ (Single)|Defines the size of the Tiles|
-|__LineThickness__ (Single)|Defines the thickness of the lines between the Tiles|
+|__LineThickness__ (Single)|Defines the thickness of the lines between the tiles|
 |__MixOriginal__ (Single)|Defines if and how much the incoming image is multiplied with the generated pattern|
 |__Resolution__ (Int2)|Overwrites the resolution|
 ## Outputs
@@ -28,7 +28,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

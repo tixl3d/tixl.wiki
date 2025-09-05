@@ -5,8 +5,8 @@ ___
 
 Writes the incoming string into a predefined file on the local disk
 
-Info: This Operator is unable to create files. The file has to exist in order to write something into it. 
-Depending on the user and operating system Tooll might need admin privileges.
+Info: This operator is unable to create files. The file has to exist in order to write something into it.
+Depending on the user and operating system, Tooll might need admin privileges.
 
 
 
@@ -26,7 +26,5 @@ ___
 |__OutFilepath__|System.String|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

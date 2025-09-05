@@ -3,7 +3,7 @@ in [Lib.numbers.anim.utils](lib)
 
 ___
 
-Experimental operator to access keyframe times of another operator instance. This can be useful to build interactive usecases that rely on setting the playback time.
+Experimental operator to access keyframe times of another operator instance. This can be useful to build interactive use cases that rely on setting the playback time.
 
 ___
 
@@ -24,7 +24,5 @@ ___
 |__KeyframeCount__|System.Int32|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

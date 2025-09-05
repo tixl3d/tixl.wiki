@@ -4,8 +4,8 @@ in [Lib.image.color](lib)
 ___
 
 A simple color keyer.
-This can be used to select a color / range of colors in a 2d image / rendering / video to replace it with something else. For example with a different color of turn it transparent.
-This can be used for Bluescreen / Greensceen footage.
+This can be used to select a color / range of colors in a 2D image / rendering / video to replace it with something else. For example, with a different color or turn it transparent.
+This can be used for Bluescreen / Greenscreen footage.
 Useful combinations: [LoadImage], [PlayVideo], [PlayVideoClip]
 
 ___
@@ -29,7 +29,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

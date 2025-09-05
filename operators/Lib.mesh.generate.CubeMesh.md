@@ -3,7 +3,7 @@ in [Lib.mesh.generate](lib)
 
 ___
 
-Generates a procedural three-dimensional mesh which can be rendered with [DrawMesh] , [DrawMeshUnlit] and [DrawMeshHatched] among others.
+Generates a procedural three-dimensional mesh which can be rendered with [DrawMesh], [DrawMeshUnlit] and [DrawMeshHatched] among others.
 
 For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToDrawThings].
 
@@ -18,7 +18,7 @@ ___
 |__Segments__ (Int3)|Amount of segments from left to right / top to bottom / front to back.|
 |__Stretch__ (Vector3)|Scales the size X (width) Y (height) Z (depth)|
 |__Scale__ (Single)|Uniformly scales the mesh|
-|__Pivot__ (Vector3)|Offsets the position of the pivotpoint (center).<BR/><BR/>This is helpful to change the point around which the cube rotates / along which it is scaled.|
+|__Pivot__ (Vector3)|Offsets the position of the pivot point (center).<BR/><BR/>This is helpful to change the point around which the cube rotates / along which it is scaled.|
 |__Center__ (Vector3)|Transforms the position of the pivot|
 |__Rotation__ (Vector3)|Rotates the Mesh|
 |__TexCoord__ (Int32)|Alternative UV Maps|
@@ -31,7 +31,5 @@ ___
 |__Data__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

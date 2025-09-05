@@ -18,7 +18,7 @@ ___
 |__BlendMode__ (Int32)|-|
 |__Mesh__ (MeshBuffersRequired)|-|
 |__CullMode__ (CullMode)|-|
-|__UseWForSize__ (Boolean)|-|
+|__UseF1ForSize__ (Boolean)|-|
 |__AlphaCutOff__ (Single)|-|
 |__FillMode__ (Int32)|-|
 |__UseStretch__ (Boolean)|-|
@@ -33,7 +33,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

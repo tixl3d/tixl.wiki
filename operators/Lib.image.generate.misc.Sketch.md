@@ -7,6 +7,8 @@ Allows adding sketches as annotations or storyboards. You can create multiple pa
 
 [P] - Draw mode
 [E] - Erase mode
+[X] - Cut Page
+[V] - Insert cut page
 [0-9] - Select brush size
 
 ___
@@ -23,6 +25,7 @@ ___
 |__ShowOnionSkin__ (Boolean)|-|
 |__OverridePageIndex__ (Int32)|-|
 |__Resolution__ (Int2)|-|
+|__OnionSkinRange__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
@@ -30,7 +33,5 @@ ___
 |__Points__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

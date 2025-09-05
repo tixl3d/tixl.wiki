@@ -3,8 +3,8 @@ in [Lib.io.midi](lib)
 
 ___
 
-Creates a time clip bar within the DopeView of the Timeline, similar to how Video editing apps show clips.
-TimeClips can be moved by drag and drop and arranged next to and on top of each other (classic NLE non-liniear editing).
+Creates a time clip bar within the DopeView of the Timeline, similar to how video editing apps show clips.
+TimeClips can be moved by drag and drop and arranged next to and on top of each other (classic NLE non-linear editing).
 
 When the time marker is running over / playing the time clip it is activated.
 
@@ -26,7 +26,5 @@ ___
 |__DeltaTicksPerQuarterNote__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

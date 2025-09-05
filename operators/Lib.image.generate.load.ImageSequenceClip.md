@@ -3,13 +3,13 @@ in [Lib.image.generate.load](lib)
 
 ___
 
-Loads an image sequence from a folder and adds it as a time clip bar within the DopeView of the Timeline, similar to how Video editing apps show clips.
-These Clips can be moved by drag and drop and arranged next to and on top of each other (classic NLE non-liniear editing).
+Loads an image sequence from a folder and adds it as a time clip bar within the DopeView of the Timeline, similar to how video editing apps show clips.
+These clips can be moved by drag and drop and arranged next to and on top of each other (classic NLE non-linear editing).
 
 When the time marker is running over / playing the time clip it is activated and rendered.
 
 To load an Operator tree into the DopeView of the Timeline [TimeClip] can be used.
-[MidiClip] can be used to load linear Midi information into the scene.
+[MidiClip] can be used to load linear MIDI information into the scene.
 
 ___
 
@@ -26,7 +26,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

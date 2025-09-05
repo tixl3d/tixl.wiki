@@ -3,7 +3,7 @@ in [Lib.string.buffers.convert](lib)
 
 ___
 
-Converts the 'Builder' Output of a [StringBuilder] or [BuildRandomString] to a string
+Converts the 'Builder' output of a [StringBuilder] or [BuildRandomString] to a string
 
 ___
 
@@ -13,7 +13,5 @@ ___
 |__String__|System.String|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

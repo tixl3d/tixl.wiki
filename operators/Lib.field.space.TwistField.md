@@ -23,15 +23,13 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__InputField__ (ShaderGraphNodeRequired)|-|
-|__Axis__ (Int32)|Defines the axis around which the field is to be warped|
 |__Amount__ (Single)|Defines the amount of twisting|
+|__Axis__ (Int32)|Defines the axis around which the field is to be warped|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.ShaderGraphNode|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

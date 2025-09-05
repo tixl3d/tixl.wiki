@@ -3,7 +3,7 @@ in [Lib.image.fx.glitch](lib)
 
 ___
 
-Takes the incoming image and applies an image effect that glitches and displaces parts of the image to mimic lossy signals, broken videofiles, codec glitches etc.
+Takes the incoming image and applies an image effect that glitches and displaces parts of the image to mimic lossy signals, broken video files, codec glitches etc.
 
 Vaguely similar Op: [SortPixelGlitch]
 
@@ -18,7 +18,7 @@ ___
 |__Image__ (Texture2DRequired)|-|
 |__Rows__ (Int32)|Defines how many glitch bars are generated vertically|
 |__Columns__ (Int32)|Defines how many glitch bars are generated horizontally|
-|__Size__ (Single)|Scales the size of the glitch elements<BR/>High value can make this effect take a lot of ressources|
+|__Size__ (Single)|Scales the size of the glitch elements<BR/>High value can make this effect take a lot of resources|
 |__Amount__ (Single)|Defines the overall intensity of the effect|
 |__Threshold__ (Single)|Defines based on the method which part of the image the effect is applied to|
 |__Stretch__ (Vector2)|Scales the glitching bars<BR/>X = width<BR/>Y = height|
@@ -37,7 +37,5 @@ ___
 |__Output2__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

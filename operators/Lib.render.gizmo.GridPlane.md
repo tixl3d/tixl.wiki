@@ -3,7 +3,7 @@ in [Lib.render.gizmo](lib)
 
 ___
 
-A helper gizmo that can uses a fragment shader to draw smooth grid lines.
+A helper gizmo that can use a fragment shader to draw smooth grid lines.
 
 This is what is visible in the viewport when "show gizmo and floor grid" is activated in an output window.
 
@@ -26,7 +26,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

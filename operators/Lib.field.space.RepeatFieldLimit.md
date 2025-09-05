@@ -22,16 +22,14 @@ ___
 |----|-----------|
 |__InputField__ (ShaderGraphNode)|-|
 |__Axis__ (Int32)|Defines along which axis the field is to be repeated|
-|__Size__ (Single)|Defines the size of the gaps between the repetition|
-|__Start__ (Single)|defines how often the field is to be repeated in one direction along the axis|
-|__Stop__ (Single)|defines how often the field is to be repeated in the other direction along the axis|
+|__Size__ (Single)|Defines the size of the gaps between the repetitions|
+|__Start__ (Single)|Defines how often the field is to be repeated in one direction along the axis|
+|__Stop__ (Single)|Defines how often the field is to be repeated in the other direction along the axis|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.ShaderGraphNode|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

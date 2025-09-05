@@ -9,7 +9,7 @@ You can adjust various parameters to achieve wireframe or both sided rendering.
 
 An interactive tutorial for the complete TiXL render pipeline can be found at [HowToDrawThings].
 
-The most commonly used render methods are [Drawmesh], [DrawMeshUnlit] and [DrawMeshHatched] and [DrawMeshAtPoints].
+The most commonly used render methods are [DrawMesh], [DrawMeshUnlit], [DrawMeshHatched] and [DrawMeshAtPoints].
 
 They can then be combined with [SetMaterial], [SetFog], [SetPointLight] and many others to create the look of scenes.
 
@@ -24,19 +24,19 @@ ___
 |__BlendMode__ (Int32)|Selects the Blendmode.|
 |__FillMode__ (Int32)|Toggles between colored Wireframe Rendering or default shading method.|
 |__Culling__ (CullMode)|Defines the transparency of the surfaces.<BR/>None: All surfaces are "bothsided" or always visible from all sides<BR/>Front: The normals are flipped (frontside is transparent / backside visible)<BR/>Back: Default (Frontside is visible / backside is invisible)|
+|__Shading__ (Int32)|If enabled, the mesh is rendered with flat shading.|
 |__EnableZTest__ (Boolean)|If enabled discards fragments sorted out by z-buffer.<BR/><BR/>This defines whether the mesh covers itself or is covered by or covers other meshes.|
 |__EnableZWrite__ (Boolean)|This defines whether the mesh covers itself or is covered by or covers other meshes.|
 |__Filter__ (Filter)|Defines the mode for texture filtering|
 |__WrapMode__ (TextureAddressMode)|Defines how the texture behaves when repeated.<BR/><BR/>Wrap: The texture repeats itself continuously<BR/>Mirror: The texture is mirrored and repeats infinitely.<BR/>Clamp: The texture is cut off at the edge<BR/>Border: Unclear<BR/>MirrOnce: The texture is mirrored once, then cut off|
 |__UseMaterialId__ (String)|-|
 |__FragmentField__ (ShaderGraphNode)|An optional shader graph with a color function. <BR/><BR/>It will use the world position.xyz to generate a color that is multiplied before drawing the fragment.<BR/>Try [SphereField]->[SdfToColor]->.FragmentField.|
+|__ShaderDefines__ (String)|Additional shader code that can be injected before rendering. <BR/>Using this requirese knowledge about the internal implementation. Passing invalid code will break the rendering.<BR/>This is similar to shader flags but most powerful because it also allows to define methods that are applied before rendering the fragment.<BR/><BR/>Options are...<BR/><BR/>#define USE_WORLDSPACE|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

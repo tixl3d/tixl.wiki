@@ -3,7 +3,7 @@ in [Lib.render.shading](lib)
 
 ___
 
-Defines Materials for later use when drawing content or scenes.
+Defines materials for later use when drawing content or scenes.
 
 ___
 
@@ -18,7 +18,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

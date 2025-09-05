@@ -10,8 +10,8 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__StartPoints__ (BufferWithViews)|-|
-|__TargetPoints__ (BufferWithViews)|-|
+|__StartPoints__ (BufferWithViewsRequired)|-|
+|__TargetPoints__ (BufferWithViewsRequired)|-|
 |__GridSize__ (Vector3)|-|
 |__GridOffset__ (Vector3)|-|
 |__RandomizeGrid__ (Vector3)|-|
@@ -24,7 +24,5 @@ ___
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -3,7 +3,7 @@ in [Lib.io.video](lib)
 
 ___
 
-This a work around to playback audio clips without syncing.
+This is a workaround to playback audio clips without syncing.
 
 ___
 
@@ -21,7 +21,5 @@ ___
 |__Result__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -3,9 +3,9 @@ in [Lib.numbers.floats.process](lib)
 
 ___
 
-Damps (i.e. smoothens or filters) every value in an incoming float list.
+Damps (i.e., smoothens or filters) every value in an incoming float list.
 
-Other damping functions: [Damp], [DampAngle], [DampVec2] and [DampVec3].
+Other damping functions: [Damp], [DampAngle], [DampVec2], and [DampVec3].
 
 Tips:
 - This operator is useful alongside FFT operators such as [AudioFrequencies] to create smoother frequency graphs.
@@ -25,7 +25,5 @@ ___
 |__Result__|System.Collections.Generic.List`1[System.Single]|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

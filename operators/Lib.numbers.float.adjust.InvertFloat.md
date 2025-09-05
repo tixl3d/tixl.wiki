@@ -5,7 +5,7 @@ ___
 
 Negates a float value. 
 
-This is the same as multiplying with -1.
+This is the same as multiplying by -1.
 
 ___
 
@@ -20,7 +20,5 @@ ___
 |__Result__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -7,7 +7,7 @@ Returns the given position in screen space coordinates.
 
 This can be useful to attach labels or annotations to objects rendered by a camera.
 
-Please checkout the example.
+Please check out the example.
 
 ___
 
@@ -15,7 +15,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__LocalPosition__ (Vector3)|Optional offset to the converted position|
-|__SetDepthToZero__ (Boolean)|Sets the z-component of the view space coordinate to z. <BR/>In most case, this is what you want for using directly as screen space position.|
+|__SetDepthToZero__ (Boolean)|Sets the z-component of the view space coordinate to z. <BR/>In most cases, this is what you want for using directly as screen space position.|
 ## Outputs
 |Name|Type|
 |----|---|
@@ -23,7 +23,5 @@ ___
 |__Position__|System.Numerics.Vector3|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

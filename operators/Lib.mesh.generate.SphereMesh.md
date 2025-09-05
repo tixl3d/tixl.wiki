@@ -3,7 +3,7 @@ in [Lib.mesh.generate](lib)
 
 ___
 
-Generates a procedural three-dimensional UV sphere mesh which can be rendered with [DrawMesh] , [DrawMeshUnlit] and [DrawMeshHatched] among others.
+Generates a procedural three-dimensional UV sphere mesh which can be rendered with [DrawMesh], [DrawMeshUnlit] and [DrawMeshHatched] among others.
 
 For a simple and interactive tutorial on the TiXL rendering pipeline, see [HowToDrawThings].
 
@@ -25,7 +25,5 @@ ___
 |__Data__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

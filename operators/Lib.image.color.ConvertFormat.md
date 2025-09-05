@@ -3,7 +3,7 @@ in [Lib.image.color](lib)
 
 ___
 
-Converts a Texture into another format. This can be useful to speed up video file rendering or to fix unsupported texture formats for [PlayVideo].
+Converts a texture into another format. This can be useful to speed up video file rendering or to fix unsupported texture formats for [PlayVideo].
 
 For fast video exporting use [B8G8R8A8_UNorm].
 
@@ -25,7 +25,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

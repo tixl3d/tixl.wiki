@@ -5,7 +5,7 @@ ___
 
 Sets the selection property of mesh vertices from a volume. This can later be used to selectively apply manipulations like displace.
 
-also see: [ScatterMeshFaces]
+Also see: [ScatterMeshFaces]
 
 ___
 
@@ -30,7 +30,5 @@ ___
 |__Result__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -3,7 +3,7 @@ in [Lib.numbers.color](lib)
 
 ___
 
-Blends two colors with the defined blendmode
+Blends two colors with the defined blend mode
 
 ___
 
@@ -20,7 +20,5 @@ ___
 |__Color__|System.Numerics.Vector4|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

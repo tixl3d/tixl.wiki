@@ -11,7 +11,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Radius__ (Single)|Defines the size of the sphere|
-|__InnerRadius__ (Single)|Defines the size of an inner sphere consisting of points.|
+|__InnerRadius__ (Single)|Defines the size of an inner sphere consisting of points|
 |__Color__ (Vector4)|Defines the color|
 ## Outputs
 |Name|Type|
@@ -19,7 +19,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -17,8 +17,8 @@ ___
 |----|-----------|
 |__Image__ (Texture2D)|Image input|
 |__RotateMirror__ (Single)|Rotates the result|
-|__RotateImage__ (Single)|Rotates the incoming image before its mirrored|
-|__Width__ (Single)|Defines the distance between the mirrors. A smaller distance many mirrored stripes.|
+|__RotateImage__ (Single)|Rotates the incoming image before it is mirrored|
+|__Width__ (Single)|Defines the distance between the mirrors. A smaller distance means many mirrored stripes.|
 |__Offset__ (Single)|Offsets the result along the mirror axis|
 |__OffsetEdge__ (Single)|-|
 |__Offsetimage__ (Vector2)|Offsets the image before it is mirrored|
@@ -31,7 +31,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

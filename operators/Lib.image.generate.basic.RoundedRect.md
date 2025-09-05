@@ -5,7 +5,7 @@ ___
 
 Generates a rounded rectangle.
 
-Can be customised to create a variety of shapes, similarly to [Blob].
+Can be customized to create a variety of shapes, similarly to [Blob].
 
 AKA: rectangle, square, ellipse, circle, rings, blob, vignette
 
@@ -38,7 +38,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

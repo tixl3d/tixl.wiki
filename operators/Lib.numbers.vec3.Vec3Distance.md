@@ -3,7 +3,7 @@ in [Lib.numbers.vec3](lib)
 
 ___
 
-Computes the distance between two vectors. (I.e. substract two positions)
+Computes the distance between two vectors. (I.e., subtract two positions)
 
 ___
 
@@ -18,7 +18,5 @@ ___
 |__Result__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

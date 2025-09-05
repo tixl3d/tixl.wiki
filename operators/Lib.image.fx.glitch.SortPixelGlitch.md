@@ -8,7 +8,7 @@ An interesting image glitch effect.
 Vaguely similar Op: [GlitchDisplace]
 
 
-Useful Ops for a PostFX Pipeline: [MotionBlur] [DepthOfField] [ChromaticAbberation] [Glow] [Grain] [Blur]
+Useful Ops for a PostFX Pipeline: [MotionBlur] [DepthOfField] [ChromaticAberration] [Glow] [Grain] [Blur]
 
 ___
 
@@ -36,7 +36,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

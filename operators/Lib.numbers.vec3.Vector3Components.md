@@ -5,7 +5,7 @@ ___
 
 Converts a Vector3 into three individual values
 
-Oppositve of [Vector3]
+Opposite of [Vector3]
 
 ___
 
@@ -17,7 +17,5 @@ ___
 |__Z__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

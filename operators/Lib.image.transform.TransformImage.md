@@ -22,16 +22,14 @@ ___
 |__Rotation__ (Single)|Rotates the incoming image|
 |__Resolution__ (Int2)|Overwrites the resolution of the incoming image|
 |__ResolutionFactor__ (Vector2)|This can be useful to scale down and |
-|__GenerateMips__ (Boolean)|Defines whether Mipmaps should be generated|
-|__Filter__ (Filter)|Defines the Image filtering used|
-|__WrapMode__ (Int32)|Defines how the area around the image is will be rendered|
+|__GenerateMips__ (Boolean)|Defines whether mipmaps should be generated|
+|__Filter__ (Filter)|Defines the image filtering used|
+|__WrapMode__ (Int32)|Defines how the area around the image will be rendered|
 ## Outputs
 |Name|Type|
 |----|---|
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

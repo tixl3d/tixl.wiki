@@ -4,7 +4,7 @@ in [Lib.mesh.modify](lib)
 ___
 
 Spherize, Taper and Twist. It works better if your mesh has a high density of vertices.
-(such as a [CubeMesh] with 64 segments on each axis for example)
+(such as a [CubeMesh] with 64 segments on each axis, for example)
 
 ___
 
@@ -29,7 +29,5 @@ ___
 |__Result__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

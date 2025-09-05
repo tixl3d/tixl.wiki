@@ -7,7 +7,7 @@ Generates a procedural sphere field which can be rendered with [RaymarchField] a
 
 For a simple and interactive tutorial on the TiXL rendering pipeline for signed distance fields, see [HowToRaymarchField].
 
-It can be modified with [BendField] , [TransformField] , [PolarRepeat] and more.
+It can be modified with [BendField], [TransformField], [PolarRepeat] and more.
 
 Similar nodes: [BoxSDF], [ChainLinkSDF], [FractalSDF].
 
@@ -26,7 +26,5 @@ ___
 |__Result__|T3.Core.DataTypes.ShaderGraphNode|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

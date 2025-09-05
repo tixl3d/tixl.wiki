@@ -3,7 +3,7 @@ in [Lib.numbers.int.logic](lib)
 
 ___
 
-Compares two integers and gives out the result as a Boolean and / or an Integer
+Compares two integers and gives out the result as a Boolean and/or an Integer
 
 ___
 
@@ -22,7 +22,5 @@ ___
 |__ResultValue__|System.Int32|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

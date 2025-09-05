@@ -4,7 +4,7 @@ in [Lib.string.random](lib)
 ___
 
 Produces a wide selection of text writer effects that 
-can be linked to AudioReactions. Interesting Setups are
+can be linked to AudioReactions. Interesting setups are
 
 [MockStrings]->[GetStringPart]->[ScrambleString]
 
@@ -34,7 +34,5 @@ ___
 |__Builder__|System.Text.StringBuilder|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

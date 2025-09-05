@@ -5,10 +5,10 @@ ___
 
 Changes the W value / F value of existing points based on their distance to the active camera.
 For example, to make distant points appear larger or smaller than nearby points, etc.
-Needs a Point source such as: [GridPoints], [RadialPoints], [SpherePoints] etc.
+Needs a point source such as: [GridPoints], [RadialPoints], [SpherePoints] etc.
 And [DrawPoints], [DrawLines] or similar in order to view the result.
 
-Useful Combinations: [GridPoints] [TransformPoints]
+Useful combinations: [GridPoints] [TransformPoints]
 
 ___
 
@@ -25,7 +25,5 @@ ___
 |__Output__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

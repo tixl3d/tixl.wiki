@@ -3,8 +3,8 @@ in [Lib.flow](lib)
 
 ___
 
-Prints a message to console log. 
-This can be useful for debugging updates, caching and timing in complex graph networks.
+Prints a message to the console log. 
+This can be useful for debugging updates, caching, and timing in complex graph networks.
 
 ___
 
@@ -21,7 +21,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

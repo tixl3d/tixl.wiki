@@ -7,8 +7,7 @@ Manipulates the existing UV coordinates of a mesh to change the mapping of textu
 
 Becomes visible with [DrawMesh].
 
-To overwrite existing UV Coordinates with planar mapping see [MeshProjectUV] 
-
+To overwrite existing UV Coordinates with planar mapping see [MeshProjectUV]
 
 Also see [ReprojectToUV].
 
@@ -31,7 +30,5 @@ ___
 |__Result__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

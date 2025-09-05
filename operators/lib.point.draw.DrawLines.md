@@ -32,15 +32,14 @@ ___
 |__WrapMode__ (TextureAddressMode)|Defines how the texture behaves when repeated.<BR/><BR/>Wrap: The texture repeats itself continuously<BR/>Mirror: The texture is mirrored and repeats infinitely.<BR/>Clamp: The texture is cut off at the edge<BR/>Border: Unclear<BR/>MirrOnce: The texture is mirrored once, then cut off|
 |__UvScale__ (Single)|Uniformly scales the mapping of the used texture|
 |__UvScaleFX__ (Int32)|-|
-|__UseWForWidth__ (Single)|Defines whether the "W"-Value of the Gpoints used has an influence on the size of the rendered Points|
+|__UseWForWidth__ (Single)|Defines whether the "W"-Value of the GPoints used has an influence on the size of the rendered Points|
 |__UseWAsTexCoordV__ (Boolean)|Defines whether the W value of the GPoints used is used to influence the mapping of the texture.|
+|__FadeOutTooLong__ (Single)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

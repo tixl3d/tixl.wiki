@@ -3,7 +3,7 @@ in [Lib.numbers.float.logic](lib)
 
 ___
 
-Tries to parse a string to a float number, if failing, the default value is used instead.
+Tries to parse a string to a float number; if failing, the default value is used instead.
 
 ___
 
@@ -18,7 +18,5 @@ ___
 |__Result__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

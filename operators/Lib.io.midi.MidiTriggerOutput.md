@@ -26,14 +26,12 @@ ___
 |__TriggerStart__ (Boolean)|-|
 |__TriggerStop__ (Boolean)|-|
 |__TriggerContinue__ (Boolean)|-|
-|__TriggerTempoEvent__ (Boolean)|This trigger sends Toolls current BPM value to the receiving device.|
+|__TriggerTempoEvent__ (Boolean)|This trigger sends Tool's current BPM value to the receiving device.|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

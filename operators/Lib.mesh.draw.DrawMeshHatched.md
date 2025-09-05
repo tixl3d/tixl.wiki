@@ -7,9 +7,9 @@ Draws incoming geometry and meshnodes in an abstract shading style.
 
 An interactive tutorial for the complete TiXL render pipeline can be found at [HowToDrawThings].
 
-The most commonly used render methods are [Drawmesh], [DrawMeshUnlit] and [DrawMeshHatched] and [DrawMeshAtPoints].
+The most commonly used render methods are [Drawmesh], [DrawMeshUnlit], [DrawMeshHatched], and [DrawMeshAtPoints].
 
-They can then be combined with [SetMaterial], [SetFog], [SetPointLight] and many others to create the look of scenes.
+They can then be combined with [SetMaterial], [SetFog], [SetPointLight], and many others to create the look of scenes.
 
 ___
 
@@ -23,7 +23,7 @@ ___
 |__OffsetDirection__ (Single)|Rotates the alignment of the lines.|
 |__RandomFaceDirection__ (Single)|Randomly rotates all lines on all faces.|
 |__RandomFaceLighting__ (Single)|Brightens random faces to varying degrees.|
-|__Shading__ (Gradient)|Defines the gradient between highlight and shade-colors|
+|__Shading__ (Gradient)|Defines the gradient between highlight and shade colors|
 |__Culling__ (CullMode)|Defines the transparency of the surfaces.<BR/>None: All surfaces are "bothsided" or always visible from all sides<BR/>Front: The normals are flipped (frontside is transparent / backside visible)<BR/>Back: Default (Frontside is visible / backside is invisible)|
 |__EnableZTest__ (Boolean)|This defines whether the mesh covers itself or is covered by or covers other meshes.|
 |__EnableZWrite__ (Boolean)|This defines whether the mesh covers itself or is covered by or covers other meshes.|
@@ -35,7 +35,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

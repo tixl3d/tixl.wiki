@@ -3,7 +3,7 @@ in [Lib.string.combine](lib)
 
 ___
 
-Blends two strings with a scrambling animation similar to a airport flight display board.
+Blends two strings with a scrambling animation similar to an airport flight display board.
 
 ___
 
@@ -23,7 +23,5 @@ ___
 |__Result__|System.String|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

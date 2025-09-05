@@ -18,7 +18,7 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Mesh__ (MeshBuffersRequired)|Mesh Input via [LoadObj] for example|
+|__Mesh__ (MeshBuffersRequired)|Mesh input via [LoadObj] for example|
 |__Count__ (Int32)|Defines the amount of points that are spawning on the surface|
 |__Seed__ (Single)|Seed to randomize the position of the points|
 |__Texture__ (Texture2D)|Defines the color of the points via an image operator like [LoadImage] for example|
@@ -31,7 +31,5 @@ ___
 |__Colors__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

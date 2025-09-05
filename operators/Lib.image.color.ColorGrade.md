@@ -9,7 +9,7 @@ Gray values are neutral. Alpha can be used to amplify the effect. Vignette color
 
 Try:
 - blending by hovering over presets while holding the ALT key.
-- dragging the parameter color swatches vertically with the left and right mouse button to quickly adjust brightness and alpha.
+- dragging the parameter color swatches vertically with the left and right mouse buttons to quickly adjust brightness and alpha.
 - adding a [WaveForm2] operator to visualize the image properties.
 
 Operator with more options that also allows objects far away from the camera to be colored differently than close objects: [ColorGradeDepth]
@@ -38,7 +38,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

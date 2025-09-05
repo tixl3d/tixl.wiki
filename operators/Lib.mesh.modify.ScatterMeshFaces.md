@@ -3,9 +3,9 @@ in [Lib.mesh.modify](lib)
 
 ___
 
-This op is similar to [DisplaceMesh]. However, it uses faces centers instead of the vertices to "scatter" a mesh while keeping the size of the individual faces.
+This op is similar to [DisplaceMesh]. However, it uses face centers instead of the vertices to "scatter" a mesh while keeping the size of the individual faces.
 
-Please note that this effects works best with flat shader meshes created by [SplitMeshVertices], because this operator will generate artifacts for Meshes that use shared vertices.
+Please note that this effect works best with flat shader meshes created by [SplitMeshVertices], because this operator will generate artifacts for meshes that use shared vertices.
 
 
 ___
@@ -33,7 +33,5 @@ ___
 |__Result__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

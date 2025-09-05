@@ -3,7 +3,7 @@ in [Lib.numbers.anim.animators](lib)
 
 ___
 
-Generate interactive animation values than can be triggered with a boolean value.
+Generate interactive animation values that can be triggered with a boolean value.
 It offers a variety of shapes and modes.
 
 Tips:
@@ -36,7 +36,5 @@ ___
 |__HasCompleted__|System.Boolean|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

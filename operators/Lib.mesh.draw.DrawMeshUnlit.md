@@ -7,9 +7,9 @@ Draws incoming geometry and meshnodes without any shading and according to the d
 
 An interactive tutorial for the complete TiXL render pipeline can be found at [HowToDrawThings].
 
-The most commonly used render methods are [Drawmesh], [DrawMeshUnlit] and [DrawMeshHatched] and [DrawMeshAtPoints].
+The most commonly used render methods are [Drawmesh], [DrawMeshUnlit], [DrawMeshHatched], and [DrawMeshAtPoints].
 
-They can then be combined with [SetMaterial], [SetFog], [SetPointLight] and many others to create the look of scenes.
+They can then be combined with [SetMaterial], [SetFog], [SetPointLight], and many others to create the look of scenes.
 
 ___
 
@@ -23,7 +23,7 @@ ___
 |__EnableZTest__ (Boolean)|This defines whether the mesh covers itself or is covered by or covers other meshes.|
 |__EnableZWrite__ (Boolean)|This defines whether the mesh covers itself or is covered by or covers other meshes.|
 |__Texture__ (Texture2DRelevant)|Texture Input from [LoadImage].|
-|__UseCubeMap__ (Boolean)|Toggles wheter a Cubemap with [SetEnvironment] is used.|
+|__UseCubeMap__ (Boolean)|Toggles whether a Cubemap with [SetEnvironment] is used.|
 |__AlphaCutOff__ (Single)|This value controls transparency if a texture containing an alpha channel is used.|
 |__BlurLevel__ (Single)|Defines how intensely the used texture is blurred.|
 |__TextureWrap__ (TextureAddressMode)|-|
@@ -33,7 +33,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -21,15 +21,12 @@ ___
 |__EnableZTest__ (Boolean)|-|
 |__BlendMode__ (Int32)|-|
 |__FadeNearest__ (Single)|-|
-|__UseWForSize__ (Boolean)|-|
-|__Colors__ (BufferWithViews)|-|
+|__ColorField__ (ShaderGraphNode)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

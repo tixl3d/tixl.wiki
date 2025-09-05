@@ -24,7 +24,7 @@ ___
 |__Image__ (Texture2D)|Image to use as a background for the blob.<BR/>Drawn behind the background color.|
 |__Color__ (Vector4)|Fill color of the blob.|
 |__Background__ (Vector4)|Background color of the blob.|
-|__BlendMode__ (Int32)|Blend mode between the generated blob graphic and the backgrund image, if one is provided.|
+|__BlendMode__ (Int32)|Blend mode between the generated blob graphic and the background image, if one is provided.|
 |__Scale__ (Single)|Scales the blob evenly.|
 |__Stretch__ (Vector2)|Stretches the blob unevenly.|
 |__Rotate__ (Single)|Rotation amount in degrees.<BR/>Rotation is applied after Stretch and Scale, but before Position.|
@@ -40,7 +40,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

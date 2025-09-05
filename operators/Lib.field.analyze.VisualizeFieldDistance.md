@@ -5,7 +5,7 @@ ___
 
 Visualizes the distance a field by drawing a plane with contour lines.
 
-This plane chan be rotated or moved through your field. This can be very useful to analyze and understand your field and inspecth the Lipschitz continuity and potential problems for [RaymarchSDF].
+This plane can be rotated or moved through your field. This can be very useful to analyze and understand your field and inspect the Lipschitz continuity and potential problems for [RaymarchSDF].
 
 
 ___
@@ -27,7 +27,5 @@ ___
 |__DrawCommand__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

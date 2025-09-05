@@ -3,7 +3,7 @@ in [Lib.point.transform](lib)
 
 ___
 
-Contraints points within a boundary volume
+Constraints points within a boundary volume
 It's the opposite of [BoundingBoxPoints]
 
 ___
@@ -21,7 +21,5 @@ ___
 |__Output__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

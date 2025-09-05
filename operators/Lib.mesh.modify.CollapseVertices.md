@@ -3,7 +3,7 @@ in [Lib.mesh.modify](lib)
 
 ___
 
-A simple effect the snaps the position of vertices to a grid.
+A simple effect that snaps the position of vertices to a grid.
 This might look interesting.
 
 ___
@@ -31,7 +31,5 @@ ___
 |__Result__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

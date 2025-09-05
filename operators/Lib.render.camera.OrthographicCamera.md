@@ -3,7 +3,7 @@ in [Lib.render.camera](lib)
 
 ___
 
-Set an orthographic project matrix for the operators following further down (I.e. to the left).
+Set an orthographic project matrix for the operators following further down (i.e., to the left).
 
 Note that this projection uses a special z-buffer depth that might be incompatible with other operators like [DepthBufferAsGrayScale]
 
@@ -26,7 +26,5 @@ ___
 |__Reference__|System.Object|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

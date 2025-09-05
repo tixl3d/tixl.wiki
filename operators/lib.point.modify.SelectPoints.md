@@ -3,7 +3,7 @@ in [Lib.point.modify](lib)
 
 ___
 
-Simulates a selection of points by setting the W attribute.
+Simulates a selection of points by setting the F1 or F2 attribute.
 
 ___
 
@@ -27,7 +27,7 @@ ___
 |__Phase__ (Single)|-|
 |__Threshold__ (Single)|-|
 |__Visibility__ (GizmoVisibility)|-|
-|__DiscardNonSelected__ (Boolean)|Replace Points with a selection of 0.0 with line seperators. This can be relevant for instanciation on drawing connection lines between points.<BR/>This does NOT change the size of the buffer.|
+|__DiscardNonSelected__ (Boolean)|Replace points with a selection of 0.0 with line separators. This can be relevant for instantiation on drawing connection lines between points.<BR/>This does NOT change the size of the buffer.|
 |__SetW__ (Boolean)|-|
 ## Outputs
 |Name|Type|
@@ -35,7 +35,5 @@ ___
 |__Result2__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

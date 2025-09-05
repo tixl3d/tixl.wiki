@@ -8,7 +8,7 @@ Generates a repetitive LFO-like signal synced to the current BPM rate. It suppor
 You can manipulate the rate and shape directly in the graph by dragging with CTRL+ left mouse button.
 
 Some tips:
-- Please checkout the [HowToAnimate] playground to see some applications.
+- Please check out the [HowToAnimate] playground to see some applications.
 - You can use [SetSpeedFactors] to override the incoming rate, which is very useful for live VJ setups.
 
 - Also have a look at [AnimValue], [AnimVec2], [TriggerAnim], [OscillateVec2] and [OscillateVec3]
@@ -35,7 +35,5 @@ ___
 |__Result__|System.Numerics.Vector3|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

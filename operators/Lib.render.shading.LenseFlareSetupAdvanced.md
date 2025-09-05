@@ -3,9 +3,9 @@ in [Lib.render.shading](lib)
 
 ___
 
-Same as [LenseFlareSetup] but all elements can be tweaked seperately.
+Same as [LenseFlareSetup] but all elements can be tweaked separately.
 
-Note: Some effects can have unpredicatable behaviour if the point light position matches the camera look target.
+Note: Some effects can have unpredictable behaviour if the point light position matches the camera look target.
 
 
 ___
@@ -15,7 +15,7 @@ ___
 |----|-----------|
 |__Brightness__ (Single)|Controls the intensity of all elements listed in the advanced options.|
 |__RandomSeed__ (Int32)|Automatically creates different combinations of LenseFlares.<BR/><BR/>Elements include: MultiIris|
-|__LightIndex__ (Int32)|Select the Index / ID of the Pointlight to which the Lenseflare is attached.|
+|__LightIndex__ (Int32)|Select the Index / ID of the Pointlight to which the Lensflare is attached.|
 |__RandomizeColor__ (Vector4)|Select a color to tint various elements.|
 |__Digital__ (Single)|Intensity of secondary digital bars.|
 |__Star__ (Single)|Brightness and magnitude of the primary stellar element in the center of the light.|
@@ -31,7 +31,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

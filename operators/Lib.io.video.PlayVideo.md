@@ -9,7 +9,7 @@ Uses Windows Media Foundation to play a video file. To ensure seek precision whi
 
 Important: Media Foundation returns textures in BGRA format. This might not work for some draw operators like [Layer2d]. Please insert a [ConvertFormat] operator to convert the format.
 
-Note: If this is flickering, you can try to deactivate Idle Motion from the timline control bar.
+Note: If this is flickering, you can try to deactivate Idle Motion from the timeline control bar.
 
 
 
@@ -33,7 +33,5 @@ ___
 |__UpdateCount__|System.Int32|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -12,7 +12,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Image__ (Texture2DRequired)|-|
-|__TextureFX__ (Texture2DRelevant)|Allows to bring more variations to the light rays<BR/>This texture is using Multiply blending mode|
+|__TextureFX__ (Texture2DRelevant)|Allows to bring more variations to the light rays<BR/>This texture is using multiply blending mode|
 |__Direction__ (Vector2)|-|
 |__Samples__ (Int32)|-|
 |__Length__ (Single)|-|
@@ -26,7 +26,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -7,7 +7,7 @@ Uses the z-buffer to draw god rays.
 
 A different approach [LightRaysFx]
 
-Useful Ops for a PostFX Pipeline: [MotionBlur] [DepthOfField] [ChromaticAbberation] [Glow] [Grain] [Blur]
+Useful Ops for a PostFX Pipeline: [MotionBlur] [DepthOfField] [ChromaticAberration] [Glow] [Grain] [Blur]
 
 ___
 
@@ -17,7 +17,7 @@ ___
 |__Image__ (Texture2DRequired)|Image Input <BR/>usually [Camera] -> [RenderTarget]|
 |__DepthBuffer__ (Texture2DRequired)|DepthBuffer Input<BR/>e.g. from [RenderTarget]|
 |__CameraReference__ (ObjectRequired)|[Reference] from [Camera] Output|
-|__LightPosition__ (Vector3Required)|Center / Position of the Lightsource<BR/>ProTip: Use the position of a [Locator] for a [Pointlight] and as an Input|
+|__LightPosition__ (Vector3Required)|Center / Position of the Light source<BR/>ProTip: Use the position of a [Locator] for a [Pointlight] and as an Input|
 |__RayColor__ (Vector4)|Selects a color that is multiplied with the rays|
 |__OriginalColor__ (Vector4)|Tints / Multiplies a color with the original image input|
 |__Samples__ (Int32)|Controls the amount of samples.<BR/>Higher values create smoother and brighter results at the price of performance|
@@ -36,7 +36,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

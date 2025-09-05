@@ -3,7 +3,7 @@ in [Lib.numbers.anim.time](lib)
 
 ___
 
-Measures how long it took to render the last frame in miliseconds
+Measures how long it took to render the last frame in milliseconds
 
 Info: Since Vertical Synchronization is activated by default in Tooll, this value is usually limited by the refresh rate of the monitor.
 The same value is also displayed at the top of the UI and visualized by a small bar.
@@ -18,7 +18,5 @@ ___
 |__Duration__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

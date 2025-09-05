@@ -3,7 +3,7 @@ in [Lib.image.use](lib)
 
 ___
 
-Used a reference to a [RenderTarget] to implement feedback effects.
+Uses a reference to a [RenderTarget] to implement feedback effects.
 
 ___
 
@@ -15,7 +15,5 @@ ___
 |__DepthTexture__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

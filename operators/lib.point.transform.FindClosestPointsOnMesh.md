@@ -4,7 +4,7 @@ in [Lib.point.transform](lib)
 ___
 
 Combines points and a mesh and finds the nearest neighbors between points and mesh.
-Useful to visualize 'scan effect's and allows the display of complex details.
+Useful to visualize 'scan effects' and allows the display of complex details.
 
 The example shows the necessary structure.
 
@@ -26,7 +26,5 @@ ___
 |__Output__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

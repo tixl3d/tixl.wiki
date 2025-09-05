@@ -3,7 +3,7 @@ in [Lib.point.modify](lib)
 
 ___
 
-Changes point attributes with a built in noise function.
+Changes point attributes with a built-in noise function.
 
 ___
 
@@ -36,7 +36,5 @@ ___
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

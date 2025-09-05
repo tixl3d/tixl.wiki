@@ -3,7 +3,7 @@ in [Lib.image.generate.noise](lib)
 
 ___
 
-Generates a procedural fractal noise image effect also known as Pink noise or fractional noise that can be used to create visual patterns that look like cloud, smoke, dust and scratches on film and similar
+Generates a procedural fractal noise image effect also known as pink noise or fractional noise that can be used to create visual patterns that look like cloud, smoke, dust and scratches on film and similar
 
 Available Noise Ops [WorleyNoise] [FractalNoise] [ShardNoise]
 
@@ -31,7 +31,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

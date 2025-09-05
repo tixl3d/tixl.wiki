@@ -3,7 +3,7 @@ in [Lib.point.modify](lib)
 
 ___
 
-Override a fraction of points with seperators to insert gaps into lines.
+Override a fraction of points with separators to insert gaps into lines.
 
 ___
 
@@ -21,7 +21,5 @@ ___
 |__Output__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -5,7 +5,7 @@ ___
 
 A pattern generator inspired by the work of Ryoji Ikeda. It subdivides the image space recursively and can generate a range of different patterns.
 
-For an earlier version with less options see: [RyojiPattern1]
+For an earlier version with fewer options see: [RyojiPattern1]
 
 Other interesting patterns can be generated with [SinForm] [ZollnerPattern] [FraserGrid] [Raster] [CheckerBoard]
 
@@ -39,7 +39,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

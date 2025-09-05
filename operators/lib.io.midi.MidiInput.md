@@ -4,7 +4,7 @@ in [Lib.io.midi](lib)
 ___
 
 Provides input from connected MIDI devices. By default, the MIDI range from 0 to 127 is mapped to an output range from 0 to 1, which can be adjusted with the parameters. 
-For smoothing the otput, damping is enabled by default. Reduce the damping parameter to improve latency. 
+For smoothing the output, damping is enabled by default. Reduce the damping parameter to improve latency. 
 
 If you want to react to a range for controls (i.e., to the range of keys on a keyboard), you can use the ControlRange parameter. 
 If this is something other than [0, 0], we map its range to the OutputRange (e.g., you could map two octaves of your keyboard to output values from 0 to 1). 
@@ -39,7 +39,5 @@ ___
 |__WasHit__|System.Boolean|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

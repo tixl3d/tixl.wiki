@@ -4,7 +4,7 @@ in [Lib.image.generate.noise](lib)
 ___
 
 A port of @ENDESGA's SHARD NOISE shader
-It can be used clouds/fog/metal/crystal textures and more 
+It can be used for clouds/fog/metal/crystal textures and more 
 Check the link below. 
 
 
@@ -34,7 +34,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

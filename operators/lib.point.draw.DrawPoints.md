@@ -17,7 +17,7 @@ Some notes regarding the size: For historic reasons we apply a 1/10 factor on th
 
 
 Also see: [HowToDrawThings], [HowToUsePoints], [DrawLines], [DrawRibbons].
-For a Operator with more Options see [DrawBillboards].
+For an Operator with more Options see [DrawBillboards].
 
 ___
 
@@ -31,18 +31,16 @@ ___
 |__Color__ (Vector4)|Defines the color of the Points.<BR/>If a Texture is used this color will be multiplied.|
 |__BlendMode__ (Int32)|Defines the Blendmode.|
 |__AlphaCutOff__ (Single)|-|
-|__FadeNearest__ (Single)|Points closer to the camera Fade out.|
-|__EnableZWrite__ (Boolean)|Defines whether Points cover themselves or are covered by or covers other 3D elements.|
-|__EnableZTest__ (Boolean)|Defines whether Points cover themselves or are covered by or covers other 3D elements.|
-|__Texture___ (Texture2D)|Input for a Texturemap|
-|__UseWForSize__ (Boolean)|Defines whether the "W" value of the Gpoints used has an influence on the size of the rendered Points|
+|__FadeNearest__ (Single)|Points closer to the camera fade out.|
+|__EnableZWrite__ (Boolean)|Defines whether points cover themselves or are covered by or cover other 3D elements.|
+|__EnableZTest__ (Boolean)|Defines whether points cover themselves or are covered by or cover other 3D elements.|
+|__Texture___ (Texture2D)|Input for a texture map|
+|__ColorField__ (ShaderGraphNode)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

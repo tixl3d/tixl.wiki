@@ -10,7 +10,7 @@ ___
 ## Input Parameters
 |Name (Relevancy & Type)|Description|
 |----|-----------|
-|__Value__ (DateTimeRequired)|Input for a 'DateTime' paramenter<BR/><BR/>For example by [NowAsDateTime] operator|
+|__Value__ (DateTimeRequired)|Input for a 'DateTime' parameter<BR/><BR/>For example by [NowAsDateTime] operator|
 |__Format__ (String)|-|
 ## Outputs
 |Name|Type|
@@ -18,7 +18,5 @@ ___
 |__Output__|System.String|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -3,7 +3,7 @@ in [Lib.image.generate.basic](lib)
 
 ___
 
-A box gradient using the signed distance field "Box - Exact" desbribed  in the "2D distance functions" article on Inigo Quilez's website. 
+A box gradient using the signed distance field "Box - Exact" described in the "2D distance functions" article on Inigo Quilez's website. 
 
 Based on [RadialGradient]
 
@@ -34,7 +34,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

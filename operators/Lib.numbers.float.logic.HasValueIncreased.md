@@ -5,7 +5,7 @@ ___
 
 Tests whether the incoming value has increased by a defined threshold and outputs this as a Boolean
 
-Operator with more Options: [HasValueChanged]
+Operator with more options: [HasValueChanged]
 
 Similar to [HasValueIncreased], [IsGreater] and [HasValueDecreased]
 
@@ -22,7 +22,5 @@ ___
 |__HasIncreased__|System.Boolean|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

@@ -5,7 +5,7 @@ ___
 
 Converts a Vector4 (or RGBA Color) into three individual values.
 
-Oppositve of [RgbaToColor]
+Opposite of [RgbaToColor]
 
 ___
 
@@ -18,7 +18,5 @@ ___
 |__W__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

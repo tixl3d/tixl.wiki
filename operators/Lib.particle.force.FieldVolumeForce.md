@@ -21,16 +21,16 @@ ___
 |__Repulsion__ (Single)|-|
 |__Bounciness__ (Single)|-|
 |__RandomizeBounce__ (Single)|-|
+|__ReflectOnCollision__ (Boolean)|-|
 |__RandomizeReflection__ (Single)|-|
 |__InvertVolume__ (Boolean)|-|
 |__NormalSamplingDistance__ (Single)|-|
+|__ApplyColorOnCollision__ (Boolean)|-|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Particles__|T3.Core.DataTypes.ParticleSystem|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

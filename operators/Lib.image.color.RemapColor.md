@@ -5,7 +5,7 @@ ___
 
 Replaces the colors of an image with a gradient based on its brightness. This can be used to emulate gradient curves or level adjustments or color cycling effects.
 
-Tip: This operator can be used to simulate "adjustment curves" from image manipulation software when gradient interpolation is set to spline. 
+Tip: This operator can be used to simulate "adjustment curves" from image manipulation software when gradient interpolation is set to spline.
 
 Note: The gradient's alpha channel can control the intensity of the effect.
 
@@ -33,7 +33,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

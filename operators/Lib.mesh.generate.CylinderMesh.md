@@ -3,7 +3,7 @@ in [Lib.mesh.generate](lib)
 
 ___
 
-Generates a procedural three-dimensional mesh which can be rendered with [DrawMesh] , [DrawMeshUnlit] and [DrawMeshHatched] among others.
+Generates a procedural three-dimensional mesh which can be rendered with [DrawMesh], [DrawMeshUnlit], and [DrawMeshHatched] among others.
 
 This mesh can be generated with or without closing caps. You can use the Height, Fill, and RadiusOffset parameters to generate things like pie charts, torus diagrams, cones, and other shapes.
 Check the presets.
@@ -31,10 +31,10 @@ ___
 |__Columns__ (Int32)|Defines the subdivisions of the outer surface|
 |__CapSegments__ (Int32)|Creates subdivisions on the top and bottom sides|
 |__Spin__ (Single)|Rotates the Geometry around the center|
-|__Twist__ (Single)|Rotates the the surface on top in relation to the "Spin" setting|
-|__Fill__ (Single)|Cuts and compresses / slides the geometry along the radius|
+|__Twist__ (Single)|Rotates the surface on top in relation to the "Spin" setting|
+|__Fill__ (Single)|Cuts and compresses/slides the geometry along the radius|
 |__Center__ (Vector3)|-|
-|__BasePivot__ (Single)|Offsets the position of the pivotpoint (center).<BR/><BR/>This is helpful to change the point around which the cube rotates / along which it is scaled.|
+|__BasePivot__ (Single)|Offsets the position of the pivot point (center).<BR/><BR/>This is helpful to change the point around which the cube rotates/along which it is scaled.|
 |__Rotation__ (Vector3)|Rotates the Mesh|
 ## Outputs
 |Name|Type|
@@ -42,7 +42,5 @@ ___
 |__Data__|T3.Core.DataTypes.MeshBuffers|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

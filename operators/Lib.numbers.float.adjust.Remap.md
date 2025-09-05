@@ -3,7 +3,7 @@ in [Lib.numbers.float.adjust](lib)
 
 ___
 
-Remaps a value range to a new value range. Optionally applies bias, clamping or modulo.
+Remaps a value range to a new value range. Optionally applies bias, clamping, or modulo.
 
 ___
 
@@ -23,7 +23,5 @@ ___
 |__Result__|System.Single|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

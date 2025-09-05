@@ -5,7 +5,7 @@ ___
 
 Creates an afterglow effect for moving images
 
-Other Useful Ops for a PostFX Pipeline: [MotionBlur] [DepthOfField] [ChromaticAbberation] [Glow] [Grain] [Blur]
+Other Useful Ops for a PostFX Pipeline: [MotionBlur] [DepthOfField] [ChromaticAberration] [Glow] [Grain] [Blur]
 
 All Feedback Ops: [FluidFeedback] [AdvancedFeedback] [AdvancedFeedback2]
 
@@ -27,7 +27,5 @@ ___
 |__CombinedLayers__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

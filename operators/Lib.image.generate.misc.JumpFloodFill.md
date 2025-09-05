@@ -3,7 +3,7 @@ in [Lib.image.generate.misc](lib)
 
 ___
 
-Generates a distance field based on an images Alpha channel
+Generates a distance field based on an image's Alpha channel
 
 ___
 
@@ -18,7 +18,5 @@ ___
 |__ImageOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

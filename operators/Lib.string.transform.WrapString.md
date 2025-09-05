@@ -3,7 +3,7 @@ in [Lib.string.transform](lib)
 
 ___
 
-Wraps a string a column width
+Wraps a string at a column width
 
 ___
 
@@ -19,7 +19,5 @@ ___
 |__Result__|System.String|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

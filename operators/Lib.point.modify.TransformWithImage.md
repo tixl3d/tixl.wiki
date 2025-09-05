@@ -3,7 +3,7 @@ in [Lib.point.modify](lib)
 
 ___
 
-Allows to modify various point attributes from an image.
+Allows modifying various point attributes from an image.
 
 ___
 
@@ -37,7 +37,5 @@ ___
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

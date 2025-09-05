@@ -3,10 +3,12 @@ in [Lib.numbers.color](lib)
 
 ___
 
-Defines a Gradient from a set of Colors and positions.
+Defines a gradient from a set of colors and positions.
 This can be useful for animating gradients.
 
-Position outside the range of 0 ... 1 will be ignored.
+Positions outside the range of 0 ... 1 will be ignored.
+
+Consider using [BuildGradient] for a more flexible solution.
 
 ___
 
@@ -28,7 +30,5 @@ ___
 |__OutGradient__|T3.Core.DataTypes.Gradient|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

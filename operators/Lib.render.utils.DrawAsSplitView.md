@@ -5,7 +5,7 @@ ___
 
 Renders the connected draw commands as vertical ViewRect slices with optional labels.
 
-This can be quite interesting as an effect or for example purposes to show multiple variations.
+This can be quite interesting as an effect or, for example, to show multiple variations.
 
 ___
 
@@ -22,7 +22,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

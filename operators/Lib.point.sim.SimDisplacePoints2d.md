@@ -3,7 +3,7 @@ in [Lib.point.sim](lib)
 
 ___
 
-Applies a displacement to the currently point position.
+Applies a displacement to the current point position.
 This operator modifies the incoming buffer and thus can be used for simulations with [KeepPoints].
 
 ___
@@ -27,7 +27,5 @@ ___
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

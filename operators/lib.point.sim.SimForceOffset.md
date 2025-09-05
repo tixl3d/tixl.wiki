@@ -5,9 +5,9 @@ ___
 
 Creates a gizmo with a spherical force that can be used to affect points
 
-Needs a [DrawPoints], [DrawLines] or [DrawMeshAtPoints] or similar in order to become visible.
+Needs a [DrawPoints], [DrawLines], or [DrawMeshAtPoints] or similar in order to become visible.
 
-Needs Points as a base for example: [RadialPoints], [SpherePoints], [PointsOnMesh]
+Needs Points as a base, for example: [RadialPoints], [SpherePoints], [PointsOnMesh]
 
 ___
 
@@ -17,7 +17,7 @@ ___
 |__GPoints__ (BufferWithViews)|Point input|
 |__Center__ (Vector3)|Defines the position of the Force|
 |__Radius__ (Single)|Defines the size of the Force|
-|__RadiusFallOff__ (Single)|Defines the the size of the falloff / smooth are|
+|__RadiusFallOff__ (Single)|Defines the size of the falloff / smooth area|
 |__RadialForce__ (Single)|Multiplier to increase the amount of force|
 |__UseWForMass__ (Single)|Controls how much the F-Value is affected|
 |__Variation__ (Single)|Randomizes the amount of the force|
@@ -30,7 +30,5 @@ ___
 |__OutBuffer__|T3.Core.DataTypes.BufferWithViews|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

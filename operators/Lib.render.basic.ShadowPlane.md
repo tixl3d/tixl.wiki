@@ -14,7 +14,7 @@ ___
 |----|-----------|
 |__Command__ (Command)|Everything connected here will cast a shadow onto the ShadowPlane|
 |__PlaneSize__ (Single)|Can be used to scale the ShadowPlane if shadows are cut off too early|
-|__FOV__ (Single)|This defines the angle at which the light casts a shadow. <BR/>Since this operator treats any PointLight as a directional light this can be helpful if lightsources are very close to the ShadowPlane and have to cast shadows in a wide 'Field of View'.|
+|__FieldOfView__ (Single)|This defines the angle at which the light casts a shadow. <BR/>Since this operator treats any PointLight as a directional light, this can be helpful if lightsources are very close to the ShadowPlane and have to cast shadows in a wide 'Field of View'.|
 |__Resolution__ (Int32)|Sets the resolution of the 'ShadowMap'|
 |__Color__ (Vector4)|Defines the Color and Opacity of the shadow.|
 |__BlurRadius__ (Single)|Defines how strongly the shadows are blurred|
@@ -27,7 +27,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

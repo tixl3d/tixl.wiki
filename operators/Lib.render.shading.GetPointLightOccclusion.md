@@ -5,9 +5,9 @@ ___
 
 Returns a float list with the visibility of the current point lights.
 
-This means: This operator can recognize if a pointlight is being occluded by another object. It can be used to control the intensity of effects like [LenseFlare], glow, godrays etc.
+This means: This operator can recognize if a point light is being occluded by another object. It can be used to control the intensity of effects like [LenseFlare], glow, godrays etc.
 
-Use the Operator called [UseRenderTarget] to get a reference to the current rendertarget and connect its Depth-output.
+Use the operator called [UseRenderTarget] to get a reference to the current render target and connect its Depth output.
 The output value can then be connected to [LenseFlareSetup] Brightness parameter.
 
 [UseRenderTarget] -> [GetPointLightOcclusion] -> [LenseFlareSetup]
@@ -30,7 +30,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

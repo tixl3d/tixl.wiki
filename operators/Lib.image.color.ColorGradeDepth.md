@@ -3,7 +3,7 @@ in [Lib.image.color](lib)
 
 ___
 
-A advanced color grade that uses a depth buffer based gradient look for additional effects.
+An advanced color grade that uses a depth buffer-based gradient look for additional effects.
 
 Useful combinations: [SetFog]
 
@@ -31,7 +31,5 @@ ___
 |__Output__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

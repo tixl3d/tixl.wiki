@@ -3,7 +3,7 @@ in [Lib.numbers.float.logic](lib)
 
 ___
 
-Tests whether the incoming value has is higher than the threshold and outputs the result as a Boolean
+Tests whether the incoming value is higher than the threshold and outputs the result as a Boolean
 
 Operator with more Options: [HasValueChanged]
 
@@ -22,7 +22,5 @@ ___
 |__Result__|System.Boolean|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

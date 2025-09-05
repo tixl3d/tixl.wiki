@@ -17,14 +17,12 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__FilePath__ (String)|Allows the selection of the file to be read|
-|__TriggerUpdate__ (Boolean)|triggers a new scan of the selected file|
+|__TriggerUpdate__ (Boolean)|Triggers a new scan of the selected file|
 ## Outputs
 |Name|Type|
 |----|---|
 |__Result__|System.String|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

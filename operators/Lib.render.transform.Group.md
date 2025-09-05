@@ -5,7 +5,7 @@ ___
 
 Groups a sequence of incoming draw commands.
 
-Although similar to [Execute] it also allows to [Transform] and override the color multiply for all operators further down (I.e. left) in the graph.
+Although similar to [Execute], it also allows to [Transform] and override the color multiply for all operators further down (i.e., left) in the graph.
 
 
 ___
@@ -14,7 +14,7 @@ ___
 |Name (Relevancy & Type)|Description|
 |----|-----------|
 |__Commands__ (CommandRequired)|-|
-|__Translation__ (Vector3)|Moves the incoming subgraph<BR/><BR/>X (-left / +right), <BR/>Y (-down / + up), <BR/>Z (-forward/+backwards)<BR/>|
+|__Translation__ (Vector3)|Moves the incoming subgraph<BR/><BR/>X (-left / +right), <BR/>Y (-down / +up), <BR/>Z (-forward / +backwards)<BR/>|
 |__Rotation__ (Vector3)|Rotates the incoming subgraph around the following axes:<BR/><BR/>X: Horizontal axis<BR/>Y: Vertical axis<BR/>Z: Forward axis<BR/>|
 |__Scale__ (Vector3)|Scales the incoming subgraph in the following directions:<BR/><BR/>X: Width<BR/>Y: Height<BR/>Z: Depth<BR/>|
 |__UniformScale__ (Single)|Uniformly scales the incoming subgraph<BR/>|
@@ -28,7 +28,5 @@ ___
 |__Output__|T3.Core.DataTypes.Command|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

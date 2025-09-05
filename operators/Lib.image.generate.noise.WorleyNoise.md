@@ -4,7 +4,7 @@ in [Lib.image.generate.noise](lib)
 ___
 
 Also called Voronoi noise and cellular noise.
-It allows to create nice textures, from organic to science fiction spaceship hull. 
+It allows creating nice textures, from organic to science fiction spaceship hull. 
 
 It has various methods like:
 * Manhattan Worley
@@ -39,7 +39,5 @@ ___
 |__TextureOutput__|T3.Core.DataTypes.Texture2D|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

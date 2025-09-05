@@ -3,7 +3,7 @@ in [Lib.numbers.floats.process](lib)
 
 ___
 
-Builds a list of float values (e.g., a Cycle buffer) but collects float values at the beginning of the list.
+Builds a list of float values (e.g., a cycle buffer) but collects float values at the beginning of the list.
 
 ___
 
@@ -20,7 +20,5 @@ ___
 |__Result__|System.Collections.Generic.List`1[System.Single]|
 
 ___
-
-Please help use to improve this documentation. Feel free to improve the description.
 
 ⚠ Everything else is automatically generated and will be overwritten regularly.

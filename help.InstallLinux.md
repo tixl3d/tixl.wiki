@@ -58,6 +58,8 @@ launch button and click ‘Add Desktop Entry’.
 
 # TiXL v4.0
 
+## With bottles
+
 1. Install [Bottles](https://usebottles.com/) - either via Flatpak or your distro's package manager.
 2. Start a new Wine prefix using the 'Gaming' preset - at time of writing, the default runner is `soda-9.0-1`.
 3. Go to Options > Dependencies and install `powershell_core` 
@@ -69,6 +71,24 @@ launch button and click ‘Add Desktop Entry’.
 7. Once it's done installing, you can either allow it to launch TiXL automatically or run the executable via Bottles. Unless you changed the default install location, it'll be in `$WINE_PREFIX/drive_c/TiXL`.
 8. If all is well, add the program executable as a shortcut, then click the three dots next to its program entry and select "Add Desktop Entry". TiXL should now show up amongst your usual apps :rocket: 
  
+## With system wine
+
+Tested with wine 10.14.
+
+The following assumes operating in a dedicated wine prefix. This could be skipped though if you're not afraid of messing your default (`~/.wine`) prefix. If there are issues with the default wine prefix, you could delete it & it will be recreated from scratch.
+
+Install
+```
+export WINEPREFIX=~/.wine-tixl
+# powershell_core might not be needed, but had some issues some time without it
+winetricks d3dcompiler_47 powershell_core
+# adjust the version accordingly
+wine ~/Downloads/Tixl-v4.0.6.1.exe
+```
+Run (adjust the version accordingly)
+```
+WINEPREFIX=~/.wine-tixl wine "$WINEPREFIX/drive_c/Program Files/TiXL/TiXL 4.0.6.1/TiXL.exe"
+```
 
 # Troubleshooting
 ### TiXL launches but crashes or fail to compile shader when a shader operator is selected

@@ -47,3 +47,13 @@ Alternatively you can…
   * to `-1` → everything disabled
   * to `-2` → everything enabled
 * disable ops (and their complete sub-graph), but this cannot be animated or controlled through parameters.
+
+
+# Particles
+
+## how do i use the particle age to scale particles? 
+
+_like if i set fx1 to particleage and then use fx1 as the scale factor later, it's the wrong way around (the age starts at 0 and goes to 1, which means that particles are 0 in size when they spawn and then max size when they die. i want the opposite. or rather i would want to be able to have a graph here where particles start at size 0, expand to their max size pretty quickly, and then fade out back to 0)_
+
+[ParticleSystem]->[MapPointAttributes] (Mode set to F1)
+

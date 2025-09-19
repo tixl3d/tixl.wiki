@@ -1,33 +1,49 @@
 # Building graphs
 
-## Best practices for making "subpatches" 
-❔ _(are they called that?) - e.g. what kind of stuff should i encapsulate in a subpatch? for example for 2d effects does it make sense to have each patch output a texture that i then switch with a picktexture? How about 3d stuff (like particles effects or other 3d objects?)_
+## Best practices for making "subpatches"
 
-This is an excellent question. This is basically a matter of personal taste and preferences. But there are some indicators that might help you making these decisions:
+❔ *(are they called that?) — e.g. what kind of stuff should I encapsulate in a subpatch? For example, for 2D effects does it make sense to have each patch output a texture that I then switch with a PickTexture? How about 3D stuff (like particle effects or other 3D objects?)*
+
+This is basically a matter of personal taste and preference. But there are some indicators that might help you make these decisions:
 
 ### When to create sub-graphs
-- Whenever you see parts of your graph being repeated multiple times (e.g. more than 2) it's a strong indicator that something could be generalized here. This could be scenes (e.g. a 3d-element repeating), effects (e.g. some Combination of Point modifies), Typographical elements (e.g. Opening titles displaying names), math logo (some logic that computes the size of an element), etc.
-- A single nested operator is probably too small. Most ops have between 2 and 30 ops. 
-- Most operator have a primary output (which types define it's color).
-- Very few have additional outputs (e.g. secondary image texture).
-- Adding parameters (e.g. the "Names" of the before-mentioned titles) is fast an easy. You can always change, rearrange, or rename parameters.
 
+* Whenever you see parts of your graph being repeated multiple times (e.g. more than 2) it’s a strong indicator that something could be generalized. This could be:
 
-## Variables. 
+  * scenes (e.g. a 3D element repeating)
+  * effects (e.g. a combination of point modifiers)
+  * typographical elements (e.g. opening titles displaying names)
+  * math logic (e.g. something that computes the size of an element)
+* A single nested operator is probably too small. Most ops have between 2 and 30 ops.
+* Most operators have a primary output (its type defines its color).
+* Very few have additional outputs (e.g. a secondary image texture).
+* Adding parameters (e.g. the “Names” of the before-mentioned titles) is fast and easy. You can always change, rearrange, or rename parameters.
 
-### How do they work? 
+## Variables
 
-❔ _I would like to define a bunch of global variables that i can then use in any subpatch in the demo. Mostly this would be to have a bunch of variables telling the various subpatches which variant to pick based on midi or whatnot._ 
+### How do they work?
 
-Variables are part of the _Evaluation Context_. There are stored in dictoraries by name for float, int and vector types.
-This means you need to assign them using [SetFloat], [SetBool] etc early in the graph (I.e. on the right side, close to the final output) so they can be used further down the graph (on the left side).
+❔ *I would like to define a bunch of global variables that I can then use in any subpatch in the demo. Mostly this would be to have a bunch of variables telling the various subpatches which variant to pick based on MIDI or whatnot.*
 
-Variables can be overridden in sub graphs (the previous value will be restored).
+Variables are part of the *Evaluation Context*. They are stored in dictionaries by name for float, int, and vector types.
+This means you need to assign them using \[SetFloat], \[SetBool], etc. early in the graph (i.e. on the right side, close to the final output) so they can be used further down the graph (on the left side).
+
+Variables can be overridden in sub-graphs (the previous value will be restored).
 
 ## Flow Control
 
-### Conditional stuff. 
-❔ _How do i do "if(time>=16.0 && time<18.0) {..." in tooll? I would like to enable/disable stuff based on this kind of setup as that's how i typically have done my demo designs. _
+### Conditional stuff
 
-The
+❔ *How do I do `if(time >= 16.0 && time < 18.0) { ... }` in Tooll? I would like to enable/disable stuff based on this kind of setup as that’s how I typically have done my demo designs.*
 
+* The most convenient method could be \[TimeClips] — especially if you set up your BPM rate correctly and use the bar-raster mode of the timeline. This allows precise snapping, cutting, etc.
+
+Alternatively you can…
+
+* use **\[Compare]** and boolean logic to control the **\[Execute]** or **\[Group]** *Enabled* parameter.
+* animate the **\[Switch]** index:
+
+  * to the index of the connected graph you want to evaluate (all others will not be evaluated, which is identical to being deactivated)
+  * to `-1` → everything disabled
+  * to `-2` → everything enabled
+* disable ops (and their complete sub-graph), but this cannot be animated or controlled through parameters.

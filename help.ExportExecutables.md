@@ -1,5 +1,24 @@
 # Exporting content as stand alone executables
 
+# TiXL (v4)
+
+Most of the initial flow didn’t change with some exceptions:
+
+* To export a project with a soundtrack, the soundtrack needs to be located within the project’s `Resources/` folder, e.g.
+  `c:\Users\<yourname>\Documents\TiXL\<YourProject>\Resources\<mysoundtrack.mp3>`
+  (the precise path depends on your Windows version and language).
+
+With v4.0.6 (2025-09-15)…
+
+* the executable will be created in a folder called `T3Export\`. This location will change in the future.
+* the exported executable might contain more resources than necessary. If you’re concerned about file size, you can remove around 100 MB of unnecessary DLLs and media content. We will address this in an upcoming release.
+
+---
+
+# Documentation for Tooll v3.9
+
+
+
 Video tutorial [here](https://youtu.be/oW-TuDdLExI?t=208).
 
 ## Introduction

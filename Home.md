@@ -24,6 +24,9 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [TiXL for live performances](help.LivePerformances)
 - [Using backups](help.Backups)
 
+### Building content
+- [FAQ on how to build content](help.FaqBuildingContent]
+
 ### More details
 
 - [Exporting to Executable](help.ExportExecutables)

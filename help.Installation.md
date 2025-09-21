@@ -17,12 +17,12 @@ Just start the installer, ignore the untrusted source warning and install.
 
 We're working on a full port of the soft as a native app. Til then you can work wrappers to run TiXL:
 
-- [Installation on Linux ](https://github.com/tixl3d/tixl/wiki/help.InstallLinux)
-- [Installation on MacOS](https://github.com/tixl3d/tixl/wiki/help.InstallMacOS)
-
+- [Installation on Linux ](help.InstallLinux)
+- [Installation on MacOS](help.InstallMacOS)
 
 ----
 Also see:
 
-- [help.InstallDev] (Setting up a development environment).
+- [Setting up a development environment](help.InstallDev) - For developing and debugging C# Operators we recommend setting up the development
+environment and running it from an IDE (Integrated Development Environment).
 

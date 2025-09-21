@@ -72,6 +72,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Installing with development environment](help.InstallDev)
 - [Running TiXL from an IDE](help.UsingDev)
 - [Creating release builds](dev.StandAloneBuilds)
+- [FAQ on how to build c# operators](help.FaqDevOps)
 - [TiXL vs Tooll3](dev.TixlVsTooll3) - an overview for developers
 - [Developing Custom Operators](dev.DevelopingOperators)
 - [Integration Tests](dev.IntegrationTests)

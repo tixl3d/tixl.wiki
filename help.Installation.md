@@ -24,5 +24,5 @@ We're working on a full port of the soft as a native app. Til then you can work 
 ----
 Also see:
 
-- [help.InstallDev](Setting up a development environment).
+- [help.InstallDev] (Setting up a development environment).
 

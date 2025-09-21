@@ -20,9 +20,8 @@ We're working on a full port of the soft as a native app. Til then you can work 
 - [Installation on Linux ](help.InstallLinux)
 - [Installation on MacOS](help.InstallMacOS)
 
-----
-Also see:
 
-- [Setting up a development environment](help.InstallDev) - For developing and debugging C# Operators we recommend setting up the development
-environment and running it from an IDE (Integrated Development Environment).
+## Run TiXL from an IDE
+
+For developing and debugging C# Operators we recommend setting up the development environment and running it from an IDE (Integrated Development Environment). Learn more about [Setting up a development environment](help.InstallDev).
 

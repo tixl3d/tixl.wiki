@@ -26,8 +26,8 @@ To develop new operators you do not need to know any of these details, but you s
 - [How TiXL works](help.HowTixlWorks)
 - [Basic Concepts](help.Concepts)
 
-
 ## Also read:
 - [Operator Conventions](dev.OperatorConventions) for a checklist before contributing ops.
 - [Developing Advanced C# Operators](dev.DevelopingOperators)
 - [CodingConventions](https://github.com/tixl3d/tixl/wiki/dev.CodingConventions)
+- [Building an Image Mosaic Effect with TiXL](help.ShaderDevelopmentExample)

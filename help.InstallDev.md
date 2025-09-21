@@ -16,7 +16,7 @@ If you don't have a .NET IDE installed already, download and install [Microsoft 
 Rider is an excellent IDE for developing .net applications. It's free to use for non-commercial work like TiXL and its core development team uses Rider as the primary IDE.
 
 - Download and install [Rider](https://www.jetbrains.com/rider/download/?section=windows)
-- Donwload and [.net SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) As of 2025-09-20 we use v9.0.203. But this version might have changed. Make sure to use the SDK, not the runtime.
+- Download and [.net SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) As of 2025-09-20 we use v9.0.203. But this version might have changed. Make sure to use the SDK, not the runtime.
 
 ## Additional requirements
 

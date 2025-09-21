@@ -81,8 +81,6 @@ You might have notices that TiXL works a lot with numbers like these: `723cd13e-
 
 ------
 
-
-
 ## Performance 
 
 TiXL uses realtime rendering, and a library called [Dear ImGui](https://github.com/ocornut/imgui) to render its user interface. The refresh rate of the user interface is directly synchronized with that of the Output window - this means that more performance-intensive scenes, where a single frame takes longer than 16ms to render, will cause TiXL's interface to become less responsive. Be aware of this before experimenting with rendering millions of points!
@@ -90,51 +88,4 @@ TiXL uses realtime rendering, and a library called [Dear ImGui](https://github.c
 See also:
 
 - [Optimizing Rendering Performance](help.OptimizingRenderingPerformance)
-
-------
-
-## File structure
-
-TiXL's directory structure is a work in process, and is likely to change in the future. Here is a list of the current relevant directories and their purpose.
-
-- `Operators/` - 
-  - `Types/` - The database of all defined Operators
-
-- `Resources/` - Contains all resources used by tool. It should follow the structure defined by operator [namespaces](#namespaces).
-    - `lib/` - resources like shaders
-    - `common/` - some common resources that can be used in by all projects.
-    - `fonts/` - fonts used by TiXL. (See also: [Adding new fonts](help.AddingFonts))
-    - `user/` 
-      `<yourname>/` 
-        `<yourproject1>/` - You should store project-related resources like images here.
-
-- `.t3/` - Your personal settings and temporary files
-    - `backup\` - Where [backups](help.Backups) are saved.
-    - `layouts\`
-    - `log\`
-    - `screenshots\`
-    - `Temp\`
-
-- `.Variations/` - Contains [presets and snapshots](help.PresetsAndSnapshots) for Operators.
-- `Export/` - 
-- `Install/` - 
-- `Render/` - 
-- `Resources/` - 
-
-The following directories are only relevant for developers:
-
-- `.git/` - contains the source code version control (only for devs)
-- `Core/` - project for TiXL's core data storage features
-- `T3/` - project for TiXL Editor UI.
-- `Player/` - a project that builds the standalone exectable player.
-- `DdsImport/` - a project that builds a helper to load images in the DDS format
-- `CoreTests/` - 
-- `OperatorTests/` - a project to do automatic testing. Not in use.
-- `StartT3/` - a project that builds Operators assembly updater.
-
-The following are temporary folders and can be ignored:
-- `t3.wiki/` - a local copy of the documentation
-- `.idea/` - settings for the Rider IDE
-- `.vs/` - settings for the VisualStudio IDE
-- `packages/` - a cache for .net packages that are required to build TiXL
-- `Debug/` - 
+- [Real-time Rendering for Artists](help.RealtimeRendering)

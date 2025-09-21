@@ -62,3 +62,18 @@ Ideally, it would be better to sign-up. It's free and only takes a minute or so.
 ### Github desktop
 
 If you use a Github account, but are uncomfortable with terminals, Github provides a pretty good [desktop application](https://desktop.github.com/) for that matter.
+
+
+## Running TiXL
+
+1. Open the t3.sln
+2. Press run - On the first start, the IDE will have to fetch all dependencies and packages which can take a minute or so.
+3. The editor should start as expected.
+
+----
+
+Read next: [Running TiXL from an IDE](help.UsingDev)
+
+
+
+

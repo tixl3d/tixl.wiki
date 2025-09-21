@@ -15,12 +15,12 @@ Although you can use most of TiXL's features in the [standalone release versions
 
 TiXL consists of an a dazzling number of projects (csproj), of which you will only need very few:
 
-- **Editor\** - is the main user interface.
-- **Player\** - 
-- **Core\** - Functionality shared between Editor and Player
-- **Operators\Lib\** - Primary operators
-- **Operators\TypeOperators\** - Examples
-- **Operators\Examples\** - Examples
+- **Editor/** - is the main user interface.
+- **Player/** - 
+- **Core/** - Functionality shared between Editor and Player
+- **Operators/Lib/** - Primary operators
+- **Operators/TypeOperators/** - Examples
+- **Operators/Examples/** - Examples
 
 To develop new operators you do not need to know any of these details, but you should read...
 - [How TiXL works](help.HowTixlWorks)

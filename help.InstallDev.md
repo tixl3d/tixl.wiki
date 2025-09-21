@@ -27,6 +27,17 @@ Rider is an excellent IDE for developing .net applications. It's free to use for
 
 You have many options.
 
+### If you have a GitHub account
+
+Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your changes with the community. If not, do the following:
+
+- We recommend using ssh
+- Make sure you have an ssh-key installed correctly. GitHub has [excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on this topic
+- With Fork you just clone the repository
+
+#### Github desktop
+If you use a Github account, but are uncomfortable with terminals, Github provides a pretty good [desktop application](https://desktop.github.com/) for that matter.
+
 ### A: Using a git-scm-software:
 
 - Open the github repository and copy the link the main branch:
@@ -37,32 +48,19 @@ You have many options.
 git@github.com:tixl3d/tixl.git
 ```
 
-- In you git-scm, select File->Clone Repository and paste the copied url. 
+- In you git-scm, select File -> Clone Repository and paste the copied url. 
 - Select or create the folder, where you want to develop, e.g. `<Home>\Documents\Dev\`
 
 
 ### B: Using a terminal window
 
-- In file explorer, right-click on the folder where you want to install T3 and select _Open git bash here_
+- Open a terminal window or git bash in the folder where you want to install TiXL. The easiest way to do this is by navigating to the folder in File Explorer, then typing `cmd` into the address bar.
 - Clone the repository:
 
 ```
 git clone git@github.com:tixl3d/tixl.git
 ```
-
-### If you have a GitHub account
-
-Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your changes with the community. If not, do the following:
-
-- We recommend using ssh
-- Make sure you have an ssh-key installed correctly. GitHub has [excellent documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) on this topic
-- With Fork you just clone the repository
-
-
-### Github desktop
-
-If you use a Github account, but are uncomfortable with terminals, Github provides a pretty good [desktop application](https://desktop.github.com/) for that matter.
-
+*Note: if this operation fails, you may not have correctly configured your GitHub SSH key - see [GitHub's documentation](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). You can also clone the repository using HTTPS instead.*
 
 ## Running TiXL
 

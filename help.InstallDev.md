@@ -27,7 +27,7 @@ Rider is an excellent IDE for developing .net applications. It's free to use for
 
 You have many options.
 
-## A: Using a git-scm-software:
+### A: Using a git-scm-software:
 
 - Open the github repository and copy the link the main branch:
 
@@ -41,7 +41,7 @@ git@github.com:tixl3d/tixl.git
 - Select or create the folder, where you want to develop, e.g. `<Home>\Documents\Dev\`
 
 
-## B: Using a terminal window
+### B: Using a terminal window
 
 - In file explorer, right-click on the folder where you want to install T3 and select _Open git bash here_
 - Clone the repository:
@@ -50,7 +50,7 @@ git@github.com:tixl3d/tixl.git
 git clone git@github.com:tixl3d/tixl.git
 ```
 
-## If you have a GitHub account
+### If you have a GitHub account
 
 Ideally, it would be better to sign-up. It's free and only takes a minute or so. This allows you to share your changes with the community. If not, do the following:
 
@@ -59,6 +59,6 @@ Ideally, it would be better to sign-up. It's free and only takes a minute or so.
 - With Fork you just clone the repository
 
 
-#### Github desktop
+### Github desktop
 
 If you use a Github account, but are uncomfortable with terminals, Github provides a pretty good [desktop application](https://desktop.github.com/) for that matter.

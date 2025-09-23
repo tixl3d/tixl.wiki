@@ -1,5 +1,7 @@
 # TiXL Meetup 2025-09-22 / Particle Effects, Groups operators, TimeClips, Time Scaling, Audio Sync
 
+[← Prev](meetup.20250908) | [Next →](meetup.20251006)
+
 [![Introduction](https://img.youtube.com/vi/Mqi2mEyd4jQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=Mqi2mEyd4jQ)
 
 In this meet-up we build a bunch for scenes from ground up covering details like Particle Forces, Graph evaluation, time Remapping, scene switching and color grading.

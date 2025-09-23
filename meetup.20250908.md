@@ -1,4 +1,5 @@
 # TiXL Meetup 2025-09-08 / New features for Roadmap; Operator Style guide; Creating a new op
+[← Prev](meetup.20250825) | [Next →](meetup.20250922)
 
 [![Introduction](https://img.youtube.com/vi/2Tu0p9Eh6Bw/maxresdefault.jpg)](https://www.youtube.com/watch?v=2Tu0p9Eh6Bw)
 

@@ -7,7 +7,7 @@ Operators are the central building blocks of TiXL. [Creating them](help.Creating
 To make the new operator as useful as possible to other members of the community, you should consider the following checklist
 
 * [x] short but descriptive **title**
-* [x] short **description**
+* [x] short [**description**](dev.OperatorConventions#documenting-operators)
 * [x] additional description with...
   * [x] help and hints
   * [x] if applicable synonyms (`Also known as: Donut`)

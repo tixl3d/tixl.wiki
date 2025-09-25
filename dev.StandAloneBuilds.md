@@ -1,3 +1,9 @@
+# Creating a TiXL release
+
+For TiXL, please follow [this description for the installer](https://github.com/tixl3d/tixl/tree/main/Installer#readme)
+
+___
+
 ## (Obsolete) Building a stand Tooll3 alone version
 
 > ⚠ This page is outdated. Please see [the new dev guide](dev.TixlVsTooll3).

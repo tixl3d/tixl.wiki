@@ -6,21 +6,22 @@ Operators are the central building blocks of TiXL. [Creating them](help.Creating
 
 To make the new operator as useful as possible to other members of the community, you should consider the following checklist
 
-* [x] short but descriptive **title**
+* [x] short but [descriptive **title**](dev.OperatorConventions#naming-operators)
 * [x] short [**description**](dev.OperatorConventions#documenting-operators)
 * [x] additional description with...
   * [x] help and hints
   * [x] if applicable synonyms (`Also known as: Donut`)
   * [x] references to other relevant operators (`Also see: [Torus]`)
-* [x] good parameters
-  * [x] correct order
+* [x] good parameters with...
+  * [x] good and consistent [names](dev.OperatorConventions#naming-parameters)
+  * [x] correct [order](dev.OperatorConventions#ordering-parameters)
   * [x] meaningful default values
   * [x] padding or groups
-  * [x] short documentation
+  * [x] short parameter [documentation](dev.OperatorConventions#parameter-descriptions)
 * [x] 3 or more presets if possible
 * [x] a short descriptive example op titled \[YourNewOp**Example**]. (The Example suffix will automatically link to op)
 * [x] tags like "Essential", "Experimental" etc.
-* [x] Add links to references or original authors
+* [x] Add [links](dev.OperatorConventions#adding-reference-links) to references or original authors
 
 ## Naming Operators
 

@@ -16,7 +16,7 @@ To make the new operator as useful as possible to other members of the community
   * [x] good and consistent [names](dev.OperatorConventions#naming-parameters)
   * [x] correct [order](dev.OperatorConventions#ordering-parameters)
   * [x] meaningful default values
-  * [x] padding or groups
+  * [x] padding or [groups](dev.OperatorConventions#grouping-parameters)
   * [x] short parameter [documentation](dev.OperatorConventions#parameter-descriptions)
 * [x] 3 or more presets if possible
 * [x] a short descriptive example op titled \[YourNewOp**Example**]. (The Example suffix will automatically link to op)

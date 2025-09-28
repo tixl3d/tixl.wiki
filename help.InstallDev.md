@@ -73,7 +73,7 @@ git clone git@github.com:tixl3d/tixl.git
 Read next: 
 
 - [Running TiXL from an IDE](dev.UsingDev)
-- [Writing c# Ops](dev.WritingCodeOps.md)
+- [Writing c# Ops](dev.WritingCodeOps)
 
 
 

@@ -70,6 +70,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 ----
 
 ### Development
+
 - [Installing with development environment](help.InstallDev)
 - [Running TiXL from an IDE](dev.UsingDev)
 - [Creating release builds](dev.StandAloneBuilds)
@@ -85,6 +86,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 
 ### How to contribute
 
+- [Sharing and using Example projects](help.SharingExampleProjects).
 - [Contributing](dev.Contributing)
 
 ### Style guides

@@ -59,6 +59,8 @@ protected override void Dispose(bool isDisposing)
 
 You do **not** need to implement the parameterless `Dispose()` method — it is already provided by the base class `Instance`.
 
+Read more about the [Dispose Pattern](https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose#implement-the-dispose-pattern).
+
 ---
 
 ## Avoid Destructors

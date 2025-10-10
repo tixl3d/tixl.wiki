@@ -71,6 +71,6 @@ msdf-bmfont --reuse -i eascii.txt -m 1024,1024 -s 80 -r 4 -p 4 -t msdf -o <YourF
 4. Click the convert button (MSDFtron default settings should work in most cases). 
 5. Check the generated `.png` file (make sure it didn't generate more than one `.png`). 
 6. Adjust MSDFtron parameters (try to reduce empty space). 
-7. Place the `.png` and `.fnt` files in **your** Resources folder `Resources\user\YourUserName\fonts\`.
+7. Place the `.png` and `.fnt` files in the Resources folder of your project.
 8. Select your brand new `.fnt` file for [Text] operator.
 

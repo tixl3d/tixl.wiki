@@ -6,6 +6,7 @@ You can use TiXL to render your project as a video or image sequence:
 - Use the output window's resolution selector to set your output resolution.
 - From the *main menu*, open Windows → *Render Video* or *Render Image Sequence*.
 - Adjust your settings.
+- Make sure the filename has the .mp4 extension.
 - Press *Start Export*.
 
 ![Alt text](images/01-export-as-video.gif)

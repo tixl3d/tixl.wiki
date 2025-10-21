@@ -21,9 +21,9 @@ First, setup Sikarugir / Winery:
 
 - click the 'Create new blank wrapper' button
 - name the application (for example: Tooll3)
-  - this will hang the window for a while. It may take a few minutes while the window is unresponsive.
-  - yhe wrapper app will be placed in your userprofile: `~/Applications/Sikarugir/Tooll3.app`, `/Users/[name]/Applications/Sikarugir/Tooll3.app`
-  - once finished, you will see a dialog confirming the creation and you can open it
+  - This will hang the window for a while. It may take a few minutes while the window is unresponsive.
+  - The wrapper app will be placed in your userprofile: `~/Applications/Sikarugir/Tooll3.app`, `/Users/[name]/Applications/Sikarugir/Tooll3.app`
+  - Once finished, you will see a dialog confirming the creation and you can open it
 - you now are required to install some wintricks, by clicking the Winetricks button:
 
 TiXL:

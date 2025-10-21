@@ -29,7 +29,6 @@ First, setup Sikarugir / Winery:
 TiXL:
   - `dlls/d3dcompiler_43`
   - `dlls/d3dcompiler_47`
-  - `dlls/dotnetdesktop9` ⚠
   - `fonts/corefonts`
 
 Tooll3:

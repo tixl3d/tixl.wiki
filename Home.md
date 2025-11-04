@@ -62,6 +62,8 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 ## Community / Updates
 
 ### Meet-Up Notes
+- [2025-11-03 Asset Lib and SDF fun](meetup.20251103)
+- [2025-10-06 Particle System deep](meetup.20251006)
 - [2025-09-22 Particle Effects, Groups operators, TimeClips, Time Scaling, Audio Sync](meetup.20250922)
 - [2025-09-08 New features for Roadmap; Operator Style guide; Creating a new op](meetup.20250908)
 - [2025-08-25 Timeline, PBR-rendering, particles, field and the future of output configurations](meetup.20250825)

@@ -1,6 +1,6 @@
 # TiXL Meetup 2025-10-06 / Particle System deep dive and more
 
-[← Prev](meetup.20250922) | [Next →](meetup.20251020)
+[← Prev](meetup.20251103) | [Next →](meetup.20251020)
 
 [![Introduction](https://img.youtube.com/vi/rEod2FltaPA/maxresdefault.jpg)](https://www.youtube.com/watch?v=rEod2FltaPA)
 

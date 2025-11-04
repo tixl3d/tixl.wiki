@@ -1,4 +1,4 @@
-# TiXL Meetup 2025-10-06 / Particle System deep dive and more
+# TiXL Meetup 2025-11-03 / Asset Library
 
 [← Prev](meetup.20251006) | [Next →](meetup.20251117)
 

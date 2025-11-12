@@ -85,8 +85,6 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Debugging Player](dev.DebuggingPlayer)
 - [ContextVariables](dev.ContextVariables)
 - [ProposedBreakingChangesForMain](dev.ProposedBreakingChangesForMain)
-
-
 - [UpdatingHomeTemplate](dev.UpdatingHomeTemplate)
 
 ### How to contribute

@@ -86,6 +86,9 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [ContextVariables](dev.ContextVariables)
 - [ProposedBreakingChangesForMain](dev.ProposedBreakingChangesForMain)
 
+
+- [UpdatingHomeTemplate](dev.UpdatingHomeTemplate)
+
 ### How to contribute
 
 - [Sharing and using Example projects](help.SharingExampleProjects).

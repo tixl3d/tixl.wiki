@@ -36,6 +36,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Realtime Rendering for Artists](help.RealtimeRendering)
 - [Reporting Issues and Feedback](help.ReportBugs)
 - [From Tooll3 to TiXL](help.TixlChanges)
+- [Contributing to the Skill Quest](help.SkillQuest)
 
 ### I/O
 

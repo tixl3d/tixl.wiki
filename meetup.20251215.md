@@ -1,4 +1,4 @@
-# TiXL Meetup 2025-11-03 / Asset Library
+# TiXL Meetup 2025-12-15 / Bubble Zoom and other experiments 
 
 [← Prev](meetup.20251201) | [Next →](meetup.20251229)
 

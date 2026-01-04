@@ -46,6 +46,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 
 - [Writing complex compute shaders](help.ShaderDevelopmentExample)
 - [Converting Raymaching functions](help.ConvertSDFs)
+- [Removing Static Backgrounds in video inputs](help.RemoveStaticBackground]
 - [Adding new fonts](help.AddingFonts)
 - [Creating and using Single line SvgFonts](help.SvgLineFonts)
 - [List of Operators](lib) (WIP)

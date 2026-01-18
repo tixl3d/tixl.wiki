@@ -101,7 +101,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [OperatorConventions](dev.OperatorConventions)
 
 ### Discussions
-
+- [Changing the file path format](dev.ChangingFilePathFormat)
 - [DocumentationPush](dev.DocumentationPush)
 - [UserTests.DeadMau5](UserTests.DeadMau5)
 

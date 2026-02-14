@@ -48,7 +48,7 @@ Install `d3dcompiler_46.dll` from the Dependencies list:
 ![image](https://github.com/user-attachments/assets/8a0186f3-f506-403f-add8-edccadba7f55)
 
 # Known issues 
-* Rendering to video doesn't work.
+* Rendering to video doesn't work [yet](https://github.com/tixl3d/tixl/pull/912).
 
 *** 
 

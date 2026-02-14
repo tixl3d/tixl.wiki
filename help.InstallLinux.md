@@ -1,9 +1,17 @@
-# TiXL v4.0
+# TiXL v4.1
 ### (How to install and run TiXL on Linux)
 
-## With bottles
+# Installation
 
-1. Install [Bottles](https://usebottles.com/) - either via Flatpak or your distro's package manager.
+## Prerequisites
+
+Before installing TiXL, install Microsoft's .NET certificate package. This is to make sure your custom operators are able to compile (as this runs `dotnet` in WINE under the hood, which can have certificate-related issues).
+1. Download both `codesignctl.pem` and `timestampctl.pem` from [.NET's github repository](https://github.com/dotnet/sdk/tree/main/src/Layout/redist/trustedroots).
+2. Install the certificates system-wide [(steps to do that linked here)](https://wiki.archlinux.org/title/User:Grawity/Adding_a_trusted_CA_certificate).
+
+## Option 1: Install with Bottles (recommended)
+
+1. Install [Bottles](https://usebottles.com/) – either via Flatpak or your distro's package manager.
 2. Start a new Wine prefix using the 'Gaming' preset - at time of writing, the default runner is `soda-9.0-1`.
 3. Go to Options > Dependencies and install `powershell_core` 
 4. Download the [TiXL installer](https://github.com/tixl3d/tixl/releases); that's the .exe under "Assets".
@@ -14,14 +22,14 @@
 7. Once it's done installing, you can either allow it to launch TiXL automatically or run the executable via Bottles. Unless you changed the default install location, it'll be in `$WINE_PREFIX/drive_c/TiXL`.
 8. If all is well, add the program executable as a shortcut, then click the three dots next to its program entry and select "Add Desktop Entry". TiXL should now show up amongst your usual apps :rocket: 
  
-## With system wine
+## Option 2. Install with system WINE
 
-Tested with wine 10.14.
+(Tested with WINE 11.2)
 
-The following assumes operating in a dedicated wine prefix. This could be skipped though if you're not afraid of messing your default (`~/.wine`) prefix. If there are issues with the default wine prefix, you could delete it & it will be recreated from scratch.
+The following assumes operating in a dedicated WINE prefix. This could be skipped though if you're not afraid of messing your default (`~/.wine`) prefix. If there are issues with the default WINE prefix, you could delete it, and it will be recreated from scratch.
 
 Install
-```
+```sh
 export WINEPREFIX=~/.wine-tixl
 # powershell_core might not be needed, but had some issues some time without it
 winetricks d3dcompiler_47 powershell_core
@@ -29,13 +37,13 @@ winetricks d3dcompiler_47 powershell_core
 wine ~/Downloads/Tixl-v4.0.6.1.exe
 ```
 Run (adjust the version accordingly)
-```
+```sh
 WINEPREFIX=~/.wine-tixl wine "$WINEPREFIX/drive_c/Program Files/TiXL/TiXL 4.0.6.1/TiXL.exe"
 ```
 
 # Troubleshooting
 ### TiXL launches but crashes or fail to compile shader when a shader operator is selected
-Install d3dcompiler_46.dll from the Dependencies list:
+Install `d3dcompiler_46.dll` from the Dependencies list:
 
 ![image](https://github.com/user-attachments/assets/8a0186f3-f506-403f-add8-edccadba7f55)
 
@@ -43,7 +51,6 @@ Install d3dcompiler_46.dll from the Dependencies list:
 * Rendering to video doesn't work.
 
 *** 
-***
 
 # The following instructions are for earlier releases of TiXL (Tooll3).
 

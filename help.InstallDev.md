@@ -9,7 +9,7 @@ If you don't have a .NET IDE installed already, download and install [Microsoft 
 - In the installer, make sure to select the features:
   - .NET Desktop Application development
   - .NET 4.7.1  (on the right side)
-- Download and install .net SDK 9
+- Download and [.net SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) As of 2025-09-20 we use v9.0.203. But this version might have changed. Make sure to use the SDK, not the runtime.
 
 ## B: Using Jetbrains **Rider**
 

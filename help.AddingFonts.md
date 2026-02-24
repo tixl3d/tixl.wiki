@@ -17,6 +17,14 @@ The software for generating new fonts is a free and open source and works for al
 
 # Converting fonts to MSDF 
 
+## Tixl 4.1 internal MSDF generation tool.
+Find it here: Tixl menu -> Development tools -> Uitilities -> Msdf Generation
+1. Select the font file you want to convert.
+2. Choose the project where the .fnt and .png files will be generated.
+3. Click "Generate MSDF".
+<img width="550" height="307" alt="image" src="https://github.com/user-attachments/assets/4a513ac5-ec69-46bc-bcce-d67f3b345b8f" />
+
+## Legacy method (still valid) 
 1. Install converter
     1. Install [Node](https://nodejs.org/en/download/) and the “necessary tools” coming with its installer (this might take several minutes)
     2. Install https://soimy.github.io/msdf-bmfont-xml/
@@ -35,7 +43,7 @@ cd fontConversion
 https://www.dropbox.com/s/paunc0qyo8alys7/eascii%20%281%29.txt?dl=1
   - Alternatively you can copy and paste the following line into a file called `eascii.txt` (Don't forget to include the leading space):
 ```
- !'"#$%&()*,-./0123456789:;<>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~€‚ƒ„…ˆŠ‹ŒŽ‘’“”•–—˜™š›œžŸ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ
+ !'"#$%&()*,=+-./0123456789:;<>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~€‚ƒ„…ˆŠ‹ŒŽ‘’“”•–—˜™š›œžŸ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿ
 ```
 
 4. Download fonts (e.g. from fonts.google.com)
@@ -60,7 +68,7 @@ msdf-bmfont --reuse -i eascii.txt -m 1024,1024 -s 80 -r 4 -p 4 -t msdf -o <YourF
 - Copy the `.fnt` and `.png` to `T3/Resources/fonts/` folder.
 - Select `.fnt` file for [Text] operator.
 
-# Converting fonts to MSDF by using [MSDFtron](https://github.com/newemka/MSDFtron)
+## Converting fonts to MSDF by using [MSDFtron](https://github.com/newemka/MSDFtron)
 (a user interface for the precedent workflow) 
 
 ![image](https://github.com/user-attachments/assets/3bd9adbe-4836-435e-94a2-2dd4fbadfa8b)

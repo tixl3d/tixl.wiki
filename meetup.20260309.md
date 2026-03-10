@@ -2,7 +2,7 @@
 
 [← Prev](meetup.20260223) | [Next →](meetup.20260323)
 
-In this 5 hour long monster session we covered an insane amount of topics and features and built a lot of examples from scratch to explain how operators and parameters work in detail.
+We're are experimenting with a new [NumberLinePoints] shader and a new demo by pixtur. We also look into beat locking and syncing.
 
 [![Introduction](https://img.youtube.com/vi/yy1kKa-wucA/maxresdefault.jpg)](https://www.youtube.com/watch?v=yy1kKa-wucA)
 

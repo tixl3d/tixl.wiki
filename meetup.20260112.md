@@ -1,5 +1,5 @@
 # TiXL Meetup 2026-01-12 / Fun with F1 & F2
-[← Prev](meetup.20250825) | [Next →](meetup.20260126)
+[← Prev](meetup.20251229) | [Next →](meetup.20260126)
 
 We have an deep dive into TiXL's new asset library feature and discussing future ideas for snapshots and state machines
 

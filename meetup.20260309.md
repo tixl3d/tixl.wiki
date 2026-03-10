@@ -1,6 +1,6 @@
 # Meet-Up 2026-03-09 -- Line Numbers and Demo Scenes
 
-[Next →](meetup.20260323)
+[← Prev](meetup.20260223) | [Next →](meetup.20260323)
 
 In this 5 hour long monster session we covered an insane amount of topics and features and built a lot of examples from scratch to explain how operators and parameters work in detail.
 

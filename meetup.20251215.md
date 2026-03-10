@@ -2,8 +2,8 @@
 
 [← Prev](meetup.20251201) | [Next →](meetup.20251229)
 
-[![Introduction](https://img.youtube.com/vi/cfUWSPJDRi4/maxresdefault.jpg)](https://www.youtube.com/watch?v=cfUWSPJDRi4)
-[![Introduction](https://img.youtube.com/vi/cfUWSPJDRi4/maxresdefault.jpg)](https://www.youtube.com/watch?v=cfUWSPJDRi4)
+
+[![Introduction](https://img.youtube.com/vi/wTLW7PXj2Co/maxresdefault.jpg)](https://www.youtube.com/watch?v=wTLW7PXj2Co)
 
 
 Reference: 💬🗯️Chat   💡Tip  📘Op reference    🌟Highlight    🆕Feature  🛠️Let's patch    🧠Background

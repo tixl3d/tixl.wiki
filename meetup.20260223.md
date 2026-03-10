@@ -1,4 +1,4 @@
-# TiXL Meetup 2026-02-23 /  / Building complex scenes
+# TiXL Meetup 2026-02-23 / Building some Complex Scenes
 [← Prev](meetup.20260209) | [Next →](meetup.20260309)
 
 We have an deep dive into TiXL's new asset library feature and discussing future ideas for snapshots and state machines

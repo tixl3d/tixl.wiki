@@ -21,7 +21,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Rendering Videos](help.ExportVideos)
 - [Keyboard shortcuts](help.KeyboardShortcuts)
 - [Presets and Snapshots](help.PresetsAndSnapshots)
-- [TiXL for live performances](help.LivePerformances)
+- [TiXL for VJ and live performances](help.LivePerformances)
 - [Using backups](help.Backups)
 
 ### Building content

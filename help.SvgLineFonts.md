@@ -4,7 +4,7 @@
 
 
 ## Preface
-Single line fonts can be a very expressive content type for visual effects and typographic experience. Sadly this it's on the outer fringe of creative and commercial interest so single line fonts and tools to create them are rare and finicky.
+Single line fonts can be a very expressive content type for visual effects and typographic experiments. Sadly this it's on the outer fringe of creative and commercial interest so single line fonts and tools to create them are rare and finicky.
 
 ## Requirements
 - Process for creating these fonts should support baseline, kerning, etc. made of a limited set of points or curves.

@@ -92,8 +92,9 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 
 ### How to contribute
 
-- [Sharing and using Example projects](help.SharingExampleProjects).
+- [Sharing and using Example projects](help.SharingExampleProjects)
 - [Contributing](dev.Contributing)
+- [Manual Testing Plan](dev.ManualTestingPlan) - Basics smoke test to test releases for regressions
 
 ### Style guides
 

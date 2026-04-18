@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/ui/PresetsAndSnapshots.md`](https://github.com/tixl3d/tixl/blob/main/.help/ui/PresetsAndSnapshots.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Presets and Snapshots
 
 Working with Presets and Snapshots is one of the best features in TiXL. You can find them in the "Variations" window which should be open in most of the default layouts.

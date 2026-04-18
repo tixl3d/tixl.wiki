@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/ui/TimeLine.md`](https://github.com/tixl3d/tixl/blob/main/.help/ui/TimeLine.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Working with the Timeline
 
 Below each *Graph Window* is a timeline. You can toggle its visibility in *Application Menu* → *View* → *Timeline*.

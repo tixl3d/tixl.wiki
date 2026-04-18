@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/Introduction.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/Introduction.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # A quick introduction to TiXL
 
 TiXL is a new software for motion graphics, live visuals or creative coding. It's fun, it's easy and -- the best part -- it's totally free. We're developing this not for profit, but because we love motion graphics.

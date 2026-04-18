@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/VideoTutorials.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/VideoTutorials.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Video Tutorials
 
 We're frequently posting tutorials and updates on our [YouTube channel](https://youtube.com/pixtur). Here is a short selection to get you started.

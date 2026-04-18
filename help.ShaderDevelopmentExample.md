@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/advanced/ShaderDevelopmentExample.md`](https://github.com/tixl3d/tixl/blob/main/.help/advanced/ShaderDevelopmentExample.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Building an Image Mosaic Effect with TiXL
 
 In this article, we will build an effect that uses a large set of images to reconstruct a reference image. This challenge was proposed by *Changes* on TiXL's [challenge channel](https://discord.gg/wgqtmxqV5v) after seeing [this tutorial for TouchDesigner](https://www.youtube.com/watch?v=BtUkUp0JtI4&t=262s). He was also kind enough to provide a set of 1001 images.

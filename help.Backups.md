@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/Backups.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/Backups.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Backups
 
 By default TiXL saves backups every 3 minutes. This backups are a zip archive of all your Operators and Settings. However, it will not container any resources like shaders or textures, because these are editing outside of TiXL.

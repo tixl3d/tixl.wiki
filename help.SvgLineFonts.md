@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/advanced/SvgLineFonts.md`](https://github.com/tixl3d/tixl/blob/main/.help/advanced/SvgLineFonts.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Designing, Converting and rendering Single Line Fonts
 
 ![image](https://user-images.githubusercontent.com/1732545/211174728-bee5ee12-9d7f-4a14-8f44-5764b9ca392f.png)

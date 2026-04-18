@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/advanced/AddingFonts.md`](https://github.com/tixl3d/tixl/blob/main/.help/advanced/AddingFonts.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Background information:
 
 There are many ways deal with text and render fonts. Internally TiXL already processes texts with UTF8. But these strings have to be visible in the TiXL Editor UI and eventually be rendered by TiXL with operators likes [lib.3d.Text]. 

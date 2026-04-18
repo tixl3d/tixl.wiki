@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/advanced/ConvertSDFs.md`](https://github.com/tixl3d/tixl/blob/main/.help/advanced/ConvertSDFs.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # A Quick guide how to convert shader functions for Raymarching
 
 

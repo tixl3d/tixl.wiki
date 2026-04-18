@@ -1,3 +1,8 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/MigratingFromTooll3.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/MigratingFromTooll3.md).
+> Edits made on the wiki will be lost — please edit the source in the repo instead.
+> Once the docs site is live, this banner will be updated to link to the rendered page.
+
 # Moving from Tooll3 to TiXL (v4)
 
 TiXL is almost a complete rewrite, so many features now work fundamentally differently than in Tooll3. This page walks you through the most important changes:

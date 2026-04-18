@@ -1,3 +1,7 @@
+<!-- TIXL_MOVED_BANNER -->
+> ⚠ **This page is being merged.** The C#-operator walkthrough is moving into [`.help/advanced/WritingCodeOps.md`](https://github.com/tixl3d/tixl/blob/main/.help/advanced/WritingCodeOps.md).
+> Once the merge is complete this page will be deleted. Edit the source in the repo instead.
+
 # Foreword
 
 TiXL is a _great_ platform to prototype your code, but it can be confusing at first how the link is made with the C# environment at work behind it.

@@ -1,7 +1,6 @@
 <!-- TIXL_MOVED_BANNER -->
-> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/SharingExampleProjects.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/SharingExampleProjects.md).
-> Edits made on the wiki will be lost — please edit the source in the repo instead.
-> Once the docs site is live, this banner will be updated to link to the rendered page.
+> ⚠ **This page has moved.** The current version is at [help.tixl.app/using/SharingExampleProjects/](https://help.tixl.app/using/SharingExampleProjects/).
+> This wiki copy is no longer maintained — edits made here will be lost.
 
 # Creating and Using Example Projects for TiXL
 

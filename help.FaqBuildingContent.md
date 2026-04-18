@@ -1,7 +1,6 @@
 <!-- TIXL_MOVED_BANNER -->
-> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/FaqBuildingContent.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/FaqBuildingContent.md).
-> Edits made on the wiki will be lost — please edit the source in the repo instead.
-> Once the docs site is live, this banner will be updated to link to the rendered page.
+> ⚠ **This page has moved.** The current version is at [help.tixl.app/using/FaqBuildingContent/](https://help.tixl.app/using/FaqBuildingContent/).
+> This wiki copy is no longer maintained — edits made here will be lost.
 
 # Building graphs
 

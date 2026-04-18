@@ -1,7 +1,6 @@
 <!-- TIXL_MOVED_BANNER -->
-> ⚠ **This page has moved.** It is now maintained in the main repo at [`.help/general/ReportBugs.md`](https://github.com/tixl3d/tixl/blob/main/.help/general/ReportBugs.md).
-> Edits made on the wiki will be lost — please edit the source in the repo instead.
-> Once the docs site is live, this banner will be updated to link to the rendered page.
+> ⚠ **This page has moved.** The current version is at [help.tixl.app/getting-started/ReportBugs/](https://help.tixl.app/getting-started/ReportBugs/).
+> This wiki copy is no longer maintained — edits made here will be lost.
 
 # Reporting Issues (aka Bugs 🐛) or Feature Requests
 

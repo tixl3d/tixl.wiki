@@ -1,4 +1,4 @@
-# TiXL Meetup 2026-04-20 /  _Title missing_
+# TiXL Meetup 2026-04-20 /  Controlling scenes and procedural modelling
 [← Prev](meetup.20260406) | [Next →](meetup.20260504)
 
 We answer questions related to preloading animations, switching scenes for a demo, controlling interactive animation speeds, custom point shaders and more. Finally we try to recreate a complex reference image.

@@ -7,16 +7,12 @@ Reference: 💬🗯️Chat   💡Tip  📘Op reference    🌟Highlight    🆕F
 
 [![Introduction](https://img.youtube.com/vi/dCX7CcL0ZJs/maxresdefault.jpg)](https://www.youtube.com/watch?v=dCX7CcL0ZJs)
 
-
-
-More Details on the TiXL wiki: https://github.com/tixl3d/tixl/wiki/meetup.20260420
-
-0:00 💬Welcome
-1:00 🛠️Deterministic animations
-6:00 🛠️Picking textures and scenes and time clips
-18:00 🛠️Preloading in exported
-29:00 ❓Controlling speed with Midi
-40:00 🛠️Custom points shaders (Sine Wave)
-1:15:00 🍿M3LockHolm3s
-1:23:30 ❓Alpha Cut Off
-1:40:00 🛠️Copy cat (sadly creator of orignal is unknown)
+* [0:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs) 💬Welcome
+* [1:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=60s) 🛠️Deterministic animations
+* [6:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=360s) 🛠️Picking textures and scenes and time clips
+* [18:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=1080s) 🛠️Preloading in exported
+* [29:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=1740s) ❓Controlling speed with Midi
+* [40:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=2400s) 🛠️Custom points shaders (Sine Wave)
+* [1:15:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=4500s) 🍿M3LockHolm3s
+* [1:23:30](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=5010s) ❓Alpha Cut Off
+* [1:40:00](https://www.youtube.com/watch?v=dCX7CcL0ZJs&t=6000s) 🛠️Copy cat (sadly creator of orignal is unknown)

@@ -29,3 +29,13 @@ We’re working on a full port of the software as a native app. Until then you c
 ## Run TiXL from an IDE
 
 For developing and debugging C# operators we recommend setting up the development environment and running it from an IDE (Integrated Development Environment). Learn more about [Setting up a development environment](help.InstallDev).
+
+## Build with command line .Net SDK 
+
+If you don't want to run from an IDE you can clone the repository or download the [zip](https://github.com/tixl3d/tixl/archive/refs/heads/main.zip)
+ 
+Within the t3 folder run `dotnet build --configuration Release`
+Go to \t3\Editor\bin\Release\net10.0-windows folder and run Tixl.exe
+
+For debug mode you can just run `dotnet build`
+Go to \t3\Editor\bin\Debug\net10.0-windows folder and run Tixl.exe

@@ -33,9 +33,10 @@ For developing and debugging C# operators we recommend setting up the developmen
 ## Build with command line .Net SDK 
 
 If you don't want to run from an IDE you can clone the repository or download the [zip](https://github.com/tixl3d/tixl/archive/refs/heads/main.zip)
+Make sure you have the .net Sdk installed. 
  
-Within the t3 folder run `dotnet build --configuration Release`
-Go to \t3\Editor\bin\Release\net10.0-windows folder and run Tixl.exe
+Within the root folder of the solution open a terminal and run `dotnet build --configuration Release`
+Go to \Editor\bin\Release\net10.0-windows folder and run Tixl.exe
 
 For debug mode you can just run `dotnet build`
-Go to \t3\Editor\bin\Debug\net10.0-windows folder and run Tixl.exe
+Go to \Editor\bin\Debug\net10.0-windows folder and run Tixl.exe

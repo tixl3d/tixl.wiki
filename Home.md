@@ -50,7 +50,7 @@ Welcome to the TiXL wiki! Feel free to edit and contribute (after reading [the g
 - [Adding new fonts](help.AddingFonts)
 - [Creating and using Single line SvgFonts](help.SvgLineFonts)
 - [List of Operators](lib) (WIP)
-
+- [Guided Feature Tests](dev.GuidedFeatureTests)
 
 ### Updates and new Features
 

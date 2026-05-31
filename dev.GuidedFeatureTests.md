@@ -5,7 +5,7 @@ But they are also great as an interactive tour through all details of a feature.
 <img width="615" height="568" alt="image" src="https://github.com/user-attachments/assets/3981744e-a630-4cb7-828f-bdcb150c6620" />
 
 
-## Start in a test run
+## Starting a Test Run
 
 1. Open the window from TiXL -> Development Tools -> Guided Feature Tests
 2. Select one or more Test Sets 

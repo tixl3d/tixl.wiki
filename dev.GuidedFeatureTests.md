@@ -1,6 +1,10 @@
 Guided features test cover many aspects of the TiXL editor and help use to test in depth before shipping new releases.
 But they are also great as an interactive tour through all details of a feature.
 
+<img width="605" height="568" alt="image" src="https://github.com/user-attachments/assets/c5e21bf8-78c4-41a0-9f04-2734e8bff402" />
+<img width="615" height="568" alt="image" src="https://github.com/user-attachments/assets/3981744e-a630-4cb7-828f-bdcb150c6620" />
+
+
 ## Start in a test run
 
 1. Open the window from TiXL -> Development Tools -> Guided Feature Tests

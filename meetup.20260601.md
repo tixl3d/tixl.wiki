@@ -3,6 +3,8 @@
 
 A 3h49m TiXL 4.2-alpha developer meet-up with live Q&A: a new performance dashboard, the alpha-build workflow, a big timeline / keyframe / spline overhaul, new audio clips and I/O recording, an extended look at using AI agents for contributions, and hands-on point, mesh and shader demos.
 
+[![Introduction](https://img.youtube.com/vi/qavgcL72F1Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=qavgcL72F1Y)
+
 🆕 new feature · 🛠️ improvement · 📘 operator · 📝 walkthrough · 🧠 deep dive · 🍿 showcase · 🎯 planned · 💬 discussion · ⚠️ heads-up
 
 Chapters

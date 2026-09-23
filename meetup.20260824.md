@@ -1,5 +1,5 @@
 # TiXL Meetup 2026-08-24 / SDF Text Blending, Particle Lifetimes & Anaglyph Stereo
-[← Prev](meetup.20260810) | [Next →](meetup.20260824)
+[← Prev](meetup.20260810) | [Next →](meetup.20260907)
 
 A 4h35m TiXL developer meet-up: blending text-based SDFs and their pitfalls, the new player export with shader caching, a particle session on lifetimes and attribute mapping (including a live bug hunt), dissecting an anaglyph stereo rig with live C# work on CamPosition, creating RemapVec3 on the spot, and the physical-space output-management board.
 

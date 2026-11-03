@@ -1,22 +1,49 @@
 # TiXL Development Wiki
 
-⚠ The user documentation can be found at: https://help.tixl.app/
+⚠ The user documentation can be found at **[help.tixl.app](https://help.tixl.app/)**. To fix or extend it, edit the sources under [`.help/docs/`](https://github.com/tixl3d/tixl/tree/main/.help/docs) in the main repository.
 
-## Development
+This wiki is for people building TiXL from source.
 
-- [Installing with development environment](help.InstallDev)
+## Setup
+
+- [Installing the dev build](https://help.tixl.app/install/InstallDev/)
 - [Running TiXL from an IDE](dev.UsingDev)
-- [Creating release builds](dev.StandAloneBuilds)
-- [FAQ on how to build c# operators](help.FaqDevOps)
+- [VS Code setup](dev.VisualStudioCodeSetup)
+- [Working with git](dev.WorkingWithGit)
 - [TiXL vs Tooll3](dev.TixlVsTooll3) - an overview for developers
-- [Developing Custom Operators](dev.DevelopingOperators)
-- [Integration Tests](dev.IntegrationTests)
+
+## Operators
+
+- [Operator conventions](dev.OperatorConventions) - designing and naming operators
+- [Writing C# operators](https://help.tixl.app/advanced/WritingCodeOps/)
+- [FAQ on building C# operators](https://help.tixl.app/advanced/FaqDevOps/)
+- [Advanced C# operators](dev.DevelopingOperators)
+- [Ideas for operators](dev.IdeasForOperators) - wishlist and proposed breaking changes
+
+## Debugging and testing
+
 - [Using RenderDoc](dev.UsingRenderDoc)
-- [Working With Git](dev.WorkingWithGit)
-- [Debugging Player](dev.DebuggingPlayer)
-- [ContextVariables](dev.ContextVariables)
-- [ProposedBreakingChangesForMain](dev.ProposedBreakingChangesForMain)
-- [UpdatingHomeTemplate](dev.UpdatingHomeTemplate)
+- [Debugging the Player](dev.DebuggingPlayer)
+- [Integration tests](dev.IntegrationTests)
+- [Guided feature tests](dev.GuidedFeatureTests)
+- [Manual testing plan](dev.ManualTestingPlan) - basic smoke test to check releases for regressions
+
+## Releases
+
+- [Creating release builds](dev.StandAloneBuilds)
+- [Updating the home template](dev.UpdatingHomeTemplate)
+
+## Design notes
+
+- [Audio roadmap](dev.AudioRoadmap)
+- [Transform gizmos](dev.TransformGizmos)
+- [Context variables](dev.ContextVariables)
+- [Changing file-path format](dev.ChangingFilePathFormat)
+
+## Contributing
+
+- [How to contribute](dev.Contributing)
+- [Coding conventions](dev.CodingConventions)
 
 ## Meet-Up Notes
 
@@ -47,21 +74,9 @@ Upcoming (every second Monday): [2026-10-05](meetup.20261005) · [2026-10-19](me
 - [2025-09-08 New features for Roadmap; Operator Style guide; Creating a new op](meetup.20250908)
 - [2025-08-25 Timeline, PBR-rendering, particles, field and the future of output configurations](meetup.20250825)
 
+## Archive
 
+Release notes and announcements from the Tooll3 era:
 
-## How to contribute
-
-- [Contributing](dev.Contributing)
-- [Manual Testing Plan](dev.ManualTestingPlan) - Basics smoke test to test releases for regressions
-
-## Style guides
-
-- [CodingConventions](dev.CodingConventions)
-- [ContributingToTheWiki](dev.WikiConventions)
-- [OperatorConventions](dev.OperatorConventions)
-
-___ 
-
-### Also see:
-- [Working with git](Working-with-git)
-
+- [v3.9.3](ReleaseNotes.v3.9.3) · [v3.5](ReleaseNotes.v3.5) · [v3.4](ReleaseNotes.v3.4)
+- [Better points](update.BetterPoints) · [Namespace folders](update.NamespaceFolders) · [New project name](update.NewProjectName) · [Berlin workshop](update.BerlinWorkshop1)

@@ -1,13 +1,13 @@
-# Working with git and t3
+# Working with git and TiXL
 
 ## Update
 A short video tutorial how to update TiXL from git while preserving local changes: https://www.youtube.com/watch?v=nzfrzOHZr7g
 
-## Submodules
-as of December 2021 we merged the three repositories (T3, Operators, Resources) into a single [t3-repositories](https://github.com/still-scene/t3). Although this reduces the complexity of working with submodules it introduces additional noise in the commit messages because it makes it harder to distinguish between content and feature updates. We will see how this goes.
+## Repository
+Code, operators and resources all live in a single repository: [tixl3d/tixl](https://github.com/tixl3d/tixl).
 
 ## Branches
-Most of the development is done on the [dev branch](https://github.com/still-scene/t3/tree/dev). This branch is frequently updated might include breaking changes or broken builds.
+Development happens on the [main branch](https://github.com/tixl3d/tixl/tree/main). It is updated frequently and might include breaking changes or broken builds. See [TiXL vs Tooll3](dev.TixlVsTooll3) for how this relates to the old `dev` branch.
 
 ## Releases
-So far we don't manage releases or versions. We know that it makes discussing things easier, but so far it wasn't essential.
+Tagged releases are published on the [releases page](https://github.com/tixl3d/tixl/releases). See [Creating release builds](dev.StandAloneBuilds) for how they are made.

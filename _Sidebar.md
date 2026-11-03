@@ -1,46 +1,38 @@
-## [TiXL](Home)
+## [TiXL Dev Wiki](Home)
 
-### User docs
+User documentation: **[help.tixl.app](https://help.tixl.app/)**
 
-The user-facing documentation has moved to **[help.tixl.app](https://help.tixl.app/)**. Edits made to pages on this wiki will be lost — please edit the sources under [`.help/docs/`](https://github.com/tixl3d/tixl/tree/main/.help/docs) in the main repo instead.
-
-- [Welcome](https://help.tixl.app/getting-started/Welcome/)
-- [Installation](https://help.tixl.app/install/Installation/)
-- [Introduction](https://help.tixl.app/getting-started/Introduction/)
-- [Basic concepts](https://help.tixl.app/getting-started/Concepts/)
-- [How TiXL works](https://help.tixl.app/getting-started/HowTixlWorks/)
-- [Video tutorials](https://help.tixl.app/getting-started/VideoTutorials/)
-- [Keyboard shortcuts](https://help.tixl.app/using/KeyboardShortcuts/)
-- [Exporting videos](https://help.tixl.app/using/ExportVideos/)
-- [Exporting executables](https://help.tixl.app/using/ExportExecutables/)
-- [Live performances](https://help.tixl.app/using/LivePerformances/)
-- [Presets and snapshots](https://help.tixl.app/using/PresetsAndSnapshots/)
-- [FAQ](https://help.tixl.app/using/FAQ/)
-- [Operator reference](https://help.tixl.app/operators/)
-
-### Developer docs (on this wiki)
-
-These pages stay here — they're for people building TiXL from source.
-
-- [Installing the dev build](dev.UsingDev)
-- [Coding conventions](dev.CodingConventions)
-- [Operator conventions](dev.OperatorConventions)
-- [Developing operators](dev.DevelopingOperators)
-- [Writing code ops](dev.WritingCodeOps)
+### Setup
+- [Installing the dev build](https://help.tixl.app/install/InstallDev/)
+- [Running TiXL from an IDE](dev.UsingDev)
+- [VS Code setup](dev.VisualStudioCodeSetup)
 - [Working with git](dev.WorkingWithGit)
-- [Integration tests](dev.IntegrationTests)
-- [Manual testing plan](dev.ManualTestingPlan)
+- [TiXL vs Tooll3](dev.TixlVsTooll3)
+
+### Operators
+- [Operator conventions](dev.OperatorConventions)
+- [Writing C# operators](https://help.tixl.app/advanced/WritingCodeOps/)
+- [Advanced C# operators](dev.DevelopingOperators)
+- [Ideas for operators](dev.IdeasForOperators)
+
+### Debugging and testing
 - [Using RenderDoc](dev.UsingRenderDoc)
 - [Debugging the Player](dev.DebuggingPlayer)
-- [Visual Studio Code setup](dev.VisualStudioCodeSetup)
-- [Standalone builds](dev.StandAloneBuilds)
-- [Release issues](dev.TixlReleaseIssues)
+- [Integration tests](dev.IntegrationTests)
+- [Guided feature tests](dev.GuidedFeatureTests)
+- [Manual testing plan](dev.ManualTestingPlan)
+
+### Releases
+- [Creating release builds](dev.StandAloneBuilds)
+- [Updating the home template](dev.UpdatingHomeTemplate)
+
+### Design notes
 - [Audio roadmap](dev.AudioRoadmap)
-- [Ideas for operators](dev.IdeasForOperators)
 - [Transform gizmos](dev.TransformGizmos)
 - [Context variables](dev.ContextVariables)
 - [Changing file-path format](dev.ChangingFilePathFormat)
-- [Updating the Home template](dev.UpdatingHomeTemplate)
-- [Proposed breaking changes for main](dev.ProposedBreakingChangesForMain)
-- [TiXL vs Tooll3](dev.TixlVsTooll3)
-- [Contributing](dev.Contributing)
+
+### Contributing
+- [How to contribute](dev.Contributing)
+- [Coding conventions](dev.CodingConventions)
+- [Meet-up notes](Home#meet-up-notes)

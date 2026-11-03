@@ -1,6 +1,6 @@
 # Designing Operators
 
-Operators are the central building blocks of TiXL. [Creating them](help.CreatingNewOps.md) is fast, flexible, and a lot of fun. If you're only working on your own projects, that's all you need to know. But when you want to share your work with other users, it's helpful to consider some conventions for naming and documenting. These conventions will make it easier and more intuitive to use and understand them.
+Operators are the central building blocks of TiXL. [Creating them](https://help.tixl.app/advanced/CreatingNewOps/) is fast, flexible, and a lot of fun. If you're only working on your own projects, that's all you need to know. But when you want to share your work with other users, it's helpful to consider some conventions for naming and documenting. These conventions will make it easier and more intuitive to use and understand them.
 
 ## Checklist
 
@@ -91,13 +91,13 @@ Use parameter groups or padding to structure the list of parameters. You can wat
 
 # Documenting Operators
 
-The wiki pages for operators are auto-generated based on the operators' descriptions within TiXL. That means any contributions made directly to that section of the wiki will be overwritten regularly. If you want to contribute operator descriptions, you'll need to [install the development environment](help.Installation) and write them in-application.
+The [operator reference](https://help.tixl.app/operators/) is auto-generated from the operators' descriptions within TiXL (**Documentation → Export as WIKI** writes them to `.help/docs/operators/` in the main repository). That means any edits made directly to those generated files will be overwritten. If you want to contribute operator descriptions, you'll need to [install the development environment](https://help.tixl.app/install/InstallDev/) and write them in-application.
 
 Currently, T3 only supports plaintext within operator descriptions. This means it should be kept as readable as possible without Markdown formatting, i.e., use minimal *emphasis* or **bold** text and avoid images.
 
 ## Style Guide: A Reference Example
 
-Consider the following description of the [Time](operators/lib.io.time.Time) operator:
+Consider the following description of the [Time](https://help.tixl.app/operators/lib/numbers/anim/time/Time/) operator:
 
 > ### **Time**
 >

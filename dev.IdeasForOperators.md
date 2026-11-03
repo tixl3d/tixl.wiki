@@ -26,3 +26,11 @@ Side note: An interesting UI gimmick could be to add the option to switch betwee
 Similar to the value list, this would provide a custom UI for defining and manipulating a list of colors. It would be a powerful alternative to using gradients because it would be more controlled.
 
 Additional Ideas: we could provide a list view that allows us to additionally define labels for these colors. However, this would require some way of storing those labels.
+
+# Proposed breaking changes
+
+Changes to existing operators that would break saved projects, collected for the next major version:
+
+- [Time] should not have mode "in seconds" if it has a second output "TimeInSeconds". This is confusing and misleading.
+- [BiasAndGain] should be changed.
+- [SamplePointAttributes] should use default layer2d scale modes

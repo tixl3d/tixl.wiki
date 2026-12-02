@@ -47,8 +47,13 @@ This wiki is for people building TiXL from source.
 
 ## Meet-Up Notes
 
-Upcoming (every second Monday): [2026-10-05](meetup.20261005) · [2026-10-19](meetup.20261019) · [2026-11-02](meetup.20261102) · [2026-11-16](meetup.20261116) · [2026-11-30](meetup.20261130) · [2026-12-14](meetup.20261214) · [2026-12-28](meetup.20261228)
+Upcoming (every second Monday): [2026-12-14](meetup.20261214) · [2026-12-28](meetup.20261228)
 
+- [2026-11-30 Geometry Ops, Lights & Reflections, Extensions](meetup.20261130)
+- [2026-11-16 _No capture_](meetup.20261116)
+- [2026-11-02 _No capture_](meetup.20261102)
+- [2026-10-19 Vulkan on Mac, MIDI Aliases, Docs & SkillQuest Authoring](meetup.20261019)
+- [2026-10-05 The Linux & Vulkan Port, Time & Beat Sync, Projector Calibration](meetup.20261005)
 - [2026-09-21 Output System, Projector Calibration & Compute-Shader Point Ops](meetup.20260921)
 - [2026-09-07 Geometry Nodes, Output Board & Supercluster Demo](meetup.20260907)
 - [2026-08-24 SDF Text Blending, Particle Lifetimes & Anaglyph Stereo](meetup.20260824)
